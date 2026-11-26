@@ -1058,6 +1058,7 @@ export const FINDINGS: Finding[] = [
     ours:
       "The comparison of the three texts, and the remark that Henry's « p. 84 » falls on the leaf the BnF pencil now numbers 85 (f. 84 is the first draft of the centre of gravity of the triangle, on the same view). That the factorisation is not on ff. 84–87 rests on this edition's transcription, unchecked against the view by a person. Nothing is claimed about whether she knew the factorisation: other leaves of hers, or her letters, may carry it. The modernised reading's own analysis (the two pairs coincide for p = 1 and p = 2) is not part of the claim.",
     literature: [
+      'Del Centina and Fiocca 2012, « The correspondence between Sophie Germain and Carl Friedrich Gauss », AHES 66, 585–700 (doi:10.1007/s00407-012-0105-x) — read 26 November 2026 (PDF supplied by the user; full-text search, formulas poorly extracted): no p⁴ + 4 identity found. Del Centina 2008 (AHES 62, read in full) does not have it either.',
       "Œuvres de Fermat IV (1912), Compléments, XVI, pp. 208–209 — read (archive.org OCR, oeuvresdefermat04ferm): Henry, « Sur divers points de la théorie des nombres », AFAS 1880. The factorisation follows « Or on a » and is not attributed to Germain. Henry's AFAS original (1880, p. 205) was NOT read.",
       "Dickson, History of the Theory of Numbers I (1919), p. 382 and its note — read (archive.org OCR): attributes the factorisation to her, on the strength of the two references above.",
       "Laubenbacher and Pengelley 2010 (arXiv 0801.1809v3) — full text searched: no mention of p⁴ + 4 or of the identity. Stupuy 1896, Henry 1879 and Grun 2022 — searched: no mention.",
@@ -1079,6 +1080,7 @@ export const FINDINGS: Finding[] = [
     ours:
       "The identification of the product with the central binomial coefficient C(2k, k), and the checks: the third and second congruences hold for p = 5, 13, 17, 29, and the first, as written, fails. The comparison with Gauss's statement, as Dickson reports it: ±e and ±f are the least residues of ½ r/k! and ½ r², with r = (k+1)⋯2k. Gauss has no congruence of the leaf's first, unsquared form.",
     literature: [
+      'Del Centina and Fiocca 2012, « The correspondence between Sophie Germain and Carl Friedrich Gauss », AHES 66, 585–700 (doi:10.1007/s00407-012-0105-x) — read 26 November 2026 (PDF supplied by the user; full-text search, formulas poorly extracted): Libri appears for his life and his friendship with Germain; nothing on a binomial note of 1824.',
       "Henry 1879, Revue philosophique 8, p. 625 — read (archive.org OCR): « l'indication d'un procédé pour décomposer directement en deux carrés un nombre premier égal à un multiple de 4 augmenté de l'unité : elle est signée G. Libri et datée de 1824 ». No content.",
       "Dickson, History II, ch. VI, pp. 233–234 — read (archive.org OCR): the result is Gauss's, Göttingische gelehrte Anzeigen 1825 and Comm. soc. Gott. recent. 6 (1828), Werke II, pp. 168, 90–91, with Cauchy's proof. Libri is not named there, and none of the other entries for Libri found in the OCR of vols. I–III concerns it.",
       "Laubenbacher and Pengelley 2010, § 3.2 — read: Libri's number theory of 1820–1829 on congruences and Fermat; nothing on this congruence.",
@@ -1100,6 +1102,7 @@ export const FINDINGS: Finding[] = [
     ours:
       "The verdict and the computation are the modernised reading's: the common determinant −295, the eight reduced forms, (16, −3, 19) ∘ (8, 1, 37) = (13, −2, 23), and the difference by the ambiguous class (5, 0, 59). The twelve numbers were not checked on the view; that all four forms have determinant −295 supports the reading of them.",
     literature: [
+      'Del Centina and Fiocca 2012, « The correspondence between Sophie Germain and Carl Friedrich Gauss », AHES 66, 585–700 (doi:10.1007/s00407-012-0105-x) — read 26 November 2026 (PDF supplied by the user; full-text search, formulas poorly extracted): the forms (16, 3, 19) and (8, 1, 37) do not occur. The composition passage there is Gauss’s letter of 30 April 1807 objecting to a converse Germain had stated (« la somme des puissances n-emes … de la forme hh + nff », counterexample 15¹¹ + 8¹¹) and discussing classes C + C + D′ — a different exchange, not her objection to the Disquisitiones p. 272.',
       "Gauss, Recherches arithmétiques (1807), art. 243 — read (archive.org OCR): the example as the leaf reports it.",
       "Stupuy 1896, Henry 1879, Laubenbacher and Pengelley 2010 and Grun 2022 — full texts searched for the four forms, « 272 » and « composition »: nothing. Dickson III, on composition — searched for Germain: no mention.",
       "NOT read: Del Centina and Fiocca 2012, whose edition of the Gauss correspondence is the likeliest place for this note to be described; Del Centina 2008.",
@@ -1120,6 +1123,7 @@ export const FINDINGS: Finding[] = [
     ours:
       "Only the observation that the receipt is a dated source for an entry to the 1822 prize, and the search. The Recherches of 1821 (deposited at the Institut library, per Delambre's letter of 23 July 1821 in this volume) are an obvious candidate for « l'ouvrage » and are not asserted. The epigraph's place in Gauss's works was not located.",
     literature: [
+      'Del Centina and Fiocca 2012, « The correspondence between Sophie Germain and Carl Friedrich Gauss », AHES 66, 585–700 (doi:10.1007/s00407-012-0105-x) — read 26 November 2026 (PDF supplied by the user; full-text search, formulas poorly extracted): the 1816 prize and the memoirs are discussed; no receipt of 1822.',
       "Grun 2022 — read in full: the three prize memoirs of 1811, 1813 and 1815 and the 1821 Recherches; nothing on the 1822 prize, on « Karcher », or on this epigraph.",
       "Stupuy 1896, Henry 1879, Laubenbacher and Pengelley 2010 — searched for « 1822 », « Karcher », « Illecebris »: nothing relevant.",
       "NOT read: Procès-verbaux des séances de l'Académie des sciences, t. VII (1820–1823), which would record the entries and the award; Bucciarelli and Dworsky 1980; Del Centina and Fiocca 2018.",
@@ -1140,14 +1144,15 @@ export const FINDINGS: Finding[] = [
     ours:
       "The concordance, by opening and closing sentences; not a collation. Whether Stupuy printed from these drafts or from the letters Gauss received is not decided: Dickson (II, p. 732, n. 11) gives the first and third letters from Stupuy 1879 and from Boncompagni's « Cinq lettres » (1880), which come from Gauss's papers. The modernised reading's proofs (the generalisation by composition; the adjugate identity) are elementary and are not offered as findings.",
     literature: [
+      'Del Centina and Fiocca 2012, « The correspondence between Sophie Germain and Carl Friedrich Gauss », AHES 66, 585–700 (doi:10.1007/s00407-012-0105-x) — read 26 November 2026 (PDF supplied by the user; full-text search, formulas poorly extracted): the two undated « Le Blanc » letters Stupuy printed « were drafts of the actual letters dated November 21, 1804 and November 16, 1805, held in Göttingen » (Boncompagni 1880 made it clear); they edit the 1804 letter, with the n = p − 1, 8k + 7 claim, and say Gauss’s letters to Germain are in Fr. 9118 except that of 30 April 1807. This settles the drafts’ relation to the sent letters.',
       "Stupuy 1896, Correspondance, Nos. VI and IX — read (archive.org OCR).",
       "Laubenbacher and Pengelley 2010, §§ 1.2–1.3 — read: Germain's « completely different claim » of her first letter to Gauss in 1804, which Del Centina analyses and transcribes and which they call incorrect.",
       "Dickson II, p. 732 — read: « stated in her first letter to Gauss, Nov. 21, 1804, that she could prove that xⁿ + yⁿ = zⁿ is impossible if n = p − 1 ».",
-      "NOT read: Del Centina 2008 and Del Centina and Fiocca 2012, where the drafts' relation to the sent letters is the likeliest to be settled.",
+      "Del Centina 2008 read in full (26 November 2026): it edits the 1804 claim on n = p − 1 in its appendix 1, from the Göttingen letter.",
     ],
     status: 'matched',
     settle:
-      "Settled as printed. What remains for a person: the page of Lagrange's 1775 memoir (« 252 » in Stupuy, « 352 » in the transcription), and whether Del Centina and Fiocca 2012 cite these drafts by folio.",
+      "Settled as printed. What remains for a person: the page of Lagrange's 1775 memoir (« 252 » in Stupuy, « 352 » in the transcription), Del Centina and Fiocca 2012 settle the drafts' relation to the letters sent (21 November 1804, 16 November 1805).",
   },
   {
     id: 'fr-9118-legendre-euler-notes-dated',
