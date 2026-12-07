@@ -181,7 +181,7 @@ theorem coeff_comp_neg_X (Y : ℤ[X]) (i : ℕ) : (Y.comp (-X)).coeff i = (-1) ^
     rw [e, coeff_C_mul_X_pow, coeff_monomial]
     by_cases h : i = n
     · subst h; simp; ring
-    · simp [h, Ne.symm h]
+    · simp [h]
 
 /-- The hypothesis `n` odd is needed: `(X² + 1)/(X + 1)` is not a polynomial. -/
 theorem not_dvd_of_even {n : ℕ} (hn : Even n) : ¬ (X + 1 : ℤ[X]) ∣ X ^ n + 1 := by

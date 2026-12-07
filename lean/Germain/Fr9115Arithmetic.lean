@@ -279,7 +279,6 @@ theorem fermat_not_both_odd {n : ℕ} (hn : 1 ≤ n) {X Y Z : ℤ}
     (h : X ^ (2 * n) + Y ^ (2 * n) = Z ^ (2 * n)) : Even X ∨ Even Y := by
   by_contra hc
   push Not at hc
-  rw [Int.not_even_iff_odd, Int.not_even_iff_odd] at hc
   have h4 : ((X : ZMod 4) ^ 2) ^ n + ((Y : ZMod 4) ^ 2) ^ n = ((Z : ZMod 4) ^ 2) ^ n := by
     have := congrArg (fun t : ℤ => (t : ZMod 4)) h
     simpa [pow_mul] using this
@@ -765,7 +764,7 @@ theorem three_primitive_root {n : ℕ} (hq : (3 * n + 1).Prime) (hp : (12 * n + 
     (ZMod.pow_div_two_eq_neg_one_or_one _ h30).resolve_left
       (fun h1 => h3 ((ZMod.euler_criterion _ h30).mpr h1))
   rw [IsPrimitiveRoot.iff_orderOf]
-  apply orderOf_eq_of_pow_and_pow_div_prime (by omega)
+  apply orderOf_eq_of_pow_and_pow_div_prime
   · have := ZMod.pow_card_sub_one_eq_one h30
     simpa using this
   · intro r hr hrd
