@@ -40,7 +40,8 @@ As for the NAF 4073 note. The facsimile (Figure 1) is a Gallica reproduction (ga
 
 ## Before depositing
 
-1. **Mail to A. Fiocca.** The draft says you are taking more time to analyse this article "avant de le diffuser". Send that mail, and ideally wait for her answer on whether she knows the leaf, before depositing, or reword the mail.
-2. **GermainArchivesProofs.** The Lean file is not committed or pushed. The article cites it by path, so push it first (README and formalization.yaml do not mention it yet).
-3. **Checked by Michel on 7 Dec 2026:** the whole text of the leaf and every Gauss quotation. Cox DOI checked on Crossref (1st edition, ISBN 9780471506546). Buchstaber's coset construction checked through Buchstaber–Gaifullin–Veselov 2022 (Construction 1.3, citing Buchstaber 2006 §6), now cited too. **Still unchecked:** Cox §7 for the form/ideal-class correspondence; the body of Buchstaber 2006; the Cox DOI (it may point to the reissue, not the 1989 printing).
-4. **ORCID** is not in the article header (the E683 note has it in a footnote). Add it if you want consistency.
+1. **Mail to A. Fiocca:** sent (it announces this article). No reply yet on whether she knows the leaf.
+2. **GermainArchivesProofs:** done. `Fr9118Composition.lean`, README and formalization.yaml pushed on 7 Dec 2026 (commit f768503).
+3. **Checked by Michel on 7 Dec 2026:** the whole text of the leaf and every Gauss quotation. Cox now cited in the 2nd edition (Wiley 2013, doi:10.1002/9781118400722), checked by Claude on the PDF supplied by Michel: Theorem 7.7 (ii) gives the isomorphism C(D) ≅ C(O), and Dirichlet composition is §3 (Prop. 3.8). Buchstaber's coset construction checked through Buchstaber–Gaifullin–Veselov 2022 (Construction 1.3, citing Buchstaber 2006 §6), now cited too.
+4. **ORCID:** done, in the author footnote.
+5. **Subjects:** primary math.HO; cross-list math.NT, math.GR.
