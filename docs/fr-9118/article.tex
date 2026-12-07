@@ -1,0 +1,826 @@
+% « Il y aurait plusieurs choses à rectifier » : une objection de Sophie
+% Germain à la composition des formes de Gauss (BnF, Français 9118, f. 86).
+% Compile avec XeLaTeX (tectonic -X compile article.tex) ou pdfLaTeX.
+% Figure facultative : fr-9118-f86.png (vue 92), à côté de ce fichier.
+\documentclass[11pt,a4paper]{article}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+\fi
+\usepackage[french]{babel}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{float}
+\usepackage{array}
+\setlength{\emergencystretch}{2em}
+\usepackage[margin=2.6cm]{geometry}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{proposition}{Proposition}
+\theoremstyle{remark}
+\newtheorem*{remarque}{Remarque}
+\newtheorem*{theoreme}{Théorème}
+
+\newcommand{\f}[3]{(#1,\,#2,\,#3)}
+
+\title{«~Il y aurait plusieurs choses à rectifier~» :\\
+une objection de Sophie Germain à la composition des formes\\
+de Gauss (BnF, Français 9118, f.~86)}
+\author{Michel Hua\thanks{ORCID \href{https://orcid.org/0009-0002-8304-0683}{0009-0002-8304-0683}.}\\\small Chercheur indépendant}
+\date{Décembre 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Un feuillet non daté des papiers de Sophie Germain (BnF, Français 9118,
+f.~86) conteste un exemple des \emph{Disquisitiones arithmeticae}. Il
+porte sur la composition des formes quadratiques binaires
+$ax^2 + 2bxy + cy^2$, que Gauss note $\f{a}{b}{c}$ : de même que le produit
+de deux nombres de la forme $x^2 + ny^2$ est encore de cette forme, deux
+formes de même déterminant $b^2 - ac$ en donnent une troisième, leur
+composée. Gauss donne $\f{8}{-1}{37}$ pour la forme composée de
+$\f{16}{3}{19}$ et de $\f{8}{1}{37}$, Germain répond que «~ce produit est aussi $\f{13}{-2}{23}$~»,
+que le produit de deux formes en donne «~toujours deux~», et qu'il y aurait
+dès lors «~plusieurs choses à rectifier~» dans la théorie de Gauss.
+L'exemple est à l'article~243, p.~372 de l'édition latine de 1801, à
+laquelle renvoie la «~pag.~372~» du feuillet (p.~266 dans la traduction de
+1807). Le calcul donne raison
+à Gauss. La seconde forme s'explique pourtant : c'est la composée de la forme
+opposée $\f{16}{-3}{19}$ avec $\f{8}{1}{37}$, c'est-à-dire une forme
+composée «~indirectement~» de la première au sens de l'article~235. Les deux résultats diffèrent de la classe ambiguë
+$\f{5}{0}{59}$ dans un groupe de classes cyclique d'ordre~$8$. Lue comme un
+énoncé sur les classes où chaque forme est confondue avec son opposée, la
+phrase générale de Germain est exacte. Sa conclusion ne l'est pas, car Gauss
+avait lui-même fixé le sens de la composition. Aucune étude consultée ne
+mentionne ce feuillet. Les calculs sont vérifiés en Lean~4.
+\end{abstract}
+
+Les manuscrits de théorie des nombres de Sophie Germain ont été étudiés
+surtout pour ses travaux sur le dernier théorème de Fermat
+\cite{delcentina2008,laubenbacher-pengelley}, et sa correspondance avec Gauss
+a été éditée et commentée par Del~Centina et Fiocca \cite{delcentina-fiocca}.
+On sait par ces lettres qu'elle a lu de près la section~V des
+\emph{Disquisitiones} : dans les annexes de ses deuxième et troisième lettres,
+elle tente de démontrer une affirmation que Gauss avait laissée sans preuve
+(art.~267), selon laquelle une forme ternaire de déterminant nul se ramène à
+une forme binaire, puis étend le raisonnement aux formes quaternaires et
+quinaires \cite[p.~618--622]{delcentina-fiocca}.
+
+Le volume Français 9118 de la Bibliothèque nationale de France, qui réunit sa
+correspondance avec les savants de son temps, garde aussi quelques feuillets
+détachés de sa main, sans date. L'un d'eux, le feuillet~86, est une note de
+lecture sur la composition des formes quadratiques binaires, que Gauss
+traite à partir de l'article~234. Dans les sources consultées,
+c'est le seul endroit où Germain discute ce chapitre de Gauss pour le
+contester.
+
+\section{Le feuillet}\label{sec:feuillet}
+
+Français 9118 porte le titre de «~Correspondance de Sophie Germain avec les
+mathématiciens et savants Cauchy, Delambre, Fourier, Gauss, Le Gendre,
+d'Ansse de Villoison, etc.~» ; il est numérisé dans Gallica \cite{fr9118}. Il
+contient en particulier les brouillons de deux lettres à Gauss signées
+«~Le Blanc~», qui correspondent aux lettres envoyées le 21~novembre 1804 et
+le 16~novembre 1805 \cite{delcentina-fiocca}. Le feuillet~86 (vue~92 de
+Gallica) n'appartient pas à ces brouillons : il fait partie d'une suite de
+billets de sa main (ff.~84 à~93), sans date ni destinataire, où voisinent un
+problème de centre de gravité, deux notes de lecture d'arithmétique renvoyant
+aux p.~217 et~220 d'un ouvrage qu'elles ne nomment pas, et des remarques de
+physique.
+
+Le feuillet ne porte que quatre phrases. Les voici transcrites, avec
+leur apparat.
+
+\begin{center}
+\fbox{\begin{minipage}{0.9\textwidth}\small
+\medskip
+\centerline{\textsc{Français 9118, f.~86 (vue 92)}}
+\medskip
+Gauss pag.~372\,\textsuperscript{a} dit que le produit des deux formes
+$\f{16}{3}{19}$ $\f{8}{1}{37}$ est $\f{8}{-1}{37}$\,\textsuperscript{b}
+
+\smallskip
+Ce produit est aussi $\f{13}{-2}{23}$ Comme on peut
+s'en assurer
+
+\smallskip
+En général il y a toujours deux formes qui résultent du produit de deux
+formes données, mais dans les cas particuliers les deux formes se réduisent
+quelquefois à une.
+
+\smallskip
+Il semble que l'auteur n'a pas fait cette remarque, et alors il y auroit
+plusieurs choses à rectifier dans la théorie qu'il donne du produit de
+plusieurs formes quadratiques binaires
+
+\medskip
+\hrule
+\medskip
+\footnotesize
+\textsuperscript{a}\,Lu \emph{372} sur l'image ; une première
+transcription donnait \emph{272}. C'est la page de l'exemple dans
+l'édition latine ; la traduction française le donne p.~266
+(section~\ref{sec:gauss}).
+
+\textsuperscript{b}\,Les douze nombres des quatre formes ont été relus
+sur l'image. Les quatre formes ont d'ailleurs le même déterminant $-295$
+(section~\ref{sec:calcul}).
+\medskip
+\end{minipage}}
+\end{center}
+
+\IfFileExists{fr-9118-f86.png}{%
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.42\textwidth]{fr-9118-f86.png}
+\caption{BnF, Français 9118, f.~86 (vue~92). Source : gallica.bnf.fr /
+Bibliothèque nationale de France,
+\url{https://gallica.bnf.fr/ark:/12148/btv1b9007572p/f92.item}.
+Reproduction exclue de la licence de l'article.}
+\label{fig:f86}
+\end{figure}}{}
+
+La notation est celle de Gauss : pour des entiers relatifs $a$, $b$, $c$,
+$\f{a}{b}{c}$ désigne la forme $ax^2 + 2bxy + cy^2$, à coefficient médian pair, et son
+\emph{déterminant} est $b^2 - ac$ ; le discriminant d'aujourd'hui en est le
+quadruple. La forme \emph{représente} un entier $m$ s'il existe des
+entiers $x$, $y$ avec $ax^2 + 2bxy + cy^2 = m$. Tout tient à ce que $x$ et
+$y$ soient entiers : $x^2 + y^2$ représente $5 = 1^2 + 2^2$, mais ni $3$ ni
+$7$. La forme est \emph{primitive} si $a$, $b$, $c$ sont premiers entre eux dans leur ensemble,
+et \emph{proprement primitive} si $a$, $2b$, $c$ le sont aussi (art.~226), ce qui est le cas de toutes les formes rencontrées ici. Gauss
+ramène l'étude des nombres représentés au classement des formes d'un même
+déterminant \cite[p.~603]{delcentina-fiocca}.
+
+Le «~produit~» de deux formes est ce que Gauss appelle leur
+\emph{composition}. Son modèle est une identité ancienne,
+rappelée par Del~Centina et Fiocca à propos d'une autre lettre de Germain
+\cite[p.~622]{delcentina-fiocca} :
+\[
+(x^2 + ny^2)(z^2 + nw^2) = (xz - nyw)^2 + n\,(xw + yz)^2 .
+\]
+Le produit de deux nombres de la forme $x^2 + ny^2$ est encore de cette
+forme, et les nouvelles variables sont bilinéaires en $x, y$ et $z, w$.
+Euler s'en sert encore en 1777, au début d'un mémoire où il cherche les puissances
+d'un nombre $a^2 + nb^2$ qui sont de la forme $x^2 + ny^2$ avec $y$ aussi
+petit que possible \cite[§§~1--5, p.~3--6]{e683}.
+Gauss appelle \emph{composée} de $f$ et de $f'$ toute forme $F$ telle que
+$F(X,Y) = f(x,y)\,f'(x',y')$ lorsque $X$ et $Y$ sont certaines
+combinaisons bilinéaires de $x,y$ et de $x',y'$ (art.~235). L'identité
+contient déjà l'ambiguïté que relève le feuillet : changer $w$ en $-w$
+donne une seconde écriture, $(xz + nyw)^2 + n\,(xw - yz)^2$, et revient à
+remplacer la seconde forme par son \emph{opposée}, obtenue en changeant le
+signe du coefficient médian. Ici la forme $x^2 + ny^2$ est sa propre
+opposée et le résultat ne change pas ; pour d'autres formes, les deux
+écritures conduisent à deux composées différentes. C'est ce
+qu'observe le feuillet (section~\ref{sec:objection}).
+
+Le feuillet ne contient aucun calcul. Sa dernière phrase désigne Gauss
+comme «~l'auteur~», tournure de note de lecture plutôt que de lettre.
+
+\section{Le passage de Gauss}\label{sec:gauss}
+
+L'exemple se trouve à l'article~243 des \emph{Disquisitiones}, dans les
+applications que Gauss donne de la composition après en avoir établi la
+théorie générale (art.~234--242). Le problème y est restreint par trois
+conditions posées à l'article~242 : les deux formes ont le même
+déterminant, les nombres $m$, $m'$ attachés à chacune sont premiers entre eux, et,
+troisièmement, «~forma quaesita directe ex vtraque $f$, $f'$ composita
+sit~» \cite[p.~365]{gauss1801} ; la traduction rend : «~que la forme cherchée soit composée
+directement des formes $f$, $f'$~» \cite[p.~261]{gauss1807}. L'article~243 traite ensuite le cas où
+les premiers coefficients sont des puissances d'un même nombre premier, et
+l'illustre ainsi \cite[p.~372]{gauss1801} :
+
+\begin{quote}
+Si e.~g. quaeritur forma composita ex $(16, 3, 19)$ et $(8, 1, 37)$, est
+$h = 2$, $\varkappa = 4$, $\lambda = 3$, $\nu = 2$. [\dots] adeoque
+faciendo $k = 9$, $B = -1$ atque $C = 37$, siue $(8, -1, 37)$ forma
+quaesita.
+\end{quote}
+
+\noindent La traduction de Poullet-Delisle conclut de même, p.~266 :
+«~donc $(8, -1, 37)$ est la forme cherchée~» \cite[p.~266]{gauss1807}. Le
+résultat cité par Germain est bien celui de Gauss, signe du
+coefficient médian compris.
+
+Reste le numéro de page. La «~pag.~372~» du feuillet est celle de
+l'exemple dans l'édition latine (Leipzig, 1801) ; dans la traduction
+française (Paris, 1807), il est p.~266. Les deux éditions ont été consultées sur les numérisations
+d'Internet Archive \cite{gauss1801,gauss1807}. Germain lisait donc
+l'exemple dans le texte latin, ce qui s'accorde avec ses lettres de 1804 et
+1805, qui renvoient aux articles des \emph{Disquisitiones}, qu'elle ne
+pouvait lire alors qu'en latin \cite{delcentina-fiocca}. La page ne date
+pas pour autant la note : l'édition latine restait à sa disposition après
+1807.
+
+\section{Le calcul}\label{sec:calcul}
+
+\subsection{Un même déterminant, huit classes}
+
+Les quatre formes du feuillet ont le même déterminant :
+\[
+3^2 - 16\cdot 19 \;=\; 1^2 - 8\cdot 37 \;=\; (-1)^2 - 8\cdot 37
+\;=\; (-2)^2 - 13\cdot 23 \;=\; -295.
+\]
+
+Deux formes sont \emph{équivalentes} si l'une se change en l'autre par une
+substitution $x = \alpha x' + \beta y'$, $y = \gamma x' + \delta y'$ à
+coefficients entiers et de déterminant $\alpha\delta - \beta\gamma = \pm 1$ ;
+Gauss dit l'équivalence \emph{propre} si ce déterminant vaut $+1$,
+\emph{impropre} s'il vaut $-1$ (art.~157). Une forme $\f{a}{b}{c}$ et son
+\emph{opposée} $\f{a}{-b}{c}$ (art.~159) sont toujours improprement
+équivalentes, par $y \mapsto -y$ ; elles ne sont en général pas proprement
+équivalentes. Pour un déterminant négatif, toute forme est proprement
+équivalente à une forme \emph{réduite}, avec $|2b| \leq a \leq c$
+(art.~171), et deux formes réduites distinctes ne sont pas proprement
+équivalentes, hors de deux cas limites qui ne se présentent pas ici
+(art.~172).
+
+\begin{proposition}\label{prop:reduites}
+Les formes réduites proprement primitives de déterminant $-295$ sont les
+huit formes
+\[
+\f{1}{0}{295},\quad \f{5}{0}{59},\quad \f{8}{\pm 1}{37},\quad
+\f{13}{\pm 2}{23},\quad \f{16}{\pm 3}{19}.
+\]
+Il y a donc huit classes pour l'équivalence propre. Les formes
+$\f{8}{-1}{37}$ et $\f{13}{-2}{23}$ ne sont équivalentes ni proprement ni
+improprement.
+\end{proposition}
+
+\begin{proof}
+Si $|2b| \leq a \leq c$, alors $3a^2 \leq 4ac - 4b^2 = 4\cdot 295$, d'où
+$a \leq 19$ ; il suffit d'essayer les $a \leq 19$ et les $b$ avec $|2b| \leq a$ tels
+que $a$ divise $b^2 + 295$. On trouve seize formes réduites primitives ;
+les huit autres, comme $\f{2}{1}{148}$, ont $a$ et $c$ pairs et sont
+improprement primitives. Pour la seconde assertion, $\f{8}{-1}{37}$
+représente $8$, et $\f{13}{-2}{23}$ ne le représente pas : de
+$13x^2 - 4xy + 23y^2 = 8$ il vient $(13x - 2y)^2 + 295\,y^2 = 104$, donc
+$y = 0$ et $13x^2 = 8$, impossible. Or deux formes équivalentes
+représentent les mêmes nombres.
+\end{proof}
+
+\subsection{Composer à la manière de Dirichlet}
+
+La méthode de Gauss (art.~236--243) est longue. Dirichlet l'a ramenée en 1851
+à une identité \cite{dirichlet} ; Dickson en donne le principe
+\cite[p.~65--66]{dickson}, et Cox l'expose dans un langage moderne
+\cite[chap.~1]{cox}. Deux formes de même déterminant $D$ sont dites
+\emph{unies} si elles s'écrivent
+\[
+f_1 = \f{a_1}{B}{a_2 C}, \qquad f_2 = \f{a_2}{B}{a_1 C},
+\qquad B^2 - a_1 a_2 C = D,
+\]
+avec $a_1$ et $a_2$ premiers entre eux. Un développement direct donne alors
+\begin{equation}\label{eq:dirichlet}
+f_1(x,y)\,f_2(z,w) = a_1 a_2\,X^2 + 2B\,XY + C\,Y^2,
+\qquad
+\begin{aligned}
+X &= xz - C\,yw,\\
+Y &= a_1\,xw + a_2\,yz + 2B\,yw,
+\end{aligned}
+\end{equation}
+de sorte que $F = \f{a_1 a_2}{B}{C}$ est composée de $f_1$ et de $f_2$.
+Composer deux formes données revient donc à les remplacer par des formes
+proprement équivalentes et unies : il faut des premiers coefficients
+$a_1$, $a_2$ premiers entre eux, représentés par les deux formes, et un même
+coefficient médian $B$, avec $B^2 \equiv D$ modulo $a_1 a_2$.
+
+\subsection{Le produit de Gauss et celui de Germain}
+
+La forme $\f{16}{3}{19}$ représente $19$ (pour $x = 0$, $y = 1$) et
+$\f{8}{1}{37}$ représente $8$, d'où le choix $a_1 = 19$, $a_2 = 8$. Le
+coefficient $B$ doit satisfaire $B^2 \equiv -295$ modulo $152 = 19 \cdot 8$.
+Modulo~$19$, les racines de $-295$ sont $\pm 3$. La forme $\f{16}{3}{19}$,
+écrite avec $19$ en tête, est $\f{19}{-3}{16}$ : elle impose $B \equiv -3$
+(mod.~19). Son opposée $\f{16}{-3}{19}$ imposerait $B \equiv 3$. Modulo~$8$,
+la forme $\f{8}{1}{37}$ impose $B \equiv 1$. Les deux systèmes donnent
+\begin{align*}
+B &\equiv -3 \pmod{19}, & B &\equiv 1 \pmod 8 & &\Longrightarrow & B &= 73 ;\\
+B &\equiv 3 \pmod{19}, & B &\equiv 1 \pmod 8 & &\Longrightarrow & B &= 41 .
+\end{align*}
+Le reste est mécanique (tableau~\ref{tab:compo}). Pour $B = 73$, la
+substitution propre $x = -y'$, $y = x' + 4y'$ change $\f{16}{3}{19}$ en
+$\f{19}{73}{296}$, et $x = x' + 9y'$, $y = y'$ change $\f{8}{1}{37}$ en
+$\f{8}{73}{703}$ ; ces deux formes sont unies, avec $C = 37$, et
+\eqref{eq:dirichlet} donne la composée $\f{152}{73}{37}$. La substitution
+propre $x = -x'$, $y = 2x' - y'$ la réduit à $\f{8}{-1}{37}$ : c'est le
+résultat de Gauss. Pour $B = 41$, le calcul part de l'opposée $\f{16}{-3}{19}$,
+changée en $\f{19}{41}{104}$ par $x = -y'$, $y = x' + 2y'$ ; $\f{8}{1}{37}$
+devient $\f{8}{41}{247}$ par $x = x' + 5y'$, $y = y'$ ; la composée
+$\f{152}{41}{13}$ se réduit à $\f{13}{-2}{23}$ par $x = -y'$,
+$y = x' + 3y'$. C'est la forme de Germain.
+
+\begin{table}[ht]
+\centering
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{l>{$}c<{$}>{$}c<{$}>{$}c<{$}>{$}c<{$}>{$}c<{$}>{$}c<{$}}
+ & f_1 & \text{unie} & \text{unie à } f_2 & B & \text{composée} & \text{réduite}\\
+\hline
+Gauss & \f{16}{3}{19} & \f{19}{73}{296} & \f{8}{73}{703}
+  & 73 & \f{152}{73}{37} & \f{8}{-1}{37}\\
+Germain & \f{16}{-3}{19} & \f{19}{41}{104} & \f{8}{41}{247}
+  & 41 & \f{152}{41}{13} & \f{13}{-2}{23}
+\end{tabular}
+\caption{Les deux compositions par la méthode de Dirichlet, avec
+$f_2 = \f{8}{1}{37}$ ; les formes unies sont proprement équivalentes aux
+facteurs. Les deux lignes ne diffèrent que par le signe de la
+racine de $-295$ modulo~$19$, c'est-à-dire par le choix entre
+$\f{16}{3}{19}$ et son opposée.}
+\label{tab:compo}
+\end{table}
+
+\begin{proposition}\label{prop:compo}
+Pour l'équivalence propre,
+\[
+\f{16}{3}{19} \circ \f{8}{1}{37} = \f{8}{-1}{37},
+\qquad
+\f{16}{-3}{19} \circ \f{8}{1}{37} = \f{13}{-2}{23},
+\]
+et les deux résultats diffèrent de la classe ambiguë $\f{5}{0}{59}$,
+d'ordre~$2$ :
+\[
+\f{8}{-1}{37} \circ \f{5}{0}{59} = \f{13}{-2}{23},
+\qquad
+\f{5}{0}{59} \circ \f{5}{0}{59} = \f{1}{0}{295}.
+\]
+\end{proposition}
+
+\begin{proof}
+Les deux premières égalités sont le tableau~\ref{tab:compo}. Pour la
+troisième, $\f{8}{-1}{37}$ devient $\f{8}{15}{65}$ par $x = x' + 2y'$,
+$y = y'$, et $\f{5}{0}{59}$ devient $\f{5}{15}{104}$ par $x = x' + 3y'$,
+$y = y'$ ; elles sont unies avec $a_1 = 8$, $a_2 = 5$, $B = 15$, $C = 13$,
+et la composée $\f{40}{15}{13}$ se réduit à $\f{13}{-2}{23}$. Pour la
+quatrième, $\f{5}{0}{59}$ et $\f{59}{0}{5}$, proprement équivalentes, sont
+unies avec $a_1 = 5$, $a_2 = 59$, $B = 0$, $C = 1$, et leur composée est
+$\f{295}{0}{1} \sim \f{1}{0}{295}$, la forme principale.
+\end{proof}
+
+Le groupe des huit classes est cyclique, engendré par $g = \f{8}{1}{37}$ :
+ses puissances successives sont
+\[
+\begin{gathered}
+g = \f{8}{1}{37},\quad g^2 = \f{16}{-3}{19},\quad g^3 = \f{13}{-2}{23},\quad
+g^4 = \f{5}{0}{59},\\
+g^5 = \f{13}{2}{23},\quad g^6 = \f{16}{3}{19},\quad g^7 = \f{8}{-1}{37},
+\end{gathered}
+\]
+et $g^8 = \f{1}{0}{295}$. Dans ce tableau, l'exemple de Gauss se lit
+$g^6 \cdot g = g^7$, et la forme de Germain $g^{-6} \cdot g = g^2 \cdot g = g^3$ ; elles
+diffèrent de $g^4$, la seule classe ambiguë autre que la principale. Les
+classes $g^k$ et $g^{-k}$ sont formées de formes opposées. Chaque ligne du
+tableau, $g^k \circ g = g^{k+1}$, est démontrée en Lean par la même
+méthode ; la structure de groupe elle-même ne l'est pas.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[
+  cls/.style={circle,draw,minimum size=8mm,inner sep=0pt},
+  fac/.style={cls,very thick},
+  gauss/.style={cls,very thick,fill=black!15},
+  germain/.style={cls,very thick,dashed,fill=black!5},
+  >={Stealth}]
+\node[cls] (n0) at (90:2.3) {$1$};
+\node[font=\scriptsize] at (90:3.35) {$(1,0,295)$};
+\node[fac] (n1) at (45:2.3) {$g^{1}$};
+\node[font=\scriptsize] at (45:3.35) {$(8,1,37)$};
+\node[cls] (n2) at (0:2.3) {$g^{2}$};
+\node[font=\scriptsize] at (0:3.35) {$(16,-3,19)$};
+\node[germain] (n3) at (-45:2.3) {$g^{3}$};
+\node[font=\scriptsize] at (-45:3.35) {$(13,-2,23)$};
+\node[cls] (n4) at (-90:2.3) {$g^{4}$};
+\node[font=\scriptsize] at (-90:3.35) {$(5,0,59)$};
+\node[cls] (n5) at (-135:2.3) {$g^{5}$};
+\node[font=\scriptsize] at (-135:3.35) {$(13,2,23)$};
+\node[fac] (n6) at (-180:2.3) {$g^{6}$};
+\node[font=\scriptsize] at (-180:3.35) {$(16,3,19)$};
+\node[gauss] (n7) at (-225:2.3) {$g^{7}$};
+\node[font=\scriptsize] at (-225:3.35) {$(8,-1,37)$};
+\foreach \k [evaluate=\k as \j using {int(mod(\k+1,8))}] in {0,...,7}
+  \draw[->,black!45] (n\k) -- (n\j);
+\foreach \k/\j in {1/7,2/6,3/5}
+  \draw[dotted] (n\k) -- (n\j);
+\draw[->,thick] (n6) to[bend left=25] node[pos=0.5,left=4pt,font=\small]{Gauss} (n7);
+\draw[->,thick,dashed] (n2) to[bend left=25] node[pos=0.5,right=4pt,font=\small]{Germain} (n3);
+\end{tikzpicture}
+\caption{Les huit classes de déterminant $-295$, puissances de
+$g = \f{8}{1}{37}$ ; les flèches grises sont la multiplication par $g$.
+Les facteurs de l'article~243 sont $g^6 = \f{16}{3}{19}$ et $g$ (traits
+épais). Gauss obtient $g^6 \cdot g = g^7 = \f{8}{-1}{37}$ (fond gris) ;
+la forme de Germain, $\f{13}{-2}{23} = g^3$ (tirets), est
+$g^{-6}\cdot g = g^2 \cdot g$, la composée où le premier facteur est
+remplacé par son opposé. Les classes opposées $g^k$ et $g^{-k}$ sont
+symétriques par rapport à l'axe vertical (pointillés).}
+\label{fig:cycle}
+\end{figure}
+
+\section{Directement ou indirectement}\label{sec:objection}
+
+Le calcul de Germain n'est pas faux : $\f{13}{-2}{23}$ est bien composée de
+$\f{16}{3}{19}$ et de $\f{8}{1}{37}$, en un sens que Gauss définit lui-même.
+À l'article~235, il distingue, dans la transformation de $F$ en $ff'$, les
+cas où chacune des deux formes est prise \emph{directement} ou
+\emph{indirectement}, selon le signe d'un nombre $n$ attaché à la
+transformation ; une forme composée peut l'être «~directement des deux
+formes~», «~indirectement de ces deux mêmes formes~», ou directement de
+l'une et indirectement de l'autre \cite[p.~248]{gauss1807}. Remplacer $f$
+par son opposée change le signe de $n$. Comme $\f{13}{-2}{23}$ est composée
+directement de $\f{16}{-3}{19}$ et de $\f{8}{1}{37}$, elle est composée de
+$\f{16}{3}{19}$ indirectement et de $\f{8}{1}{37}$ directement. Gauss tire
+lui-même cette conséquence à l'article~249 : si $F$ est composée directement
+de $f$ et $g$, elle est aussi composée des opposées $f'$ et $g'$, «~mais
+indirectement de chacune d'elles~» \cite[p.~274]{gauss1807}.
+
+Gauss a aussi décidé lequel de ces sens porterait le nom de composition. À la
+fin de l'article~239, il convient que, «~lorsque nous parlerons d'une forme
+composée de deux autres, on devra toujours entendre que chaque forme entre
+directement dans la composition~» \cite[p.~256]{gauss1807} ; et la
+troisième condition de l'article~242, rappelée plus haut, l'exige
+expressément du problème que l'exemple illustre. Avec cette convention, la
+forme composée est déterminée à équivalence propre près (art.~239), et la
+classe composée ne dépend que des classes des facteurs (art.~249) : c'est
+ce qui fait des classes de déterminant $-295$ le groupe d'ordre~$8$ décrit
+plus haut. Dans ce cadre, $\f{8}{-1}{37}$ est la seule réponse, et rien
+n'est à rectifier.
+
+La phrase générale du feuillet n'est pas pour autant à écarter. Dès qu'une
+forme n'est plus distinguée de son opposée, c'est-à-dire dès que le
+raisonnement porte sur les classes pour l'équivalence au sens large, propre
+ou impropre, le produit cesse d'être unique, et le nombre de ses valeurs est
+celui qu'annonce Germain.
+
+\begin{proposition}\label{prop:deux}
+Soient $K$ et $L$ deux classes proprement primitives de même déterminant, et
+$\bar K$, $\bar L$ leurs opposées. Les classes composées d'un élément de
+$\{K, \bar K\}$ et d'un élément de $\{L, \bar L\}$ forment au plus deux
+paires de classes opposées, $\{KL, \bar K \bar L\}$ et
+$\{K \bar L, \bar K L\}$. Ces deux paires sont égales si et seulement si
+$K$ ou $L$ est une classe ambiguë, c'est-à-dire d'ordre $1$ ou $2$ dans le
+groupe des classes.
+\end{proposition}
+
+\begin{proof}
+La classe opposée $\bar K$ est l'inverse de $K$ dans le groupe des classes,
+puisque deux classes opposées composées donnent la classe principale ; et
+$\bar K \bar L$ est l'opposée de $KL$ (art.~249 ; voir aussi \cite[p.~64]{dickson}). Les deux paires sont
+égales si $KL = K\bar L$, c'est-à-dire $L = \bar L$, ou si $KL = \bar K L$,
+c'est-à-dire $K = \bar K$ ; une classe égale à son opposée est une classe
+ambiguë.
+\end{proof}
+
+C'est, presque mot pour mot, la troisième phrase du feuillet : «~il y a
+toujours deux formes qui résultent du produit de deux formes données, mais
+dans les cas particuliers les deux formes se réduisent quelquefois à
+une~». Dans l'exemple, $K = \f{16}{3}{19}$ et $L = \f{8}{1}{37}$ ne sont pas
+ambiguës, et les deux paires sont $\f{8}{\pm 1}{37}$ et
+$\f{13}{\pm 2}{23}$. Le feuillet ne formule pas
+cette proposition, qui est une lecture du présent article ; elle n'ajoute à
+la phrase que la condition des cas particuliers, que Germain laisse dans le
+vague.
+
+Germain voit que le produit de deux
+formes n'est déterminé qu'une fois choisie l'orientation de chacune, ce qui
+est vrai et qui n'a rien d'évident ; Gauss lui-même dit de la distinction
+entre composition directe et indirecte qu'elle «~paraît stérile au premier
+abord~» \cite[p.~248]{gauss1807}. Elle en conclut que Gauss ne l'a pas vu,
+alors qu'il a fait de cette distinction, à l'article~235, et de
+l'équivalence propre, depuis l'article~157, le fondement de sa théorie. Il
+se peut qu'elle ait lu l'exemple de l'article~243 sans les définitions
+des articles~235 et~239, ou sans en mesurer la portée. On peut aussi lire
+la note autrement. Germain ne relève aucune erreur de calcul et ne rejette
+pas la forme de Gauss ; ce qu'elle refuse, c'est qu'il n'y en ait qu'une, et
+sa cible serait alors l'unicité de la composée plutôt que l'exemple. Rien,
+sur le feuillet, ne permet de choisir entre ces deux lectures.
+
+\section{Lecture moderne}\label{sec:moderne}
+
+Une forme s'écrit aujourd'hui $ax^2 + Bxy + cy^2$, sans condition sur
+$B$, et son \emph{discriminant} est $\Delta = B^2 - 4ac$. Pour une forme
+$\f{a}{b}{c}$ de Gauss, $B = 2b$ et $\Delta = 4(b^2 - ac)$ ; les formes
+proprement primitives de Gauss sont les formes primitives au sens moderne,
+avec $\operatorname{pgcd}(a, B, c) = 1$. Le déterminant $-295$ devient le
+discriminant $-1180$.
+
+Le groupe $\mathrm{SL}_2(\mathbf{Z})$ agit sur les formes par changement de
+variables, et deux formes sont proprement équivalentes au sens de Gauss si
+elles sont dans la même orbite. Pour $\Delta < 0$, l'ensemble $C(\Delta)$ des
+orbites de formes primitives définies positives est un groupe fini pour la
+composition, isomorphe au groupe des classes d'idéaux propres de l'ordre
+$\mathcal{O}$ de discriminant $\Delta$ \cite[§7]{cox}. Cette
+correspondance, qui remonte à Dedekind, associe une forme à un idéal muni
+d'une base, et il faut orienter cette base : c'est là que se retrouve la
+distinction entre composition directe et indirecte. L'opposée d'une forme
+correspond à l'idéal conjugué, dont le produit avec l'idéal de départ est
+principal ; la classe opposée est donc l'inverse. Pour $\Delta = -1180$,
+$\mathcal{O} = \mathbf{Z}[\sqrt{-295}]$, l'ordre de conducteur~$2$ du corps
+$\mathbf{Q}(\sqrt{-295})$, et $C(-1180)$ est le groupe cyclique d'ordre~$8$
+de la section~\ref{sec:calcul}.
+
+Le théorème d'unicité de Gauss s'énonce alors ainsi.
+
+\begin{theoreme}[Gauss, art.~235--240]
+Soient $f$ et $g$ deux formes primitives définies positives de même
+discriminant $\Delta$, de premiers coefficients $a = f(1,0)$ et
+$a' = g(1,0)$. Il existe une forme $F$ et deux formes bilinéaires à
+coefficients entiers
+\[
+X = p_1xz + q_1xw + r_1yz + s_1yw, \qquad Y = p_2xz + q_2xw + r_2yz + s_2yw
+\]
+telles que
+\[
+f(x,y)\,g(z,w) = F(X,Y), \qquad p_1q_2 - p_2q_1 = a, \qquad
+p_1r_2 - p_2r_1 = a'. \tag{$\ast$}
+\]
+Toute forme $F$ qui vérifie $(\ast)$ est primitive de discriminant $\Delta$,
+et sa classe sous $\mathrm{SL}_2(\mathbf{Z})$ ne dépend que des classes de
+$f$ et de $g$ : c'est leur produit dans $C(\Delta)$.
+\end{theoreme}
+
+Les deux dernières égalités de $(\ast)$ sont la composition directe de
+Gauss. En faisant $y = 0$, puis $w = 0$, dans l'identité
+$f(x,y)\,g(z,w) = F(X,Y)$, on voit que les deux déterminants valent de toute
+façon $\pm a$ et $\pm a'$ ; l'hypothèse porte seulement sur leurs signes.
+Qu'on l'abandonne, et l'unicité tombe. Le feuillet en donne le
+contre-exemple. Avec $f = \f{16}{3}{19}$ et $g = \f{8}{1}{37}$, en notation
+de Gauss, on a $f(x,y)\,g(z,w) = \f{8}{-1}{37}(X,Y)$ pour
+\[
+X = -4xz - xw - yz + 9yw, \qquad Y = -4xw - 2yz - yw,
+\]
+où les deux déterminants valent $16$ et $8$, et aussi
+$f(x,y)\,g(z,w) = \f{13}{-2}{23}(X',Y')$ pour
+\[
+X' = -2xz + 5xw - 3yz - 4yw, \qquad Y' = -2xz - 3xw + yz - 5yw,
+\]
+où ils valent $16$ et $-8$. Le signe de $8 = g(1,0)$ s'est inversé : la
+seconde composition est indirecte. Les formes $\f{8}{-1}{37}$ et
+$\f{13}{-2}{23}$ n'étant équivalentes ni proprement ni improprement
+(proposition~\ref{prop:reduites}), le produit cesse alors d'être défini,
+même à équivalence au sens large près.
+
+Le feuillet raisonne, sans le dire, avec $\mathrm{GL}_2(\mathbf{Z})$, qui
+admet aussi l'équivalence impropre. Les orbites sont alors les paires
+$\{K, K^{-1}\}$, c'est-à-dire le quotient de $C(\Delta)$ par l'involution
+$K \mapsto K^{-1}$. Ce quotient n'hérite d'aucune loi de groupe : le produit
+de deux paires est en général formé des deux paires de la
+proposition~\ref{prop:deux}, et il se réduit à une seule lorsque l'un des
+facteurs est d'ordre $1$ ou $2$, c'est-à-dire ambigu. La convention de
+l'article~239 revient à travailler dans $C(\Delta)$ plutôt que dans ce
+quotient.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[>={Stealth},scale=0.85]
+\fill[black!6] (-1.1,1.905) arc (120:60:2.2) -- (1.1,8.4) -- (-1.1,8.4) -- cycle;
+\draw[->] (-3.4,0) -- (3.4,0) node[right,font=\scriptsize]{$\operatorname{Re}\tau$};
+\draw[->] (0,0) -- (0,8.700000000000001) node[above,font=\scriptsize]{$\operatorname{Im}\tau$};
+\draw (-1.1,0) -- (-1.1,8.4) (1.1,0) -- (1.1,8.4);
+\draw (2.2,0) arc (0:180:2.2);
+\node[below,font=\scriptsize] at (-1.1,0) {$-\tfrac12$};
+\node[below,font=\scriptsize] at (1.1,0) {$\tfrac12$};
+\node[below,font=\scriptsize] at (2.2,0) {$1$};
+\node[below,font=\scriptsize] at (-2.2,0) {$-1$};
+\fill (0.000,7.557) circle (1.4pt);
+\draw[black!40] (0.000,7.557) -- (1.7,7.557) node[right,black,font=\scriptsize,inner sep=2pt] {$(5,0,59)$};
+\fill (-0.275,4.723) circle (1.4pt);
+\draw[black!40] (-0.275,4.723) -- (-1.7,4.723) node[left,black,font=\scriptsize,inner sep=2pt] {$(8,2,37)$};
+\fill (0.275,4.723) circle (1.4pt);
+\draw[black!40] (0.275,4.723) -- (1.7,4.723) node[right,black,font=\scriptsize,inner sep=2pt] {$(8,-2,37)$};
+\fill (-0.338,2.907) circle (1.4pt);
+\draw[black!40] (-0.338,2.907) -- (-1.7,2.907) node[left,black,font=\scriptsize,inner sep=2pt] {$(13,4,23)$};
+\fill (0.338,2.907) circle (1.4pt);
+\draw[black!40] (0.338,2.907) -- (1.7,2.907) node[right,black,font=\scriptsize,inner sep=2pt] {$(13,-4,23)$};
+\fill (-0.413,2.362) circle (1.4pt);
+\draw[black!40] (-0.413,2.362) -- (-1.7,2.362) node[left,black,font=\scriptsize,inner sep=2pt] {$(16,6,19)$};
+\fill (0.413,2.362) circle (1.4pt);
+\draw[black!40] (0.413,2.362) -- (1.7,2.362) node[right,black,font=\scriptsize,inner sep=2pt] {$(16,-6,19)$};
+\draw[thick,dotted] (-0.275,4.723) -- (0.275,4.723);
+\draw[thick,dotted] (-0.338,2.907) -- (0.338,2.907);
+\draw[thick,dotted] (-0.413,2.362) -- (0.413,2.362);
+\node[left,font=\scriptsize,align=right] at (-0.2,8.4) {$(1,0,295)$, plus haut :\\ $\tau = i\sqrt{295} \approx 17{,}2\,i$};
+\end{tikzpicture}
+\caption{Les huit formes réduites primitives de discriminant $-1180$,
+notées $(a,B,c)$ en notation moderne, placées au point
+$\tau = (-B + i\sqrt{|\Delta|})/2a$, racine de $a\tau^2 + B\tau + c$,
+dans le domaine fondamental de
+$\mathrm{SL}_2(\mathbf{Z})$ (en gris). Une forme et son opposée sont
+symétriques par rapport à l'axe imaginaire (reliées en pointillés) : l'équivalence
+propre les sépare ; l'équivalence impropre, qui agit par
+$\tau \mapsto -\bar\tau$, les identifie.}
+\label{fig:demi-plan}
+\end{figure}
+
+
+Il faut, pour que le phénomène apparaisse, une classe d'ordre au moins~$3$.
+Le plus petit déterminant négatif qui en possède une est $-11$
+(discriminant $-44$) : les formes réduites proprement primitives sont
+$\f{1}{0}{11}$ et $\f{3}{\pm 1}{4}$, et le groupe est cyclique d'ordre~$3$.
+Composée directement avec elle-même, $\f{3}{1}{4}$ donne $\f{3}{-1}{4}$ ;
+composée avec son opposée, elle donne la forme principale $\f{1}{0}{11}$.
+C'est l'exemple le plus simple du «~toujours deux~» de Germain ; Gauss en a
+choisi un dans un groupe d'ordre~$8$.
+
+On peut aussi prendre le parti du feuillet. Une forme et son opposée
+représentent les mêmes entiers, puisque $(x,y) \mapsto (x,-y)$ est une
+bijection de $\mathbf{Z}^2$. Pour qui s'intéresse aux nombres représentés,
+comme Germain dans ses lettres à Gauss \cite[p.~622]{delcentina-fiocca},
+l'objet naturel est donc la paire $\{K, K^{-1}\}$, et le produit à deux
+valeurs y prend un sens précis : si $m$ est représenté par une forme de
+$\{K, K^{-1}\}$ et $n$ par une forme de $\{L, L^{-1}\}$, alors $mn$ est
+représenté par une forme de chacune des deux paires $\{KL, (KL)^{-1}\}$ et
+$\{KL^{-1}, K^{-1}L\}$. Il suffit de composer la forme qui représente $m$
+avec celle qui représente $n$, puis avec son opposée. La loi se linéarise
+dans l'algèbre du groupe $\mathbf{Q}[C(\Delta)]$ : en posant
+$\langle K \rangle = K + K^{-1}$,
+\[
+\langle K \rangle \, \langle L \rangle = \langle KL \rangle + \langle KL^{-1} \rangle ,
+\]
+et les $\langle K \rangle$ engendrent la sous-algèbre des éléments invariants
+par inversion. Le «~toujours deux~» de Germain y devient une somme de deux
+termes, et le produit est bien défini. Les paires forment ce que Buchstaber
+appelle un groupe à deux valeurs, obtenu par sa construction des classes à
+partir d'un groupe abélien et de l'automorphisme $K \mapsto K^{-1}$
+\cite[§6]{buchstaber}, \cite[construction~1.3]{bgv} ; Buchstaber et Veselov ont relu dans ce cadre l'approche
+des formes binaires par le topographe de Conway \cite{buchstaber-veselov}.
+Ce cadre suffit aux questions de représentation. Il ne donne pas de groupe,
+et c'est pour en avoir un que Gauss a imposé sa convention.
+
+Bhargava a donné en 2004 une nouvelle lecture de la composition de Gauss, à
+partir des cubes $2 \times 2 \times 2$ d'entiers : chaque cube définit trois
+formes dont la composée est triviale \cite{bhargava}. Le groupe de classes y
+est encore défini à équivalence propre près, par l'action de
+$\mathrm{SL}_2(\mathbf{Z})^3$ sur les cubes.
+
+\section*{Questions ouvertes}
+
+La note a-t-elle été envoyée ? Le feuillet a la forme d'une note de
+lecture, non d'un brouillon de lettre. Les formes qu'il cite n'apparaissent
+pas dans l'édition de la correspondance entre Germain et Gauss par
+Del~Centina et Fiocca, où la seule discussion de composition est celle de la
+lettre de Gauss du 30~avril 1807, sur une autre proposition
+\cite{delcentina-fiocca}. Selon ces auteurs, les lettres de Gauss à Germain
+sont conservées dans Français 9118, sauf celle du 30~avril 1807. La
+biographie de Bucciarelli et Dworsky cite cette lettre et son
+contre-exemple, $15^{11} + 8^{11}$, sans parler de composition
+\cite[p.~22 et~25--26]{bucciarelli}. Seule une lecture complète des
+lettres de Gauss dirait si l'objection a laissé une trace ailleurs.
+
+Les notes voisines des ff.~85 et~87 renvoient aux p.~217 et~220 d'un
+ouvrage qu'elles ne nomment pas. Si c'est encore l'édition latine de Gauss, ces
+billets formeraient une même série de lectures ; rien, sur les feuillets,
+ne permet de le vérifier.
+
+\section*{Sources et vérification}
+
+Le feuillet a été transcrit sur la numérisation de Gallica
+\cite{fr9118}. Les pages de Gauss citées ont été lues sur les
+numérisations d'Internet Archive des éditions de 1801 et de 1807
+\cite{gauss1801,gauss1807}.
+
+Les calculs sont démontrés en Lean~4 avec mathlib. Les preuves sont dans
+le fichier \path{Germain/NumberTheory/Fr9118Composition.lean} du dépôt
+\url{https://github.com/Commutator-IO/GermainArchivesProofs}. Les formes y
+sont écrites en notation moderne, $\f{a}{2b}{c}$ pour le $\f{a}{b}{c}$ de
+Gauss, et une composition est établie en exhibant des formes unies et les
+substitutions qui y mènent. Y sont démontrés : l'identité
+\eqref{eq:dirichlet} ; les compositions de la proposition~\ref{prop:compo}
+et du tableau des puissances de $g$ ; la réduction de Gauss pour les formes
+définies positives, et le fait que toute forme proprement primitive de
+déterminant $-295$ est proprement équivalente à exactement une des huit
+formes de la proposition~\ref{prop:reduites} (\texttt{classes\_295}) ; la
+non-équivalence de $\f{8}{-1}{37}$ et $\f{13}{-2}{23}$ ; la
+proposition~\ref{prop:deux}, énoncée dans un groupe abélien quelconque ;
+enfin l'exemple du déterminant $-11$ de la section~\ref{sec:moderne}. Ne
+sont pas formalisés : le fait que la composition soit bien définie sur les
+classes, et donc la structure de groupe, ni l'identification de la classe
+opposée à l'inverse (art.~249), que la proposition~\ref{prop:deux} prend
+pour hypothèse.
+
+La transcription, les recherches bibliographiques, la rédaction de l'article
+et les preuves Lean ont été réalisées avec l'aide d'un modèle de langue
+(Claude, d'Anthropic), sous la direction de l'auteur. Le texte du
+feuillet, numéro de page et douze nombres compris, a été relu en entier par
+l'auteur sur l'image de Gallica, et les citations de Gauss sur les
+exemplaires numérisés de l'édition latine de 1801 et de la traduction de
+1807.
+
+La notice du catalogue BnF Archives et manuscrits décrit le volume dans
+son ensemble, comme une correspondance, sans détailler les feuillets
+\cite{notice9118}. Les études ci-dessous ont été lues, ou interrogées en
+texte intégral sur la cote du volume et sur la composition des formes ;
+d'autres ont pu échapper. Aucune ne mentionne le feuillet : ni Dickson, dont le
+chapitre sur la composition passe en revue les lecteurs et critiques de
+Gauss sans nommer Germain \cite{dickson}, ni Laubenbacher et Pengelley, dont
+les sources sont d'autres volumes \cite{laubenbacher-pengelley}, ni Del~Centina
+\cite{delcentina2008}, ni Del~Centina et Fiocca \cite{delcentina-fiocca}, ni
+Bucciarelli et Dworsky \cite{bucciarelli}, ni l'édition de Stupuy
+\cite{stupuy}.
+
+{\small\begin{thebibliography}{99}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}
+
+\bibitem{bucciarelli}
+L.~L. Bucciarelli et N.~Dworsky, \emph{Sophie Germain: An Essay in the
+History of the Theory of Elasticity}, Dordrecht, D.~Reidel, 1980.
+\href{https://doi.org/10.1007/978-94-009-9051-7}{doi:10.1007/978-94-009-9051-7}.
+
+\bibitem{bhargava}
+M.~Bhargava, «~Higher composition laws I: A new view on Gauss composition,
+and quadratic generalizations~», \emph{Annals of Mathematics} 159 (2004),
+p.~217--250.
+\href{https://doi.org/10.4007/annals.2004.159.217}{doi:10.4007/annals.2004.159.217}.
+
+\bibitem{buchstaber}
+V.~M. Buchstaber, «~$n$-valued groups: theory and applications~»,
+\emph{Moscow Mathematical Journal} 6 (2006), p.~57--84.
+\href{https://doi.org/10.17323/1609-4514-2006-6-1-57-84}{doi:10.17323/1609-4514-2006-6-1-57-84}.
+
+\bibitem{bgv}
+V.~M. Buchstaber, A.~A. Gaifullin et A.~P. Veselov, «~Classification of
+involutive commutative two-valued groups~», \emph{Russian Mathematical
+Surveys} 77 (2022), p.~651--727.
+\href{https://doi.org/10.4213/rm10064e}{doi:10.4213/rm10064e} ;
+\href{https://arxiv.org/abs/2302.05909}{arXiv:2302.05909}.
+
+\bibitem{buchstaber-veselov}
+V.~M. Buchstaber et A.~P. Veselov, «~Conway topograph,
+$\mathrm{PGL}_2(\mathbf{Z})$-dynamics and two-valued groups~»,
+\emph{Russian Mathematical Surveys} 74 (2019), p.~387--430.
+\href{https://doi.org/10.1070/RM9886}{doi:10.1070/RM9886}.
+
+\bibitem{cox}
+D.~A. Cox, \emph{Primes of the Form $x^2 + ny^2$: Fermat, Class Field
+Theory, and Complex Multiplication}, New York, Wiley, 1989.
+\href{https://doi.org/10.1002/9781118032756}{doi:10.1002/9781118032756}.
+
+\bibitem{delcentina2008}
+A.~Del~Centina, «~Unpublished manuscripts of Sophie Germain and a
+revaluation of her work on Fermat's Last Theorem~», \emph{Archive for
+History of Exact Sciences} 62 (2008), p.~349--392.
+\href{https://doi.org/10.1007/s00407-007-0016-4}{doi:10.1007/s00407-007-0016-4}.
+
+\bibitem{delcentina-fiocca}
+A.~Del~Centina et A.~Fiocca, «~The correspondence between Sophie Germain and
+Carl Friedrich Gauss~», \emph{Archive for History of Exact Sciences} 66
+(2012), p.~585--700.
+\href{https://doi.org/10.1007/s00407-012-0105-x}{doi:10.1007/s00407-012-0105-x}.
+
+\bibitem{dickson}
+L.~E. Dickson, \emph{History of the Theory of Numbers}, vol.~III,
+\emph{Quadratic and Higher Forms}, Washington, Carnegie Institution of
+Washington, 1923, chap.~III, «~Composition of binary quadratic forms~»,
+p.~60--79. \url{https://archive.org/details/historyoftheoryo03dickuoft}.
+
+\bibitem{dirichlet}
+G.~L. Dirichlet, «~De formarum binariarum secundi gradus compositione~»,
+Berlin, 1851 ; repris dans \emph{Journal für die reine und angewandte
+Mathematik} 47 (1854), p.~155--160.
+\href{https://doi.org/10.1515/crll.1854.47.155}{doi:10.1515/crll.1854.47.155}.
+
+\bibitem{e683} L.~Euler, De singulari genere quaestionum Diophantearum et
+methodo maxime recondita eas resolvendi (E683), \emph{Nova Acta Academiae
+Scientiarum Imperialis Petropolitanae}~9 (1795), 3--18 ; présenté le
+13~janvier 1777. Notice et numérisation : The Euler Archive,
+\url{https://scholarlycommons.pacific.edu/euler-works/683/}.
+
+\bibitem{fr9118}
+Bibliothèque nationale de France, Français 9118, \emph{Correspondance de
+Sophie Germain avec les mathématiciens et savants Cauchy, Delambre, Fourier,
+Gauss, Le Gendre, d'Ansse de Villoison, etc.},
+\url{https://gallica.bnf.fr/ark:/12148/btv1b9007572p} ; f.~86 :
+\url{https://gallica.bnf.fr/ark:/12148/btv1b9007572p/f92.item}.
+
+\bibitem{gauss1801}
+C.~F. Gauss, \emph{Disquisitiones arithmeticae}, Leipzig, G.~Fleischer,
+1801. Exemplaire numérisé :
+\url{https://archive.org/details/disquisitionesa00gaus}.
+
+\bibitem{gauss1807}
+C.~F. Gauss, \emph{Recherches arithmétiques}, trad. A.-C.-M. Poullet-Delisle,
+Paris, Courcier, 1807. Exemplaire numérisé :
+\url{https://archive.org/details/recherchesarithm00gaus}.
+
+\bibitem{laubenbacher-pengelley}
+R.~Laubenbacher et D.~Pengelley, «~“Voici ce que j'ai trouvé:” Sophie
+Germain's grand plan to prove Fermat's Last Theorem~», \emph{Historia
+Mathematica} 37 (2010), p.~641--692.
+\href{https://doi.org/10.1016/j.hm.2009.12.002}{doi:10.1016/j.hm.2009.12.002}.
+
+\bibitem{notice9118}
+Bibliothèque nationale de France, Archives et manuscrits, notice de
+Français~9118, \url{https://archivesetmanuscrits.bnf.fr/ark:/12148/cc542255}
+(consultée le 7~décembre 2026).
+
+\bibitem{stupuy}
+H.~Stupuy (éd.), \emph{Œuvres philosophiques de Sophie Germain, suivies de
+pensées et de lettres inédites}, Paris, Firmin-Didot, 1896.
+\url{https://archive.org/details/oeuvresphilosoph00germ}.
+
+\end{thebibliography}}
+\end{document}
