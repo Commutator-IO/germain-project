@@ -155,7 +155,7 @@ theorem telegraph_limit (k q : ℝ) :
       (nhds (-(k * q ^ 2))) := by
   have hd : Continuous (fun τ : ℝ => 1 + √(1 - 4 * τ * k * q ^ 2)) := by fun_prop
   have hc : Continuous (fun τ : ℝ => -2 * k * q ^ 2 / (1 + √(1 - 4 * τ * k * q ^ 2))) :=
-    continuous_const.div hd fun τ => by positivity
+    continuous_const.div hd fun _ => (add_pos_of_pos_of_nonneg one_pos (Real.sqrt_nonneg _)).ne'
   have := hc.tendsto 0
   convert this using 2
   simp; ring
