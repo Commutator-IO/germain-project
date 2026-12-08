@@ -153,9 +153,9 @@ theorem telegraph_roots (τ k q : ℝ) (hτ : 0 < τ) (hd : 0 ≤ 1 - 4 * τ * k
 theorem telegraph_limit (k q : ℝ) :
     Filter.Tendsto (fun τ : ℝ => -2 * k * q ^ 2 / (1 + √(1 - 4 * τ * k * q ^ 2))) (nhds 0)
       (nhds (-(k * q ^ 2))) := by
-  have hc : Continuous (fun τ : ℝ => -2 * k * q ^ 2 / (1 + √(1 - 4 * τ * k * q ^ 2))) := by
-    apply Continuous.div continuous_const (by fun_prop)
-    intro τ; positivity
+  have hd : Continuous (fun τ : ℝ => 1 + √(1 - 4 * τ * k * q ^ 2)) := by fun_prop
+  have hc : Continuous (fun τ : ℝ => -2 * k * q ^ 2 / (1 + √(1 - 4 * τ * k * q ^ 2))) :=
+    continuous_const.div hd fun _ => (add_pos_of_pos_of_nonneg one_pos (Real.sqrt_nonneg _)).ne'
   have := hc.tendsto 0
   convert this using 2
   simp; ring

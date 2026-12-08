@@ -98,7 +98,7 @@ theorem wax_unit_correction {N n : ℚ} (hN : N ≠ 0) (hn : n ≠ 0) :
   have h : N ^ 2 + n ^ 2 ≠ 0 := by positivity
   constructor
   all_goals field_simp
-  all_goals ring
+  ring
 
 /-- **La cire sur les bords**, question 2, numbers: `N = 9`, `n = 8`. The leaf's `145/128` and the
 corrected `162/145` lie on either side of the major tone `9/8`, the corrected one above the
