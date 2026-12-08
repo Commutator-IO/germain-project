@@ -1,0 +1,1136 @@
+% Français 22519 — lecture modernisée du volume entier.
+%
+% Pass: Opus 5.5 (claude-opus-5-5), 2026-12-08 — first pass, unchecked against
+% the views by a human, and an interpretation rather than a record. Where this
+% file and the transcriptions differ in substance, the transcriptions
+% (batch-01.fr.tex to batch-06.fr.tex) are the record.
+%
+% Sources read: the six batch transcriptions of this volume, in full, with their
+% header comments and apparatus, and parts of them again while writing. All six were transcribed on 2026-12-08, first pass, Opus 5.5.
+% Together they cover views 1–104, the whole volume. No image was consulted,
+% and no printed edition (Fourier's Œuvres, the Théorie analytique de la
+% chaleur, Darboux's edition, anyone's transcription) was used to fill a gap,
+% settle a word or check a claim. 
+% .claude/skills/transcribe/references/hand.md has no Fourier section and does
+% not mention this volume on this date: the batch headers served as the map.
+%
+% What the volume turned out to be. Unsorted. A first group of drafts and
+% fair copies on the foundations of geometry and on curves, in prose; then
+% leaves of calculation without words. The ink series 1–73, top right of the
+% rectos, runs through both groups.
+%
+%   v. 4, 6     modern title leaf; wrapper slip « Diverses recherches de
+%               géométrie »
+%   v. 8, 10    « Principes de la géométrie », two drafts
+%   v. 11       verso of v. 10: motion under a central force
+%   v. 12–16    « Notes sur les developpées des lignes courbes »
+%   v. 18–21    « Notions élémentaires de la Géométrie », fair copy corrected;
+%               v. 21 a draft of its end
+%   v. 22–26    « Notes sur les élémens de la géométrie sphérique », I–XX
+%   v. 27–30    « Sur les élémens de la géométrie », fair copy
+%   v. 31–34    plane geometry as the limit of spherical geometry
+%   v. 35–40    « Sur les propriétés des lignes courbes »; « art. II. »
+%   v. 41–45    « Notes sur les propriétés des lignes courbes »
+%   v. 46–100   calculation leaves (series, products, recurrences, heat)
+%   v. 101–102  « N.o 1 », « N.o 2 »: the sine-series system
+%
+% Notation translated, each with a footnote at first use: the round d → d
+% or ∂ as today; ϖ → π (half-circumference; v. 83 « ϖ = demi circ. »),
+% except v. 61's first lines (« ϖ = 1/4 circonf. », ϖ = π/2 there) and
+% v. 42–45, where ϖ names an angle (θ here); « Sin V » → versed sine,
+% 1 − cos; « tang » → tan; « l » → log; « arc tang » → arctan; products
+% written n·n−1 or with bars → parentheses; √−1 → i; « flexion du contour »,
+% « flexion du plan » → integrated curvature ∫κ ds and torsion ∫τ ds;
+% « développée » / « développante » kept (evolute / involute), the leaf's
+% sense; « angle de contingence » kept.
+%
+% Modern names attached where the statement coincides: perpendicular
+% bisector plane; rectifiable curve, length as supremum; triangle
+% inequality; spherical excess; curvature, torsion, Frenet frame (not on the
+% leaves); intrinsic equations; involute of a space curve; osculating
+% sphere, polar developable, evolutes as its geodesics; Darboux frame,
+% geodesic curvature, normal curvature, geodesic torsion; Kepler problem;
+% Fourier series of the square wave; Leibniz series; Euler's product for
+% cos; Wallis product; Lagrange interpolation for the truncated systems;
+% elementary symmetric functions; finite differences; discrete Laplacian
+% with Neumann conditions, discrete cosine transform; heat equation;
+% harmonic functions; theta series; horosphere (named, footnoted as absent
+% from the leaves).
+%
+% Every computation was redone; the recomputations are this reading's own.
+% Departures from the leaf, each footnoted at its place, are listed in the
+% final report of the pass and in the footnotes. No date is inferred: the
+% only dates on the leaves are the cited memoir (Monge 1771, v. 37) and six
+% Republican month names without a year (v. 67). No priority is claimed; the
+% relation of the calculation leaves to Fourier's published heat theory is
+% named as a question only. \dating is empty, as in the transcriptions.
+\documentclass[11pt,a4paper]{article}
+\input{../preamble/germain}
+
+\folder{fr-22519}
+\shelfmark{Français 22519}
+\pages{1}{104}
+\dating{}
+\watermark{Lecture automatique\\interprétation non vérifiée}
+\foldertitle{Collection des papiers du mathématicien FOURIER. XIX Recherches de géométrie. Français 22519 — lecture modernisée du volume entier}
+
+\begin{document}
+
+\section*{Résumé}
+
+\begin{resume}
+Ce volume n'est pas classé. Une petite fiche de chemise y porte au crayon
+« Diverses recherches de géométrie », et c'est ce qu'on y trouve d'abord :
+des brouillons et des copies au net, en prose, sur les fondements de la
+géométrie et sur les courbes gauches. Viennent ensuite, sans transition,
+une cinquantaine de feuillets de calcul presque sans un mot : des séries
+trigonométriques, des produits infinis, des suites récurrentes et des
+échanges de chaleur. Le titre du catalogue donne ces papiers à Fourier ;
+les feuillets ne portent aucune date.
+
+La première question est celle des définitions. Qu'est-ce qu'une distance,
+un plan, une droite, si l'on ne veut supposer que la superposition des
+figures ? Le plan est le lieu des points également distants de deux points,
+et la droite le même lieu pris dans un plan. Vient ensuite la longueur d'une
+courbe. L'auteur la définit comme la limite des longueurs des polygones
+inscrits, quand on coupe les arcs en deux, puis en deux encore. De là il
+tire que la droite est la plus courte des lignes. Il dit lui-même pourquoi
+il procède ainsi : « il est nécessaire d'introduire cette notion de limite
+dès l'origine même de la géométrie des courbes ». Une seconde idée prolonge
+la première : la géométrie plane serait la géométrie d'une sphère dont le
+rayon croît sans limite. Un carré y est la limite de quadrilatères sphériques
+de côté fixe, et le cube la limite de figures à six faces. Une série de
+vingt problèmes montre ce qu'on peut construire sur une sphère avec la règle
+et le compas. Le dernier conduit au lever héliaque d'une étoile.
+
+Les courbes gauches occupent trois rédactions. Une courbe a deux
+« flexions » : celle de son contour, la somme des angles de contingence, et
+celle de son plan, la somme des angles entre plans osculateurs. Ce sont,
+intégrées le long de l'arc, la courbure et la torsion. Deux de ces trois
+quantités, données en fonction de la troisième, déterminent la courbe.
+L'auteur calcule les deux flexions de la développante. Il montre que la
+courbe des centres des sphères osculatrices échange les siennes avec celles
+de la courbe, et il cite Monge et son mémoire de 1771. Une troisième
+rédaction calcule la courbure et la torsion d'une courbe tracée sur un
+cylindre, puis sur une surface développable quelconque. Une note en marge
+y dit : « il paraît s'être glissé quelque erreur ». C'est exact, et la page
+suivante la corrige.
+
+Les feuillets de calcul tournent autour d'un problème : trouver \(a, b, c,
+\ldots\) tels que \(a\cos x+b\cos 3x+c\cos 5x+\cdots=1\). On dérive en
+\(x=0\), ce qui donne un système d'une infinité d'équations. On le tronque, on
+le résout, puis on fait croître le nombre des équations. Les solutions sont
+des produits infinis, et l'auteur les calcule par le développement du
+cosinus en produit et par celui de Wallis. Il trouve \(a=4/\pi\), \(b=-4/(3\pi)\),
+\(c=4/(5\pi)\), et vérifie la suite par des différences finies : c'est
+la série de Fourier de la fonction créneau. Autour de ce problème on trouve
+la lame rectangulaire semi-infinie, l'équation \(\partial z/\partial
+t=k\,\partial^2z/\partial x^2\) sur une barre, et des vases qui échangent leur
+chaleur. Une rangée de vases conduit à une récurrence dont les solutions
+sont des sinus : c'est la version discrète de la barre, et l'auteur passe
+de l'une à l'autre. Les deux derniers feuillets traitent le même problème
+pour une série de sinus. On se demande quel rapport ces feuillets ont avec
+la théorie de la chaleur que Fourier a publiée ; cette lecture ne le
+tranche pas.
+
+Plusieurs calculs sont faux par endroits, et cette lecture les corrige en
+note : un signe dans le problème de Kepler, une table de cosinus, la limite
+\(\pi/8\) au lieu de \(\pi/4\), des vecteurs propres inexacts pour trois
+vases. Un autre système, aux puissances consécutives, n'a pas de limite, et
+le produit qu'en tire la feuille est faux. Les dérivations terme à terme ne
+sont pas des preuves : la convergence de ces séries relève de Dirichlet.
+Quels noms chercher : longueur d'une courbe rectifiable, plan médiateur,
+excès sphérique, horisphère ; courbure, torsion, équations intrinsèques,
+sphère osculatrice, développable polaire, repère de Darboux ; série de
+Fourier, produit eulérien du cosinus, produit de Wallis, interpolation de
+Lagrange ; équation de la chaleur, laplacien discret, transformée en cosinus
+discrète, série thêta.
+
+\keywords{foundations of geometry, superposition, length of a curve, rectifiable curves, limits, shortest path, perpendicular bisector plane, spherical geometry, compass constructions on the sphere, spherical excess, horosphere, heliacal rising, curves of double curvature, curvature and torsion, intrinsic equations, involutes and evolutes, osculating sphere, polar developable, Monge, Darboux frame, geodesic torsion, central force, Kepler problem, Fourier series, square wave, infinite linear systems, Lagrange interpolation, infinite products, Wallis product, Leibniz series, finite differences, heat equation, rectangular slab, harmonic functions, discrete heat conduction, linear recurrences, discrete Laplacian, discrete cosine transform, theta series, sine series}
+\end{resume}
+
+\section*{Ce que le volume contient}
+
+\pagerange{1}{104}
+Cent quatre vues. Les vues 1 à 3 sont le plat, son revers et une garde ; la
+vue 4 est un titre moderne, « Fourier. / XIX. / Recherches / de Géométrie. » ;
+la vue 6 une petite fiche ancienne, au crayon, « Diverses recherches de
+géométrie » et « rangé » (lecture douteuse) ; la vue 9 un carton de
+microfilm, « NOMBREUX VERSOS BLANCS », qui prévient que les versos blancs
+n'ont pas tous été photographiés. La vue 104 est une garde vide, sans
+certificat de foliotation. Beaucoup de rectos de la seconde moitié ne portent
+que leur numéro et la transparence du verso (vues 48, 56, 62, 66, 71, 74,
+79, 82, 85, 96, 99) ; la vue 76 est une seconde prise de la vue 75.
+
+Une série de grands chiffres à l'encre, en haut à droite des rectos, court
+d'un bout à l'autre : 1 (vue 4), 2 (vue 6), 3 (vue 8), et ainsi de suite
+jusqu'à 73 (vue 102). Elle se comporte comme une foliotation, un numéro par
+feuillet, mais elle est à l'encre ; les transcriptions, suivant la pratique
+des autres volumes, n'en font pas des folios, et cette lecture ne cite que les
+vues.\footnote{Trois numéros n'ont pas été lus avec assurance : « 5 » (vue 12,
+marque surchargée), « 39 » (non vu ; la vue 55 porte à sa place une cote d'une
+autre main, « M... 60 ») et « 55 » (non vu ; les vues 77 et 78 sont les
+deux faces d'un feuillet sans numéro visible).} Les auteurs ont aussi paginé
+certaines pièces : « 2. », « 3. », « 5. », « 4 » pour les notes sur les
+développées (vues 13 à 16), « 1\textsuperscript{e} » à « 3\textsuperscript{e} »
+pour la copie des vues 18 à 20, 1 à 4 pour les problèmes sphériques, « N.o 1 »
+et « N.o 2 » pour les deux derniers feuillets.
+
+Les écritures. Les transcriptions en distinguent plusieurs sans les attribuer :
+une cursive rapide et très raturée (vues 8, 10, 21, 31 à 34, et les
+corrections des copies), une version plus posée de la même (vues 12 à 16),
+une grande écriture appliquée de copie, qui laisse des blancs pour les
+lettres que la petite main remplit (vues 18 à 20, 27 à 30), une ronde posée
+(vues 22 à 26), une cursive régulière (vues 35 à 45), et la petite main
+rapide des calculs (vue 11, vues 46 à 102). Des titres au crayon, d'une main
+plus tardive, ont été ajoutés en tête de certaines pièces. Cette lecture
+n'attribue aucune main ; le titre du volume donne les papiers à Fourier.
+
+Aucune date n'est écrite. Deux indices seulement touchent au temps : un
+mémoire cité, « lu à l'académie des sciences de paris en 1771 » (vue 37), et,
+au bord d'un feuillet de calcul, six noms de mois du calendrier républicain,
+« vendemiaire brumaire frimaire nivose pluviose ventose », sans année, à côté
+d'un compte en centimes (vue 67). Cette lecture n'en tire aucune date.
+
+Le plan suivi ici regroupe les pièces par sujet, non par vue :
+\begin{itemize}
+\item I. Les principes de la géométrie (vues 8, 10, 18 à 21, 27 à 30) ;
+\item II. Les éléments de géométrie sphérique (vues 22 à 26) ;
+\item III. La géométrie plane, limite de la géométrie sphérique (vues 31 à 34) ;
+\item IV. Les courbes à double courbure (vues 12 à 16, 35 à 45) ;
+\item V. Un calcul de mécanique (vue 11) ;
+\item VI. Les feuillets de calcul : séries trigonométriques, produits infinis,
+chaleur (vues 46 à 102), regroupés par sujet.
+\end{itemize}
+Le symbole \(\varpi\) de ces feuillets désigne la demi-circonférence de rayon
+1, notre \(\pi\) ; la vue 83 l'écrit en toutes lettres, « \(\varpi\) = demi
+circ. ». On écrit \(\pi\) partout où la feuille a \(\varpi\) en ce
+sens.\footnote{Deux exceptions, signalées en leur lieu : en tête de la vue 61,
+la feuille pose « \(\varpi=\frac14\) circonf. », soit \(\pi/2\), puis revient
+à \(\pi\) ; aux vues 42 à 45, \(\varpi\) est le nom d'un angle, noté ici
+\(\theta\).}
+
+\section*{I. Les principes de la géométrie}
+
+\pagerange{8}{30}
+Quatre rédactions du même début sont dispersées dans le volume : deux
+brouillons, « Principes de la géométrie » (vues 8 et 10) ; une copie au net
+corrigée, « Notions élémentaires de la Géométrie » (vues 18 à 20), dont la
+vue 21 est un brouillon de la fin ; une seconde copie, « Sur les élémens de la
+géométrie » (vues 27 à 30), dont la vue 32 est un brouillon du début. On en
+donne ici le contenu suivi, en signalant ce qui n'appartient qu'à une
+rédaction.
+
+\subsection*{1. Distance, plan, droite, sphère}
+
+La seule notion supposée est celle de distance entre deux points, avec le
+transport des figures sans déformation (la superposition). Tout le reste se
+définit par des lieux.
+
+\begin{itemize}
+\item La \emph{sphère} de centre \(o\) et de rayon \(r\) est le lieu des
+points à la distance \(r\) de \(o\) ; le \emph{cercle} en est l'analogue dans
+le plan.
+\item Le \emph{plan} est le lieu des points également distants de deux points
+\(a\) et \(b\) : c'est le plan médiateur du segment \(ab\). Ses propriétés
+(par trois points non alignés passe un seul plan, deux plans qui se coupent
+se coupent suivant une droite) sont déduites de cette définition.
+\item La \emph{droite} est le lieu, dans un plan, des points également distants
+de deux points de ce plan ; c'est l'intersection de deux plans médiateurs.
+\end{itemize}
+
+L'égalité de deux distances est elle-même définie par superposition : la
+distance de \(a\) à \(b\) est égale à celle de \(a'\) à \(b'\) si l'on peut
+poser \(a\) sur \(a'\) et \(b\) sur \(b'\) en même temps, et cette notion « ne
+dépend aucunement de la nature des lignes » qui joignent les
+points.\footnote{La vue 18 écrit « a et a' ... b et b' » là où le sens demande
+les couples \(a, b\) et \(a', b'\) ; on a rétabli ce sens.} L'inégalité
+triangulaire est donnée comme facile à conclure des définitions et
+« rigoureusement prouvée dans la géométrie des Grecs ». La feuille en omet la
+démonstration, mais précise qu'elle ne repose pas sur la propriété de la
+droite d'être la plus courte, ce qui évite le cercle vicieux.
+
+\subsection*{2. La longueur d'une courbe}
+
+Sur la courbe \(a\,m\,m'\,m''\cdots b\), on porte bout à bout sur une droite
+\(AB\) les cordes \(am, mm', \ldots\) ; puis on coupe chaque arc en deux par un
+point à égale distance des extrémités, et l'on recommence. À chaque opération
+la somme des cordes croît, puisqu'une corde est plus courte que la somme des
+deux cordes qui la remplacent (inégalité triangulaire). La feuille juge
+« facile de prouver » aussi que cette somme reste inférieure à une longueur
+déterminée, et elle appelle
+\emph{longueur} de la courbe sa limite \(AL\) :
+\[
+L(\gamma)=\lim_{n\to\infty}\sum_{i}\lvert m_{i}m_{i+1}\rvert .
+\]
+La feuille le justifie ainsi : « il est nécessaire d'introduire cette notion de
+limite dès l'origine même de la géométrie des courbes ».\footnote{Que la
+somme reste bornée n'est pas démontré : c'est l'hypothèse que la courbe est
+\emph{rectifiable}. Aujourd'hui la longueur est la borne supérieure des
+longueurs de toutes les lignes polygonales inscrites ; la suite des
+bissections en donne la valeur lorsque la courbe est continue et que les pas
+tendent vers zéro.}
+
+De là la proposition « la ligne droite est la plus courte de toutes celles que
+l'on peut tracer entre deux points ». L'argument de la feuille remplace un
+morceau de courbe par la corde correspondante, ce qui raccourcit la
+somme.\footnote{Cet argument ne couvre que les courbes qui coïncident avec le
+segment hors d'un intervalle. En général : si \(\gamma\) joint \(a\) à \(b\)
+et passe par un point \(p\) hors du segment \([ab]\), toute ligne inscrite
+passant par \(p\) a une longueur au moins \(\lvert ap\rvert+\lvert pb\rvert\),
+donc \(L(\gamma)\ge\lvert ap\rvert+\lvert pb\rvert>\lvert ab\rvert\) par
+l'inégalité triangulaire stricte.} La feuille ajoute qu'on ne saurait
+prendre cette propriété comme \emph{définition} de la droite, puisqu'elle
+suppose déjà la notion de longueur.
+
+\subsection*{3. Le grand cercle}
+
+La seconde copie (vues 27 à 30) et son brouillon (vue 32) transportent les
+mêmes définitions sur la sphère : le lieu des points de la surface également
+distants de deux points \(a\) et \(b\) de cette surface est une circonférence
+de grand cercle. C'est exact : le plan médiateur de \(ab\) passe par le
+centre, puisque le centre est lui-même à égale distance de \(a\) et de \(b\).
+Ce grand cercle joue sur la sphère le rôle de la droite, et c'est par lui
+que commence la section III.
+
+\section*{II. Éléments de géométrie sphérique}
+
+\pagerange{22}{26}
+Vingt problèmes numérotés, au net, sous le titre « Notes sur les élémens de la
+géométrie sphérique ». Les instruments sont ceux de la géométrie ordinaire,
+« la table la regle et le compas », et le compas sert sur la sphère même.
+L'\emph{ouverture} est la corde qui sert à décrire un cercle ; tracé de
+cette façon autour d'un point pris comme pôle, le cercle est un
+\emph{parallèle}, c'est-à-dire un petit cercle, ou un grand cercle si
+l'ouverture est la corde de \(90^\circ\).
+
+\subsection*{1. Les constructions}
+
+\begin{enumerate}
+\item[I.] \emph{Trouver le diamètre de la sphère.} Autour d'un pôle et avec une
+ouverture \(c\), on décrit un parallèle, sur lequel on marque trois points
+\(a,b,c\) ; on reporte sur la table le triangle de leurs cordes, et le cercle
+circonscrit à ce triangle\footnote{La feuille écrit « inscrivant un cercle au
+triangle » : c'est le cercle \emph{circonscrit} qui reproduit le parallèle.} a
+pour rayon \(\rho\) celui du parallèle. Avec la flèche \(h\), on a
+\(c^{2}=\rho^{2}+h^{2}\), d'où \(h\), et le diamètre \(D=c^{2}/h\) (la corde
+moyenne proportionnelle entre la flèche et le diamètre). On en tire la corde
+de \(90^\circ\), \(D/\sqrt2\).
+\item[II.] Par deux points, un grand cercle : son pôle est l'intersection des
+deux grands cercles décrits de ces points avec la corde de \(90^\circ\).
+\item[III.] Le grand cercle équidistant de deux points (le « médiateur »
+sphérique) : il passe par les deux intersections de deux parallèles de même
+ouverture décrits de chacun d'eux.
+\item[IV.] Par trois points, un parallèle : son pôle est l'intersection des
+médiateurs de \(ab\) et de \(bc\).
+\item[V–VII.] Couper un arc en deux, bissecter un angle, abaisser une
+perpendiculaire : toujours par un médiateur.
+\item[VIII–IX.] Le parallèle décrit avec la longueur de la perpendiculaire
+touche le grand cercle ; un point de la bissectrice est équidistant des deux
+côtés.
+\item[X.] Le cercle inscrit dans un triangle sphérique : son pôle est
+l'intersection de deux bissectrices, une dans chaque angle.\footnote{La
+feuille dit « deux grands cercles » dans chacun des angles ; un seul suffit,
+et c'est le sens.}
+\item[XI–XIII.] Parallèle à un grand cercle (même pôle, porté à \(90^\circ\)
+du pied de la perpendiculaire) ; perpendiculaire en un point d'un grand
+cercle\footnote{La feuille porte « deux ouvertures quelconques » de part et
+d'autre du point ; elles doivent être égales pour que le médiateur passe par
+ce point.} ; parallèle à un parallèle (même pôle, trouvé par IV).
+\item[XIV–XVI.] Reporter un angle en un point donné, par un point donné ;
+les divisions du cercle faites au compas donnent les angles correspondants,
+mesurés sur les grands cercles à \(90^\circ\) du sommet.
+\item[XVII.] Un cercle d'ouverture donnée tangent à deux parallèles donnés :
+son pôle est à une distance angulaire du pôle de chacun égale à la
+\emph{somme} des deux rayons angulaires. Sur un grand cercle tracé à plat, on
+porte bout à bout les deux cordes, et la corde qui joint les extrémités est
+l'ouverture cherchée.
+\item[XVIII–XIX.] Le grand cercle passant par un point et tangent à un
+parallèle ; le grand cercle tangent à deux petits cercles, qui est le cas
+XVII avec l'ouverture de \(90^\circ\). Pour la tangente qui passe entre eux,
+on retranche les arcs au lieu de les ajouter.
+\end{enumerate}
+
+\subsection*{2. Le problème XX : lever et coucher d'une étoile}
+
+\emph{La position d'une étoile étant donnée, trouver l'époque de son lever
+héliaque pour une latitude terrestre donnée.} L'arc entre le pôle de
+l'équateur et le zénith vaut le complément de la latitude ; le zénith est donc
+sur le parallèle décrit du pôle avec cet arc. Pour que l'horizon passe par
+l'étoile, le zénith doit aussi être à \(90^\circ\) de l'étoile : le grand cercle
+décrit de l'étoile comme pôle coupe ce parallèle en deux points. Pour l'un,
+l'étoile est à l'orient de l'horizon ; pour l'autre, à l'occident. Chaque
+horizon coupe l'écliptique en deux points diamétralement opposés. Quand le
+Soleil y arrive, l'étoile se lève ou se couche avec lui.\footnote{La feuille
+prend le Soleil exactement à l'horizon. C'est, au sens strict, le lever
+\emph{cosmique} (ou acronyque pour le coucher). Le lever \emph{héliaque},
+première visibilité à l'aube, demande que le Soleil soit déjà sous l'horizon
+d'un certain arc (l'\emph{arcus visionis}), qui dépend de l'éclat de
+l'étoile ; la feuille n'en parle pas.}
+
+La feuille pose un exemple : latitude \(30^\circ\), étoile à \(40^\circ\) de
+l'écliptique, longitude \(100^\circ\), d'où un parallèle des zéniths à
+\(60^\circ\) du pôle. Elle décrit la figure mais ne la calcule pas. Elle
+énonce enfin l'ordre des phénomènes au cours de l'année : l'étoile se couche
+au coucher du Soleil, puis se lève au lever du Soleil, se couche au lever du
+Soleil, se lève au coucher du Soleil, et le cycle recommence.\footnote{C'est
+l'ordre habituel pour une étoile qui se lève et se couche, et c'est celui que
+donne le mouvement du Soleil le long de l'écliptique. La feuille entreprend de
+le tirer de la construction (deux zéniths, quatre points de l'écliptique),
+mais le texte s'interrompt au milieu d'une phrase.}
+
+\section*{III. La géométrie plane, limite de la géométrie sphérique}
+
+\pagerange{31}{34}
+Trois pages de brouillon rapide (vues 31, 33 et 34 ; la vue 32 est le
+brouillon des définitions, section I). Elles proposent de fonder la géométrie
+plane sur la géométrie sphérique, en faisant croître le rayon sans limite.
+
+\subsection*{1. La construction}
+
+Sur une sphère de rayon \(r\), deux grands cercles se coupent à angle droit en
+\(m\) (« l'équateur et le méridien »). On porte depuis \(m\) quatre arcs égaux,
+et l'on joint leurs extrémités \(a,b,c,d\) par des arcs de grands cercles :
+c'est un quadrilatère sphérique régulier. Si les arcs sont assez petits,
+l'angle \(dab\) diffère de l'angle droit d'aussi peu qu'on veut, d'une
+quantité \(\Delta\). On agrandit ensuite la figure à partir du centre \(o\), le
+long des rayons \(oa, ob,\ldots\), jusqu'à ce que la corde \(AB\) vaille 1.
+Quand \(r\) croît sans limite et que \(\Delta\) tend vers zéro, l'arc \(AB\) a
+une limite : c'est ce que la feuille appelle la \emph{ligne droite}, et la
+limite des quadrilatères est le carré de côté 1.
+
+Deux lemmes soutiennent la construction.
+\begin{itemize}
+\item Le contour d'un polygone régulier de \(2n\) côtés, d'angle au centre
+\(\varphi=\pi/n\), surpasse le diamètre ; il peut donc dépasser toute
+longueur donnée. Par conséquent, un triangle isocèle d'angle au sommet fixé
+peut recevoir une base de longueur quelconque, en allongeant dans la même
+proportion ses deux côtés égaux. C'est exact.
+\item Deux quadrilatères \(abcd\) et \(a'b'c'd'\), tracés sur des sphères de
+rayons \(r\) et \(r'\), qui occupent la même fraction de leur sphère ont les
+mêmes angles. C'est exact : l'aire d'un quadrilatère sphérique d'angles
+égaux à \(A\) vaut \(r^{2}(4A-2\pi)\), si bien que la fraction de la sphère
+qu'il occupe ne dépend que de \(A\).
+\end{itemize}
+
+\subsection*{2. Ce que la construction suppose}
+
+La feuille fait varier ensemble deux paramètres : le rayon \(r\) de la sphère
+de départ et l'écart \(\Delta\). À la vue 34, elle prend \(r=1\) et
+\(\Delta=\frac1{100}\), puis \(r=2\) et \(\Delta=\frac1{200}\), puis \(r=4\) et
+\(\Delta=\frac1{400}\), « en doublant toujours \(r\) et prenant toujours la
+moitié de \(\Delta\) ». Le rayon de départ ne joue en fait aucun rôle : par le
+second lemme, la figure agrandie jusqu'à la corde 1 ne dépend que de
+\(\Delta\). C'est le rayon \(R\) de la sphère agrandie qui compte, et il est
+fixé par \(\Delta\).\footnote{Par la formule d'aire,
+\(\Delta=\mathcal A/(4R^{2})\), où \(\mathcal A\approx1\) est l'aire du
+quadrilatère de corde 1 ; donc \(R\approx1/(2\sqrt\Delta)\). Diviser \(\Delta\)
+par deux multiplie \(R\) par \(\sqrt2\) ; doubler le rayon divise l'écart par
+quatre, non par deux. À titre de comparaison, sur la sphère de rayon 1, le
+quadrilatère régulier de corde 1 a des angles d'environ \(109{,}5^\circ\).}
+Faire tendre \(\Delta\) vers zéro revient donc à faire croître \(R\) sans
+limite, et la convergence vers le carré en résulte.
+
+La feuille reconnaît elle-même un point faible : « il est incertain si l'on
+trouveroit la même limite en prenant d'autres valeurs initiales ». Elle
+répond que la définition n'en dépend pas, puisqu'elle appelle droite la limite
+obtenue à partir de valeurs fixées. Mais la construction se fait dans
+l'espace ordinaire (rayons prolongés depuis le centre, cordes mesurées à la
+règle). Elle suppose donc la géométrie euclidienne de l'espace qu'elle prétend
+fonder.\footnote{Dans une géométrie non euclidienne, une sphère dont le rayon
+croît sans limite tend vers l'\emph{horisphère}, dont la géométrie intrinsèque
+est euclidienne (Wachter, Lobatchevski, Bolyai). Les feuillets ne parlent ni
+de cette surface ni du postulat des parallèles ; le rapprochement n'est
+proposé ici que comme un nom à chercher.}
+
+La vue 33 étend l'idée à l'espace. Avec des rayons menés du centre et un
+intervalle constant \(md\), on forme des « figures de six faces » ; quand le
+rayon croît sans limite, elles tendent vers le cube. La conclusion générale
+tient en une phrase de la feuille : la géométrie « telle que les grecs nous
+l'ont transmise » serait une géométrie sphérique dont chaque résultat est
+« porté à sa limite ».
+
+\section*{IV. Les courbes à double courbure}
+
+\pagerange{12}{45}
+Trois rédactions, de trois moments, sur le même sujet : les « Notes sur les
+developpées des lignes courbes » (vues 12 à 16) ; « Sur les propriétés des
+lignes courbes » (vues 35 à 39), suivie d'un « art. II. » qui s'arrête à la
+première ligne (vue 40) ; les « Notes sur les propriétés des lignes courbes »
+(vues 41 à 45), paginées 1 à 5. La notion commune est celle de \emph{flexion}.
+
+\subsection*{1. Les deux flexions d'une courbe}
+
+\pagerange{12}{16}
+Une courbe est la limite de polygones inscrits. En chaque sommet, deux côtés
+consécutifs font un \emph{angle de contingence}, et deux plans consécutifs
+(chacun contenant deux côtés) font un angle entre plans osculateurs. Le
+polygone a donc deux flexions : celle de son \emph{contour} et celle de son
+\emph{plan}. Si l'on prolonge les côtés, on obtient un polyèdre développable ;
+en le déroulant sur un plan, on conserve les angles de contingence et l'on
+fait disparaître la flexion du plan. En passant à la limite, avec \(s\)
+l'abscisse curviligne, \(\kappa\) la courbure et \(\tau\) la torsion :
+\[
+\alpha=\int_{0}^{s}\kappa\,ds\quad\text{(flexion du contour)},\qquad
+\beta=\int_{0}^{s}\tau\,ds\quad\text{(flexion du plan)}.
+\]
+La feuille note : « ces trois quantités sont absolument arbitraires ».
+Deux équations \(s=F(\alpha)\) et \(\beta=f(\alpha)\) déterminent la courbe, et
+toute courbe s'écrit ainsi. Ce sont les \emph{équations intrinsèques} ; leur
+justification moderne est le théorème fondamental des courbes, qui détermine
+la courbe à un déplacement près.\footnote{Le mot « déplacement » est de
+cette lecture ; la feuille dit seulement qu'« il n'y a aucune courbe dont la
+nature ne puisse être représentée par ces deux équations ». Les formules de
+Frenet ne figurent pas sur les feuillets.}
+
+\emph{La développante.} On enroule un fil sur la courbe (la développée) et on
+le déroule en le gardant tendu ; son extrémité décrit la développante, dont on
+note \(\alpha'\) et \(\beta'\) les flexions. Au voisinage d'un sommet, la feuille
+forme un triangle sphérique infinitésimal, rectangle, de côtés \(d\alpha\) et
+\(d\beta\), dont l'hypoténuse est l'angle de contingence de la développante,
+et l'angle en un sommet est l'angle entre le plan osculateur de la
+développante et celui de la développée. Il en vient :
+\[
+d\alpha'^{2}=d\alpha^{2}+d\beta^{2},\qquad
+\beta'=\arctan\frac{d\beta}{d\alpha}-\Bigl(\arctan\frac{d\beta}{d\alpha}\Bigr)_{0}.
+\]
+C'est exact. La tangente de la développante est la normale principale
+\(N\) de la courbe, et
+\(\lvert dN\rvert=\sqrt{\kappa^{2}+\tau^{2}}\,ds\) ; sa binormale est
+\((\tau T+\kappa B)/\sqrt{\kappa^{2}+\tau^{2}}\), qui tourne de \(d\theta\)
+avec \(\tan\theta=\tau/\kappa=d\beta/d\alpha\).
+
+La feuille en tire une proposition qu'elle juge « remarquable ». Traçons dans
+un plan la courbe \(\beta=f(\alpha)\), en coordonnées rectangulaires. Son arc est
+la première flexion \(\alpha'\) de la développante, et son amplitude (l'angle
+de sa tangente, compté depuis l'origine) en est la seconde flexion
+\(\beta'\). En recommençant, on obtient les développantes de tous les ordres.
+Réciproquement,
+\[
+d\alpha=d\alpha'\cos(\beta'+A),\qquad d\beta=d\alpha'\sin(\beta'+A),
+\]
+où la constante \(A\) distingue l'une de l'autre les développées d'une même
+courbe, qui sont en nombre infini.\footnote{À la vue 15, la feuille écrit
+\(\frac{d\beta}{d\alpha}=\ \cdot\,\tan(\beta'+A)\), avec deux signes illisibles
+devant « tang ». La relation juste est \(d\beta/d\alpha=\tan(\beta'+A)\),
+c'est-à-dire \(\tan(\beta'-C)\) avec la notation de la vue 16. La vue 15 est
+paginée « 5 » et a été écrite après la vue 16 (« 4 »), que la vue 14 prolonge.}
+
+\subsection*{2. La courbe des centres des sphères osculatrices}
+
+\pagerange{35}{40}
+La deuxième rédaction appelle \(\varphi\) et \(\psi\) les deux flexions et
+\(S\) l'arc. Les explications de départ sont les mêmes, et la feuille montre
+qu'on peut produire les deux flexions l'une après l'autre : courber une droite
+dans un plan, puis faire tourner pas à pas les plans des tangentes. Deux des
+trois arcs \(S,\varphi,\psi\), donnés en fonction du troisième, déterminent la
+courbe ; le rayon de courbure est
+\[
+R=\frac{dS}{d\varphi}=S'(\varphi),
+\]
+dans les courbes planes comme dans les autres.\footnote{La feuille ajoute
+qu'en prenant pour origine le point où le rayon de courbure est le plus petit,
+« il ne restera plus rien d'arbitraire dans les équations ». Ce point peut ne
+pas exister (une spirale) ou ne pas être unique (un cercle, une hélice). Et
+même quand il existe, la courbe n'est déterminée qu'à un déplacement près.}
+
+Elle compare ensuite avec Huygens. Pour une courbe plane, les normales se
+coupent sur le lieu des centres de courbure, qui en est la développée. Pour
+une courbe gauche, ce n'est plus vrai. Les plans normaux enveloppent une
+surface développable, la \emph{développable polaire}. Les centres de courbure
+sont les pieds des perpendiculaires abaissées de la courbe sur les
+génératrices. L'arête de rebroussement de cette surface est le lieu des
+centres des sphères qui passent par quatre points consécutifs : les sphères
+osculatrices. La feuille renvoie pour ces propriétés à Monge, « dans un
+mémoire lu à l'académie des sciences de paris en 1771 ». Les développées
+s'obtiennent en déroulant la surface polaire sur un plan et en y traçant des
+droites : ce sont les géodésiques de cette surface. Il y en a une infinité,
+une par droite, et elles diffèrent de la courbe des centres de courbure et de
+l'arête. Tout cela est exact.
+
+Puis la feuille compare les flexions. Chaque plan normal de la courbe est
+osculateur à l'arête. La tangente de l'arête, intersection de deux plans
+normaux consécutifs, est perpendiculaire au plan osculateur de la courbe ; et
+réciproquement, chaque tangente de la courbe est normale au plan osculateur de
+l'arête. Il en résulte que l'arête et la courbe \emph{échangent leurs
+flexions} :
+\[
+d\psi_{\text{arête}}=d\varphi_{\text{courbe}},\qquad
+d\varphi_{\text{arête}}=d\psi_{\text{courbe}}.
+\]
+C'est exact, pourvu que la courbure et la torsion ne s'annulent pas et que
+l'arête soit régulière ; la feuille ne le dit pas. La seconde arête (celle de
+l'arête) retrouve donc les flexions de la courbe, et ses éléments sont
+parallèles aux siens. En itérant, les deux flexions « paraîtront
+alternativement dans l'ordre direct et dans l'ordre renversé ».
+
+Enfin, un fil déroulé de la courbe décrit une développante dont l'arc \(p\)
+vérifie \(dp=S\,d\varphi\), où \(S\) est la longueur déroulée : l'élément est
+la base d'un triangle isocèle d'angle \(d\varphi\) et de côté \(S\). C'est
+exact. La feuille compare ensuite à la développante obtenue en déroulant le
+fil par l'autre bout, mais le texte s'arrête au milieu d'une phrase (vue 39).
+La vue 40 ne porte que le titre « art. II. » et une ligne : « les lignes courbes
+tracées sur un plan ne jouissent pas seules ».
+
+\subsection*{3. Courbure et torsion d'une courbe tracée sur un cylindre}
+
+\pagerange{41}{45}
+Dans cette rédaction, \(\varpi\) désigne un angle, noté ici
+\(\theta\).\footnote{Aux vues 42 à 45, \(\varpi\) est l'angle de l'élément de la
+courbe avec la verticale, puis avec une génératrice de la développable, et non
+la demi-circonférence. On l'a renommé \(\theta\) pour éviter la confusion avec
+\(\pi\).}
+
+\emph{Courbe plane.} Si \(\tan\varphi=y'=p\), alors
+\[
+d\varphi=\frac{dp}{1+p^{2}},\qquad
+\rho=\frac{ds}{d\varphi}=\frac{(1+p^{2})^{3/2}}{q},\quad q=y''.
+\]
+
+\emph{Courbe sur un cylindre vertical.} La courbe est donnée par sa
+projection \(y=f(x)\), d'arc \(\sigma\), et par \(z=F(\sigma)\). Déroulé, le
+cylindre la porte comme courbe plane de coordonnées \((\sigma,z)\). L'angle de
+contingence de la projection est \(f''\,dx/(1+f'^{2})\), et celui de la courbe
+déroulée vaut
+\[
+\frac{F''(\sigma)\,d\sigma}{1+F'(\sigma)^{2}}
+=\frac{d\sigma^{2}}{ds^{2}}\,d\Bigl(\frac{dz}{d\sigma}\Bigr)
+=\frac{\bigl(1+f'^{2}\bigr)F''-F'f'f''}{\bigl(1+f'^{2}+F'^{2}\bigr)\sqrt{1+f'^{2}}}\,dx
+\]
+lorsque \(z=F(x)\).\footnote{La feuille écrit au dénominateur intermédiaire
+\(1+f'(x)+F'x^{2}\) ; il faut \(1+f'(x)^{2}+F'(x)^{2}\). Sa forme réduite est
+exacte, mais il y manque le facteur \(dx\).}
+
+Pour la courbe dans l'espace, \(\theta\) est l'angle de l'élément avec la
+verticale (\(d\sigma=ds\sin\theta\), \(dz=ds\cos\theta\)), et \(d\varphi\)
+l'angle de contingence de la projection. La feuille fait tourner le second
+plan vertical sur la seconde verticale, et forme un triangle sphérique
+infinitésimal. Elle en tire l'angle de contingence \(d\psi\) de la courbe et
+son rayon de courbure :
+\[
+d\psi^{2}=d\theta^{2}+\sin^{2}\theta\,d\varphi^{2},\qquad
+\rho^{2}=\frac{ds^{4}}{d\theta^{2}\,ds^{2}+d\varphi^{2}\,d\sigma^{2}}.
+\]
+Ces deux formules sont exactes : c'est la décomposition de la courbure en
+courbure géodésique \(d\theta/ds\) (celle de la courbe déroulée) et courbure
+normale \(\sin\theta\,d\varphi/ds\) relativement au cylindre. Les angles \(m\) et \(n\) que fait le plan
+osculateur avec deux plans verticaux consécutifs sont donnés par la règle des
+sinus, \(\sin n=(d\varphi/d\psi)\sin\theta\), ce qui est exact aussi.
+
+La vue 43 calcule ensuite l'angle \(du\) entre deux plans osculateurs
+consécutifs, autrement dit la torsion, et trouve
+\[
+du=2\,\frac{dz}{ds}\,d\varphi-d\log\frac{d\varphi}{d\psi}.
+\]
+Ce résultat est faux, et une note en marge, de la même main, le signale :
+« il reste à examiner de nouveau le calcul des angles \(m\), \(n\), \(m'\). où il
+paraît s'être glissé quelque erreur ».\footnote{L'erreur est dans la même
+ligne. En dérivant \(\sin n\), il faut diviser par \(\cos n\) ; la feuille
+divise par \(\sin n\). Comme \(\sin\theta/\sin n=d\psi/d\varphi\), le dernier
+terme devient une différentielle logarithmique. Avec \(\cos n\), on trouve
+\(du=2\cos\theta\,d\varphi+\dfrac{\sin\theta}{\cos n}\,d\Bigl(\dfrac{d\varphi}{d\psi}\Bigr)\),
+au signe près de \(d\theta\), que la feuille compte comme une diminution ;
+c'est la forme développée de la formule juste
+\(du=dp+\cos\theta\,d\varphi\).}
+
+Les vues 44 et 45 reprennent le problème en général, et cette fois juste :
+une courbe est tracée sur le plan où l'on a déroulé une surface
+développable ; quelle courbe devient-elle sur la surface ? On note
+\(d\alpha\) et \(d\beta\) l'angle de contingence et l'angle de torsion de
+l'arête de rebroussement, \(\theta\) l'angle de la trace avec une génératrice,
+\(d\gamma\) l'angle de contingence de la trace (la courbure géodésique),
+\(d\psi\) celui de la courbe sur la surface, \(p\) l'angle de son plan
+osculateur avec le plan tangent, et \(du\) l'angle de deux plans osculateurs
+consécutifs. Alors :
+\begin{gather*}
+d\theta=d\alpha+d\gamma,\qquad d\psi^{2}=d\gamma^{2}+\sin^{2}\theta\,d\beta^{2},\\
+\cos p=\frac{d\gamma}{d\psi},\qquad \sin p=\frac{d\beta}{d\psi}\sin\theta,\qquad
+du=dp+\cos\theta\,d\beta .
+\end{gather*}
+C'est exact, et ce sont les relations du repère de Darboux : la courbure
+géodésique est \(\kappa\cos p\), la courbure normale \(\kappa\sin p\), et
+\(\cos\theta\,d\beta\) est la torsion géodésique, si bien que la torsion vaut
+\(\tau=\tau_{g}+dp/ds\), au sens des signes près. Pour le cylindre
+(\(d\alpha=0\), \(d\beta=d\varphi\)), on obtient \(du=dp+\cos\theta\,d\varphi\),
+ce qui remplace le résultat de la vue 43. La feuille en dresse le tableau
+complet en trois colonnes.\footnote{Dans la première colonne de ce tableau,
+la feuille écrit \(dy=ds\sin\varphi\) et \(dx=ds\cos\varphi\) ; il faut
+\(d\sigma\), l'arc de la projection, au lieu de \(ds\).}
+
+\section*{V. Un calcul de mécanique : la force centrale}
+
+\pagerange{11}{11}
+Au verso du second brouillon des « Principes », sans un mot, un calcul du
+mouvement d'un point attiré vers un centre. Notations de la page : \(z\) est
+le rayon vecteur, \(r\) l'angle polaire, \(t\) le temps, \(P\) la force ; la
+constante des aires est \(fg\), et \(g^{2}\) la constante de l'énergie. La loi des
+aires et l'intégrale de l'énergie s'écrivent
+\[
+z^{2}\,dr=fg\,dt,\qquad
+\frac{dz^{2}+z^{2}dr^{2}}{dt^{2}}+2\int P\,dz=g^{2}.
+\]
+En éliminant \(dt\) et en posant \(q=1/z\), on obtient l'équation de la
+trajectoire. Pour la force newtonienne \(P=kf^{2}/z^{2}\) :
+\[
+dr=\frac{-dq}{\sqrt{\dfrac1{f^{2}}+\dfrac{2k}{g^{2}}\,q-q^{2}}}\,.
+\]
+\footnote{La page écrit \(-\frac{2k}{g^{2}}q\) sous le radical. Avec
+\(\int P\,dz=-kf^{2}/z=-kf^{2}q\), le terme \(-2\frac{Q^{2}}{V^{2}}\int P\,dz\)
+de la ligne précédente devient \(+\frac{2k}{g^{2}}q\) ; la transcription
+relève elle aussi ce signe.} Le radicande vaut
+\(C^{2}-(q-k/g^{2})^{2}\), avec \(C^{2}=1/f^{2}+k^{2}/g^{4}\). Il en vient
+\[
+\frac1z=\frac{k}{g^{2}}+C\cos(r-r_{0}),
+\]
+une conique dont le centre d'attraction est un foyer : c'est le problème de
+Kepler. La page ne va pas jusque-là. Sous un trait, elle recommence avec
+\(q=fg/z\) ; dans la marge, des lignes isolées (« \(P=kp\,f^{2}/z^{2}\) »,
+« \(e=\frac12pt^{2}\) », « \(u=pt\) ») rappellent la chute des corps sous une
+force constante \(p\).
+
+\section*{VI. Les feuillets de calcul}
+
+\pagerange{46}{102}
+À partir de la vue 46, le volume ne contient plus guère que des calculs, de
+la petite main rapide, presque sans mots, souvent tête-bêche ou en colonnes
+qui se croisent. Les feuillets ne sont pas dans l'ordre : un même calcul
+revient à plusieurs reprises, à des vues éloignées. On les regroupe ici par
+sujet, en citant les vues ; ce qui suit reconstruit ce que chaque groupe
+calcule, et vérifie les résultats. La question de savoir comment ces calculs
+se rattachent à la théorie de la chaleur publiée par Fourier se pose
+naturellement, mais cette lecture n'y répond pas.
+
+\subsection*{a. Le système \(a\cos x+b\cos 3x+c\cos 5x+\cdots=1\)}
+
+\pagerange{46}{100}
+Vues 46, 47, 49, 54, 55, 57 à 59, 63 à 65, 80, 91 à 93, 98, 100.
+
+\emph{Le problème.} On cherche des coefficients \(a_{1}=a,\ a_{2}=b,\ldots\)
+tels que
+\[
+\sum_{k\ge1}a_{k}\cos\bigl((2k-1)x\bigr)=1
+\]
+au voisinage de \(x=0\). En égalant les dérivées paires en 0, on obtient une
+infinité d'équations linéaires :
+\[
+\sum_{k\ge1}(2k-1)^{2j}a_{k}=\delta_{j0}\qquad(j=0,1,2,\ldots),
+\]
+c'est-à-dire \(a+b+c+\cdots=1\), \(a+3^{2}b+5^{2}c+\cdots=0\),
+\(a+3^{4}b+5^{4}c+\cdots=0\), et ainsi de suite. La feuille ne garde que \(n\)
+inconnues et \(n\) équations, résout, puis fait croître \(n\).
+
+\emph{La solution tronquée.} Avec \(t_{k}=(2k-1)^{2}\), le système tronqué a
+pour matrice une matrice de Vandermonde, et sa solution est la valeur en 0
+des polynômes de Lagrange :
+\[
+a_{k}^{(n)}=\prod_{j\ne k,\ j\le n}\frac{t_{j}}{t_{j}-t_{k}}
+=\frac{(-1)^{k+1}}{2k-1}\binom{2n-1}{n-k}\Big/\sum_{i=1}^{n}\frac{(-1)^{i+1}}{2i-1}\binom{2n-1}{n-i}.
+\]
+La seconde forme résulte de la première (on l'a vérifiée en fractions exactes jusqu'à \(n=6\)).
+Elle explique les identités que les feuilles vérifient à part, et qui sont des
+différences finies d'ordre \(2n-1\) d'un polynôme impair de degré moindre :
+\[
+35-21\cdot3^{5}+7\cdot5^{5}-7^{5}=0,\qquad
+126-84\cdot3^{7}+36\cdot5^{7}-9\cdot7^{7}+9^{7}=0
+\]
+(vue 57), et les sommes analogues des vues 63, 92 et 98.
+
+\emph{La limite.} Quand \(n\to\infty\), on obtient
+\[
+a_{k}=\prod_{j\ne k}\Bigl(1-\frac{t_{k}}{t_{j}}\Bigr)^{-1}
+=(-1)^{k+1}\frac{4}{(2k-1)\pi},
+\]
+par le produit \(\cos\frac{\pi x}{2}=\prod_{j}\bigl(1-x^{2}/(2j-1)^{2}\bigr)\).
+La vue 59 calcule ainsi le premier coefficient :
+\[
+a=\frac{3^{2}\cdot5^{2}\cdot7^{2}\cdots}{(3^{2}-1)(5^{2}-1)(7^{2}-1)\cdots}=\frac4\pi .
+\]
+Pour les suivants, les feuilles (vues 58, 55, 64) forment un système
+triangulaire dont la première équation est \(a+3^{2}\alpha\,b=0\). Elles y font
+entrer les produits
+\[
+\alpha_{m}=\prod_{\substack{k>2m+1\\ k\ \text{impair}}}\frac{k^{2}-(2m+1)^{2}}{k^{2}-1}
+=\binom{2m+1}{m}^{-1},
+\]
+soit \(\alpha=\frac13\), \(\beta=\frac1{10}\), \(\gamma=\frac1{35}\),
+\(\delta=\frac1{126}\), \(\varepsilon=\frac1{462}\). Les vues 91 et 93 les
+obtiennent en télescopant les produits (« \(\alpha=\frac26\) », etc.), et
+une vérification numérique les confirme. Les résultats sont
+\[
+a=\frac4\pi,\quad b=-\frac4{3\pi},\quad c=\frac4{5\pi},\quad
+d=-\frac4{7\pi},\quad e=\frac4{9\pi},
+\]
+tous exacts. On a refait les deux derniers : pour \(d\),
+\(5-729+3125=2401=7^{4}\) ; pour \(e\),
+\(20412-14-312500+823543=531441=9^{6}\).
+
+\emph{Ce que c'est.} On a ainsi la série
+\[
+\frac\pi4=\cos x-\frac13\cos3x+\frac15\cos5x-\frac17\cos7x+\cdots,
+\qquad \lvert x\rvert<\frac\pi2,
+\]
+la série de Fourier de la fonction créneau : elle vaut \(\pi/4\) sur
+\(\left]-\frac\pi2,\frac\pi2\right[\), \(-\pi/4\) sur
+\(\left]\frac\pi2,\frac{3\pi}2\right[\), et 0 aux points
+\(\pm\frac\pi2\). Les coefficients sont aussi ceux que donne l'orthogonalité,
+\(a_{k}=\frac1\pi\int_{-\pi}^{\pi}f(x)\cos((2k-1)x)\,dx\), où \(f\) vaut 1 sur
+\(\left]-\frac\pi2,\frac\pi2\right[\) et \(-1\) sur le reste de la période ;
+la feuille ne passe pas
+par cette voie. En \(x=0\), on retrouve la série de Leibniz
+\(\pi/4=1-\frac13+\frac15-\cdots\) (vue 61).
+
+\emph{Ce qui ne prouve rien.} La vue 47 dérive la série terme à terme et
+écrit \(0=\sin u-\sin3u+\sin5u-\cdots\).\footnote{Cette série diverge pour tout
+\(u\) ; elle n'est nulle qu'au sens des distributions, sur l'intervalle ouvert.
+Le raisonnement qui s'en sert pour confirmer la série de départ est circulaire.
+La preuve passe par la convergence des séries de Fourier (Dirichlet). La même
+vue écrit aussi \(\frac1{13}\cos15u\) pour \(\frac1{15}\cos15u\).} Le passage
+à la limite \(n\to\infty\) dans le système tronqué n'est pas justifié non
+plus : rien ne garantit en général que les limites des solutions tronquées
+résolvent le système infini, ni qu'elles donnent la fonction voulue. Ici, le
+résultat est juste.
+
+\emph{Écarts relevés sur les feuilles.}\footnote{Vue 54 : du troisième bloc, la
+feuille tire \(b=-a\) au lieu de \(b=-3a\) (avec \(B=3^{2}b\), \(B=-3a\)), et
+obtient \(c=35a\) au lieu de \(125a\) ; la ligne « est vérifié » est juste, et
+le bloc de gauche « \(B=A\) » est faux aussi. Vue 55 : une première ligne
+omet \(\alpha\) et \(\beta\) (« \(5^{4}c=39{,}5\,a\) ») ; le bloc corrigé donne
+\(5^{4}c\beta=12{,}5\,a\), ce qui est juste. Vue 49 : les lettres
+\(q_{4}c\), \(q_{5}d\), \(r_{5}e\) doivent se lire \(a\), \(b\), \(a\), et le
+« \(e\) » de la dernière ligne est \(f\). Vue 64 : dans « \(1+(1/5)^{2}\) », il
+faut le signe \(-\). Vue 65 : la feuille note les produits partiels
+\(\beta_{1}, \gamma_{3},\ldots\), avec \(a\beta_{1}=\alpha\). Vue 46, en marge :
+\(\pi'/(4\sqrt{1/2})=\pi'\sqrt2/4=\pi'/(2\sqrt2)\), où \(\pi'\) est la lettre
+accentuée de la feuille. Vue 101 : voir le paragraphe g.} La vue 80 essaie
+une autre voie, par collocation en \(u=\pi/5\). Elle y retrouve
+\(a=\frac{3^{2}5^{2}7^{2}}{(3^{2}-1)(5^{2}-1)(7^{2}-1)}\) au rang 4, et note les
+récurrences
+\(\varphi(x+1)=\varphi(x)\bigl(1-\frac1{(x+1)^{2}}\bigr)\) et
+\(y_{m+1}=y_{m}\bigl(1+\frac1{m^{2}-1}\bigr)\), qui engendrent les produits
+partiels. La vue 100 n'est qu'un fragment
+(\(3^{4}\cdot3=243\), \(243-5=238\)).
+
+\subsection*{b. Produits infinis}
+
+\pagerange{60}{78}
+Vues 60, 64, 67, 68, 78. Pour calculer les limites du paragraphe a, les
+feuilles se servent des développements en produit
+\[
+\cos u=\prod_{k\ge1}\Bigl(1-\frac{4u^{2}}{(2k-1)^{2}\pi^{2}}\Bigr),\qquad
+\sin u=u\prod_{k\ge1}\Bigl(1-\frac{u^{2}}{k^{2}\pi^{2}}\Bigr).
+\]
+Le premier est écrit juste ; le second est faux sur la vue 60.\footnote{La
+feuille écrit \(\sin u=\bigl(1-\frac{u^{2}}{\pi^{2}}\bigr)
+\bigl(1-\frac{u^{2}}{5^{2}\pi^{2}}\bigr)\cdots\). Il y manque le facteur \(u\)
+et les facteurs en \(2^{2}, 3^{2}, 4^{2}\), et les facteurs suivants perdent
+leurs carrés. On a rétabli le produit juste.} Elles en tirent, justement :
+\[
+\frac\pi4=\prod_{\substack{k\ge3\\k\ \text{impair}}}\Bigl(1-\frac1{k^{2}}\Bigr),\qquad
+\frac{3^{2}\pi}{4(3^{2}-1)}=\frac{9\pi}{32}=\prod_{\substack{k\ge5\\k\ \text{impair}}}\Bigl(1-\frac1{k^{2}}\Bigr),\qquad
+\frac{3\pi}{32}=\prod_{\substack{k\ge5\\k\ \text{impair}}}\Bigl(1-\frac9{k^{2}}\Bigr).
+\]
+Les produits de \(\cos\frac{\sqrt3}{2}u\) et de \(\cos\frac32u\) sont justes
+aussi, à une coquille près.\footnote{Vue 64 : « \(3/3\) » pour \(3/3^{2}\).}
+La vue 68 écrit le produit de Wallis,
+\(\frac\pi2=\frac21\cdot\frac23\cdot\frac43\cdot\frac45\cdots\), qui est
+juste.\footnote{Dans les lignes du produit du cosinus de la même vue, le
+facteur en \(5^{2}\) manque.}
+
+La vue 67 calcule la limite de \(\cos(q\pi)/(1-4q^{2})\) quand \(q\to\frac12\),
+qui vaut \(\pi/4\). La feuille trouve \(\pi/8\).\footnote{Avec
+\(q=\frac12+\alpha\), on a \(4q^{2}=1+4\alpha+4\alpha^{2}\), donc
+\(1-4q^{2}\approx-4\alpha\) ; la feuille écrit \(8\alpha\). Les vues 60 et 68
+obtiennent la bonne valeur, \(\pi/4\), par l'expression
+\(\pi^{2}\sin u/(8u)\).}
+
+\subsection*{c. Un système qui n'a pas de limite}
+
+\pagerange{69}{77}
+Vues 69 et 77. Les feuilles reprennent le système du paragraphe a avec
+toutes les puissances consécutives au lieu des seules puissances paires :
+\[
+a+b+c+\cdots=1,\qquad a+3b+5c+\cdots=0,\qquad a+3^{2}b+5^{2}c+\cdots=0,\ \ldots
+\]
+Ce système ne provient pas d'une série de cosinus.\footnote{Les dérivées
+impaires d'une série de cosinus sont nulles en 0 quels que soient les
+coefficients ; et diviser la dérivée première par \(x\) donne
+\(a+9b+25c+\cdots\), non \(a+3b+5c+\cdots\).} Sa solution tronquée à \(n\)
+inconnues a pour premier terme
+\[
+a=\frac{3\cdot5\cdot7\cdots(2n-1)}{2\cdot4\cdot6\cdots(2n-2)},
+\]
+que les feuilles trouvent justement (vue 77 : \(48a=3\cdot5\cdot7\) pour
+\(n=4\) ; vue 69 : \(a=\frac{15\cdot13\cdots3}{14\cdot12\cdots2}\) pour huit
+inconnues). Mais ce nombre croît comme \(\sqrt n\) et n'a pas de limite. Les
+égalités qu'en tirent les feuilles sont fausses.\footnote{« \(=\sqrt2/\sqrt\pi\) »
+et « \(\sqrt\pi/2=\frac{2\cdot4\cdot6\cdot8}{3\cdot5\cdot7\cdot9}\) » : le second
+membre tend vers 0 (il vaut \(384/945\approx0{,}406\), contre
+\(\sqrt\pi/2\approx0{,}886\)). Dans la formule générale de la vue 77, le
+facteur « \(n-3\) », écrit deux fois au dénominateur, doit se lire \(n-5\).}
+
+\subsection*{d. La lame rectangulaire}
+
+\pagerange{61}{61}
+Vue 61, sous un croquis : une bande ouverte d'un côté, avec sa médiane. Avec
+la notation de la feuille,
+\[
+z=a\,e^{-\varpi x}\cos\varpi y+b\,e^{-3\varpi x}\cos3\varpi y
++c\,e^{-5\varpi x}\cos5\varpi y+\cdots,
+\]
+où \(\varpi\) vaut ici le quart de la circonférence.\footnote{La feuille pose
+en tête « \(\varpi=\frac14\) circonf. », soit \(\varpi=\pi/2\), d'accord avec
+sa ligne suivante \(\frac\varpi2=1-\frac13+\frac15-\cdots\). Quelques lignes
+plus bas, elle revient à \(\varpi=\pi\) et écrit
+\(\cos\frac\varpi2y\). On écrit \(\pi\) partout dans la suite.} Chaque terme
+est une fonction harmonique, et la somme décrit l'état stationnaire de la
+chaleur dans la bande semi-infinie \(x>0\), \(\lvert y\rvert<1\), dont les
+bords \(y=\pm1\) sont tenus à 0 et la base \(x=0\) à 1 :
+\[
+z=\frac4\pi\sum_{j\ge1}\frac{(-1)^{j+1}}{2j-1}\,
+e^{-(2j-1)\pi x/2}\cos\frac{(2j-1)\pi y}{2}.
+\]
+En \(x=0\), c'est la série du paragraphe a. La feuille l'évalue ensuite en
+trois points de la base :
+\begin{align*}
+y=\tfrac23:&\quad \frac\pi4=\frac12+\frac13+\frac1{10}-\frac1{14}-\frac19-\frac1{22}+\frac1{26}+\cdots\\
+y=\tfrac12:&\quad \frac\pi{2\sqrt2}=1+\frac13-\frac15-\frac17+\frac19+\frac1{11}-\cdots\\
+y=\tfrac13:&\quad \frac\pi{2\sqrt3}=1-\frac15+\frac17-\frac1{11}+\frac1{13}-\cdots
+\end{align*}
+Les trois séries sont justes ; on les a vérifiées numériquement. Mais la
+feuille fait des erreurs de signe dans les cosinus qui y mènent.\footnote{Pour
+\(y=\frac23\), \(\cos\frac{5\pi}3\) et \(\cos\frac{11\pi}3\) valent
+\(+\frac12\), et non \(-\frac12\) comme l'écrit la feuille, d'où des signes
+faux dans sa somme ; la première ligne ci-dessus est la série corrigée. Pour
+\(y=\frac12\), \(\cos\frac{9\pi}4=+\sqrt{\frac12}\), non \(-\sqrt{\frac12}\) ; la
+série finale de la feuille est juste malgré cela. Pour \(y=\frac13\), la
+première des deux tables de \(\cos\frac{k\pi}6\) est fausse à partir de
+\(k=7\), la seconde est juste. Ailleurs sur la page, « \(\cos u=\frac{u^{2}}2-\cdots\) »
+oublie le terme 1 et le signe.} La feuille dérive aussi la série deux fois
+terme à terme ; comme au paragraphe a, c'est un calcul formel, qui ne converge
+pas.
+
+\subsection*{e. L'équation de la chaleur sur une barre ; deux équations aux dérivées partielles}
+
+\pagerange{51}{94}
+Vues 57 (bloc écrit tête-bêche), 51 et 94.
+
+\emph{La barre} (vue 57). L'équation est écrite sous sa forme moderne,
+\[
+\frac{\partial z}{\partial t}=k\,\frac{\partial^{2}z}{\partial x^{2}} .
+\]
+L'essai \(z=a\,e^{mt}\cos nx\) donne \(m=-kn^{2}\), d'où les solutions
+\(a\,e^{-kn^{2}t}\cos nx\)\footnote{Une ligne de la feuille écrit
+\(e^{-kn^{2}}\), sans le \(t\).} et leurs sommes. La feuille impose ensuite
+que \(\int_{0}^{1}z\,dx\) reste constante, ce qui est le cas d'une barre de
+longueur 1 dont les extrémités ne laissent pas passer la chaleur. Chaque terme
+apporte \(\frac an e^{-kn^{2}t}\sin n\), donc il faut \(\sin n=0\), et
+\(n=j\pi\) pour tout entier \(j\). On obtient
+\[
+z=a+b\,e^{-k\pi^{2}t}\cos\pi x+c\,e^{-4k\pi^{2}t}\cos2\pi x+\cdots
+\]
+\footnote{La feuille énumère « \(n=0=2\pi=4\pi=6\pi=8\pi\) », c'est-à-dire
+les multiples pairs seuls ; sa dernière ligne emploie pourtant \(\pi\) et
+\(2\pi\), ce qui est juste.}
+
+\emph{Le passage du discret au continu} (vue 51). La feuille développe
+\(\operatorname{versin}\frac\pi n=1-\cos\frac\pi n=\frac{\pi^{2}}{2n^{2}}-\cdots\),
+puis écrit \(2n^{2}k\theta\), \(k\pi^{2}\) et \(e^{-k\theta\pi^{2}}\),
+\(e^{-kt\pi^{2}}\). C'est la limite des taux de décroissance d'une rangée de
+\(n\) vases (paragraphe f), \(4k\sin^{2}\frac{\pi}{2n}\), quand le temps est
+mis à l'échelle \(n^{2}\) : on retrouve la décroissance
+\(e^{-k\pi^{2}t}\) du premier mode de la barre. Sur la même page, les sommes
+\(\alpha+\alpha^{4}+\alpha^{9}+\alpha^{16}+\alpha^{25}\) sont le début d'une
+série thêta, \(\sum\alpha^{j^{2}}\) ; avec \(\alpha=e^{-k\pi^{2}t}\), c'est la
+somme des facteurs de décroissance \(e^{-kj^{2}\pi^{2}t}\). La feuille ne
+nomme pas cette série.
+
+\emph{Deux équations aux dérivées partielles} (vue 94). En posant
+\(u=\int z\,dx\), la feuille passe de
+\(\frac{\partial u}{\partial t}=(r+k)u+\frac{\partial^{2}u}{\partial x^{2}}\) à
+\(\frac{\partial z}{\partial t}=(r+k)z+\frac{\partial^{2}z}{\partial x^{2}}\), ce
+qui est juste. Elle résout ensuite
+\(\frac{\partial z}{\partial x}+k\frac{\partial z}{\partial y}=0\) par
+\(z=\varphi(kx-y)\), ce qui est juste aussi. Elle essaie enfin la même forme
+pour \(\frac{\partial^{2}z}{\partial x^{2}}+k\frac{\partial^{2}z}{\partial y^{2}}=0\),
+mais celle-ci ne convient pas.\footnote{Avec \(z=\varphi(kx-y)\), on trouve
+\((k^{2}+k)\varphi''\) ; la feuille écrit \(k^{2}\varphi''-k\varphi''\). La bonne
+méthode pose \(z=\varphi(y+\lambda x)\) avec \(\lambda^{2}+k=0\). Pour \(k=1\),
+cela donne \(z=\varphi(x+iy)+\psi(x-iy)\), forme qu'on lit en marge de la
+vue 69, « \(z=\varphi(x+y\sqrt{-1})-\varphi(x-y\sqrt{-1})\) ».} En tête de la
+même page, une liste sans rapport avec les calculs : « Collections
+académiques — Combien de volumes — prix ; Sciences à completter ;
+descriptions à completter ; berlin ; petersbourg ; transactions
+philosophiques ; annales de chimie ».
+
+\subsection*{f. Des vases qui échangent leur chaleur}
+
+\pagerange{50}{97}
+Vues 50, 52, 53, 70, 72, 73, 75, 81, 83, 84, 86 à 90, 95, 97. Les
+croquis (une rangée de petits carrés, parfois marqués \(a,b,c\)) et les
+équations montrent le modèle : des vases rangés en ligne, chacun à une
+température uniforme, qui échangent leur chaleur avec leurs voisins dans un
+rapport proportionnel à la différence des températures ; \(dm=k\,dt\).
+
+\emph{Un vase, un réservoir} (vue 73). Un réservoir de température \(a\)
+alimente un vase de température \(\alpha\), qui perd aussi de la chaleur au
+dehors :
+\[
+d\alpha=(a-\alpha)\,dm-\alpha\,dn .
+\]
+Avec \(g=1+h\), la solution est \(\alpha=\frac ag\bigl(1-e^{-gkt}\bigr)\). C'est
+juste, et les équations écrites pour deux vases le sont aussi. La vue 87
+résout l'état stationnaire de deux vases entre un réservoir et une perte
+\(g\) : \(\alpha=a(g+1)/(1+3g+g^{2})\), ce qui est juste.\footnote{Une ligne
+intermédiaire de la vue 87 écrit \(\alpha=a(h+1)/(h-h^{2}+1)\) ; il faut
+\(a(1-h)/(1+h-h^{2})\). La table de la même vue, \(x_{k+1}=hx_{k}-x_{k-1}\),
+est juste.} La vue 75 écrit une rangée avec réservoir et perte,
+\(dm\,\bigl(a-(r+g)\alpha+\beta\bigr)\) avec \(r=2\), et y essaie
+\(\alpha=q_{1}e^{rt}\).\footnote{La lettre \(r\) sert ainsi à deux choses. Et
+la solution exponentielle pure ne résout que le système homogène
+(\(a=0\)) : il faut lui ajouter une solution stationnaire particulière.}
+
+\emph{La rangée fermée} (vues 90 pour six vases, 95 et 97 pour trois). Sans
+perte et sans réservoir, les équations sont
+\[
+d\alpha=-dm\,(\alpha-\beta),\qquad
+d\beta=dm\,(\alpha-2\beta+\gamma),\qquad\ldots,\qquad
+d\omega=dm\,(\varepsilon-\omega)
+\]
+pour le dernier vase. On cherche des solutions \(m_{i}e^{ht}\). Avec \(q=h/k\),
+il vient
+\[
+m_{2}=(q+1)m_{1},\qquad m_{i+1}=(q+2)m_{i}-m_{i-1},\qquad
+m_{n+1}=m_{n}\ \text{(condition de bout)}.
+\]
+\(m_{n}/m_{1}\) est un polynôme en \(q\). La vue 50 en donne les termes
+\(q^{2}+3q+1\), puis \((q^{2}+3q+1)(q+2)-(q+1)=q^{3}+5q^{2}+6q+1\), puis
+\(q^{4}+7q^{3}+15q^{2}+10q+1\), tous justes. En général, le coefficient de
+\(q^{j}\) est \(\binom{n+j-1}{2j}\) ; ceux que la vue 86 écrit
+(\(A=\frac{n(n-1)}2\), \(B\), \(C\)) le confirment.\footnote{Vue 50 : la
+première colonne emploie \(q=-h/k\), d'où des \(2-q\) ; et dans
+« \(a=(m_{1}s-m_{2})/(us-s^{2})\) », le dénominateur doit être \(us-u^{2}\).}
+
+En posant \(q+2=2\cos u\), la récurrence se résout par des sinus (vue 83) :
+\[
+m_{n}\sin u=\bigl(\sin nu-\sin(n-1)u\bigr)m_{1},\qquad\text{soit}\qquad
+m_{n}=m_{1}\,\frac{\cos\bigl((n-\frac12)u\bigr)}{\cos\frac u2}.
+\]
+La condition de bout donne \(\sin nu=0\), donc \(u=j\pi/n\), et
+\[
+h=-2k\operatorname{versin}u=-4k\sin^{2}\frac{j\pi}{2n},\qquad j=0,1,\ldots,n-1.
+\]
+La température du vase \(i\) est donc
+\[
+T_{i}(t)=\sum_{j=0}^{n-1}c_{j}\cos\frac{(i-\frac12)j\pi}{n}\,
+e^{-4k\sin^{2}(j\pi/2n)\,t},
+\]
+où \(c_{0}\) est la moyenne des températures initiales et
+\(c_{j}=\frac2n\sum_{i}T_{i}(0)\cos\frac{(i-\frac12)j\pi}{n}\). En termes
+modernes, ce sont les modes propres du laplacien discret d'un chemin, avec
+condition de Neumann aux deux bouts ; les vecteurs propres sont ceux de la
+transformée en cosinus discrète (DCT-II). Les feuilles calculent bien la
+conservation de la chaleur, \(a+b+c+d+e=5m_{1}\) (vue 88),
+\(m_{1}=(a+b+\cdots)/n\) (vue 86), et la relation
+\(h\sum_{l\le i}m_{l}=-k(m_{i}-m_{i+1})\).\footnote{Les vues 81, 89 et 88
+(bloc biffé et bloc du milieu) écrivent la composante d'un vase sous la forme
+\(b=m_{1}+n_{1}\cos u+\cdots\), ou avec \(\cot u\), ce qui est faux. La
+composante juste est
+\((\sin2ju-\sin ju)/\sin ju=2\cos ju-1\), comme dans le bloc de droite de la
+vue 88.}
+
+\emph{Trois vases} (vues 95 et 97). L'équation caractéristique doit être
+\(h(h+k)(h+3k)=0\), et les modes sont \((1,1,1)\) pour \(h=0\), \((1,0,-1)\)
+pour \(h=-k\), et \((1,-2,1)\) pour \(h=-3k\). Un premier calcul de la vue 95
+pose \(m_{3}=1\) et trouve \(h^{2}+3kh=0\), ce qui est juste mais perd le mode
+\(h=-k\), qu'il exclut d'avance. Le second calcul se trompe.\footnote{La vue 95
+écrit \(m_{3}\) sur \(k\) au lieu de \(k^{2}\), d'où
+\(h^{3}+(1+3k)h^{2}+(2k+k^{2})h=0\), qui n'est juste que pour \(k=1\). Avec
+\(k=1\), elle obtient bien \(h^{2}+4h+3=0\), mais en donne pour racines
+« \(h=0,\ h=2\) » : les racines sont \(-1\) et \(-3\), comme le trouve la
+vue 97 (\(h=-k\), \(h=-3k\)). La ligne « \(5k^{2}+2k-3\) » ne correspond à
+rien, et le mode « \(h=0,\ m=(1,3,-4)\) » est faux. Le « \(h/k=9\) » de la
+vue 97 est isolé.}
+
+\emph{Rangées avec bords fixés ou avec perte.} La vue 84 traite une rangée
+qui perd de la chaleur : \(q_{n}=(q_{1}\sin nu-q_{0}\sin(n-1)u)/\sin u\), ce
+qui est juste.\footnote{Une ligne de la vue 84 écrit \(x=-\frac12p\pm\cdots\) ;
+il faut \(+\frac12p\).} Les vues 53 et 70 écrivent la solution générale de
+\(P_{m+1}=2\cos u\,P_{m}-P_{m-1}\) :
+\[
+P_{m}\sin u=b\sin mu-a\sin(m-1)u,\qquad P_{0}=a,\ P_{1}=b,
+\]
+que la vue 53 donne sous la forme équivalente
+\(P\sin u=(b-2a\cos u)\sin mu+a\sin(m+1)u\).\footnote{Vue 53 : une ligne
+antérieure porte \(\sin u\) là où il faut \(\sin2u\). Vue 70 : les signes de la
+première formule sont illisibles, et dans la dernière ligne, le terme
+\(-B\sin u\sin mu\) doit être \(+\) :
+\(\sin^{2}u\,P=A\sin u\sin(m+1)u-A\sin2u\sin mu+B\sin u\sin mu\).} La vue 72
+traite trois vases entre deux bords tenus à zéro : les valeurs propres sont
+\(2-\sqrt2\), \(2\) et \(2+\sqrt2\), et \(K^{2}=12\) est juste.\footnote{Sur
+la même vue : \((2-\sqrt2)(2+\sqrt2)=2\), non 6, donc \(\sin2u=\frac13\),
+non 1 ; l'équation \(u\sin u=0\) a pour racines \(u=i\pi\), et la feuille ne
+garde que \(2i\pi\) ; le coefficient « \(/2\) » de la série doit être
+\(/(2\cdot3)\), puisque c'est \(\binom{n+1}{3}\).} La vue 89 développe les
+sinus des multiples d'un arc, ce qui est juste, ainsi que
+\(\bigl(1-\frac{x^{2}}2+\cdots\bigr)^{n}=\cos^{n}x\) ; les lignes de
+différences qui suivent sont brouillées, et le facteur \(n^{5}\) qui y figure
+n'a pas de sens.
+
+\emph{Du discret au continu.} Quand \(n\) devient grand, le mode \(j\) de la
+rangée, \(\cos\frac{(i-\frac12)j\pi}{n}\), devient \(\cos j\pi x\) avec
+\(x=(i-\frac12)/n\), et son taux \(4k\sin^{2}\frac{j\pi}{2n}\approx
+k\,j^{2}\pi^{2}/n^{2}\) devient celui de la barre du paragraphe e. C'est le
+calcul esquissé à la vue 51.
+
+\subsection*{g. Le même problème pour une série de sinus}
+
+\pagerange{101}{102}
+Deux petits feuillets numérotés « N.o 1 » et « N.o 2 », sans un mot. On
+cherche \(a,b,c,\ldots\) tels que
+\[
+a\sin x+b\sin2x+c\sin3x+\cdots=\varphi(x)
+=Ax-\frac{B}{3!}x^{3}+\frac{C}{5!}x^{5}-\cdots,
+\]
+\(\varphi\) étant une fonction impaire donnée. En égalant les dérivées
+impaires en 0 :
+\[
+\sum_{k\ge1}k^{2j+1}a_{k}=R_{j},\qquad R_{0}=A,\ R_{1}=B,\ R_{2}=C,\ \ldots
+\]
+\footnote{Vue 101 : la feuille écrit « \(3^{7}e\) » et « \(3^{9}e\) » pour
+\(3^{7}c\) et \(3^{9}c\).} La feuille tronque à \(n\) inconnues (\(a_{n},
+b_{n},\ldots\)) et élimine la dernière en multipliant chaque équation par
+\(n^{2}\) et en retranchant la suivante. Le système de rang \(n\) se ramène
+ainsi à celui de rang \(n-1\), avec
+\[
+x_{k}^{(n-1)}=x_{k}^{(n)}\,(n^{2}-k^{2}),\qquad
+R_{j}^{(n-1)}=n^{2}R_{j}^{(n)}-R_{j+1}^{(n)} ,
+\]
+ce qui est juste. En remontant (vue 102),
+\(a_{1}=a\,(2^{2}-1)(3^{2}-1)(4^{2}-1)\cdots\), et de même pour \(b\) et \(c\).
+À la limite, en divisant par les produits, on obtient pour le premier
+coefficient
+\[
+A-B\,\Pi_{1}+C\,\Pi_{2}-\cdots=a\prod_{k\ge2}\Bigl(1-\frac1{k^{2}}\Bigr)=\frac a2,
+\]
+où \(\Pi_{j}\) est la \(j\)-ième fonction symétrique élémentaire des nombres
+\(1/k^{2}\), \(k\ge2\) ; ainsi \(\Pi_{1}=\frac{\pi^{2}}6-1\). Ce sont les
+coefficients du produit
+\(\prod_{k\ge2}\bigl(1-\frac z{k^{2}}\bigr)=\frac{\sin\pi\sqrt z}{\pi\sqrt z\,(1-z)}\).
+La feuille s'arrête avant d'écrire cette conclusion. On l'a vérifiée sur
+\(\varphi=\sin x\), qui donne \(a=1\), et sur \(\varphi=\sin2x\), qui donne
+\(a=0\). Elle s'accorde terme à terme avec la formule
+\(a=\frac2\pi\int_{0}^{\pi}\varphi(x)\sin x\,dx\), contrôlée pour les deux
+premiers termes.
+
+\subsection*{h. Restes}
+
+\pagerange{67}{94}
+Au bord de la vue 67, un compte : « Recette 58653 », un signe monétaire non lu,
+puis « 97 centimes », puis deux soustractions, \(58653-9496=49157\) et
+\(49157-5260=43897\), qui sont justes. Les noms de six mois du calendrier
+républicain y sont écrits, de vendémiaire à ventôse, sans année. On n'en tire
+aucune date. En marge de la vue 90, une addition (\(1000+500+400\ldots\)) ;
+en tête de la vue 94, la liste de collections académiques citée au
+paragraphe e.
+
+\end{document}

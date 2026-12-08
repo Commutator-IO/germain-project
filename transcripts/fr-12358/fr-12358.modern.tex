@@ -1,0 +1,1489 @@
+% Français 12358 — lecture modernisée du volume entier.
+%
+% Pass: Opus 5.5 (claude-opus-5-5), 2026-12-08 — first pass, unchecked against
+% the views by a human, and an interpretation rather than a record. Where this
+% file and the transcriptions differ in substance, the transcriptions
+% (batch-01.fr.tex to batch-05.fr.tex) are the record.
+%
+% Sources read: the five batch transcriptions of this volume, in full, twice —
+% once for the mathematics, once for the apparatus (\uncertain, \ill, \note,
+% \struck, \add, the ink numbers) — with their header comments. All five were
+% transcribed on 2026-12-08, first pass, Opus 5.5; together they cover views
+% 1–100. Batch 6 (views 101–104) is the binding only and is recorded
+% « skipped » in transcripts/status.json: nothing is written there, and the
+% written leaves are completely transcribed. The reference file
+% .claude/skills/transcribe/references/hand.md had no section on Fr 12358 when
+% this was written; the map of the pieces below was drawn from the five batch
+% headers. No image was consulted, and no printed edition (the Harmonie
+% universelle, the Harmonicorum libri, the Quaestiones in Genesim, the
+% Correspondance, or anyone's transcription) was used to fill a gap, settle a
+% word or check a claim. Where the Latin transcription is lacunary (v. 33–36,
+% 51–58, 65–66) this reading says what can be made out and that the rest is
+% missing; it fills nothing.
+%
+% What the volume turned out to be. A copy, in French and Latin, of extracts
+% whose marginal titles say they come from books « du pere Mersenne »: the
+% « second liure des chants » (props. XII–XVI), the « liure de la voix »
+% (props. 2, VII, XII, XLIII, XLVI, XLVII and the preface), the Latin
+% « liber septimus de cantibus » (props. 5–7, 9, xi, xii, xiii), an article of
+% « quaestio LVII in Genesim », and the French « liure des chants » (props.
+% 9, xi, 12, 16, 17, 18, 20, 21); then a continuous fair copy of eight
+% propositions on the 40320 chants of the octave. Folding tables are bound in.
+% The plan:
+%   v. 1–100  Ce que le volume contient
+%   v. 7–17   I. Le rang d'un chant parmi tous les chants (props. XIII, XIV)
+%   v. 18–23  II. Le rang parmi les chants de même longueur (props. XV, XVI;
+%             the base-8 slip of v. 19)
+%   v. 24–33  III. La meilleure langue possible (livre de la voix, props. XII,
+%             XLVII, 2)
+%   v. 33–41  IV. Prononciation, préface, voix des animaux, organes (Latin
+%             article on Genesis, preface, props. VII and XLIII)
+%   v. 42–50  V. Des combinaisons: parties, puissances de 2, factorielles,
+%             anagrammes, l'hexacorde
+%   v. 51–63  VI. Arrangements et combinaisons: les tables de 22 et de 36 notes
+%   v. 65–80  VII. Notes répétées, chants à plusieurs voix (v. 73–80 blank)
+%   v. 81–96  VIII. Les 40320 chants de l'octave (props. I–VIII)
+%   v. 1–100  Ce que les feuillets ne disent pas
+%
+% Notation translated, each with a footnote at first use: « combination
+% ordinaire » of n (n!); « dignitez de l'algebre » (powers); « progression
+% double » (powers of 2); « accouplements », « combinatio, conternatio,
+% conquaternatio » (subsets of 2, 3, 4…); « absque / cum ordine » (without /
+% with order); « semblables » (equal notes, repetitions); « diction » (word);
+% « quotient » used once for a product (v. 10); the gamut names G vt … D la
+% sol re and the 22-letter alphabet (A = 1 … Z = 22, no J K U W); « bilion »
+% = 10^9 after the table of v. 7; « main de papier » (24 sheets, as the copy's
+% own numbers imply: 168 sheets = 7 mains).
+%
+% Modern names attached where the statement coincides: bijective base-22
+% numeration and shortlex order (prop. XIII); positional base-22 numeration of
+% R − 1 and lexicographic rank (prop. XV); ranking and unranking; Lehmer code /
+% factorial number system (octave, props. III–IV); lexicographic successor
+% (prop. VI); multinomial coefficients; binomial coefficients and the
+% arithmetic (Pascal's) triangle; figurate numbers; combinations with
+% repetition (stars and bars) for the « absque ordine » counts of v. 66–67;
+% falling factorials (arrangements); adjacency counts in permutations
+% (prop. V). Each is footnoted as later than the leaf where it matters.
+%
+% Every computation the leaves give was redone (the transcriptions had done so;
+% this reading re-did the ones it relies on). Departures from the leaf, each
+% footnoted at its place, the truth stated in the text: « parmi les chants de
+% 4 notes » for a rank that is among all chants of at most 4 notes (v. 10, 13);
+% the plain-division decoding of prop. XIV, which fails on some numbers
+% (counter-example ZZ = 506); canticum 7662611433 → 7662611473, sanctorum
+% 9367645904 → 936764590949 (v. 17); M valued 12 in the margins of v. 22
+% (11); table C 758500000 → 758100000 and sum 816487430 → 816087430, table D
+% 38910400000 → 38410400000 and sum 41455363360 → 40955363360, « trente sept
+% billions » (v. 29); 10^10 is not the sum over all lengths (v. 30); the
+% doubling 16777168 and the sum 23! + 16777166 (v. 49), the true count of
+% words of distinct letters W = 70273067330330098091155; 740 → 720 (v. 50);
+% « 44 » → 45 for the 56-card game (v. 53); « chants de 22 notes » → 2 notes
+% (v. 54); 288 → 286 in tabula 8 (v. 56); C(36,14) 3796297100 → 3796297200,
+% twice (v. 60); the triangle cell 12 → 19 (v. 61); the (2,2,2) case of v. 66
+% (1540, not 4620, if the lacunary passage gives 4620 to it); the factorial
+% table wrong from 39! on, 64! ≈ 2.21·10^89 for 1.27·10^89 (v. 48); the
+% quotient 64!/40320^8 (v. 81), whose ten first digits are those of the table's
+% wrong 64! divided by 40320^8; 1660 → 1680 (v. 81); the species/mode of the
+% last clef (v. 84); 1207481 → 1203481 (v. 89); the sixths 520 → 1920, 8080 →
+% 5280 and the fourths (v. 90–91); « la quinte 30240 » (30240 is the sixths;
+% fifths 40320) and « 63 fois » for the thirds, 60480 (v. 91); « le 4me
+% nombre » (v. 92); 70160 → 83160, 322860 → 322560, 604804 → 604800, 5040 for
+% 5760 chants a main (v. 93); (n−2)! → (n−1)! in the Corollaire (v. 94).
+%
+% Folios. No \folio{} in any transcription. An ink series 1–44 runs on the
+% rectos (with the table sheets) and agrees with the certificate of v. 3
+% (« Volume de 44 Feuillets / les Feuillets 33–36 sont blancs », 1894); it is
+% ink and no human has checked it, so nothing here is cited by folio; views
+% only, by \pagerange{}{}.
+%
+% Attribution. The catalogue's title says « Propositions extraites du livre des
+% chants du Père MERSENNE ». The leaves' marginal titles name « le pere
+% Mersenne » as author of the books extracted; v. 84 names « le R. pere
+% mersenne » in the third person; marginal « N^a » notes and two critical
+% margins (v. 49) speak as a reader of the text. The copy is therefore not the
+% author's hand, and no copyist is named. Nothing is attributed beyond this;
+% no priority is claimed; no date is given beyond the catalogue's \dating.
+
+\documentclass[11pt,a4paper]{article}
+\input{../preamble/germain}
+
+\folder{fr-12358}
+\shelfmark{Français 12358}
+\pages{1}{100}
+\dating{1601-1700}
+\watermark{Lecture automatique\\interprétation non vérifiée}
+\foldertitle{Propositions extraites du « livre des chants du Père MERSENNE ». Français 12358 — lecture modernisée du volume entier}
+
+\begin{document}
+
+\section*{Résumé}
+
+\begin{resume}
+Ces feuillets sont une copie. Une main du XVII\textsuperscript{e} siècle, qui
+ne se nomme pas, y a recopié des extraits de plusieurs livres que les titres
+de ses marges disent « du pere Mersenne » : le « second liure des chants »,
+le « liure de la voix », un septième livre latin \emph{de cantibus}, un
+article d'une question « sur la genese ». Elle abrège souvent (« On peut voir
+ceste proposition dans l'autheur car elle est fort longue »), et elle commente
+en marge : « Je n'approuue pas cest article ». Des tables de nombres, sur des
+feuilles dépliantes, sont reliées au milieu du texte.
+
+Le sujet presque partout est le dénombrement des mélodies. Un « chant » est
+une suite de notes prises parmi les 22 notes de la gamme, du sol grave au ré
+aigu ; une « diction » est une suite de lettres prises parmi les 22 lettres de
+l'alphabet. Les deux se répondent note pour lettre. Les questions sont
+simples à poser : combien y a-t-il de chants de $n$ notes, et quel rang tient
+un chant donné dans la liste de tous ? Inversement, quel chant porte un
+numéro donné ? Combien de chants si l'on peut répéter une note, ou si l'ordre
+ne compte pas ? Le texte copié dit lui-même ce qu'il cherche. Puisque tout
+chant a son numéro, « il n'y a semblablement nulle diction qui n'y soit
+comprise, soit latine, françoise, Grecque, Hebraique ». Il en tire une
+écriture secrète : on écrit un psaume en nombres ou en notes, et l'on peut
+écrire « sans que pour cela l'on puisse lire ».
+
+L'idée est celle de notre numération de position. Une note vaut son rang
+dans la gamme, et sa place dans le chant la multiplie par une puissance de 22.
+Deux numérotations sont données. La première range tous les chants, d'abord
+par longueur puis par ordre alphabétique : c'est la numération bijective en
+base 22, sans zéro. La seconde range les chants d'une même longueur : c'est
+l'écriture ordinaire en base 22 du rang moins un. On revient du nombre au
+chant par des divisions successives. Pour les huit notes de l'octave, toutes
+différentes, le rang d'un chant parmi les $8! = 40320$ s'obtient avec les
+factorielles : c'est ce qu'on appelle aujourd'hui le code de Lehmer, ou la
+numération factorielle. La copie sait aussi trouver le chant suivant dans
+l'ordre lexicographique. Autour, toutes les formules de dénombrement de
+base sont là : puissances, factorielles, arrangements, coefficients
+binomiaux, nombres figurés, coefficients multinomiaux. Elles sont
+accompagnées de tables jusqu'à $64!$ et $2^{63}$. D'autres pièces traitent
+de la « meilleure langue possible », faite des mots les plus courts, et de la
+façon dont la bouche forme les voyelles et les consonnes.
+
+Presque tous les nombres de la copie sont exacts. Cette lecture corrige en
+note ceux qui ne le sont pas. La table des factorielles est fausse à partir
+de $39!$, et le grand quotient de la première proposition de l'octave en
+hérite. Deux mots du psaume 149 sont mal chiffrés, deux tables de la
+« meilleure langue » portent un chiffre faux, des nombres de sixtes et de
+quartes sont faux, et une règle sur la fréquence des notes est fausse d'un
+cran. Le latin est en grande partie illisible dans la transcription. Noms à
+chercher : numération bijective, ordre militaire (\emph{shortlex}), rang et
+« dérang » (\emph{ranking}, \emph{unranking}), code de Lehmer, ordre
+lexicographique, coefficients multinomiaux, combinaisons avec répétition,
+triangle arithmétique.
+
+\keywords{counting melodies, bijective base-22 numeration, positional numeration, shortlex order, lexicographic order, ranking and unranking, permutations, Lehmer code, factorial number system, next permutation, falling factorials, binomial coefficients, Pascal's triangle, figurate numbers, combinations with repetition, stars and bars, multinomial coefficients, powers of two, subsets, adjacent pairs in permutations, words as numbers, ciphers, universal language, phonetics, Baïf's alphabet, hexachord, octave species, modes}
+\end{resume}
+
+\section*{Ce que le volume contient}
+
+\pagerange{1}{100}
+Cent vues ont été transcrites, en cinq lots. Les vues 101 à 104 sont la
+reliure : le sixième lot est noté « skipped » dans le registre des
+transcriptions, et rien n'y est écrit. La vue 1 est le plat de parchemin, la
+vue 2 le contreplat (« FR. / 12358 »). Le feuillet de garde de la vue 3 porte
+l'ancienne cote « Suppl. fr. 3819 » et le certificat de la bibliothèque :
+« Volume de 44 Feuillets / les Feuillets 33--36 sont blancs / 3 Août
+1894 ».\footnote{Le dernier chiffre de « 3819 » est lu avec doute. En haut de
+la vue 9, un « 328 » à l'encre appartient à une autre numérotation, sans
+rapport avec les feuillets du volume.}
+
+Une série de numéros à l'encre, d'un trait fin, court en haut à droite des
+rectos, de « 1 » (vue 5) à « 44 » (vue 95). Les feuilles de tables reliées
+y comptent chacune pour un feuillet, leur numéro étant sur la face sans
+table. Les feuillets 33 à 36 de cette série (vues 73 à 80) sont blancs, comme
+le dit le certificat. Cette série est à l'encre et n'a pas été contrôlée par
+une personne ; cette lecture ne cite donc aucun folio, seulement des
+vues.\footnote{Deux irrégularités : un « (7 » à la fin d'un titre de la
+vue 19, sur un feuillet volant, est peut-être le numéro 7 de la série ; à la
+vue 69, un « 32 » est écrit à côté du « 31 ». Les vues 97 à 100 sont
+blanches.}
+
+Le texte est d'une cursive française rapide, très abrégée, des vues 9 à 71 ;
+les vues 81 à 96 sont d'une cursive plus régulière. Les énoncés des
+propositions sont d'une écriture plus grande et plus posée, peut-être la
+même main écrivant lentement. Les grandes tables sont d'une main posée, aux
+chiffres soignés. La copie dit « je » pour l'auteur des livres qu'elle
+extrait (« i'ay dit », « dans le 10\textsuperscript{me} chapitre du 3 liure
+de la verité des sciences »). Mais elle nomme aussi « le R. pere mersenne » à
+la troisième personne (vue 84). Elle porte en marge des remarques signées
+« N\textsuperscript{a} » (\emph{nota}) qui jugent ce qu'elle copie (vues 31,
+37, 38, 49).
+
+Les pièces se suivent ainsi :
+\begin{itemize}
+\item vues 7 à 23 : les propositions XII à XVI du « second liure des chants »,
+avec la grande table des puissances de 22 et des feuillets volants de calculs ;
+\item vues 24 à 41 : des extraits du « liure de la voix » (la meilleure langue,
+la langue naturelle, la préface, la voix des animaux, les organes de la
+parole) et un article latin sur la prononciation, tiré d'une question « in
+Genesim » ;
+\item vues 42 à 71 : « Des combinaisons », avec les tables des parties, des
+puissances de 2, des factorielles, des arrangements, des combinaisons, des
+nombres figurés ; des propositions latines du septième livre \emph{de
+cantibus} et des propositions françaises du « liure des chants » ;
+\item vues 81 à 96 : huit propositions suivies sur les 40320 chants de
+l'octave, d'une seule main.
+\end{itemize}
+Le latin des vues 33 à 36, 51 à 58 et 65 à 66 est lu de façon très
+incomplète. Là, cette lecture dit ce que la transcription laisse voir et
+signale ce qui manque.
+
+\section*{I. Le rang d'un chant parmi tous les chants (propositions XIII et XIV, vues 7 à 17)}
+
+\pagerange{7}{17}
+\subsection*{La gamme de 22 notes et l'alphabet de 22 lettres (vue 7)}
+
+\pagerange{7}{7}
+Une grande table dépliée, titrée « Table de tous les Chants Et de toutes les
+dictions qui se peuuent faire de 22 notes ou de 22 lettres », sert aux
+propositions XII et XIII. Elle met en regard, ligne par ligne, quatre
+choses. D'abord les 22 notes de la gamme de Gui d'Arezzo, de « G. vt » (le
+sol grave) à « D. la. -- sol » (le ré aigu) : chacun des trois si y est
+dédoublé en si bémol (« B. fa ») et si bécarre (« $\natural$. Mi »), « autrement
+il n'y auroit que 19 caracteres ».\footnote{Le signe carré devant « Mi » est le
+bécarre ; les noms de la gamme portent les syllabes de muance (« C. sol. vt.
+fa », « A. mi. la. re »). Le texte de la vue 9 dit que l'étendue est une
+dix-neuvième, et qu'on pourrait étendre la table à autant d'octaves qu'on veut.}
+Ensuite les 22 lettres
+\[
+A,\ B,\ C,\ D,\ E,\ F,\ G,\ H,\ I,\ L,\ M,\ N,\ O,\ P,\ Q,\ R,\ S,\ T,\ V,\ X,\ Y,\ Z,
+\]
+numérotées de 1 à 22.\footnote{Ni J, ni K, ni U, ni W : i et j s'écrivent I, u
+et v s'écrivent V. Les nombres de la copie se recalculent tous avec cette
+convention.} Puis les puissances $22^{1}, 22^{2}, \ldots, 22^{22}$ et leur
+somme, et la même colonne décalée d'un rang, de $22^{0}$ à $22^{21}$. Enfin
+les noms des rangs décimaux, de « Nombre » à « Sextilion ».\footnote{Dans
+cette colonne, « Milion » est $10^{6}$, « Bilion » $10^{9}$, « Trilion »
+$10^{12}$ : c'est en ce sens que la copie dit plus loin « billions ». Les 22
+puissances et leur somme, $357\,686\,347\,714\,896\,679\,177\,439\,424\,706$, sont
+exactes.}
+
+\subsection*{La proposition XIII : un chant est un nombre (vues 9 à 14)}
+
+\pagerange{9}{14}
+L'énoncé : « Vn chant estant donné trouuer le rang et l'ordre qu'il tient
+entre tous les chants possibles dans vn nombre determiné de notes ». La copie
+pose d'abord ses conventions : 22 notes, toutes de même durée, chacune
+répétable à volonté, chacune marquée d'une lettre.
+
+Numérotons les notes de 1 à 22, de G ut à D la sol re, et lisons un chant de
+$n$ notes de droite à gauche : $a_0$ est la dernière note, $a_1$
+l'avant-dernière, et ainsi de suite jusqu'à $a_{n-1}$, la première. La copie
+lui donne le nombre
+\[
+N = a_{n-1}\,22^{n-1} + \cdots + a_2\,22^{2} + a_1\,22 + a_0 ,
+\qquad 1 \le a_i \le 22 .
+\]
+La dernière note « ne vaut que son nombre », l'avant-dernière vaut 22 fois le
+sien, la précédente 484 fois, et ainsi de suite, « suiuant la progression des
+dignitez de l'algebre ».\footnote{« Dignités de l'algèbre » : les puissances
+successives. La copie appelle la dernière note du chant « la première », parce
+qu'on compte « a rebours de droit à gauche ».}
+
+\textbf{Ce que vaut ce nombre.} C'est une écriture en base 22 dont les
+chiffres vont de 1 à 22 au lieu de 0 à 21 : on l'appelle aujourd'hui
+\emph{numération bijective} en base 22. Rangeons tous les chants, d'abord par
+nombre de notes, puis, à longueur égale, dans l'ordre alphabétique de leurs
+lettres (l'ordre « militaire »). Alors $N$ est exactement le rang du chant
+dans cette liste. En effet
+\[
+N = \bigl(22 + 22^{2} + \cdots + 22^{n-1}\bigr)
+ + \Bigl(1 + \sum_{i=0}^{n-1} (a_i - 1)\,22^{i}\Bigr) .
+\]
+La première parenthèse est le nombre des chants de moins de $n$ notes. La
+seconde est le rang du chant parmi les $22^{n}$ chants de $n$ notes, car les
+$a_i - 1$ sont les chiffres ordinaires, de 0 à 21, de son rang moins un. Tout
+entier $N \ge 1$ s'écrit d'une seule façon sous cette forme. C'est pourquoi
+« il ne peut y auoir nul chant dans les 22 notes qui ne soit contenu dans la
+table des nombres », ni deux chants pour un même nombre.
+
+\textbf{Premier exemple.} Le chant ut, fa, ré, mi, pris dans la première quarte
+de la gamme : G ut, C fa, A ré, $\natural$ mi, de rangs 1, 5, 2, 4. On trouve
+\[
+1 \cdot 10648 + 5 \cdot 484 + 2 \cdot 22 + 4 = 13116 ,
+\]
+et la diction qui lui répond est AEBD.\footnote{La copie écrit « dont le
+quotient sera 44 » pour le produit $22 \times 2$. Les calculs de la marge
+sont exacts.} La copie dit que 13116 « monstre le quantiesme est ce chant
+entre tous ceux qui se peuuent faire de quatre notes ». C'est son rang parmi
+tous les chants d'une à quatre notes. Parmi ceux de quatre notes seulement, il
+est le 1962\textsuperscript{e}, car $13116 = 22 + 484 + 10648 +
+1962$.\footnote{La copie écrit « de quatre notes dans 22 notes », en
+remplacement de « de 22 notes » barré. Le rang parmi les chants de même
+longueur est l'objet de la proposition XV, qui le calcule autrement ; voir la
+section II.}
+
+\textbf{Le chant marqué $\Phi$.} Le second exemple est un chant de quatorze
+notes, noté sur une portée (vue 13) : sol fa mi ré mi sol sol la mi mi fa mi
+ré ut, de rangs
+\[
+17,\ 16,\ 15,\ 14,\ 15,\ 17,\ 17,\ 18,\ 20,\ 15,\ 16,\ 15,\ 14,\ 13 ,
+\]
+pris dans la partie aiguë de la gamme, « à raison que ce chant appartient au
+dessus ».\footnote{Le signe qui marque le chant est un cercle traversé de deux
+traits, rendu $\Phi$. Le rang 20 est le dernier $\natural$ mi de la gamme
+(« dernier » est lu avec doute) ; le rang 17 est le second G ré sol ut.} Un
+feuillet de calculs relié au milieu de la phrase (vue 12) fait les quatorze
+multiplications, toutes exactes, et leur somme :
+\[
+N_{\Phi} = 5\,022\,606\,726\,029\,247\,885 .
+\]
+La diction qui répond au chant est SRQPQSSTXQRQPO, imprononçable.\footnote{Un
+des produits partiels de la vue 12 a un chiffre mal formé (un 3 ou un 8) ; le
+calcul demande 3. La neuvième lettre de la diction est tracée comme un
+\emph{u} à la vue 13 ; le rang 20 demande X.} Comme pour le premier exemple,
+la copie dit que ce nombre donne le rang du chant « entre tous les chants de
+14 notes ». C'est son rang parmi les chants d'une à quatorze notes. Parmi
+ceux de quatorze notes, son rang est
+\[
+N_{\Phi} - (22 + 22^{2} + \cdots + 22^{13}) = 4\,726\,329\,522\,532\,685\,003 .
+\]
+
+La copie note en passant que ce chant a sept notes différentes, l'une répétée
+quatre fois, une trois fois, deux deux fois. On peut donc le varier en
+\[
+\frac{14!}{4!\,3!\,2!\,2!} = 151\,351\,200
+\]
+façons en gardant les mêmes notes, « suiuant ce qu'il a esté dit dans la
+viij\textsuperscript{me} proposition ». C'est un coefficient multinomial, et le
+compte est exact.
+
+\textbf{Un psaume en nombres.} Le premier verset du psaume 72, « quam bonus
+Israel deus his qui recto sunt corde », est écrit en neuf nombres, un par
+mot :
+\[
+168949,\ 613179,\ 50536012,\ 45447,\ 4087,\ 7687,\ 3803197,\ 190494,\ 849029 .
+\]
+Tous sont exacts.\footnote{Calculés avec l'alphabet de 22 lettres, le \emph{u}
+compté comme V. Le dernier chiffre de 849029 a une queue qui le fait
+ressembler à un 1 ; le calcul demande 9.} Les 39 lettres du verset donnent un
+chant de 39 notes, noté sur deux portées (vue 14), « malaisé a chanter, à
+raison des grands interualles ». La copie en tire une remarque générale : les
+bons chants tombent sur des mots imprononçables, et les mots prononçables sur
+de mauvais chants, parce que les voyelles manquent aux uns et que les grands
+sauts abondent dans les autres. Il faudrait, dit-elle, un autre ordre de
+l'alphabet, où les voyelles seraient mêlées aux consonnes, pour qu'un même
+texte soit à la fois un discours et un air.
+
+Elle en tire aussi l'écriture secrète. « L'on peut escrire toutes sortes de
+lettres secrettes par le moyen des notes », et « tous les liures possibles
+peuuent estre escrits par les notes d'vne dixneufiesme ». Elle remarque
+qu'écrire et lire sont deux opérations distinctes. La proposition XIII
+apprend à écrire un chant en nombres. Elle n'apprend pas à le relire :
+« il n'est pas necess\textsuperscript{re} que les secretaires sceussent lire
+ce qu'ils escriuent ».
+
+\subsection*{La proposition XIV : d'un nombre au chant (vues 14 à 17)}
+
+\pagerange{14}{17}
+L'énoncé : « Comme il faut lire toutes sortes de lettres et de dictions en
+quelque langue que ce soit, lors qu'elles sont escrites par nombres ». La
+règle de la copie est la suivante. On cherche dans la table la plus grande
+puissance de 22 qui ne dépasse pas le nombre donné ; si c'est $22^{k}$, le chant
+a $k+1$ notes. On divise le nombre par $22^{k}$, puis le reste par $22^{k-1}$,
+et ainsi de suite jusqu'à 22. Les quotients successifs sont les rangs des notes
+ou des lettres, et le dernier reste est la dernière note.
+
+\textbf{Les exemples.} Le nombre 1349183819 dépasse $22^{6} = 113379904$ ;
+le chant a donc sept notes. Les divisions donnent les quotients 11, 19, 17, 9,
+15, 19 et le reste 5, soit M, V, S, I, Q, V, E : la diction est MVSIQVE,
+« Musique ». Le feuillet volant de la vue 16 porte ces divisions, avec le chant
+noté sur une portée ; les restes successifs sont exacts. Le premier verset du
+psaume 149, « Cantate Domino canticum nouum, laus eius in Ecclesia
+sanctorum », est donné en neuf nombres, et le premier, 348296965, est
+déchiffré en CANTATE par les mêmes divisions. Toutes ces divisions sont
+exactes. Deux des neuf nombres sont faux : celui de « canticum » vaut
+7662611473, et celui de « sanctorum » vaut 936764590949.\footnote{La copie
+porte 7662611433 pour « canticum » et 9367645904 pour « sanctorum » : dix
+chiffres au lieu de douze, les deux derniers, 49, manquent. Les sept autres
+nombres sont exacts. Le nombre de « in », 210, est en partie dans la
+reliure.}
+
+\textbf{Où la règle est incomplète.} Ces exemples tombent juste, mais la
+division ordinaire ne relit pas toujours la numération bijective. Le chant
+ZZ vaut $22 \cdot 22 + 22 = 506$. Or $506 \ge 484 = 22^{2}$ : la règle le
+prend pour un chant de trois notes. La division par 484 donne le quotient 1
+et le reste 22, puis la division par 22 donne le quotient 1 et le reste 0,
+et 0 n'est pas une note. La règle juste détache les notes par la fin : la
+dernière note est
+\[
+a_0 = \bigl((N - 1) \bmod 22\bigr) + 1 ,
+\]
+puis on remplace $N$ par $(N - a_0)/22$ et l'on recommence jusqu'à ce que $N$
+soit nul ; le nombre d'étapes est le nombre de notes. Elle redonne MVSIQVE et
+CANTATE, et ZZ pour 506.\footnote{La règle de la copie échoue dès qu'un reste
+de sa division devient nul, ou que la longueur est mal estimée : cela arrive
+quand les notes de la fin sont hautes. La proposition XVI rencontre ce cas
+pour sa propre numérotation (« trois fois le sol de D la sol ») et le traite ;
+voir la section II.}
+
+\section*{II. Le rang parmi les chants de même longueur (propositions XV et XVI, vues 18 à 23)}
+
+\pagerange{18}{23}
+\subsection*{La proposition XV : le rang à longueur fixée (vues 18 à 21)}
+
+\pagerange{18}{21}
+L'énoncé : « Trouuer le lieu et le rang que tient vn chant donné de tant de
+nottes que l'on voudra parmy ceux qui peuuent estre faits d'vn nombre esgal de
+notes prises en 22 ». La règle change d'un cran. La dernière note vaut
+toujours son rang. Chacune des autres vaut un de moins que son rang,
+multiplié par sa puissance de 22 : « la premiere note respondant a A, n'est
+qu'vn zero » sauf à la fin. Le nombre est donc
+\[
+R = a_0 + \sum_{i=1}^{n-1} (a_i - 1)\,22^{i} ,
+\qquad
+R - 1 = \sum_{i=0}^{n-1} (a_i - 1)\,22^{i} .
+\]
+$R - 1$ est l'écriture ordinaire en base 22, avec les chiffres $0$ à $21$, du
+chant lu comme un nombre. $R$ est donc le rang du chant parmi les $22^{n}$
+chants de $n$ notes rangés dans l'ordre alphabétique, de AA…A (rang 1) à
+ZZ…Z (rang $22^{n}$). La règle est exacte.
+
+L'exemple est la diction ELIVD, parmi les $22^{5} = 5153632$ dictions de cinq
+lettres :
+\[
+4 + 18 \cdot 22 + 8 \cdot 484 + 9 \cdot 10648 + 4 \cdot 234256 = 1\,037\,128 .
+\]
+Tout est exact, sur la page (vue 18) et sur le feuillet volant qui refait le
+calcul (vue 19).\footnote{La colonne des lettres du feuillet de la vue 19 est
+cachée par un second feuillet ; la transcription la lit par transparence au
+dos (vue 20).}
+
+\textbf{Le feuillet des propositions XV et XVI (vue 19).} Un second feuillet
+volant, « Sur les propos. XV\textsuperscript{me} et XVI\textsuperscript{me} »,
+refait la même chose dans une gamme de huit notes, l'octave. Les places y
+valent les puissances de 8. Le chant « Vt re mi fa sol la mi vt »
+est la gamme montante : ses notes ont les rangs 1 à 8 dans l'octave. La règle de la
+proposition XV lui donne
+\[
+R - 1 = (0\,1\,2\,3\,4\,5\,6\,7)_{8} = 342391 ,
+\qquad R = 342392 ,
+\]
+et le chant lu à rebours, la gamme descendante, donne
+$R = (7\,6\,5\,4\,3\,2\,1\,0)_{8} + 1 = 16434825$.\footnote{Le second « mi » de
+« Vt re mi fa sol la mi vt » est le septième degré, le si, qui se chante
+\emph{mi} en muance. Les deux sommes sont exactes.} Chaque nombre est ensuite
+déchiffré par divisions successives par $8^{7}, 8^{6}, \ldots, 8$. Le rang de
+chaque note est le quotient plus un, et tous les restes sont exacts. Ce sont
+des rangs parmi les $8^{8} = 16777216$ chants de huit notes de l'octave, notes
+répétées permises.
+
+\textbf{Un verset chiffré.} La copie applique la règle au verset « si occidis
+deus peccatores, viri sanguinum, declinate a me » (Ps. 138, 19) et donne neuf
+nombres, de 361 pour « Si » à 225 pour « me ». Les neuf sont exacts.\footnote{Sous
+les nombres, la copie écrit « occides » ; le nombre 1371421453 est celui de
+« occidis », la leçon du texte (« occides » donnerait 1371421365). « Si »
+vaut $(17 - 1) \cdot 22 + 9 = 361$.} Ces nombres sont plus difficiles à
+déchiffrer que ceux de la proposition XIV, car il faut savoir la longueur de
+chaque mot.
+
+\subsection*{La proposition XVI : d'un rang au chant de longueur donnée (vues 21 à 23)}
+
+\pagerange{21}{23}
+L'énoncé : « Vn nombre estant donné trouuer quel chant ou quelle diction
+tient le rang dud\textsuperscript{t}. nombre parmy les chants ou les dictions
+qui ont vne mesme quantité de notes ». Soit $R$ le rang et $n$ la longueur.
+On divise $R$ par $22^{n-1}$, puis le reste par $22^{n-2}$, et ainsi de suite.
+À chaque division, de quotient $q$ et de reste $r$ :
+\begin{itemize}
+\item si $r > 0$, la note est la $(q+1)$\textsuperscript{e}, et l'on continue
+avec $r$ ;
+\item si $r = 0$, la note est la $q$\textsuperscript{e}, et toutes les notes
+suivantes sont la plus haute, D la sol (la lettre Z) ;
+\item si le diviseur dépasse le nombre, $q = 0$ et la note est G ut (la
+lettre A) ;
+\end{itemize}
+le dernier reste est la dernière note, sans rien ajouter.\footnote{La copie
+dit « il faut adiouster a chasque quotient », sans écrire « vn » ; la phrase
+suivante le nomme. Une note marginale, « auquel il faut adiouster vn qui
+fera 22 », n'a pas de renvoi retrouvé dans le texte.} Cette règle est exacte.
+Les notes autres que la dernière forment, à un près, les chiffres de $R-1$ en
+base 22. Le reste de chaque division est donc compris entre 1 et
+$22^{k}$ ; il ne vaut $22^{k}$, et la division ne tombe juste, que si toutes
+les notes suivantes sont au plus haut.
+
+Les exemples sont tous exacts :
+\begin{itemize}
+\item 10648 en trois notes : $10648 = 22 \cdot 484$, reste nul ; la note 22,
+puis encore deux fois la note 22 : ZZZ, « trois fois le sol de D la sol », le
+dernier des chants de trois notes ;
+\item 8712 en trois notes : $8712 = 18 \cdot 484$, reste nul ; la note 18
+(A la mi ré), puis deux D la sol, soit TZZ ;
+\item 5157999 en six lettres : BAALAM ; et BALAAM vaudrait
+5249475.\footnote{Dans les deux colonnes de lettres de la marge (vue 22), M
+est coté 12, alors que M est la onzième lettre ; le texte dit « 11, M », et
+les nombres sont calculés avec 11.}
+\end{itemize}
+
+\textbf{Les mots qui commencent par A.} Dans cette numérotation, un A initial
+vaut zéro : comme un zéro en tête d'un nombre, il ne se voit pas. La copie le
+remarque et ajoute au nombre « vn point apres le nombre, et puis vn chifre
+qui monstre la quantité de lettres ». Ainsi 7536.5 est AARON. Le début du
+vers de l'\emph{Énéide} VI, 9, « at pius Eneas arces quibus Altus
+Apollo », est chiffré
+\[
+18\text{-}2,\ 142709,\ 1056105,\ 160793\text{-}5,\ 76453537,\
+104473\text{-}5,\ 3177671\text{-}6 ,
+\]
+les mots en A portant leur longueur. Tout est exact.\footnote{« Eneas » est
+écrit sans A initial et vaut 1056105.}
+
+\textbf{Une autre méthode.} On peut aussi ajouter au rang le nombre des mots
+plus courts, $22 + 22^{2} + \cdots + 22^{n-1}$, et déchiffrer la somme par la
+proposition XIV, puisque les deux numérotations diffèrent exactement de ce
+nombre (section I). Pour 7272 en quatre lettres, la copie ajoute $10648 + 484
++ 22 = 11154$, trouve 18426, et lit ARAN. Pour 979 en trois lettres, elle
+ajoute 506, trouve 1485, et lit CAM. Tout est exact, et la proposition XVI
+s'achève là (vue 23).
+
+\section*{III. La meilleure langue possible (livre de la voix, vues 24 à 33)}
+
+\pagerange{24}{33}
+\subsection*{Les mots les plus courts (propositions XII et XLVII, vues 24 à 26)}
+
+\pagerange{24}{26}
+L'énoncé : « A scauoir si l'on peut inuenter la meilleure langue de toutes
+les possibles pour expliquer les conceptions de l'esprit ». La réponse de la
+proposition XLVII part d'une négation. Aucun son n'a de rapport naturel avec
+la chose qu'il signifie, et « les noms qu'Adam a imposé aux animaux sont aussy
+indifferents de leur nature a signifier les pierres, ou les arbres, que les
+animaux ». La meilleure langue sera donc la plus brève : celle qui use de
+tous les mots d'une lettre, puis de deux, de trois, de quatre, jusqu'à en
+avoir assez pour toutes les choses. Avec 22 lettres, il y a $22 + 484 + 10648
+= 11154$ mots d'au plus trois lettres. Avec 17 consonnes et 5 voyelles, il y a
+$17 \times 5 = 85$ syllabes consonne-voyelle et 85 voyelle-consonne, soit 170.
+
+Beaucoup de ces mots sont imprononçables. La copie compte donc des mots faits
+de consonnes et de voyelles mêlées. Pour $p$ consonnes prises parmi $c$ et $k$
+voyelles prises parmi $v$, répétitions permises, le nombre de mots est
+\[
+c^{p}\, v^{k} \binom{p+k}{p} ,
+\]
+le coefficient binomial comptant les façons d'intercaler les consonnes parmi
+les voyelles. C'est la méthode que la copie expose elle-même à la vue 29 ; on
+y revient plus bas. Avec 16 consonnes et 5 voyelles, une consonne et $k$
+voyelles donnent $16 \cdot 5^{k}(k+1)$ mots : 160, 1200, 8000, 50000, 300000,
+en tout 359360. Deux consonnes et $k$ voyelles en donnent $256 \cdot 5^{k}
+\binom{k+2}{2}$ : 3840, 38400, 320000, 2400000, 16800000, en tout 19562240.
+Parmi eux, la copie compte $2 \cdot 16 \cdot 5^{k}$ mots « inutiles », ceux
+qui commencent ou finissent par une consonne doublée (bba, abb), en tout
+124960. Tous ces nombres sont exacts.\footnote{La copie réduit l'alphabet à
+seize consonnes, « b, d, f, g, h, K, l, m, n, p, q, r, s, t, x, z », le
+\emph{c} étant remplacé par S ou K. Elle donne les nombres sans la formule ;
+celle-ci est la reconstruction de cette lecture, et elle redonne tous les
+nombres.}
+
+\subsection*{Dix-neuf consonnes et dix voyelles (vues 25 à 30)}
+
+\pagerange{25}{30}
+La seconde manière est « tres generale ». Elle prend 19 consonnes et 10
+voyelles : a, e, é, ê, i, o, u, au, ou, eu. Le \emph{e} se prononce en trois
+façons, et au, ou, eu ne s'entendent que comme une voyelle. La copie recopie
+en latin l'alphabet que « Iean Antoine du baif a composé » pour écrire des
+vers français à la manière des Grecs, avec 10 voyelles, 19 consonnes, 11
+diphtongues et 2 triphtongues.\footnote{Les lettres propres de Baïf (\emph{e}
+à crochet, \emph{e} à queue, \emph{o} ouvert, \emph{l} barré, \emph{n} à
+queue, signe en huit pour \emph{ou}) sont rendues dans la transcription par
+les lettres les plus proches.} Elle dit ensuite à quoi servent ç, K, Z, les
+deux \emph{l} et les deux \emph{n}, durs et mouillés.
+
+Quatre tables en tirent les nombres de mots, pour $k$ de 1 à 5 voyelles :
+\begin{itemize}
+\item table A : les assemblages de 1 à 5 consonnes, $19^{p}$, de 19 à
+2476099, somme 2613659 ;
+\item table B : une consonne et $k$ voyelles, $19 \cdot 10^{k}(k+1)$, de 380
+à 11400000, somme 12432080 ;
+\item table C : deux consonnes et $k$ voyelles, $361 \cdot 10^{k}
+\binom{k+2}{2}$, de 10830 à 758100000, somme 816087430 ;
+\item table D : trois consonnes et $k$ voyelles, $6859 \cdot 10^{k}
+\binom{k+3}{3}$, de 274360 à 38410400000, somme 40955363360.
+\end{itemize}
+Les tables A et B sont exactes. Les tables C et D portent chacune un chiffre
+faux à la dernière ligne.\footnote{Table C : la copie écrit 758500000 pour
+758100000, et sa somme, 816487430, est juste pour le nombre écrit. Table D :
+la copie écrit 38910400000 pour 38410400000, et sa somme, 41455363360, est
+juste pour le nombre écrit. Les mots « inutiles » de la table C, $2 \cdot 19
+\cdot 10^{k}$, sont exacts ; la table D n'en remplit que deux cases, 7600 et
+115400, dont la règle n'est pas donnée.} Le texte conclut qu'une langue de
+cette sorte suffit « pourueu qu'elle n'aye que trente sept billions de
+vocables ». Le total de la table D est d'environ 41 milliards dans la copie,
+et le total juste est $40\,955\,363\,360$.\footnote{« sept » est ajouté
+au-dessus de la ligne. Le « billion » de la copie vaut $10^{9}$ (table de la
+vue 7).}
+
+Une grande table dépliée (vue 28), « Table Generalle de Dixneuf Consonnes »,
+donne les puissances de 19, de $19^{1}$ à $19^{30}$. Les trente nombres sont
+exacts. La méthode, enfin (vue 29), est celle de la formule ci-dessus. Pour
+trois consonnes et trois voyelles, on prend $19^{3} = 6859$ et l'on ajoute
+trois zéros, puisqu'il y a dix voyelles. On multiplie ensuite par le nombre
+des ordres de six lettres dont trois d'une sorte et trois d'une autre,
+$6!/(3!\,3!) = 20$. Cela donne $137\,180\,000$, la troisième ligne de la table
+D.\footnote{« La combination ordinaire » de $n$ choses est, dans la langue de
+la copie, le nombre de leurs ordres, $n!$. La division par $3! \cdot 3!$ est
+celle d'un coefficient multinomial.} Les tables de quatre et cinq consonnes
+(vue 30) sont exactes, ainsi que le cas de dix consonnes et dix voyelles :
+\[
+19^{10} \cdot 10^{10} \cdot \frac{20!}{10!\,10!}
+ = 11\,327\,512\,775\,262\,815\,560\,000\,000\,000 .
+\]
+Le cas de trente consonnes et vingt voyelles est posé sans être
+calculé.\footnote{La copie ajoute que dix voyelles seules, « 10 estant
+multiplié neuf fois », donnent « toutes les dictions d'vne, de 2, de 3, de 4
+lettres » jusqu'à dix, soit $10^{10}$, « dix billions ». $10^{10}$ est le
+nombre des mots d'exactement dix voyelles. Le nombre des mots d'une à dix
+voyelles est $10 + 10^{2} + \cdots + 10^{10} = 11\,111\,111\,110$.}
+
+\subsection*{Les accents, et deux notes du copiste (vue 31)}
+
+\pagerange{31}{31}
+Dix accents, prononcés chacun pour une chose différente, multiplient le
+nombre des mots par 10 : les 5700 mots d'une consonne et deux voyelles de
+la table B deviennent 57000. Deux remarques « N\textsuperscript{a} » suivent.
+La première dit que la proposition 48, la suivante, ne contient « que des
+exemples de ce que dessus et la table generale de dix neuf consones ». La
+seconde dit que les mots de vingt lettres faits de dix consonnes et dix
+voyelles sont moins nombreux que ceux de vingt lettres prises librement dans
+les 29. C'est juste :
+\[
+19^{10}\,10^{10}\binom{20}{10} \approx 1{,}13 \cdot 10^{28}
+ < 29^{20} \approx 1{,}77 \cdot 10^{29} .
+\]
+
+\subsection*{Une langue naturelle ? (proposition 2 du livre de la voix, vues 31 à 33)}
+
+\pagerange{31}{33}
+L'énoncé demande si les voyelles, les consonnes, les syllabes et les mots
+peuvent avoir avec les choses un rapport tel « que l'on puisse former vne
+langue naturelle ». La copie passe les lettres en revue. Le \emph{a}, qui
+ouvre la bouche, signifie ce qui est ouvert et grand ; le \emph{i}, ce qui
+est mince ; le \emph{o}, les grandes passions et les choses rondes ; le
+\emph{u}, l'obscur. F convient au vent, R aux choses rudes, L aux choses
+molles. Elle cite des vers imitatifs de Virgile et d'Homère, et renvoie aux
+grammairiens. Sa conclusion est prudente : « Je n'estime pas qu'il y ait
+aucune langue naturelle ». Tout au plus pourrait-on réserver les voyelles
+\emph{a} et \emph{o} et les consonnes fortes aux choses grandes, et \emph{e},
+\emph{i}, \emph{u} aux choses basses.\footnote{Les vers sont \emph{Énéide}
+VIII, 596 et \emph{Iliade} III, 363, selon les notes de la transcription ;
+le deuxième mot du vers grec est lu avec doute. Quelques mots de la page sont
+lus avec doute (« l'ergo », « marsouins », « magnum »).}
+
+\section*{IV. Prononciation, préface, voix des animaux, organes de la parole (vues 33 à 41)}
+
+\pagerange{33}{41}
+Ces pages ne comptent presque pas ; on les résume pour que le volume soit
+entier.
+
+\subsection*{L'article latin sur la prononciation (vues 33 à 36)}
+
+\pagerange{33}{36}
+La marge l'identifie : « Articulus IV quaestionis LVII In genesim patris
+Mersennij », sous le titre \emph{De pronuntiatione eorum quae canuntur}.
+La transcription n'en lit qu'une partie, surtout aux vues 35 et 36. Ce qui
+s'en dégage est ceci. La prononciation doit se conformer aux choses, comme
+l'orateur selon Quintilien (« Fabius »), et le musicien plus encore. A et O
+sonnent grand et clair. Une consonne doublée rend le mot plus éclatant
+(\emph{flamma} plutôt que \emph{fama}). Les accents aigu, grave et
+circonflexe, et les signes des longues et des brèves, sont décrits. Les
+anciens marquaient les longues en doublant la voyelle (\emph{amaabam},
+\emph{faatum}). Viennent ensuite les lettres une à une, I, E, O, V, les
+diphtongues, puis R, L (« Mollia luteola pingit vaccinia caltha »), f, s, z
+et les muettes. Une page d'après « Aristides » distingue des voyelles
+masculines et féminines, et la dernière ligne renvoie à Antonius
+Nebrissensis. Le reste de ces quatre pages manque dans la transcription :
+beaucoup de mots y sont laissés illisibles, et cette lecture ne les
+restitue pas.
+
+\subsection*{La préface du livre de la voix (vues 37 et 38)}
+
+\pagerange{37}{38}
+La copie résume le contenu du « Liure des chants ». Elle donne aussi un
+exemple de la langue la plus brève. Si la langue mère n'avait que des
+racines de trois lettres, comme on le dit de l'hébreu, elle en aurait
+$22^{3} = 10648$ ; avec les mots d'une et deux lettres, 11154. Puis une
+écriture universelle : on écrit les choses par des nombres, que chaque peuple
+lira dans sa langue, « les grecs liront Θεός, les Juifs Adonai, les françois
+Dieu ». Les dix chiffres donneraient ainsi « 8877690 characteres ».
+
+Le copiste objecte en marge : « Je crois qu'il ya faute a ce nombre ». Il
+propose 11111111110 ou 9864100, et nomme aussi 3922632450. Aucun de ces
+nombres n'est faux ; chacun compte des écritures formées selon une autre
+règle.
+\begin{itemize}
+\item $8877690 = \sum_{k=1}^{10} 9 \cdot \frac{9!}{(10-k)!}$ : les nombres de
+1 à 10 chiffres tous différents, sans zéro en tête ;
+\item $9864100 = \sum_{k=1}^{10} \frac{10!}{(10-k)!}$ : les mêmes, zéro en
+tête permis ;
+\item $3922632450 = \sum_{k=1}^{10} 9^{k}$ : neuf caractères, répétitions
+permises ;
+\item $11111111110 = \sum_{k=1}^{10} 10^{k}$ : dix caractères, répétitions
+permises, ce que le copiste juge être « le vray nombre ».
+\end{itemize}
+Le désaccord porte donc sur la règle de formation, non sur le calcul. La
+règle du texte, des chiffres tous différents, n'est pas dite sur la
+page.\footnote{La transcription compte à la loupe les dix « 1 » de
+11111111110.}
+
+\subsection*{La voix des animaux et les planètes (proposition VII, vue 38)}
+
+\pagerange{38}{38}
+Les animaux crient autrement dans la colère ou la maladie que dans la joie.
+La voix est plus aiguë dans la tristesse et la colère, et l'humeur fixe la
+hauteur. La copie rapporte ensuite une attribution des quinze voix de la main
+de Gui aux sept planètes, en cycle : Jupiter a la 1\textsuperscript{re}, la
+8\textsuperscript{e} et la 15\textsuperscript{e}, Saturne la
+2\textsuperscript{e} et la 9\textsuperscript{e}, et ainsi de suite. Les
+planètes bénignes y font les consonances parfaites avec la plus grave, les
+malignes les dissonances. Le copiste écrit en marge : « que cela n'est
+pas ».\footnote{Le premier mot de l'alinéa, qui nomme l'auteur de cette
+attribution, est lu « Gosselin » avec doute. La liste des humeurs donne deux
+fois la 5\textsuperscript{e} voix, à Mercure et à Vénus ; la table de la
+marge donne la 4\textsuperscript{e} à Mercure.} Le coucou chante une tierce
+mineure descendante.
+
+\subsection*{Comment la bouche forme les lettres (proposition XLIII, vues 39 à 41)}
+
+\pagerange{39}{41}
+Les consonnes y sont rangées en cinq ordres « suiuant les Hebrieux » :
+labiales, dentales, palatales, linguales, gutturales. Les voyelles viennent
+de l'ouverture du larynx et de la place de la langue et des lèvres, décrite
+pour A, O, E, I, V. Il n'y aurait que cinq voyelles parce que les autres
+« participent » de celles-là. La page juge aussi les langues : l'allemande
+pour la guerre, l'espagnole pour l'amour et pour parler à Dieu, l'italienne
+pour l'éloquence, la française pour les compliments. La vue 41 achève les
+consonnes et renvoie à Hieronymus Fabricius. Elle tient pour « fabuleux » le
+conte de la tête parlante d'Albert le Grand. Elle conclut qu'il peut y avoir
+« autant de voyelles que de sons differents des instrum\textsuperscript{ts}. »,
+puisque des hommes imitent les orgues et les flûtes.\footnote{Plusieurs mots
+de la vue 41 ne sont pas lus, en particulier dans la phrase sur Fabricius et
+dans la dernière.}
+
+\section*{V. Des combinaisons : parties, factorielles, anagrammes (vues 42 à 50)}
+
+\pagerange{42}{50}
+\subsection*{Trois règles et vingt-trois lettres (vue 42)}
+
+\pagerange{42}{42}
+La page s'ouvre sur la proposition XLVI du livre de la voix, sur le
+tempérament et le rire. La copie n'en donne rien : « On peut voir ceste
+proposition dans l'autheur car elle est fort longue ». Vient ensuite « Des
+combinaisons », avec un renvoi en marge à un « liure de la verité des
+sciences ».\footnote{« Du […] liure de la verité des sciences chap. 9 theor. 2
+p. 534 » : le chiffre du livre n'est pas lu, ceux du théorème et de la page
+le sont avec doute.} Trois règles :
+\begin{itemize}
+\item les « accouplements » de $n$ choses deux à deux sont $n(n-1)/2$ : 45
+pour 10, 105 pour 15 (la copie prend « la moindre moitié » quand $n$ est
+impair, $15 \times 7$) ;
+\item les accouplements de toutes tailles, deux à deux, trois à trois, et
+ainsi de suite, sont $1 + 2 + 4 + \cdots + 2^{n-1} - n = 2^{n} - 1 - n$ :
+11 pour 4, 26 pour 5, 120 pour 7 ;
+\item pour les 23 lettres de l'alphabet, $2^{23} - 1 - 23 = 8\,388\,584$.
+\end{itemize}
+Tout est exact. Le dernier nombre est celui des ensembles d'au moins deux
+lettres différentes, l'ordre ne comptant pas. Une note en marge le précise :
+« ceste combinaison n'est pas pour la diuersité de la situation ».\footnote{Les
+« accouplements » sont nos parties à au moins deux éléments. L'alphabet a ici
+23 lettres, et non les 22 des propositions XIII à XVI ; la page ne dit pas
+lesquelles.}
+
+\subsection*{Trois tables dépliantes (vues 44 à 48)}
+
+\pagerange{44}{48}
+\textbf{Les parties de huit notes (vue 44).} « Tabula combinationis,
+conternationis, conquaternationis » : toutes les parties des huit lettres
+A, B, C, D, E, F, G, a, rangées par taille puis dans l'ordre alphabétique.
+Les colonnes comptent $8, 28, 56, 70, 56, 28, 8, 1$, les coefficients
+binomiaux $\binom{8}{k}$, et leur somme est $255 = 2^{8} - 1$.\footnote{Dans la
+colonne des parties de six lettres, ABEFGa manque à sa place et est ajouté au
+bas, avec deux marques de renvoi. La transcription a contrôlé toutes les
+parties.}
+
+\textbf{La table cinquième (vue 46).} Les puissances de 2, de $2^{0}$ à
+$2^{63} = 9\,223\,372\,036\,854\,775\,808$, sont toutes exactes.
+
+\textbf{La table première (vue 48).} « Table premiere continuee iusques a
+64 » : les factorielles $n!$ pour $n$ de 1 à 64. Les lignes 1 à 38 sont
+exactes. À partir de la ligne 39, des fautes de copie et de multiplication
+s'accumulent, et chaque ligne fausse est reprise dans la suivante. La ligne
+64 vaut environ $2{,}21 \cdot 10^{89}$, alors que $64! \approx 1{,}27 \cdot
+10^{89}$.\footnote{À la ligne 39, deux chiffres sont faux : la copie écrit
+« …358\,740\,281… » et « …897\,346\,800… » où $39!$ a « …358\,640\,281… » et
+« …897\,356\,800… ». La transcription relève ensuite des fautes aux lignes 41, 45 (multiplication
+comme par 405 ; 58 chiffres au lieu de 57), 50 (un « 1 » de tête en trop),
+51 à 54, 56, 57 à 59, 61, 63 et 64, et demande une seconde lecture des
+lignes 53 à 64. La ligne 64 a bien 90 chiffres, comme $64!$, mais commence par
+« 221 » au lieu de « 126 ».} Cette erreur se retrouvera à la première
+proposition de l'octave (section VIII).
+
+\subsection*{Sommes de progressions, et une addition douteuse (vue 49)}
+
+\pagerange{49}{49}
+Une note encadrée de la marge donne la somme d'une progression géométrique.
+Pour la progression double, on double le dernier terme et l'on ôte 1. Pour
+une raison $q$ quelconque,
+\[
+a + aq + \cdots + aq^{m} = \frac{aq^{m} - a}{q - 1} + aq^{m} ,
+\]
+avec l'exemple $3 + 12 + \cdots + 49152 = 16383 + 49152 = 65535$. C'est
+exact.\footnote{Avec $q$ le « dénominateur » de la progression, $a$ le premier
+terme et $aq^{m}$ le dernier : la copie ôte le premier terme du dernier,
+divise par $q - 1$ et ajoute le dernier. $65535 = 4^{8} - 1$.}
+
+La page passe ensuite aux mots de lettres différentes, et sa suite n'est pas
+juste. Elle écrit les six ordres de AVE (AVE, AEV, VAE, VEA, EAV, EVA). Puis
+elle dit que, l'ordre étant compté, les 11 assemblages de quatre choses
+deviendraient quinze. Elle en conclut que, pour 23 lettres, le nombre 8388584
+doit être doublé, soit 16777168. Enfin elle ajoute ce nombre, moins deux, à
+$23!$ :
+\[
+25\,852\,016\,738\,884\,976\,640\,000 + 16\,777\,166
+ = 25\,852\,016\,738\,884\,993\,417\,166 ,
+\]
+« pour toutes les diuerses transpositions de Combination qui se rencontrent
+en 23 lettres ». Les additions sont justes, mais ni le doublement ni la
+somme ne comptent quoi que ce soit.\footnote{Quinze est $2^{4} - 1$, le
+nombre des parties non vides de quatre choses, et non le double de 11. Le
+doublement de 8388584 n'a pas d'analogue exact ; les parties non vides de 23
+lettres sont $2^{23} - 1 = 8\,388\,607$. $23! = 25\,852\,016\,738\,884\,976\,640\,000$
+est exact.} Deux notes de la marge le disent à leur façon : « Je n'approuue
+pas cest article », puis « Je doubte de la verité de ceste proposition ». La
+seconde propose de multiplier $23!$ par 8388584, et ajoute « peut estre ce
+n'est ny l'vn ny l'autre » : c'est ni l'un ni l'autre, en effet. Le
+paragraphe suivant (vue 50) donne la bonne méthode, ajouter les nombres des
+mots de 23, 22, 21 lettres et ainsi de suite. Le nombre des mots de lettres
+toutes différentes, de toutes longueurs, est
+\[
+W = \sum_{k=1}^{23} \frac{23!}{(23-k)!} = 70\,273\,067\,330\,330\,098\,091\,155 .
+\]
+La page n'écrit pas cette somme.\footnote{Le paragraphe de la vue 49 qui
+introduit les transpositions (« Vn certain nombre de choses estant donné
+scauoir en combien de facons il peut estre changé ») renvoie à la table
+première : pour $n$ choses toutes différentes, $1 \cdot 2 \cdots n = n!$, soit
+24, 120, 720. Cela est juste.}
+
+\subsection*{Les chants de l'hexacorde (proposition IX, vue 50)}
+
+\pagerange{50}{50}
+Les six notes ut, ré, mi, fa, sol, la donnent $6! = 720$ chants. Ce sont
+aussi les anagrammes d'un nom de six lettres différentes : la marge met en
+regard « iaques », « matieu » et « iulian ».\footnote{La copie écrit d'abord
+« vous trouuerez 740 », d'un 4 net ; la table première porte 720, et la suite
+de la page dit 720.} La copie renvoie, pour la méthode de combiner, à un
+« liure des varietez de l'octaue, qui fait 40320 chants tous differents », et
+à la cinquième proposition du septième livre latin des chants. Elle compte
+aussi 72 chants pour les trois espèces de quarte ($3 \times 4!$) et 120 pour
+la quinte ut ré mi fa sol ($5!$).
+
+Elle en retire les chants qui contiennent la sixte majeure ut--la, « trop
+difficile a entonner ». Ut est suivi de la dans 120 chants, $5!$, en collant
+les deux notes, et précédé de la dans 120 autres. Il reste $720 - 240 = 480$
+bons chants, au compte de la page. Puis viennent les notes semblables : six
+notes dont deux sont égales ne donnent que $720/2 = 360$ chants, et en général
+on divise $6!$ par le produit des factorielles des répétitions :
+\[
+\begin{aligned}
+&\frac{6!}{3!} = 120,\quad \frac{6!}{4!} = 30,\quad \frac{6!}{5!} = 6,\quad
+\frac{6!}{2!\,2!} = 180, \\
+&\frac{6!}{2!\,2!\,2!} = 90,\quad
+\frac{6!}{3!\,3!} = 20,\quad \frac{6!}{2!\,4!} = 15,\quad
+\frac{6!}{2!\,3!} = 60 .
+\end{aligned}
+\]
+Tout est exact ; ce sont des coefficients multinomiaux. La règle est dite en
+toutes lettres : « il faut multiplier ensemble les combinaisons de ces lettres
+semblables afin que le produit serue de diuiseur ».
+
+\section*{VI. Arrangements et combinaisons : les tables de 22 et de 36 notes (vues 51 à 63)}
+
+\pagerange{51}{63}
+\subsection*{Les propositions 5 à 7 du septième livre latin (vue 51)}
+
+\pagerange{51}{51}
+La page est en latin et sa lecture est très incomplète. On y distingue la
+table des matières de la proposition 6, sur les chants des six notes de
+l'hexacorde. Elle annonce sept questions, chacune renvoyée à une
+proposition : notes répétées (prop. 8), notes prises une à une, deux à deux,
+et ainsi de suite (prop. 10 et 11), notes prises dans un plus grand nombre
+(prop. 9 et 10), variété « omnimodam » (prop. 14), durées (prop. 15),
+intervalles (prop. 5). Elle mentionne les varietés des huit notes et leur nombre,
+40320, et renvoie aux méthodes des propositions 3 et 4 pour le rang d'un chant
+et le chant d'un rang. Vient ensuite la proposition 7, « Quis Cantus sit melior
+ex 24 qui formantur a quarta », avec une suite de dix-sept rangs pris parmi
+les 24 chants de la quarte :
+\[
+1,\ 24,\ 18,\ 5,\ 8,\ 19,\ 20,\ 22,\ 2,\ 23,\ 4,\ 6,\ 9,\ 12,\ 14,\ 16,\ 21 .
+\]
+La page ne dit pas comment cette suite est formée. Le reste de la page manque
+dans la transcription, à part le titre de la proposition 5, « Artem combinandi
+praeceptis et exemplis aperire ».\footnote{En marge de la proposition 6, le
+nombre « 40320 » corrige un « 40302 » (ou « 40305 ») barré dans la ligne. Un
+nombre « 168 » se lit plus bas, sans que la phrase qui le porte soit lue. La
+proposition 7 est renvoyée en marge à la « prop. xxj\textsuperscript{me} du
+liure des chants en françois », qui est à la vue 71.}
+
+\subsection*{Arrangements et combinaisons de 22 notes (vues 52 à 54)}
+
+\pagerange{52}{54}
+La proposition 9 du livre latin, et la proposition xj du livre français qui la
+rend (vue 52), comptent les chants de $k$ notes différentes prises parmi 22,
+l'ordre comptant. On multiplie 22 par 21, le produit par 20, et ainsi de
+suite : c'est la « table deuxième »,
+\[
+22 \cdot 21 \cdots (23 - k) = \frac{22!}{(22-k)!} .
+\]
+Pour huit notes, la copie trouve $22 \cdot 21 \cdots 15 = 12\,893\,126\,400$
+chants, ce qui est exact.\footnote{Ce sont nos arrangements, ou factorielles
+descendantes. Un premier essai « 12819 » est barré devant le nombre.}
+
+Si l'ordre ne compte pas, « en sorte que l'on ne veuille que les chants qui
+ont tousiours quelque note nouuelle », on divise par $k!$, pris dans la table
+première : c'est la « table troisième », $\binom{22}{k}$. Pour trois notes,
+$9240/6 = 1540$ (vue 53). La table est symétrique, et la copie note qu'il
+suffit de la calculer jusqu'au onzième nombre, « le 10 et le 12 sont
+semblables, le 9 et le 13 » ; c'est $\binom{22}{k} = \binom{22}{22-k}$. La
+somme de la table troisième est $2^{22} - 1$, le nombre des choix de notes de
+toutes tailles (vue 54).
+
+L'application aux cartes est la même. Au jeu de piquet de 36 cartes, les
+jeux ordonnés de deux cartes sont $36 \cdot 35 = 1260$, ceux de trois $1260
+\cdot 34 = 42840$, et l'on continue jusqu'à douze cartes ; on divise enfin par
+$12!$. Pour un jeu de 56 cartes dont on prend douze, on multiplie $56 \cdot 55
+\cdots 45$, douze facteurs, et l'on divise par $12!$.\footnote{La copie écrit
+« iusques a ce que l'on soit descendu a 44 », ce qui ferait treize facteurs ;
+le dernier facteur est 45. Le passage sur les jeux de 12 à 36 cartes répète
+une ligne et n'est pas entièrement lu.}
+
+La proposition 12 du livre français (vue 54) donne la combinaison « la plus
+generale de toutes », où les notes peuvent être semblables et l'ordre compte :
+$22^{k}$ chants de $k$ notes. C'est la « sixième table », et $22^{8} =
+54\,875\,873\,536$.\footnote{La copie écrit « pour auoir le nombre des chants de
+22 notes, scauoir 484 » : 484 est le nombre des chants de deux notes.} La
+proposition latine xj, en regard, refait la table troisième ; sa lecture est
+très incomplète.
+
+\subsection*{Les chants à note répétée (vue 57)}
+
+\pagerange{57}{57}
+Si l'on ôte de chaque nombre de la table sixième celui de la table deuxième,
+il reste les chants qui ont au moins une note répétée. Pour trois notes,
+$22^{3} - 22 \cdot 21 \cdot 20 = 10648 - 9240 = 1408$. C'est la « table
+septième », $22^{k} - 22!/(22-k)!$, et le calcul est exact.
+
+\subsection*{Le triangle des nombres figurés (vues 56 à 58)}
+
+\pagerange{56}{58}
+« Tabula 8\textsuperscript{a}. Tabella pulcherrima Et vtilissima
+Combinationis duodecim Cantilenarum » (vue 56) : douze colonnes de 25 lignes.
+La première colonne porte $1, 2, \ldots, 25$. Chaque autre commence par 1, et
+chaque terme est la somme du terme au-dessus et du terme de même ligne dans
+la colonne précédente. La colonne $k$ porte donc, à la ligne $r$, le nombre
+figuré
+\[
+\binom{r + k - 1}{k} ,
+\]
+et le dernier terme de la douzième colonne est $\binom{36}{12} =
+1\,251\,677\,700$. C'est notre triangle arithmétique, lu en
+diagonale.\footnote{La table porte 288 à la quatrième ligne de la colonne 10,
+pour $\binom{13}{10} = 286$ ; le terme suivant, 1001, est juste, et la faute
+n'a pas été reportée. Toutes les autres cases lues sont exactes.}
+
+Le texte latin de la proposition xij (vues 57 et 58), renvoyée en marge à la
+« prop. 16\textsuperscript{me} du liure des chants », dit comment s'en servir.
+Sa lecture est très incomplète, mais les règles et les nombres se lisent. Pour
+douze notes prises parmi 36, on ôte 11 de 36, ce qui donne 25 lignes. On bâtit
+les colonnes par additions, et le dernier terme de la douzième colonne donne
+$1\,251\,677\,700 = \binom{36}{12}$ chants sans ordre. En général, pour $k$
+notes prises parmi $m$, on lit la ligne $m - k + 1$ de la colonne $k$, puisque
+\[
+\binom{(m-k+1) + k - 1}{k} = \binom{m}{k} .
+\]
+Les exemples de la page sont justes : 11 notes parmi 25 donnent, à la ligne
+15 de la colonne 11, $4\,457\,400 = \binom{25}{11}$ ; 12 notes parmi 25
+donnent, à la ligne 14 de la colonne 12, $5\,200\,300 = \binom{25}{12}$ ; et 13
+notes parmi 25 donnent autant que 12.\footnote{La même table compte aussi les
+choix de $k$ notes parmi $r$, une note pouvant être prise plusieurs fois et
+l'ordre ne comptant pas : il y en a $\binom{r+k-1}{k}$, ce que nous appelons
+combinaisons avec répétition. La copie s'en sert ainsi aux vues 66 et 67
+(section VII). La dernière ligne lue de la vue 58 porte « 12 in 24 notis »
+quand la suite parle de 25 notes.} Le texte oppose ensuite à cette méthode
+des additions celle des multiplications, plus courte : $36 \cdot 35 \cdots$,
+divisé par $k!$, comme à la vue 53. Il donne $1260/2 = 630$, $42840/6 =
+7140$, et $58905 = \binom{36}{4}$ ; tout est exact. Il note que
+$\binom{36}{k}$ croît jusqu'à $k = 18$, puis décroît de la même façon.
+
+\textbf{La table neuvième (vue 60).} « Tabula methodica Conternationum » :
+cinq colonnes, le rang $k$ de 1 à 24, $\binom{36}{k}$, $k!$, le produit $36
+\cdot 35 \cdots (37-k)$ et le multiplicateur suivant. Les colonnes de $k!$ et
+des produits sont exactes jusqu'à la ligne 19. La colonne des $\binom{36}{k}$
+est symétrique autour de $\binom{36}{18} = 9\,075\,135\,300$ ; elle porte une
+faute, recopiée deux fois : $\binom{36}{14} = \binom{36}{22} =
+3\,796\,297\,200$.\footnote{La copie écrit 3796297100 aux lignes 14 et 22.}
+
+\subsection*{La grande feuille des tables de 22 notes (vues 61 et 63)}
+
+\pagerange{61}{63}
+Une feuille pliée (vue 61) réunit les tables pour 22 notes, côte à côte,
+pour $k$ de 1 à 22 :
+\begin{itemize}
+\item table première, $k!$, et la somme $\sum k! = 1\,177\,652\,997\,443\,428\,940\,313$ ;
+\item table deuxième, $22!/(22-k)!$, et sa somme ;
+\item table troisième, $\binom{22}{k}$ ;
+\item table quatrième, $(k-1)\binom{22}{k-1}$ ;
+\item table sixième, $22^{k}$, et sa somme ;
+\item table septième, $22^{k} - 22!/(22-k)!$, et sa somme.
+\end{itemize}
+Tous les nombres et les quatre sommes sont exacts ; la vue 63 recopie les
+tables troisième et quatrième avec leurs sommes, $2^{22} - 1 = 4\,194\,303$ et
+$22 \cdot 2^{21} - 22 = 46\,137\,322$, exactes aussi. Au bas de la feuille, la
+table cinquième ($2^{0}$ à $2^{22}$) et une seconde « Table quatriesme »
+triangulaire. Celle-ci, ligne $k$ et colonne « $s$ semblables », porte $k + s
+- 1$ : la longueur d'un chant qui a $k$ notes différentes dont une répétée $s$
+fois. Le sens de la table quatrième s'éclaire à la vue 65. Il y a $k
+\binom{22}{k}$ façons de choisir, sans ordre, $k$ notes différentes dont une
+désignée pour être répétée, quel que soit le nombre de ses répétitions. La
+table triangulaire montre que ce nombre ne dépend pas de $s$.\footnote{Une
+seule case du triangle s'écarte de la règle : ligne 13 (6466460), colonne
+« Sept semblables », la feuille porte 12 pour 19.}
+
+\section*{VII. Notes répétées, et chants à plusieurs voix (vues 65 à 80)}
+
+\pagerange{65}{80}
+\subsection*{Les chants à notes répétées, sans ordre (vues 65 et 66)}
+
+\pagerange{65}{66}
+Ces deux pages latines sont lues en partie seulement ; les nombres et la
+plupart des exemples se lisent, la phrase qui les porte souvent moins bien.
+Elles renvoient en marge à la proposition xiij du livre latin et aux
+propositions 17 et 18 « du deuxiesme liure des chants ».\footnote{« deuxiesme »
+est lu avec doute ; « douziesme » n'est pas exclu.} La page commence au
+milieu d'un texte sur une table de 25 notes, dont le terme $5\,200\,300 =
+\binom{25}{12}$ « numerum cantuum ostendit ». Il est inutile, dit-elle, de
+prendre 13 ou 14 notes, puisque les nombres redescendent.
+
+La règle est que, l'ordre ne comptant pas, seul compte le nombre des notes
+différentes et le motif des répétitions. Le chant ut, fa, ut, sol, ut, ré, ut
+a sept notes, mais quatre différentes seulement, ut étant répété. On prend à
+la ligne 4 de la table troisième $\binom{22}{4} = 7315$, et on le multiplie par
+4 : $29\,260$ choix. C'est juste : on choisit les quatre notes, puis celle qui
+est répétée. Il en va de même pour cinq notes différentes dont une répétée,
+$5\binom{22}{5} = 131\,670$, quel que soit le nombre de ses répétitions.
+
+Deux notes différentes répétées un nombre inégal de fois donnent au plus $2
+\binom{22}{2} = 462$ choix. Les motifs (2,2,1), (2,1,1) et (3,1,1), trois notes
+dont une distinguée, donnent $3\binom{22}{3} = 4620$, comme le dit la
+page.\footnote{La page range aussi parmi ces cas six notes « quarum tres bis
+repetuntur ». Pour ce motif (2,2,2), trois notes chacune doublée, aucune
+n'est distinguée, et le nombre est $\binom{22}{3} = 1540$, comme pour trois
+notes simples, ce que suggère la phrase « binarii similes sunt tribus
+vnitatibus ». Le passage est lacunaire, et cette lecture ne peut dire si la
+page attribue 4620 à ce cas.}
+
+\textbf{Des mots de quatre lettres pour un chiffre secret.} Pour des
+« idiomata » où aucun mot n'a plus de quatre lettres, la page décompose les
+$22^{4} = 234\,256$ mots de quatre lettres selon leurs répétitions :
+\[
+234256 = \underbrace{175560}_{\text{toutes différentes}}
+ + \underbrace{55440}_{\text{une paire}}
+ + \underbrace{1848}_{\text{un triple}}
+ + \underbrace{1386}_{\text{deux paires}}
+ + \underbrace{22}_{\text{toutes égales}} .
+\]
+Sans l'ordre, ces nombres deviennent $7315 + 4620 + 462 + 231 + 22 = 12650$.
+Tout est exact, et $12650 = \binom{25}{4}$ est le nombre des choix de quatre
+lettres parmi 22, répétitions permises.\footnote{Ce sont nos combinaisons avec
+répétition, $\binom{m+k-1}{k}$ choix de $k$ objets parmi $m$, la règle dite
+aujourd'hui « des étoiles et des barres ». Le « 6 » de 12650 se lit d'abord
+8 dans le texte ; l'addition de la marge porte 12650.} Elle donne de même,
+pour un alphabet de 10 lettres, $10^{4}$ mots de quatre lettres avec ordre et
+$\binom{13}{4} = 715$ sans ordre, puis $10^{5}$ et $\binom{14}{5} = 2002$, et
+$10^{6}$ et $\binom{15}{6} = 5005$. Pour 22 lettres, elle donne $22^{5}$ et
+$\binom{26}{5} = 65780$ pour cinq lettres, $22^{6}$ et $\binom{27}{6} =
+296010$ pour six, et $\binom{28}{7} = 1\,184\,040$ pour sept lettres sans
+ordre. Tous ces nombres sont exacts.
+
+\subsection*{La petite table des neuf notes (vue 67)}
+
+\pagerange{67}{67}
+« Tabella nouem notarum singularis » : les chants de neuf notes prises parmi
+22, rangés en trente types de répétition, de « Omnes differentes » à
+« Similes omnes ». Pour chaque type, la colonne « absque ordine » donne le
+nombre des choix de notes. La colonne « cum ordine » donne ce nombre multiplié
+par le coefficient multinomial $9!/\prod m_i!$. Les trente lignes et les deux
+sommes sont exactes :
+\[
+\sum_{\text{absque ordine}} = \binom{30}{9} = 14\,307\,150 ,
+\qquad
+\sum_{\text{cum ordine}} = 22^{9} = 1\,207\,269\,217\,792 .
+\]
+La première ligne, toutes notes différentes, porte $\binom{22}{9} = 497\,420$
+sans ordre.\footnote{Le dernier chiffre de ce nombre est sous une tache
+d'encre ; le calcul demande 0.}
+
+\subsection*{Plusieurs voix ensemble (proposition XX, vues 69 et 70)}
+
+\pagerange{69}{70}
+La vue 69 commence au milieu d'une phrase qui conseille aux organistes de
+faire une table pour les touches de leur clavier. Puis vient la proposition
+XX du « liure des chants en francois » : « Determiner en combien de facons
+differentes deux ou plus\textsuperscript{rs}. voix peuuent chanter vn
+duo ». La règle est le produit. Si deux parties ont chacune $C$ variantes, les
+deux ensemble en ont $C^{2}$, trois en ont $C^{3}$, et ainsi de suite.
+
+Quatre chants de sept notes, ayant chacun deux paires de notes semblables,
+se varient chacun en $7!/(2!\,2!) = 1260$ façons. À deux voix on a $1260^{2}
+= 1\,587\,600$, à trois $2\,000\,376\,000$, à quatre $2\,520\,473\,760\,000$. Si les
+parties diffèrent, on multiplie des nombres différents : $1260 \cdot 360 \cdot
+840 \cdot 5040 = 1\,920\,360\,960\,000$, où $360 = 6!/2!$, $840 = 7!/3!$ et 5040
+pour une partie dont les notes de même hauteur ont des durées différentes,
+donc comptent comme différentes. Tout est exact.
+
+Deux chants notés, de 27 et 28 notes, donnent les grands exemples (vue 70).
+Pour le premier, les notes de même hauteur et de même durée forment des
+groupes de 2, 3, 3, 3, 3, 2, 3 et 4 ; le diviseur est le produit des
+factorielles, $124\,416$, et
+\[
+\frac{27!}{124416} = 87\,519\,848\,334\,766\,848\,000\,000 .
+\]
+Pour le second, le diviseur est $6^{6} \cdot 2^{2} = 186\,624$, et
+\[
+\frac{28!}{186624} = 1\,633\,703\,835\,582\,314\,496\,000\,000 .
+\]
+Les deux chants ensemble ont le produit, un nombre de 48 chiffres que la page
+donne exactement. Tout est juste.\footnote{La page écrit $27!$ avec trente
+chiffres, « …183521060768… » au lieu de « …18352160768… » : $27! =
+10\,888\,869\,450\,418\,352\,160\,768\,000\,000$ a 29 chiffres. La transcription
+ne peut dire si c'est un zéro de trop ou une mauvaise lecture d'un chiffre
+serré. Le quotient de la page est celui du vrai $27!$. Les noms des valeurs
+(« blanches », « noires », « crochues ») sont lus avec doute, mais les groupes
+s'accordent avec le calcul.}
+
+\subsection*{Mêler les espèces, et le meilleur chant de la quarte (proposition XXI, vue 71)}
+
+\pagerange{71}{80}
+On trouve des chants nouveaux en mêlant les 24 chants d'une espèce de quarte
+à ceux des autres, ou les 120 de la quinte, ou les 720 de la sixte, ce qui
+donnerait des fugues plus variées. Les exemples numérotent les chants dans
+l'ordre lexicographique, celui que la proposition VI de l'octave décrira. Le
+2\textsuperscript{e} chant de la première espèce est ut ré fa mi, et le
+2\textsuperscript{e} de la troisième espèce est mi fa la sol. Le
+8\textsuperscript{e} chant, ré ut fa mi, serait « le meilleur de tous ». Après
+la quarte ascendante, sa plus grande tension, le demi-ton descend vers le mi,
+« la voix moyenne du chant ». Ces numéros sont justes : dans l'ordre
+lexicographique des permutations de 1234, la deuxième est 1243 et la
+huitième 2143.\footnote{« d'vne quinziesme partie » : le demi-ton est le
+rapport 16:15. Deux mots après « remission » ne sont pas lus.} La page
+s'arrête au milieu. Les vues 72 à 80 sont blanches : ce sont les feuillets
+33 à 36 de la série à l'encre, que le certificat de 1894 dit blancs.
+
+\section*{VIII. Les 40320 chants de l'octave (propositions I à VIII, vues 81 à 96)}
+
+\pagerange{81}{96}
+Ces seize pages sont d'une seule main, plus régulière, et forment une suite.
+Elles ne recommencent pas au milieu d'un texte : la vue 81 s'ouvre sur
+« Premiere Proposition ». La vue 50 parlait d'un « liure des varietez de
+l'octaue » et d'un « volume des 8 notes ». La copie ne dit pas que ces pages
+en viennent.
+
+\subsection*{Proposition I : tous les chants des huit notes (vues 81 et 82)}
+
+\pagerange{81}{82}
+« Expliquer et descrire tous les chants qui peuuent estre faits des huit notes
+de l'octaue ». La copie commence par un très grand nombre. Les airs de 64
+notes où chacune des huit notes paraît exactement huit fois sont au nombre de
+\[
+\frac{64!}{(8!)^{8}} ,
+\]
+un coefficient multinomial. Le diviseur est juste :
+\[
+40320^{8} = 6\,984\,964\,247\,141\,514\,123\,629\,140\,377\,600\,000\,000 .
+\]
+Le quotient juste est
+\[
+\begin{aligned}
+\frac{64!}{(8!)^{8}} = {}&18\,165\,723\,931\,630\,806\,756\,964\,027\,928\,179 \\
+&555\,634\,194\,028\,454\,000\,000 .
+\end{aligned}
+\]
+La copie donne un autre nombre, faux.\footnote{Le nombre de la copie a 53
+chiffres, comme le vrai ; il commence par « 31\,680\,056\,115\,005\,139 » et finit
+par « 759\,136\,000\,000 ». Ses dix premiers chiffres sont ceux
+du quotient par $40320^{8}$ de la ligne 64 de la table première (vue 48),
+qui est fausse ($\approx 2{,}21 \cdot 10^{89}$ au lieu de $64! \approx 1{,}27
+\cdot 10^{89}$). L'erreur peut donc venir de cette table ; la page ne
+l'écrit pas, et la suite des chiffres ne concorde pas.}
+
+Puis vient une table des chants de huit notes « differentes ou semblables ».
+Pour chaque motif de répétition, c'est le nombre des ordres d'une suite de
+huit notes données, $8!$ divisé par le produit des factorielles des
+répétitions. Avec une note répétée $m$ fois, on a $8!/m!$ : 20160, 6720,
+1680, 336, 56, 8, 1 pour $m = 2, \ldots, 8$. Avec plusieurs notes répétées,
+« 2.2.1.1.1.1. » donne 10080, « 2.2.2.1.1. » 5040, et ainsi de suite jusqu'à
+« 4.4. » qui donne 70. Tout est exact, sauf un nombre.\footnote{La copie
+porte 1660 pour quatre notes semblables ; $8!/4! = 1680$. Le texte dit que
+la colonne « a main droite » donne les chants où une seule note se répète ;
+dans la table, c'est celle de gauche.}
+
+Deux tables suivent (vue 82). La première donne les chants de notes toutes
+différentes prises une à une, deux à deux, et ainsi de suite jusqu'à huit :
+les arrangements $8!/(8-k)!$, soit 8, 56, 336, 1680, 6720, 20160, 40320.
+La seconde, la « varieté generale » où les notes peuvent être semblables,
+donne les puissances $8^{k}$, de 8 à $16\,777\,216$. Tout est exact.
+
+\subsection*{Proposition II : les 40320 chants écrits, et les clefs (vues 83 et 84)}
+
+\pagerange{83}{84}
+Huit notes différentes se rangent en $8! = 40320$ ordres. La copie annonce
+qu'elle les écrit, « auec les notes ordinaires de la musique ». Elle montre
+une octave écrite une seule fois et lue sous douze clefs, et explique que les
+changements de clef font de chaque chant sept, ou douze, chants. On a $7
+\times 40320 = 282240$ chants dans les sept espèces d'octave et $12 \times
+40320 = 483840$ dans les douze modes. Les sept « mains de papier » des 40320
+chants en vaudraient 84, et les douze modes tiennent en 49 mains, parce que
+leurs clefs n'ont que sept places. Ces nombres concordent.\footnote{La vue 84
+range les clefs dans l'ordre des espèces 1, 5, 4, 2, 6, 3, 7. Sa dernière
+phrase donne à la septième clef « la \uncertain{4}\textsuperscript{me} espece
+d'octaue et du 7\textsuperscript{me} mode », le chiffre de l'espèce étant
+surchargé ; la marge et la vue 83 demandent la septième espèce et le sixième
+mode. La portée des sept clefs numérote ses cases « 1 2 7 4 5 6 7 » ; le troisième chiffre doit être 3.}
+
+Puis la page dit : « Icy se debuoient escrire en nottes de musique les 40320
+chants de l'octaue ». La ligne suivante parle de l'auteur à la troisième
+personne : « le R. pere mersenne a fait escrire tous lesd\textsuperscript{s}.
+40320 chants en 168 feuilles de papier », 240 par feuille, 60 par page, 12
+lignes de 5 chants. Les comptes sont justes, $168 \times 240 = 40320$, et ils
+impliquent 24 feuilles par main, soit $168 = 7 \times 24$ et 5760 chants par
+main. Les chants eux-mêmes ne sont pas copiés.
+
+\subsection*{Proposition III : le rang d'un chant (vues 85 et 86)}
+
+\pagerange{85}{86}
+« Vn chant estant donné trouuer le quantiesme il est dans la Combination
+ord\textsuperscript{re}. » Les 40320 chants sont rangés dans l'ordre
+lexicographique des hauteurs, le plus bas d'abord. Numérotons les degrés de
+l'octave de 1 à 8. Pour un chant $p_1 p_2 \ldots p_8$, appelons $c_i$ le nombre
+des notes placées après la $i$\textsuperscript{e} qui sont plus basses
+qu'elle. La copie compte, pour chaque note, « autant de fois qu'il y eust eu
+de lignes ou l'on l'eust peu mettre » plus bas, chaque fois multiplié par le
+nombre des ordres des notes suivantes. Cela revient à
+\[
+\text{rang} = 1 + \sum_{i=1}^{8} c_i\,(8-i)! .
+\]
+Les $c_i$, avec $0 \le c_i \le 8-i$, forment ce qu'on appelle aujourd'hui le
+code de Lehmer du chant, et la somme est l'écriture du rang moins un dans la
+numération factorielle. La règle est exacte.
+
+L'exemple est le chant mi, mi, ut, fa, ré, sol, fa, ré, sur les degrés 3, 7,
+1, 4, 2, 5, 8, 6.\footnote{La transcription ne relit pas la portée note à
+note. Les degrés sont ceux qui s'accordent avec les noms de muance du texte
+(le second « mi » est le si, le « fa » final l'ut aigu, le « ré » le la) et
+avec chacun des comptes de la page ; ils redonnent exactement 13706.} Son code
+est $(2, 5, 0, 1, 0, 0, 1, 0)$, et
+\[
+2 \cdot 5040 + 5 \cdot 720 + 1 \cdot 24 + 1 \cdot 1 + 1 = 13706 ,
+\]
+c'est la somme de la marge. Le « 2 » des deux dernières notes compte un chant
+pour l'ordre ré fa, qui précède, et un pour le chant lui-même.\footnote{La
+copie écrit « il faut conter 5040 p\textsuperscript{r} le second mi » ; le
+calcul qui suit compte 720 pour chacune des cinq notes plus basses, et la
+marge porte 3600.}
+
+Un chant de dix notes reçoit de même le rang
+\[
+3 \cdot 9! + 4 \cdot 8! + 1 \cdot 7! + 2 \cdot 6! + 1 \cdot 5! + 0 + 1 \cdot 3!
+ + 5 + 1 = 1\,256\,532 .
+\]
+Les trois dernières notes descendent ; elles sont donc le dernier de leurs
+$3! = 6$ ordres, d'où le « 12 » de la copie, $6 + 6$.\footnote{La copie dit
+qu'il faut « tousiours multiplier par moins vn » que le rang de la note, « si ce
+n'est lors que tout le reste des notes va de suite de haut en bas ». La règle
+exacte multiplie par le nombre des notes plus basses parmi celles qui
+restent. Les deux coïncident pour la première note, et la copie applique la
+règle exacte aux suivantes (« se pouuoit mettre en 4 lieux plus bas »).}
+Le corollaire étend la règle à tout nombre de notes et aux mots de lettres
+différentes.
+
+\subsection*{Proposition IV : le chant d'un rang (vues 87 à 89)}
+
+\pagerange{87}{89}
+« Ceste proposition est l'inuerse de la precedente. » Soit $N$ le rang, et
+$k$ le nombre des notes restant à placer après la note courante. On divise $N$
+par $k!$ : quotient $q$, reste $r$.
+\begin{itemize}
+\item Si $r > 0$, la note est la $(q+1)$\textsuperscript{e} plus basse des
+notes restantes, et l'on continue avec $r$.
+\item Si $r = 0$, la note est la $q$\textsuperscript{e} plus basse, et les
+notes restantes se placent « de haut en bas », c'est-à-dire en descendant.
+\item Si $N < k!$, la note est la plus basse des restantes.
+\end{itemize}
+C'est l'inverse exact de la proposition III, pour un rang compté à partir de
+1.\footnote{Avec $N - 1 = \sum c_i\,(8-i)!$, on a $N = q \cdot k! + r$. Si $r >
+0$, alors $q = c$ ; si $r = 0$, alors $q = c + 1$ et tous les $c$ suivants sont
+maximaux, ce qui est l'ordre descendant.} Les trois exemples sont justes :
+\begin{itemize}
+\item $2166 = 3 \cdot 720 + 6$ donne les degrés 1, 5, 2, 3, 4, 8, 7, 6 ;
+\item $40272 = 7 \cdot 5040 + 6 \cdot 720 + 5 \cdot 120 + 3 \cdot 24$ donne 8,
+7, 6, 3, 5, 4, 2, 1 ;
+\item pour dix notes, $1203481$ donne 4, 3, 9, 8, 6, 1, 2, 5, 7, 10.
+\end{itemize}
+Pour le troisième, la page conclut « le nombre 1207481. represente le chant
+qui suit ». Le nombre de départ et le chant construit sont 1203481.\footnote{Le
+« 7 » se lit nettement ; c'est une faute de plume. Les divisions de la page
+partent de 1203481 et sont exactes.} La page ajoute qu'un tel chant représente
+aussi un mot de dix lettres différentes.
+
+\subsection*{Proposition V : les intervalles (vues 90 et 91)}
+
+\pagerange{90}{91}
+« Combien il y a de chants dans les 8 notes de l'octaue, qui ayent l'interuale
+de l'octaue, ou celuy de la septiesme, de la sixte, de la quinte \&cat. » On
+dit qu'un chant « a » un intervalle quand les deux notes qui le forment se
+suivent dans le chant, dans un sens ou dans l'autre. Les notes sont nommées
+C, D, E, F, G, A, B, c (première espèce d'octave). La table compte, pour
+chaque espèce d'intervalle, les chants qui contiennent exactement tel groupe
+d'intervalles de cette espèce. Deux notes données se suivent dans $2 \cdot 7!
+= 10080$ chants. La copie en donne la règle : diviser 40320 par 8 et doubler
+le quotient.
+
+Les nombres sont exacts pour l'octave C--c (10080, soit le quart des
+chants), pour les septièmes C--B et D--c (2880 avec les deux, 7200 avec une
+seule) et pour les quintes C--G, D--A, E--B, F--c (384, 576, 1344, 3936).\footnote{Deux étiquettes de la table des quintes sont fautives : « D, A; E, B; F, C; » porte un C majuscule pour c, et « E, B; E, c; » doit se lire E--B, F--c. Les nombres en regard sont justes pour la lecture corrigée.}
+Pour les sixtes C--A, D--B, E--c, le nombre des chants qui ont les trois sixtes
+est juste, 960, mais deux autres sont faux. Les chants qui ont exactement deux
+des trois sixtes sont 1920 pour chaque paire, et ceux qui n'en ont qu'une 5280
+pour chacune.\footnote{La copie porte 520 et 8080. Les produits de la quatrième
+colonne suivent ces nombres faux, $6 \times 520 = 3120$ et $3 \times 8080 =
+24240$, mais leur somme retombe sur le total juste, car $6 \cdot 1920 + 3 \cdot
+5280 = 6 \cdot 520 + 3 \cdot 8080 = 27360$. Les petits nombres « 4.6. »,
+« 8.5 », « 1.6.4. » de la colonne de gauche ne sont pas expliqués.} Le total des
+occurrences est juste dans chaque espèce : $2 \times 10080 = 20160$ pour les
+septièmes, $3 \times 10080 = 30240$ pour les sixtes, $4 \times 10080 = 40320$
+pour les quintes.
+
+La table des quartes (vue 91) compte cinq quartes : C--F, D--G, E--A, G--c,
+et F--B, qui est un triton. Ses lignes à cinq et à quatre quartes sont justes,
+ainsi que les nombres 624 et 1392. Plusieurs autres ne le sont pas, et le
+total des occurrences, $5 \times 10080 = 50400$, est juste.\footnote{Une ligne
+écrit « B, E », qui n'est pas une quarte de cette octave ; la ligne qui manque
+est C--F, F--B, D--G, E--A, qui vaut 144. Dans le groupe des 240, deux lignes
+valent 144 (C--F, F--B, E--A et D--G, G--c, E--A), et la ligne C--F, G--c,
+E--A (624) manque au groupe suivant. Les chants qui n'ont que C--F et F--B, ou
+que D--G et G--c, sont 432 (la copie : 336) ; ceux qui n'ont que deux quartes
+dont E--A, 1008 (912) ; ceux qui n'en ont qu'une, 3216 (3312), et 2640 pour
+E--A seule (2832). La table compte F--B parmi les quartes et ne compte pas
+B--f parmi les quintes, la note f n'étant pas dans l'octave.}
+
+La page conclut que la septième se rencontre 20160 fois, « la quinte 30240,
+et la quarte 50400 ». Le nombre 30240 est celui des sixtes ; les quintes se
+rencontrent 40320 fois.\footnote{La page passe les tierces : « qui n'y sont
+que 63 fois, dont il y a huit chants, qui ont 6 tierces ». Les six tierces
+C--E, D--F, E--G, F--A, G--B, A--c se rencontrent en tout $6 \times 10080 =
+60480$ fois, et il y a bien huit chants qui les ont toutes les six. Le
+« 63 » ne répond à aucun compte retrouvé.}
+
+\subsection*{Proposition VI : l'ordre naturel, le suivant et le précédent (vues 92 à 94)}
+
+\pagerange{92}{94}
+« Expliquer la maniere dont il faut vser en variant les notes d'vn chant donné
+pour euiter la confusion. » Le moyen est d'écrire les notes comme les chiffres
+1 à 8 et de ranger les chants comme des nombres, du plus petit, 12345678, au
+plus grand, 87654321 : c'est l'ordre lexicographique. On fait varier les
+dernières places d'abord : 12345687, puis les six ordres de 678, puis les
+vingt-quatre de 5678, et ainsi de suite.
+
+La règle du chant suivant est celle d'aujourd'hui. On cherche, en partant de
+la fin, la première place où l'on peut mettre un chiffre plus grand pris parmi
+les suivants ; on y met le plus petit de ceux-là, et l'on range le reste en
+montant. Après 32415786 viennent 32415867 et 32415876. Avant lui viennent
+32415768, 32415687 et 32415678. Avant celui-ci vient 32187654 : comme 15678
+est le plus petit ordre de ses chiffres, il faut changer le 4, qui devient 1,
+et ranger le reste en descendant. Tous ces nombres sont justes.\footnote{La
+copie écrit deux fois de suite 32415678, et appelle « le 4\textsuperscript{me}
+nombre » le chiffre 4, qui est à la troisième place.}
+
+\textbf{Le papier qu'il faudrait.} Avec 5760 chants par main, comme pour les
+40320 chants de l'octave en sept mains, les chants de $n$ notes différentes
+prendraient $n!/5760$ mains : 63 pour 9 notes, 630 pour 10, 6930 pour 11,
+83160 pour 12, et $227\,026\,800$ pour 15. La copie compte aussi les notes à
+écrire. Les 40320 chants de huit notes en font $322\,560$ ; s'ils avaient
+quinze notes, ils en feraient $604\,800$, « quasi deux fois autant ». Il
+faudrait donc, pour les chants de quinze notes, « plus de quatre cens millions
+de mains », exactement $227\,026\,800 \times 15/8 = 425\,675\,250$. À une main
+par jour, cela ferait plus de 621991 ans.\footnote{La copie écrit 70160 mains
+pour 12 notes, 322860 notes et 604804 notes ; la marge, de la même main,
+corrige en 83160, 322560 et 604800, et ajoute 1081080 et 15135120 mains pour
+13 et 14 notes. Les 621991 ans sont $227026800/365$ : ils comptent une main
+par jour sur 227026800 mains, non sur les quatre cents millions. La dernière
+phrase met 5040 chants dans la main du jour, quand la page vient d'en compter
+5760.}
+
+\textbf{Pourquoi les variétés croissent si vite.} Deux lettres font AB et BA.
+Une troisième se place de trois façons dans chacun : 6. Une quatrième se met
+six fois à chaque rang : 24, et ainsi de suite. C'est la récurrence $n! = n
+\cdot (n-1)!$, bien expliquée. « Le soldat qui ne peut seruir qu'en vne facon
+lors qu'il est tout seul, peut seruir en 720 manieres differentes, lors qu'il
+est auec cinq autres soldats. »
+
+\textbf{Le corollaire.} Combien de fois chaque note se trouve-t-elle à un rang
+donné, dans tous les ordres de $n$ notes ? La réponse juste est $(n-1)!$ fois
+à chaque rang, et $n!$ fois en tout, une fois par chant. La copie l'a pour six
+notes, chacune 120 fois à chaque rang, et pour sept notes, 720 fois. Elle a
+aussi le compte final : ut se met 5040 fois en tête des chants de huit
+notes, et $5040 \times 8 = 40320$. Mais elle écrit en même temps que ut « se
+met 720 fois au commencement » des chants de huit notes. Elle répète l'erreur
+pour neuf notes (5040 au lieu de $8! = 40320$) et pour dix (40320 au lieu de
+$9! = 362880$). Elle en fait une règle, « la combination du nombre moindre de
+2 vnitez ». La règle juste est celle du nombre moindre d'une
+unité.\footnote{La copie donne aussi juste le total des notes écrites pour huit
+notes, $8 \times 40320 = 322560$ (vue 94), là où la vue 93 écrivait 322860.}
+
+\subsection*{Propositions VII et VIII : les usages, et la table annoncée (vues 95 et 96)}
+
+\pagerange{95}{96}
+Parmi les 40320 chants, beaucoup sont mauvais, ceux qui ont une ou deux
+septièmes, ou des sixtes majeures. Mais aucun n'est inutile. Ils servent à
+l'invention du compositeur, et à varier un sujet « autant de fois qu'il est
+possible, sans que personne y puisse adiouster aucune varieté ». On peut
+partir de n'importe quel rang, « par le 5040 », et aller ou revenir sans en
+manquer aucun : c'est l'usage des propositions III, IV et VI. Les huit
+premières lettres d'un alphabet font de même 40320 mots, de quoi faire un
+idiome. On pourrait enseigner toutes les sciences « sans autre langage que
+celuy de l'orgue, du luth ». Aucun chant n'est absolument le meilleur, car
+« il est des oreilles co\textsuperscript{e} des gousts ».
+
+La huitième proposition annonce « la table des combinations ou varietez de 64
+choses ». Elle a été donnée de 1 à 50 « dans le 10\textsuperscript{me}.
+chapitre du 3 liure de la verité des sciences », et elle est prolongée ici
+jusqu'à 64 pour l'une des difficultés proposées, le quotient de la
+proposition I. La table n'est pas copiée : « Lad\textsuperscript{e}. table se
+trouuera a la page », et le numéro est resté en blanc. Les vues 97 à 100 sont
+blanches.\footnote{La table première de la vue 48, reliée plus haut dans le
+volume, va jusqu'à 64 ; elle est fausse à partir de $39!$ (section V).}
+
+\section*{Ce que les feuillets ne disent pas}
+
+\pagerange{1}{100}
+\textbf{Qui a écrit.} Le titre du catalogue nomme le Père Mersenne. Les marges
+de la copie nomment « le pere Mersenne » comme auteur des livres qu'elle
+extrait, et le texte copié dit « je » pour cet auteur. Mais la copie n'est pas
+de sa main. La vue 84 parle de lui à la troisième personne, et les remarques
+« N\textsuperscript{a} » et les deux notes critiques de la vue 49 sont d'un
+lecteur qui juge ce qu'il copie. Ce lecteur, ou ces lecteurs, ne se nomment
+pas. Cette lecture n'attribue rien au-delà.
+
+\textbf{De quels livres.} Les titres de marge nomment un « second liure des
+chants », un « liure de la voix », un « liber septimus de cantibus », une
+« quaestio LVII in Genesim », un « liure des chants en francois », un « liure
+de la verité des sciences », et un « liure des varietez de l'octaue » ou
+« volume des 8 notes ». Les numéros de propositions et de pages sont donnés
+tels que la copie les écrit. Aucun n'a été confronté à un livre imprimé, et
+cette lecture ne dit pas à quelles éditions ils renvoient.
+
+\textbf{Quand.} Aucune date n'est écrite sur ces feuillets ; la datation est
+celle du catalogue, le XVII\textsuperscript{e} siècle.
+
+\textbf{Ce qui manque.} Le latin des vues 33 à 36, 51 à 58 et 65 et 66 est lu
+en partie seulement. Les portées ne sont pas transcrites note à note. Les
+40320 chants et la table de 64 choses annoncés ne sont pas dans le volume.
+Rien de ce qui précède ne dit que ces méthodes soient nouvelles, ni qui les a
+trouvées le premier.
+
+\end{document}
