@@ -571,6 +571,9 @@ theorem mul_logb_lt {r : ℝ} (hr : 0 < r) (a n : ℕ) (h : r ^ n < (2 : ℝ) ^ 
   rwa [Real.logb_pow, Real.logb_pow, Real.logb_self_eq_one one_lt_two, mul_one] at this
 
 /-- `53 log₂ r` is within `1/2` of `c` when `2^{2c−1} < r^{106} < 2^{2c+1}`. -/
+-- The proof elaborates, but `constructorNameAsVariable` reaches the maximum recursion depth
+-- walking its info tree (Lean v4.36.0).
+set_option linter.constructorNameAsVariable false in
 theorem nearest_comma {r : ℝ} (hr : 0 < r) (c : ℕ) (hc : 1 ≤ c)
     (h1 : (2 : ℝ) ^ (2 * c - 1) < r ^ 106) (h2 : r ^ 106 < (2 : ℝ) ^ (2 * c + 1)) :
     |53 * logb 2 r - c| < 1 / 2 := by
