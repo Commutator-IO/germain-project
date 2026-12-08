@@ -1,0 +1,669 @@
+% Français 12358, batch 3 — Gallica views 41–60.
+% Pass: Opus 5.5 (claude-opus-5-5), 2026-12-08 — first pass, unchecked against the views by a human.
+%
+% What the views are. Colour scans, portrait, about 3500 × 5000, and five
+% wider views of tables unfolded (v. 44, 46, 48, 56, 60), each preceded by
+% the back of the same sheet (v. 43, 45, 47, 55, 59). Each view was first
+% looked at as a thumbnail. The written pages were read as four full-width
+% bands at 2400 px, with tight crops for numbers, margins and struck words.
+% The tables were read at 1500–2400 px in blocks. Everything was read from
+% the local mirror only. \page{N} is always the view number. Every number that
+% can be computed was recomputed. Where the leaf and the arithmetic disagree,
+% the leaf is transcribed and the disagreement is noted. View 41 opens mid-text:
+% it continues the sentence that ends view 40 (batch 2, « prop. XLIII du liure
+% de la voix », on how consonants are formed).
+%
+% What the twenty views hold. More of the working copy of Mersenne's
+% combinatorics of chants: French text quoting the "liure des chants" and the
+% "liure de la voix", and Latin text from "liber septimus de Cantibus", with
+% the tables the text refers to. The alphabet is now 23 letters (batch 1
+% had 22).
+%   v. 41     Leaf « 17 »: end of a passage on how consonants are formed
+%             (lips, tongue, palate). It names Hieronymus Fabricius, Albertus
+%             Magnus's talking head, and voices that imitate instruments.
+%             The page begins mid-text.
+%   v. 42     Verso: Prop. XLVI "du liure de la voix": knowing temperament
+%             by the voice and laughter. Then "Des combinaisons", with rules
+%             1–3 and the count of all dictions of 23 letters (4194304,
+%             8388608, 8388607, 8388584). A renvoi sign, a circle crossed,
+%             is set \oplus.
+%   v. 43     Back of the table sheet, ink « 18 », mirror show-through. Not
+%             transcribed.
+%   v. 44     Table: all combinations of eight notes A–G, a ("Tabula
+%             combinationis … octo notarum"), with totals 8 … 1 and 255.
+%   v. 45     Back of the next table, ink « 19 ». Not transcribed.
+%   v. 46     "Table cinquiesme": 2^0 … 2^63, ranked 1–64.
+%   v. 47     Back of the next table, ink « 20 ». Not transcribed.
+%   v. 48     "Table premiere continuee iusques a 64": the factorials 1! …
+%             64!. Exact to 38!, wrong from 39! on (see its note).
+%   v. 49     Leaf « 21 »: continues the sentence of v. 42 (the tables are
+%             bound in between). Sums of a doubling progression; AVE; a
+%             critical margin ("Je n'approuue pas cest article …"); then
+%             transpositions and anagrams: n!, and 23! + 16777166.
+%   v. 50     Verso: dictions of 23 letters; the hexachord vt re mi fa sol la
+%             (720 chants, written 740 once); divisions of 720 for repeated
+%             notes; the major sixth.
+%   v. 51     Leaf « 22 », Latin: Props. 5–7 "libri septimi de Cantibus"
+%             (40320; which of the 24 chants of the fourth is best). The
+%             lower quarter is blank; the corner is torn.
+%   v. 52     Verso, Latin then French: prop. 9 lib. VII = prop. xj of the
+%             French "liure des chants". "Table deuxiesme": arrangements of
+%             8 notes taken from 22 (12893126400).
+%   v. 53     Leaf « 23 »: continued. 1540 combinations of 3 notes from 22;
+%             the game of piquet (36 cards) and a 56-card game.
+%   v. 54     Verso: the third table (division by k!), with Latin prop. xj
+%             lib. VII. French prop. 12, "la sixiesme table" (22^8 =
+%             54875873536).
+%   v. 55     Back of table 8, ink « 24 ». Not transcribed.
+%   v. 56     "Tabula 8a": twelve columns of figurate numbers C(r+k−1, k),
+%             ending in 1251677700 = C(36, 12).
+%   v. 57     Leaf « 25 »: the seventh table (10648 − 9240 = 1408). Latin
+%             prop. xij lib. VII = French prop. 16: "Datis 36 notis …", how
+%             table 8 is built.
+%   v. 58     Verso, Latin: the multiplicative method, table 9 described,
+%             and how table 8 is used (4457400, 5200300).
+%   v. 59     Back of table 9, ink « 26 ». Not transcribed.
+%   v. 60     "Tabula 9a, Tabula methodica Conternationum …": C(36, k), k!,
+%             and 36·35·…, with one error (C(36,14)).
+%
+% The hands. The French and Latin text is the same fast cursive as batch 1.
+% Its abbreviations are kept: superscript f^re, -em^t, chasq^e, tousi^rs,
+% scilicet as "scil.", &c. The Latin of v. 51, 52, 54, 57, 58 is much harder
+% than the French; a good share of it is \uncertain or \ill. Margins carry
+% cross-references ("prop. … du liure des chants du P. Mersenne") and an
+% "N^a" (nota) mark. The tables are in a posed hand with careful digits; some
+% digits are retraced in blacker ink. Spelling is the writer's, with u/v as
+% written.
+%
+% Notation. The circled-cross renvoi sign (v. 42) is set \oplus. Tables are
+% set as arrays. Their ruling and staircase layout is described in the notes,
+% not reproduced.
+%
+% Numbers on the leaves.
+%   - The ink series of batch 1 continues, top right of rectos and on the
+%     backs of table sheets: « 17 » (v. 41), « 18 » (v. 43), « 19 » (v. 45),
+%     « 20 » (v. 47), « 21 » (v. 49), « 22 » (v. 51), « 23 » (v. 53),
+%     « 24 » (v. 55), « 25 » (v. 57), « 26 » (v. 59). Each table sheet
+%     counts as one leaf; its number is on the side that bears no table.
+%     The series is ink, so no \folio{} is written.
+%   - A grey mark top left on v. 54 and v. 58 is the show-through of the
+%     recto's « 23 » and « 25 » seen in reverse; it is not a number.
+%   - No pencilled or stamped foliation was seen in these views.
+%   - Every other figure is content.
+%
+% Model: Opus 5.5 (claude-opus-5-5).
+
+\documentclass[11pt,a4paper]{article}
+\input{../preamble/germain}
+
+\folder{fr-12358}
+\shelfmark{Français 12358}
+\batch{3}
+\pages{41}{60}
+\dating{1601-1700}
+\watermark{Lecture automatique\\non vérifiée}
+\foldertitle{Propositions extraites du « livre des chants du Père MERSENNE ».}
+
+\begin{document}
+
+\page{41}
+\note{En haut à droite, à l'encre, « 17 », d'un trait fin : la série des feuillets de la vue 5 (« 1 ») à la vue 17 (« 6 ») ; aucun \texttt{folio} n'est écrit. La page commence au milieu d'un développement sur la formation des consonnes et des voyelles par les lèvres, la langue et le palais ; elle continue la phrase qui termine la vue 40 (lot 2, « prop. XLIII du liure de la voix ») : « … et toutes / les consones changent selon… ». Au bord gauche de la vue, la fin des lignes de la page en regard (vue 40).}
+
+les \uncertain{consones} changent selon le plus grand ou moindre effort des parties qui les forment, par exemple, lors que les leures se pressent \uncertain{fort} \ill{} elles font m., si elles se pressent \ill{} \uncertain{vn peu} plus fort elles forment le b. Et si elles se pressent tres fort elles font le p. et tout ainsi que par le mouuem\textsuperscript{t}. de la leure \uncertain{inferieure} qui se \uncertain{ioint} a la superieure toutes les autres \uncertain{consones} se forment par le mouuem\textsuperscript{t}. de la pointe de la pointe de la langue, qui fait L. N. et R. si se retirant vn arriere, quoy que le retirem\textsuperscript{t}. soit fort petit, elle \ill{} \ill{} en dedans les C. G. T. par le mouuem\textsuperscript{t}. qu'elle fait de sa pointe contre les dents, elle frappe le palais pour faire L, et pour faire R elle frappe le palais et les dents superieures, elle se met quasi de mesme facon en se pliant contre le palais pour faire L et pour N. mais elle se plie vn peu dauantage pour N. finalem\textsuperscript{t}. S est formee par la langue qui presse le palais tout au long, afin de faire le sifflem\textsuperscript{t}. que l'on oit a la prononciation de ceste lettre. Si quelqu'vn desire vn plus long discours sur ceste matiere, il peut lire Hieronymus Fabricius autheur de la locution, \ill{} \ill{} \ill{} \ill{} plusieurs \ill{} \uncertain{figures} tous les mouuem\textsuperscript{ts}. que font les leures, la langue, et les autres parties de la bouche en prononçant toutes sortes de lettres, dont l'on peut tirer plus de satisfaction que de la lecture des liures. Quant aux dents, elles ne sont pas \uncertain{necess\textsuperscript{res}} pour parler par ce que ceux qui les ont toutes perdues prononcent tres bien toutes sortes de dictions, d'autant que les \uncertain{gencives} leur seruent de dents
+\note{« de la pointe de la pointe de la langue » : le groupe est répété d'une ligne à l'autre sur la page. « C. G. T. » : trois lettres capitales séparées de points ; la première peut être un \emph{l}. Les deux mentions de « N » dans la phrase sur L et N sont tracées de la même façon ; la lecture ne permet pas de dire si l'une est un R. « Hieronymus Fabricius » : le nom est écrit « Hieronymus fabriciu » ; la suite (« qui … plusieurs … figures ») est une ligne très rapide, que la lecture ne fixe pas. « gencives » : mot de huit lettres environ, lu d'après la forme et le sens.}
+
+Quand on presse les \uncertain{doigts} contre le haut du larinx, lors que l'on prononce les voyelles, \uncertain{selon chacune} l'on sent des mouuem\textsuperscript{ts}. differents, car chasque lettre a besoing d'vn mouuem\textsuperscript{t}. particulier des muscles pour estre formee, et consequem\textsuperscript{t}. que plusieurs autres mouuem\textsuperscript{ts}. aydent a la prolation outre ceux des leures, des dents et de la langue dont nous auons parlé. Mais il n'est pas possible d'expliquer tous ces mouuem\textsuperscript{ts}., a raison qu'ilz ne nous sont pas assez sensibles pour les remarquer, et partant ie tiens \uncertain{vn conte} fabuleux ce que l'on dit de la teste faitte par Albert le grand qui parloit
+\note{« les \uncertain{doigts} » : le mot ressemble à « dents » ; le sens demande ce qu'on presse contre le larynx.}
+
+Puis que l'on rencontre des \uncertain{hommes} qui imitent toutes sortes d'oyseaux et d'instruments de Musique, quoy que ces sons ne se fassent \uncertain{pas par} \ill{} voyelles, \ill{} l'on peut obseruer aux trompettes, et aux orgues, et a toutes sortes de sifflets, c'est chose asseuree, qu'il peut y auoir d'autres voyelles que les nostres, car pourquoy ne peut on pas dire que la voix qui imite le son d'vn tuyau d'orgue, ou d'vne fluste est vne voyelle particuliere et differente des cinq ord\textsuperscript{res}. de sorte que l'on peut dire qu'il y a autant de voyelles que de sons differents des instrum\textsuperscript{ts}. dont ceux qui les sçauent imiter pourroient faire vne langue, laquelle \ill{} \uncertain{possible} dauantage des conditions et des \ill{} que l'on requiert dans la langue naturelle que quelques vns croyent estre possible, et qu'ilz disent auoir trouuee, que nul \ill{}. et l'on experimente qu'il y a des \uncertain{hommes} qui prononcent vne voyelle qui est entre A et E, laquelle tient vn peu de l'vne et de l'autre
+\note{« des \uncertain{hommes} » (deux fois) : le mot est abrégé, peut-être « hōes ». « laquelle \ill{} \uncertain{possible} dauantage » : la fin de ligne porte un mot long, peut-être « apporteroit ». La page s'arrête là, au tiers inférieur ; le reste est blanc.}
+
+\page{42}
+\note{Aucun chiffre n'est porté en tête de cette page (verso du feuillet coté « 17 » à la vue 41). Même main rapide qu'à la vue 41. La page n'enchaîne pas sur la fin de la vue 41, qui s'arrête au tiers de la page ; elle ouvre un autre extrait.}
+
+\marginal{Prop. XLVI du liure de la voix du R. P. Mersenne}
+
+\section*{A scauoir si l'on peut cognoistre le temperament, les passions, et les affections des hommes par la voix, et par les differentes manieres de parler et de rire, et d'ou vient le ris}
+
+On peut voir ceste proposition dans l'autheur car elle est fort longue
+
+\marginal{N\textsuperscript{a}.}
+Je diray seulem\textsuperscript{t}. que Prosper Aldorise a donné le nom de \uncertain{geloscopie} au liure qu'il a fait du ris
+\note{« N\textsuperscript{a}. » (nota) est dans la marge gauche, en regard de cette ligne. « geloscopie » : lu tel qu'il paraît écrit ; une lettre peut manquer à la lecture au milieu du mot.}
+
+Pour ce qui est de la Rythmique voyez ce qui est dit en la quatriesme partie de l'embellissement des chants depuis la page 374 iusques a 441
+\note{Les pages citées sont celles d'un livre, non de ce volume.}
+
+\section*{Des combinaisons}
+
+\marginal{Du \ill{}\textsuperscript{me} liure de la verité des sciences chap. 9 theor. \uncertain{2}\textsuperscript{me} p. \uncertain{534}}
+\marginal{1\textsuperscript{re} reigle}
+\note{Le chiffre du livre est un trait bref surmonté de « me », que la lecture ne fixe pas ; celui du théorème est surchargé d'une encre plus noire. Le chiffre du milieu de « 534 » est traversé par une hampe de la ligne précédente.}
+
+Pour scauoir les diuers accouplem\textsuperscript{ts}. qui se peuuent f\textsuperscript{re} de plusieurs choses i'entend seulem\textsuperscript{t}. prises deux a deux, il faut multiplier le nombre des choses proposees par le nombre moindre qui le precede, la moitie sera le nombre desd\textsuperscript{ts}. accouplem\textsuperscript{ts}. quand led\textsuperscript{t}. nombre des choses est pair par exemple l'accouplem\textsuperscript{t}. a deux a deux de dix choses \uncertain{demandé}, ie multiplie dix par 9 le produit est 90 dont la moitie est 45 nombre des accouplem\textsuperscript{ts}. diuers de dix choses prises 2 a 2. Seulem\textsuperscript{t}. si le nombre des choses proposees est impair il le faut multiplier par sa moindre moitie le produit sera le nombre requis desd\textsuperscript{ts}. accouplem\textsuperscript{ts}. exemple 15 est le nombre des choses dont ie veux scauoir les accouplem\textsuperscript{ts}. diuers deux a deux seulem\textsuperscript{t}. ie multiplie 15 par 7 qui est sa moindre moitie le produit est 105 nombre requis
+\marginal{2\textsuperscript{me} reigle}
+\note{Les deux nombres sont exacts : $10 \times 9 / 2 = 45$ et $15 \times 7 = 105 = 15 \times 14 / 2$. Dans « moitie », avant « le produit est 105 », une lettre est surchargée.}
+
+\marginal{$\oplus$ faut voir pour \uncertain{resoudre} la table cinquiesme}
+\note{Le signe en tête de cette note marginale est un petit cercle contenant une croix à deux barres verticales ; il est rendu $\oplus$. Le même signe est répété devant le paragraphe suivant et devant « 3\textsuperscript{me} reigle » : un renvoi. « la table cinquiesme » : la table de la vue 47 porte le titre « Tabula 5\textsuperscript{a} ».}
+
+\marginal{$\oplus$ 3\textsuperscript{me} reigle}
+$\oplus$ Que si vous desirez scauoir tous les accouplem\textsuperscript{ts}. d'vn certain nombre de choses non seulem\textsuperscript{t}. prises deux a deux, mais encores \struck{\ill{}} trois a trois et c'est a dire en toutes sortes d'accouplem\textsuperscript{ts}. qu'elles pourront estre prises il faut disposer autant de nombres en raison double que \struck{\ill{}} contient d'vnitez le nombre proposé dont vous desirez scauoir les diuers accouplem\textsuperscript{ts}. et adioustez tous ces nombres ensemble ostez de la somme le nombre proposé le reste sera le nombre requis par exemple ie veux scauoir le nombre des differents accouplem\textsuperscript{ts}. de quatre de cinq et de sept choses ie trouue que du premier c'est 11 du second c'est 26 et du troisiesme c'est 120
+
+\marginal{$\begin{array}{rrr}
+1 & 1 & 1 \\ 2 & 2 & 2 \\ 4 & 4 & 4 \\ 8 & 8 & 8 \\ & 16 & 16 \\ & & 32 \\ & & 64 \\ \hline
+15 & 31 & 127 \\ 4 & 5 & 7 \\ \hline 11 & 26 & 120
+\end{array}$}
+\note{« de quatre » est écrit au-dessus de la ligne. Dans la marge gauche, sous « 3\textsuperscript{me} reigle », trois colonnes : les termes de la progression double, leur somme, le nombre proposé retranché ; un « 3 » isolé en tête de la première colonne. Tout est exact : $15 - 4 = 11$, $31 - 5 = 26$, $127 - 7 = 120$, soit $2^{n} - 1 - n$, le nombre des assemblages de deux choses ou plus.}
+
+\marginal{N\textsuperscript{a}. que ceste combinaison n'est pas pour la diuersité de la situation car \ill{} \ill{} et \ill{} et \ill{} par exemple ne font qu'vn seul accouplem\textsuperscript{t}.}
+\note{Note de la marge gauche, en regard du paragraphe suivant ; le milieu en est très rapide. Elle dit que l'ordre des choses n'est pas compté.}
+
+Par ceste mesme voye on peut scauoir combien de dictions ou de paroles peuuent estre formees des 23 lettres de n\textsuperscript{re} alfabet, car puis que le 23\textsuperscript{e} nombre en la progression double est 4194304 et par consequent 8388607 sera la \struck{nombre} som\textsuperscript{e} des 23 nombres qui sont en progression double, car il faut prendre le 24\textsuperscript{e} et oster seulem\textsuperscript{t}. l'vnité le 24\textsuperscript{e} est 8388608 dont ostez 1 reste 8388607 duquel nous ostons 23 qui est le nombre des lettres reste 8388584 qui est le nombre des dictions qui peuuent estre formees de nos 23 lettres soit que la diction n'ait que 2, que 3, que 4, ou 5 lettres, soit qu'elles en ayent 23, soit qu'on la puisse prononcer, ou qu'elle ne puisse estre prononcee
+\note{Tout est exact : $2^{22} = 4194304$, $2^{23} = 8388608$, $8388608 - 1 = 8388607$, $8388607 - 23 = 8388584$. L'alphabet compte ici 23 lettres, et non 22 comme à la table des vues 7 et suivantes. Le compte ne prend chaque lettre qu'une fois et sans ordre, selon la note marginale.}
+
+\page{44}
+\note{Table dépliée, d'une main posée. Le dos de la feuille (vue 43) porte le numéro « 18 » à l'encre ; la table elle-même n'en porte aucun. Elle donne toutes les parties de huit lettres A, B, C, D, E, F, G, a, rangées par nombre de lettres puis dans l'ordre alphabétique ; nous les avons toutes contrôlées. Dans la colonne des Senæ, ABEFGa manque à sa place (après ABDFGa) : il est ajouté au bas de la colonne, avec deux marques « // » qui renvoient à sa place. Les nombres du bas des colonnes (8, 28, 56, 70, 56, 28, 8, 1) sont justes, ainsi que leur somme 255 portée en marge. Les colonnes Ternæ, Quaternæ et Quinæ sont écrites chacune sur deux colonnes de la feuille ; nous gardons ce découpage.}
+
+\subsection*{Tabula combinationis, conternationis, Conquaternationis, Et cæt. octo notarum Octauæ, seu diapason sine varietate ordinis}
+
+Vna \quad A, B, C, D, E, F, G, a. \quad 8
+
+\[
+\begin{array}{l|l|ll|ll|ll|l|l|l}
+\text{Solæ} & \text{Binæ} & \text{Ternæ} &  & \text{Quaternæ} &  & \text{Quinæ} &  & \text{Senæ} & \text{Septenæ} & \text{Octonæ} \\ \hline
+\text{A} & \text{AB} & \text{ABC} & \text{CDE} & \text{ABCD} & \text{BCDF} & \text{ABCDE} & \text{BCDEG} & \text{ABCDEF} & \text{ABCDEFG} & \text{ABCDEFGa} \\
+\text{B} & \text{AC} & \text{ABD} & \text{CDF} & \text{ABCE} & \text{BCDG} & \text{ABCDF} & \text{BCDEa} & \text{ABCDEG} & \text{ABCDEFa} &  \\
+\text{C} & \text{AD} & \text{ABE} & \text{CDG} & \text{ABCF} & \text{BCDa} & \text{ABCDG} & \text{BCDFG} & \text{ABCDEa} & \text{ABCDEGa} &  \\
+\text{D} & \text{AE} & \text{ABF} & \text{CDa} & \text{ABCG} & \text{BCEF} & \text{ABCDa} & \text{BCDFa} & \text{ABCDFG} & \text{ABCDFGa} &  \\
+\text{E} & \text{AF} & \text{ABG} & \text{CEF} & \text{ABCa} & \text{BCEG} & \text{ABCEF} & \text{BCDGa} & \text{ABCDFa} & \text{ABCEFGa} &  \\
+\text{F} & \text{AG} & \text{ABa} & \text{CEG} & \text{ABDE} & \text{BCEa} & \text{ABCEG} & \text{BCEFG} & \text{ABCDGa} & \text{ABDEFGa} &  \\
+\text{G} & \text{Aa} & \text{ACD} & \text{CEa} & \text{ABDF} & \text{BCFG} & \text{ABCEa} & \text{BCEFa} & \text{ABCEFG} & \text{ACDEFGa} &  \\
+\text{a} & \text{BC} & \text{ACE} & \text{CFG} & \text{ABDG} & \text{BCFa} & \text{ABCFG} & \text{BCEGa} & \text{ABCEFa} & \text{BCDEFGa} &  \\
+ & \text{BD} & \text{ACF} & \text{CFa} & \text{ABDa} & \text{BCGa} & \text{ABCFa} & \text{BCFGa} & \text{ABCEGa} &  &  \\
+ & \text{BE} & \text{ACG} & \text{CGa} & \text{ABEF} & \text{BDEF} & \text{ABCGa} & \text{BDEFG} & \text{ABCFGa} &  &  \\
+ & \text{BF} & \text{ACa} & \text{DEF} & \text{ABEG} & \text{BDEG} & \text{ABDEF} & \text{BDEFa} & \text{ABDEFG} &  &  \\
+ & \text{BG} & \text{ADE} & \text{DEG} & \text{ABEa} & \text{BDEa} & \text{ABDEG} & \text{BDEGa} & \text{ABDEFa} &  &  \\
+ & \text{Ba} & \text{ADF} & \text{DEa} & \text{ABFG} & \text{BDFG} & \text{ABDEa} & \text{BDFGa} & \text{ABDEGa} &  &  \\
+ & \text{CD} & \text{ADG} & \text{DFG} & \text{ABFa} & \text{BDFa} & \text{ABDFG} & \text{BEFGa} & \text{ABDFGa} &  &  \\
+ & \text{CE} & \text{ADa} & \text{DFa} & \text{ABGa} & \text{BDGa} & \text{ABDFa} & \text{CDEFG} & \text{ACDEFG} &  &  \\
+ & \text{CF} & \text{AEF} & \text{DGa} & \text{ACDE} & \text{BEFG} & \text{ABDGa} & \text{CDEFa} & \text{ACDEFa} &  &  \\
+ & \text{CG} & \text{AEG} & \text{EFG} & \text{ACDF} & \text{BEFa} & \text{ABEFG} & \text{CDEGa} & \text{ACDEGa} &  &  \\
+ & \text{Ca} & \text{AEa} & \text{EFa} & \text{ACDG} & \text{BEGa} & \text{ABEFa} & \text{CDFGa} & \text{ACDFGa} &  &  \\
+ & \text{DE} & \text{AFG} & \text{EGa} & \text{ACDa} & \text{BFGa} & \text{ABEGa} & \text{CEFGa} & \text{ACEFGa} &  &  \\
+ & \text{DF} & \text{AFa} & \text{FGa} & \text{ACEF} & \text{CDEF} & \text{ABFGa} & \text{DEFGa} & \text{ADEFGa} &  &  \\
+ & \text{DG} & \text{AGa} &  & \text{ACEG} & \text{CDEG} & \text{ACDEF} &  & \text{BCDEFG} &  &  \\
+ & \text{Da} & \text{BCD} &  & \text{ACEa} & \text{CDEa} & \text{ACDEG} &  & \text{BCDEFa} &  &  \\
+ & \text{EF} & \text{BCE} &  & \text{ACFG} & \text{CDFG} & \text{ACDEa} &  & \text{BCDEGa} &  &  \\
+ & \text{EG} & \text{BCF} &  & \text{ACFa} & \text{CDFa} & \text{ACDFG} &  & \text{BCDFGa} &  &  \\
+ & \text{Ea} & \text{BCG} &  & \text{ACGa} & \text{CDGa} & \text{ACDFa} &  & \text{BCEFGa} &  &  \\
+ & \text{FG} & \text{BCa} &  & \text{ADEF} & \text{CEFG} & \text{ACDGa} &  & \text{BDEFGa} &  &  \\
+ & \text{Fa} & \text{BDE} &  & \text{ADEG} & \text{CEFa} & \text{ACEFG} &  & \text{CDEFGa} &  &  \\
+ & \text{Ga} & \text{BDF} &  & \text{ADEa} & \text{CEGa} & \text{ACEFa} &  &  &  &  \\
+ &  & \text{BDG} &  & \text{ADFG} & \text{CFGa} & \text{ACEGa} &  & \text{ABEFGa} &  &  \\
+ &  & \text{BDa} &  & \text{ADFa} & \text{DEFG} & \text{ACFGa} &  &  &  &  \\
+ &  & \text{BEF} &  & \text{ADGa} & \text{DEFa} & \text{ADEFG} &  &  &  &  \\
+ &  & \text{BEG} &  & \text{AEFG} & \text{DEGa} & \text{ADEFa} &  &  &  &  \\
+ &  & \text{BEa} &  & \text{AEFa} & \text{DFGa} & \text{ADEGa} &  &  &  &  \\
+ &  & \text{BFG} &  & \text{AEGa} & \text{EFGa} & \text{ADFGa} &  &  &  &  \\
+ &  & \text{BFa} &  & \text{AFGa} &  & \text{AEFGa} &  &  &  &  \\
+ &  & \text{BGa} &  & \text{BCDE} &  & \text{BCDEF} &  &  &  &  \\
+\hline
+8 & 28 & 56 &  & 70 &  & 56 &  & 28 & 8 & 1
+\end{array}
+\]
+\marginal{255}
+
+\page{46}
+\note{Feuille dépliée ; son dos (vue 45) porte le numéro « 19 » à l'encre. C'est la « table cinquiesme » à laquelle renvoie la marge de la vue 42. Elle donne les puissances de 2, de $2^{0}$ à $2^{63}$, avec leur rang de 1 à 64 dans la colonne de droite. Les soixante-quatre termes sont tous exacts ; le dernier est $2^{63}=9223372036854775808$.}
+
+\subsection*{Table cinquiesme \quad Table de la progression double de soixante quatre termes}
+
+\[
+\begin{array}{r|r}
+1 & 1 \\
+2 & 2 \\
+4 & 3 \\
+8 & 4 \\
+16 & 5 \\
+32 & 6 \\
+64 & 7 \\
+128 & 8 \\
+256 & 9 \\
+512 & 10 \\
+1024 & 11 \\
+2048 & 12 \\
+4096 & 13 \\
+8192 & 14 \\
+16384 & 15 \\
+32768 & 16 \\
+65536 & 17 \\
+131072 & 18 \\
+262144 & 19 \\
+524288 & 20 \\
+1048576 & 21 \\
+2097152 & 22 \\
+4194304 & 23 \\
+8388608 & 24 \\
+16777216 & 25 \\
+33554432 & 26 \\
+67108864 & 27 \\
+134217728 & 28 \\
+268435456 & 29 \\
+536870912 & 30 \\
+1073741824 & 31 \\
+2147483648 & 32 \\
+4294967296 & 33 \\
+8589934592 & 34 \\
+17179869184 & 35 \\
+34359738368 & 36 \\
+68719476736 & 37 \\
+137438953472 & 38 \\
+274877906944 & 39 \\
+549755813888 & 40 \\
+1099511627776 & 41 \\
+2199023255552 & 42 \\
+4398046511104 & 43 \\
+8796093022208 & 44 \\
+17592186044416 & 45 \\
+35184372088832 & 46 \\
+70368744177664 & 47 \\
+140737488355328 & 48 \\
+281474976710656 & 49 \\
+562949953421312 & 50 \\
+1125899906842624 & 51 \\
+2251799813685248 & 52 \\
+4503599627370496 & 53 \\
+9007199254740992 & 54 \\
+18014398509481984 & 55 \\
+36028797018963968 & 56 \\
+72057594037927936 & 57 \\
+144115188075855872 & 58 \\
+288230376151711744 & 59 \\
+576460752303423488 & 60 \\
+1152921504606846976 & 61 \\
+2305843009213693952 & 62 \\
+4611686018427387904 & 63 \\
+9223372036854775808 & 64 \\
+\end{array}
+\]
+
+\page{48}
+\note{Feuille dépliée, plus large que les autres ; son dos (vue 47) porte le numéro « 20 » à l'encre. La colonne de gauche donne les factorielles, celle de droite le rang $n$ de 1 à 64. Nous avons contrôlé chaque ligne contre la ligne précédente multipliée par $n$, et contre la vraie valeur de $n!$. Les lignes 1 à 38 valent exactement $n!$ ; à la ligne 23, un 8 est repassé, et à la ligne 31 les chiffres « 41779228 » le sont aussi. À partir de la ligne 39, les erreurs se propagent. Ligne 39 : deux fautes de copie dans le produit (8640 écrit 8740, 7356 écrit 7346). Les lignes 40, 42, 43 et 44 sont exactement la ligne précédente de la feuille multipliée par $n$. Ligne 41 : deux chiffres diffèrent de $40\times41$. Ligne 45 : la multiplication par 45 a été faite comme par 405, avec deux chiffres fautifs ; le nombre a 58 chiffres, alors que $45!$ en a 57. Les lignes 46 à 49 sont exactes au regard de la ligne précédente. Ligne 50 : un « 1 » de tête est en trop, et le nombre a 67 chiffres. Ligne 51 : c'est la ligne 50 corrigée multipliée par 51, avec un 7 lu 5. Les lignes 52, 53 et 54 portent respectivement trois, deux et une fautes ; la ligne 55 est exacte au regard de la 54. Ligne 56 : la multiplication semble faite par 11 (le 5 n'est pas décalé), avec quelques chiffres fautifs. Lignes 57 à 59 : quelques chiffres diffèrent ; une partie peut venir de notre lecture. Ligne 60 : nous la supposons égale à $59\times60$ (une case, lue « 333 », reste douteuse). Ligne 61 : elle vaut $60\times61$, mais commence par « 885 » au lieu de « 890 ». Ligne 62 : exacte au regard de la 61. Ligne 63 : deux fautes. Ligne 64 : 90 chiffres, environ cinq chiffres différents de $63\times64$. La dernière ligne vaut donc environ $2{,}21\times10^{89}$, alors que $64!\approx1{,}269\times10^{89}$. Les chiffres des lignes 53 à 64 demandent une seconde lecture sur des recadrages plus serrés.}
+
+\subsection*{Table premiere continuee iusques a 64}
+
+\[
+\begin{array}{r|r}
+1 & 1 \\
+2 & 2 \\
+6 & 3 \\
+24 & 4 \\
+120 & 5 \\
+720 & 6 \\
+5040 & 7 \\
+40320 & 8 \\
+362880 & 9 \\
+3628800 & 10 \\
+39916800 & 11 \\
+479001600 & 12 \\
+6227020800 & 13 \\
+87178291200 & 14 \\
+1307674368000 & 15 \\
+20922789888000 & 16 \\
+355687428096000 & 17 \\
+6402373705728000 & 18 \\
+121645100408832000 & 19 \\
+2432902008176640000 & 20 \\
+51090942171709440000 & 21 \\
+1124000727777607680000 & 22 \\
+25852016738884976640000 & 23 \\
+620448401733239439360000 & 24 \\
+15511210043330985984000000 & 25 \\
+403291461126605635584000000 & 26 \\
+10888869450418352160768000000 & 27 \\
+304888344611713860501504000000 & 28 \\
+8841761993739701954543616000000 & 29 \\
+265252859812191058636308480000000 & 30 \\
+8222838654177922817725562880000000 & 31 \\
+263130836933693530167218012160000000 & 32 \\
+8683317618811886495518194401280000000 & 33 \\
+295232799039604140847618609643520000000 & 34 \\
+10333147966386144929666651337523200000000 & 35 \\
+371993326789901217467999448150835200000000 & 36 \\
+13763753091226345046315979581580902400000000 & 37 \\
+523022617466601111760007224100074291200000000 & 38 \\
+20397882081197443358740281739902897346800000000 & 39 \\
+815915283247897734349611269596115893872000000000 & 40 \\
+33452526613163807108334022053440751647352000000000 & 41 \\
+1405006117752879898550028926244511569188784000000000 & 42 \\
+60415263063373835637651243828513997475117712000000000 & 43 \\
+2658271574788448768056654728454615888905179328000000000 & 44 \\
+1076599987789321741062945165124119435006597627840000000000 & 45 \\
+49523599438308800088895477595709494010303490880640000000000 & 46 \\
+2327609173600513604178087446998346218484264071390080000000000 & 47 \\
+111725240332824653000548197455920618487244675426723840000000000 & 48 \\
+5474536776308407997026861675340110305874989095909468160000000000 & 49 \\
+1273726838815420399851343083767005515293749454795473408000000000000 & 50 \\
+13960068579586440392418497272117281279981222194569143808000000000000 & 51 \\
+725923566138994900405561858150098636559023554117595478016000000000000 & 52 \\
+38473949005366729721494778481955227737627848368232560334848000000000000 & 53 \\
+2077593246289803404960718038025582297831903811884558258091792000000000000 & 54 \\
+114267628545939187272839492091407026380754709653650704195048560000000000000 & 55 \\
+1246943914005331060001234413005477290188301806190157746145519360000000000000 & 56 \\
+71075803098303870420070361541312205540733203952838992530294603520000000000000 & 57 \\
+4122396579711624484364080969396107921362525729364661676757087004160000000000000 & 58 \\
+243221398202986844577480777194380367360389018032515028928668133245440000000000000 & 59 \\
+14593283892179210674648846631662822041623341081950901735720087994726400000000000000 & 60 \\
+885190317422931851153579644531432144539023805999005005878925367678310400000000000000 & 61 \\
+54881799680221774771521937960948792961419475971938310364493372796055244800000000000000 & 62 \\
+3457563379853871810605882091539773956569426986232113552963082486151480422400000000000000 & 63 \\
+221284059310647795878786453858545533220443327118855467387637279113594747033600000000000000 & 64 \\
+\end{array}
+\]
+
+\page{49}
+\note{En haut à droite, à l'encre, « 21 », de la série des vues 41 (« 17 »), 43 (« 18 »), 45 (« 19 ») et 47 (« 20 ») ; aucun \texttt{folio} n'est écrit. Le texte continue la dernière phrase de la vue 42 (« ou qu'elle ne puisse estre prononcee ») : les trois tables des vues 43–48 sont reliées au milieu du développement.}
+
+\marginal{N\textsuperscript{a}. sans repetition d'aucune lettre}
+mais vne mesme lettre ne peut estre repetee, deux ny plusieurs fois dans aucune diction, autrem\textsuperscript{t}. le nombre des dictions seroit beaucoup plus grand: par exemple s'il estoit permis de repeter deux fois a ou b, ou c ou d. ou quelqu'autre lettre, ou que l'on les peut mettre trois ou 4 fois en chasq. diction, le nombre des dictions seroit d'autant plus grand que les nombres qui sont en double raison \ill{} \ill{} \ill{} seroient en plus grande multitude
+
+\marginal{pour scauoir la somme de tous les nombres d'vne progression geometrique pour la progression double il faut seulem\textsuperscript{t}. doubler le dernier terme et en oster l'vnité le reste sera la som\textsuperscript{e}. pour les autres progressions geometriques il faut scauoir le denominateur de la progression qui est 4 en celle cy, puis oster le 1\textsuperscript{er} terme 3 du dernier reste 49149 puis diuiser ce reste par vn nombre moindre de l'vnité que le denominateur c'est a dire icy par 3 le quotient sera 16383 auquel il faut adiouster le dernier terme de lad. progression et vous aurez 65535}
+\marginal{$\begin{array}{r} 3 \\ 12 \\ 48 \\ 192 \\ 768 \\ 3072 \\ 12288 \\ 49152 \\ \hline 65535 \end{array} \qquad \begin{array}{r} 49149 \mid 16383 \\ 16383 \\ 49152 \\ \hline 65535 \end{array}$}
+\note{Note encadrée de la marge gauche, avec ses calculs : la progression de raison 4 de 3 à 49152 et sa somme, puis la division de 49149 par 3 et l'addition. Tout est exact : $49152 - 3 = 49149$, $49149 / 3 = 16383$, $16383 + 49152 = 65535 = 4^{8} - 1$. Dans le « 12288 » de la colonne, le premier groupe de chiffres est surchargé ; un « 65535 » est écrit deux fois, la première barrée, au bout de la ligne « AVE, AEV » du texte.}
+
+Or pour scauoir combien on pourroit former de dictions \uncertain{vtiles} de nos 23 lettres, lesquelles pourroient estre prononcees, il faudroit trouuer toutes les syllabes qui peuuent estre prononcees, car ceste derniere reigle \ill{} exprimeroit toutes les diuerses combinaisons qui pourroient se rencontrer entre les syllabes, et par consequent combien de dictions ou de paroles pourroient estre formees des 23 lettres \&c.
+
+supposé qu'vne mesme lettre ne fut point mise deux fois en aucune diction, et que chasq. diction contint tousiours quelque lettre qui ne fut dans nulle autre diction de toutes celles qui se rencontrent en 23 lettres. Je dis afin de reietter les dictions qui \uncertain{n'ont point} leurs lettres differentes, telles que sont celles de ce mot AVE qui nous donne six dictions lesquelles sont seulem\textsuperscript{t}. differentes en leur disposition, comme vous voyez
+
+AVE, AEV, VAE, VEA, \struck{E} EAV, EVA.
+
+\marginal{Je n'approuue pas cest article parce qu'il ne peut seruir pour les mots ou il y auroit 3 lettres ou plus veu que 3 lettres se changent en 6 facons les autres dauantage et cæt.}
+
+\ill{} y pourroit adiouster vne nouuelle disposition, laquelle augmenteroit les transpositions qui se font des choses prises deux a deux, trois a 3 \&c. car si nous retenons les mesmes lettres ne doublerons en conseruant le seul ordre des choses: par exemple, au lieu que 4 choses ne pouuoient estre conioinctes que \uncertain{11} fois: par \uncertain{consequent} elles pourront estre conioinctes quinze fois, \ill{} qui pourroient estre formees de nos 23 lettres le nombre des dictions qui \ill{} lequel est le double de 8388584 / p. 540. seroient 16777168.
+\note{Le premier mot de l'alinéa est en marge, sous un trait, et se lit mal. « 11 » : deux traits liés ; le compte de la vue 42 ($2^{4} - 1 - 4 = 11$) le confirme, et « quinze » répond à $2^{4} - 1$. $16777168 = 2 \times 8388584$ : exact. « p. 540. » renvoie à la page d'un livre. L'ordre des derniers groupes (« lequel est le double … seroient ») est celui des lignes de la page.}
+
+\section*{Vn certain nombre de choses estant donné scauoir en combien de facons il peut estre changé gardant le nombre total a chasque conionction ce qui est proprement le changem\textsuperscript{t}. d'ordre, ou transposition et qui sert pour les anagrammes \struck{et ce qu} lors que les lettres sont toutes differentes.}
+
+\marginal{pour cela faut voir la table 1\textsuperscript{re} ou la premiere colomne designe le nombre des choses et la 2\textsuperscript{me} la varieté qu'elles peuuent f\textsuperscript{re}}
+\note{« la table 1\textsuperscript{re} » : la table de la vue 48 s'intitule « Table premiere continuee iusques a 64 » ; ses colonnes sont, à droite, le nombre des choses et, à gauche, les produits.}
+
+Il faut mettre autant de nombres selon l'ordre naturel des \struck{choses} nombre que vous auez de choses par exemple pour 4 choses 1.2.3.4. pour cinq choses 1.2.3.4.5. \struck{et quatre} et cæt. puis les multiplier l'vn par l'autre le produit sera le nombre requis pour 4 choses 24 pour cinq choses 120. pour 6 choses 720 et cæt.
+
+Il faut adiouster a ceste sorte de Combinaisons la precedente par exemple pour auoir les combinaisons de 23 lettres \uncertain{ce} sera 25852016738884976640000 auquel il faut adiouster 16777168, qui estoit le nombre des mutations qui se peuuent f\textsuperscript{re} des mesmes 23 lettres, supposé qu'on ne les prenoit iamais toutes ensemble que les deux dernieres fois, lesquelles il faut oster de ce nombre parce que ces deux transpositions se trouuent semblablem\textsuperscript{t}. dans les dispositions precedentes de sorte qu'il ne reste 16777166 pour adiouster au grand nombre precedent qui donneront 25852016738884993417166 pour toutes les diuerses transpositions de Combination qui se rencontrent en 23 lettres selon ces deux manieres de combination
+\note{$23! = 25852016738884976640000$ : exact, et c'est la ligne 23 de la table de la vue 48. $16777168 - 2 = 16777166$ et $25852016738884976640000 + 16777166 = 25852016738884993417166$ : exacts. Les dernières lignes sont soulignées.}
+
+\marginal{Je doubte de la \uncertain{verité} de ceste proposition et me semble qu'au lieu d'adiouster ce nombre 16777168 qu'il faudroit multiplier celuy cy 25852016738884976640000 par 8388584 et que le produit seroit le nombre requis \struck{combien} \struck{qu'il faudroit} examiner cela car peut estre ce n'est ny l'vn ny l'autre}
+\note{Note de la marge gauche, en regard du dernier alinéa ; ses derniers mots courent au pied de la page, sous le texte. Le produit proposé n'est pas calculé sur la page.}
+
+\page{50}
+\note{Aucun chiffre n'est porté en tête de cette page (verso du feuillet coté « 21 » à la vue 49). Le texte continue celui de la vue 49. Au bord droit de la vue, le début des lignes de la page en regard (vue 51).}
+
+Pour auoir toutes les dictions possibles de 23 lettres sans qu'il y eut iamais vne lettre ou lettres repetees deux ou plusieurs fois, il faudroit adiouster auec ce nombre 25852016738884976640000 qui est des dictions de 23 lettres, celuy de 22 lettres, celuy de 21 lettres, celuy de 20 lettres et cæt. /
+\note{« ou lettres » est écrit au-dessus de « repetees », et « lettres » au-dessus de « de 23 ». Le nombre est $23!$, exact.}
+
+\marginal{De la prop. ix\textsuperscript{me} du liure des chants du P. Mersenne}
+
+\section*{Determiner combien l'on peut f\textsuperscript{re} de chants ordinaires differents auec six sons, ou six nottes, en se seruant tousiours des mesmes notes, et en gardant la mesme mesure}
+
+Par le moyen de lad. table premiere Il ne faut que regarder vis a vis de \struck{au droit de} six et vous trouuerez 740 qui est le nombre des chants qui se peuuent f\textsuperscript{re} de six notes, les anagrammes d'vn nom de six lettres, ou les diuers nombres de six nottes de chifre
+\note{« vis a vis de » est écrit au-dessus de « au droit de », qui n'est pas barré d'un trait net. « 740 » : ainsi sur la page, d'un « 4 » net ; la ligne 6 de la table de la vue 48 porte 720, et la suite de la page dit « 720 chants » : $6! = 720$.}
+
+\marginal{$\begin{array}{cccccc} \text{vt.} & \text{re.} & \text{mi.} & \text{fa.} & \text{sol.} & \text{la} \\ \text{i} & \text{a} & \text{q} & \text{u} & \text{e} & \text{s} \\ \text{m} & \text{a} & \text{t} & \text{i} & \text{e} & \text{u} \\ \text{i} & \text{u} & \text{l} & \text{i} & \text{a} & \text{n} \\ 1 & 2 & 3 & 4 & 5 & 6 \end{array}$}
+\note{Petit tableau encadré dans la marge gauche : les six notes de l'hexacorde, trois noms de six lettres (« iaques », « matieu », « iulian ») et les chiffres 1 à 6, en colonnes.}
+
+Quant a la methode de combiner, et de trouuer toutes les varietez de chasq. nombre de choses proposees, ie l'ay traitté dans le liure des varietez de l'octaue, qui fait 40320 chants tous differents, et dans la 5\textsuperscript{me} prop. du 7\textsuperscript{me} liure latin des chants, \struck{ie laisse encores} c'est pourquoy ie ne la repete point icy. Je laisse encores la maniere de trouuer combien il y a de chants dans cest Hexacorde qui ayent vne sixte, vne ou deux quintes, vne, deux ou trois quartes et cæt. parce que l'on la trouuera dans le volume des 8 notes, dans lequel on verra semblablem\textsuperscript{t}. les \uncertain{subtilitez} de la combination
+\note{$8! = 40320$ : exact (ligne 8 de la table de la vue 48).}
+
+La 7\textsuperscript{me} proposition du mesme liure latin contient tous les chants differents des trois especes de quarte qui sont au nombre de 72. et le 10 chap. du 3 liure de la verité des sciences donne les 120 chants de la 1\textsuperscript{re} espece du \uncertain{diapente} vt re mi fa sol. mais la varieté de l'Hexacorde contient vn \ill{} plus grand nombre \ill{} le moindre \ill{} de varietez \ill{} le plus grand nombre \ill{}
+\note{$3 \times 4! = 72$ et $5! = 120$ : exacts. La dernière phrase, à cheval sur deux lignes très rapides, n'est lue qu'en partie.}
+
+\struck{Dans} tous les chants de l'Hexacorde qui ont l'interualle de la sexte maieure soit en montant ou en descendant, c'est a dire \uncertain{d'vt} la ou la vt, ne sont pas bons et les praticiens le reiettent parce qu'il est trop difficile a entonner, et parce que cest interualle est desagreable et \ill{}, la sexte mineure est pourtant fort agreable, sur tout en montant
+\note{Une accolade dans la marge gauche embrasse ce paragraphe.}
+
+\marginal{N\textsuperscript{a}}
+\marginal{$\begin{array}{r} 120 \\ 120 \\ \hline 240 \end{array} \quad \begin{array}{r} 720 \\ 240 \\ \hline 480 \end{array}$}
+\struck{donc} Je dis donc que des 720 chants de la sexte maieure il y en a 120 en montant d'vt la et 120 en descendant de la vt qui ne sont pas bons et partant il n'y en reste que 480 bons dans cest Hexacorde, \uncertain{maintenant} on peut voir dans celuy ou est le triton combien il y en auroient qui ne vaudroient rien car cest interualle n'est pas bon
+\note{Les chants où \emph{ut} et \emph{la} se suivent dans un ordre donné sont $5! = 120$ ; $720 - 240 = 480$ : exact, au compte de la page.}
+
+Or lors que six notes differentes font 720 chants tous differents, s'il y en auoit deux semblables elles ne feroient que 360 chants; s'il y en auoit 3 semblables l'on auroit seulem\textsuperscript{t}. 120 chants; si 4 estoient semblables l'on auroit 30 chants, s'il y en auoit 5 semblables l'on n'y auroit que 6: si elles estoient toutes semblables on n'y auroit qu'vn seul chant: mais deux a 2 semblables donnent 180 chants, 2, 2 et 2 en font 90. 3 a 3 en font 20; 2 et 4 en font quinze, 2 et 3 en font 60./ Ce qui peut seruir pour f\textsuperscript{re} les anagrammes, dont ie parleray apres plus amplem\textsuperscript{t}.
+
+\marginal{$\begin{array}{rr|r|rr} 720 & 1\,2 & 360 & 720 & 1\,6 & 120 \\ 720 & 1\,24 & 30 & 720 & 1\,120 & 6 \\ 720 & 1\,720 & 1 & 720 & 2\,4 & 180 \\ 720 & 1\,8 & 90 & 720 & 1\,36 & 20 \\ 720 & 1\,48 & 15 & 720 & 2\,12 & 60 \end{array}$}
+\note{Les divisions de la marge gauche, en deux colonnes séparées par un trait vertical : 720 suivi du diviseur souligné et, dessous, du quotient. Chaque diviseur est précédé d'un petit chiffre, « 1 » ou « 2 », rendu tel quel ; sa fonction n'est pas claire. Sous certains « 720 » sont écrits des chiffres de travail (« 12 », « 32 », « 240 ») ou deux points. Le « 4 » de « 1 48 » est surchargé. Toutes les divisions sont exactes ($720/2$, $720/24$, $720/720$, $720/8$, $720/48$, $720/6$, $720/120$, $720/4$, $720/36$, $720/12$) et répondent aux nombres du texte.}
+
+\marginal{Quand il y a des notes semblables voyez sur ce subiect la prop. x\textsuperscript{e} du liure des chants dud. Mersenne p. \ill{} qui sert pour f\textsuperscript{re} les anagrammes}
+
+Ainsy l'on voit qu'il faut diuiser la combinaison du nombre proposé de notes \uncertain{entieres} par la combinaison des lettres qui sont semblables et s'il y en a de differentes especes il faut multiplier ensemble les combinaisons de ces lettres semblables afin que le produit serue de diuiseur comme vous voyez aux exemples de la marge
+
+\page{51}
+\note{En haut à droite, à l'encre, « 22 », de la même série ; aucun \texttt{folio} n'est écrit. La page est en latin, de la même main rapide, très abrégée ; elle extrait des propositions du septième livre latin « de cantibus ». La lecture en est beaucoup moins sûre que celle des pages françaises : les abréviations latines sont résolues seulement là où la forme et le sens s'accordent, et tout le reste est laissé illisible. Au bord gauche de la vue, la fin des lignes de la page en regard (vue 50). Le coin inférieur droit du feuillet est déchiré, sans perte de texte.}
+
+\marginal{propos. 6\textsuperscript{a} libri septimi de Cantibus patris Mersenni}
+
+\section*{Propositio sexta}
+
+\subsection*{Cantus omnes qui fieri possunt ex sex vocibus hexachordi Guidonis nempe, vt, re, mi, fa, sol, la. exhibere omnes cantus qui fieri possunt \uncertain{ex prædictis} notis}
+
+Circa quam multa occurrunt notatu digna 1\textsuperscript{o} quot sint futuri Cantus, si vnam aut alteram notam, vel vnam singularum bis, ter, aut quater repetere \uncertain{licet}, quod prop. 8\textsuperscript{a} \uncertain{dicetur}
+
+2\textsuperscript{o}, quem numerum efficiunt, quando \uncertain{ex sex notis}, solæ, binæ, ternæ, quaternæ, quinæ, senæ sumuntur, quod prop. 10 explicabitur.
+
+3\textsuperscript{o}, quot sint cantus in iisdem notis, quando ternæ \uncertain{tantum}, vel solæ quaternæ sumuntur, quod propositio 11\textsuperscript{a}. \uncertain{ostendet}
+
+4\textsuperscript{o}, quem hi cantus numerum ex sex notis \ill{}, quando assumuntur in maiori notarum numero, \ill{} in 8, vel 15 notis, siue seruato ordine de quo \ill{}, vel non seruato, quod prop. 9\textsuperscript{a} et 10\textsuperscript{ma} \uncertain{ostendet}
+
+5\textsuperscript{o} \uncertain{quotuplex} numerum efficiant, cum sumuntur omnifariam, \uncertain{id est}, patiuntur omnimodam varietatem, quod prop. 14 \uncertain{respondet}
+
+6\textsuperscript{o}, quantum numerum cantuum addat sex notis \ill{} \ill{} varietates, \uncertain{noua} ex diuersa mensura, seu temporibus exurgens varietas, quibus illæ notæ cani possunt: quod 15\textsuperscript{a} prop. \uncertain{declarat}
+
+7\textsuperscript{o} quot sextas, quintas, quartas vel cum alia interualla contineant in \ill{} \ill{} notarum varietates, quod ostendimus 5\textsuperscript{a} prop. Ingentia atque prodigiosa opera, \ill{} \struck{40302} octo notarum varietates notis practicis exhibuimus: \ill{} \ill{} \ill{} \ill{} \ill{}, et omnes varietates possibiles octo notis tributas, quod \ill{} reliquos numeros \ill{} \ill{} paradigma
+\note{Les chiffres 1\textsuperscript{o} à 7\textsuperscript{o} sont répétés dans la marge gauche, devant chaque article. En marge, devant la ligne au nombre barré, « 40320 » : $8! = 40320$ ; le nombre barré dans la ligne se lit « 40302 » ou « 40305 ».}
+
+Quibus addo methodum 3\textsuperscript{æ} prop., qua reperitur quotus sit datus cantus inter omnes alios ex ordinaria Combinatione exurgentes, et cui cantui datus numerus, \ill{} \ill{} \ill{}, in 4\textsuperscript{a} prop.
+
+\marginal{N\textsuperscript{a}}
+Porro si quis amplius \ill{} \ill{} requirat, \ill{} octo notarum, quibus \struck{\ill{}} \ill{} diapason, imo et 12 modi comprehenduntur, varietatem \struck{\ill{}} \ill{} 168 \ill{} \ill{} \ill{}, \ill{} \ill{}./
+\note{« 168 » : nombre de pages ou de feuillets, lu sur la page ; le reste de la phrase ne se lit pas avec sûreté.}
+
+\marginal{Propos. 7\textsuperscript{a} libri septimi de Cantibus patris Mersenni et la prop. xxj\textsuperscript{me} du liure des chants en françois du P. Mersenne}
+
+\section*{Quis Cantus sit melior ex 24 qui formantur a quarta}
+
+Vide in hac propositione multa notatu digna quæ illic \uncertain{affert} \ill{} notatu dignum mihi videtur quemlibet cantum seu dictionem \ill{} in \uncertain{epistolis} occultis, et in arcanis \ill{}, et \ill{} \ill{} \ill{} \ill{} \ill{} \ill{} posse
+
+Vide propositionem 4\textsuperscript{m} eiusdem libri 7\textsuperscript{mi} de cantib. vbi sunt ordine posita in præcedentibus cantibus quartæ primæ speciei quæ incipit ab vt.
+
+1, 24, 18, 5, 8, 19, 20, 22, 2, 23, 4, 6, 9, 12, 14, 16, et 21
+
+\ill{} \ill{} qui primus et 18 ceteris \uncertain{præferam}
+\note{Une suite de dix-sept rangs pris parmi les 24 chants de la quarte ($4! = 24$) ; la page ne dit pas comment elle est formée.}
+
+\marginal{N\textsuperscript{a}.}
+\ill{} \ill{} \ill{} quartæ potuisse cum \ill{} \ill{}: fa sol, re mi \ill{} \ill{}, \ill{} \ill{} tetrachordis Chromaticis, et enharmonicis, et singulis eorum generibus, ac de præcedentibus diatonicis intelligi posse. Quod dictum \ill{} de cantibus quintæ, sextæ, septimæ et octauæ.
+
+\marginal{prop. 5 libri 7\textsuperscript{i} de cantibus patris Mersenni}
+
+\section*{Artem combinandi præceptis et exemplis aperire}
+
+Vide in hac propositione quinta artem combinandi quæ \uncertain{exemplis} illustratur.
+\note{La page s'arrête là ; le dernier quart est blanc.}
+
+\page{52}
+
+\marginal{propos. 9\textsuperscript{a} libri septimi de Cantibus patris Mersenni et de la xj du liure des chants en françois}
+\marginal{Table deuxiesme}
+
+\struck{Prop.} Numerum Cantilenarum, quæ fieri possunt ex dato notarum numero, quæ sumuntur in alio maiori notarum numero, explicare, quando patiuntur diuersitatem ordinis, et binæ, vel ternæ vel quaternæ et cæt. sumuntur.
+
+Sint exempli gratia 22 notæ trisdiapasonis propositæ ex quibus \ill{} Cantilenæ fieri queant, quando vel omnes sumuntur, vel duæ t\textsuperscript{m}, vel tres, et cæt. \ill{} quando binæ, vel ternæ, vel quaternæ \ill{} differt hæc combinatio a præcedente, quod \ill{} varietatem ordinis \ill{} diuersas notas \ill{} cantilenæ \ill{}. Fit autem hæc tabula, quæ notarum combinationes, conternationes, conquaternationes et cæt. in numero 22 notarum \uncertain{singularum} ostendit, si 1° multiplicetur 22 per proximum minorem numerum, scilicet per 21, deinde productum numerum nempe 462 per 20 et ita consequenter: 22 \uncertain{enim} per 21, 20, et 19 multiplicata dat conquaternationes et cæt. \uncertain{Vt} videre est in tabula notata num° 2°, cuius minor numerus significat numerum notarum, quæ sumuntur in quolibet cantu: alter vero numerum cantilenarum, quæ fieri possunt ex quolibet notarum numero ab vna nota vsque ad 22, \uncertain{vel} cum vsque ad plures, si tabula vlterius produceretur. \uncertain{Vbi} notandum \uncertain{est} \ill{} tabellam \ill{} \uncertain{multitudinem} \ill{}, \ill{} non \ill{} \ill{}, \uncertain{eo} \ill{} notarum, \ill{} nunquam simul \uncertain{concurrant}, quia \uncertain{nouam} aliquam \ill{}
+
+\begin{quote}
+Combien l'on peut f\textsuperscript{re} de chants differents d'vn certain nombre de notes prises dans vn aut\textsuperscript{re} plus grand nombre, lors que lesd. notes sont toutes differentes, soit que l'on garde l'ordre des lieux differens ou que l'on n'en vse pas, et lors qu'il est permis de les prendre deux a deux, ou trois a trois ou quatre a quatre
+\end{quote}
+
+Nous auons cy deuant \uncertain{considéré} seulem\textsuperscript{t} la varieté des lieux, et de l'ordre des notes sans qu'il fut permis d'adiouster de nouuelles notes, mais il est monstré dans celle cy, où il faut trouuer le nombre des chants qui se peuuent f\textsuperscript{re} des notes ausquelles on a adiousté d'autres nouuelles de sorte que ceste combinaison est plus grande et plus \uncertain{generale} que la precedente \uncertain{laquelle} \ill{}, \ill{} a qui elle adiouste vne nouuelle \uncertain{consideration}.
+
+L'exemple qui suit est si clair que l'on n'a point besoin d'autre \uncertain{proposition}. Je suppose donc que l'on veuille scauoir tous les chants qui se peuuent f\textsuperscript{re} de 8 notes prises dans 22 notes, de sorte que le chant n'ayt tousiours que huit notes. Or il faut multiplier 22 par son prochain moindre \uncertain{c'est} par 21 dont le produit est 462 qui est le nombre des \uncertain{variations} de deux notes prises dans 22. Puis il faut multiplier 462 par le nombre prochain moindre \uncertain{c'est} par 20 dont le produit de 9240 qui monstre les nombre de 3 notes prises dans 22. Il faut suiure ce mesme ordre iusques a 22 notes et cæt qui donneront autant de chants \uncertain{que} la combinaison ord\textsuperscript{re} de 22. L'on trouuera \uncertain{que} le 8\textsuperscript{me} nombre monstre que huit notes prises en 22 font \struck{12819} 12893126400 chants tous differents \uncertain{comme} l'on void dans ceste table, \struck{dont} \uncertain{dont} la p\textsuperscript{re} colomne a main droite monstre le nombre des notes, que l'on prend, l'autre \struck{qui} colomne qui est au milieu monstre les nombres par lesquels on multiplie \struck{\ill{}} chasq\textsuperscript{e} nombre de la troisiesme colomne qui represente le nombre des chants deux a deux de chasq\textsuperscript{e} nombre de notes: et si l'on veut scauoir seulem\textsuperscript{t} le nombre des chants qui se font de 8 notes, il n'est pas necess\textsuperscript{re} de passer le nombre qui respond a huit.
+
+Or si l'on veut oster de ceste table deux \uncertain{viure} la variété des lieux en sorte que l'on ne veuille que les chants qui ont tousiours quelque note nouuelle, qui est l'vsage ordinairem\textsuperscript{t} de la table precedente il faut diuiser chasq\textsuperscript{e} nombre de la deuxiesme table par ceux de la \uncertain{premiere} \ill{} \uncertain{qui} \uncertain{donneront} vne troisiesme table qui monstre les differente
+\note{Verso de la feuille 22, en latin puis en français ; le texte français paraît rendre le même article (« la xj du liure des chants en françois », dit la marge). Les nombres sont exacts : $22\times21=462$, $462\times20=9240$, et $22\times21\times\cdots\times15=12893126400$ pour huit notes prises dans vingt-deux. Avant ce dernier nombre, un premier essai « 12819 » est barré. La phrase finale est coupée en bas de page (« les differente ») et se poursuit sur la vue suivante. L'angle inférieur gauche du feuillet est déchiré, sans perte de texte apparente.}
+
+\page{53}
+
+chants qui se peuuent f\textsuperscript{re} de tel nombre de notes que l'on voudra prises dans 22. par exemple, pour scauoir combien l'on peut f\textsuperscript{re} de chants de 3 notes differentes prises dans les 22. c'est a dire dans 3 octaues il faut diuiser 9240 qui est vis a vis de 3 par 6. qui est la combinais\textsuperscript{on} ord\textsuperscript{re} de 3 notes prises dans la p\textsuperscript{re} table, le quotient donnera 1540 pour le nombre des chants, dont chascun aura tousiours quelque note nouuelle.
+
+De la vient que ceste table sert pour deux sortes de combinaisons, d'autant que la combinais\textsuperscript{on} ordin\textsuperscript{re} de la p\textsuperscript{re} table, en oste la diuersité des lieux, et \uncertain{l'augmentation} laisse la table, qui ont tous quelque note differente. Ceste deuxiesme table sert donc pour trouuer combien 3, 4, six ou tant de notes que l'on voudra, peuuent estre prises differemment, de sorte qu'il y en ayt tousiours quelqu'vne nouuelle a chasq\textsuperscript{e} fois dans tel aut\textsuperscript{re} nombre que l'on voudra choisir. par exemple combien 3, 4, 8 ou 12. cartes prises en 22, l'on voudra choisir, peuuent estre differ\textsuperscript{tes} en 30, en 36, ou en tel aut\textsuperscript{re} nombre que l'on voudra choisir, peuuent venir differentes \uncertain{auecq} qui iouent, car si l'on prend les 3 cartes en 22, le ieu pourra venir differemment a chascun 1540. fois auant que le mesme ieu \uncertain{reuienne}. et s'il y a vn plus grand nombre de cartes, comme au ieu de piquet, de l'hombre et cæt. ou il y en a 36, l'on trouuera aisem\textsuperscript{t} combien le ieu de 12 cartes que l'on prend peut venir differemm\textsuperscript{t}. auant que le mesme ieu reuienne: car il faut multiplier 36. par 35 pour auoir 1260 qui donne le nombre des ieux de 2 cartes prises en 36. puis il faut multiplier 1260 par 34. pour auoir le nombre des ieux de 3 cartes a scauoir 42840, qu'il faut multiplier par 33 pour les ieux de 4 cartes, ce qu'il faut f\textsuperscript{re} iusques au ieu de 12 cartes, lors que l'on veut cognoistre la varieté de ce ieu, et des autres qui peuuent estre depuis le ieu d'vne carte, qui ne peut donner que 36. ieux differents iusques au ieu de 12. cartes. et selon vous \ill{} les ieux qui peuuent estre de 12 \ill{} iusques au ieu de 36. cartes iusques a 36, il faut multiplier \uncertain{ce} \uncertain{deuant} iusques au lieu de 36.
+
+\marginal{N\textsuperscript{a}}
+Mais si le ieu est de 56 cartes dont on en veuille prendre douze, il faut multiplier 56 par 55 et le produit par 54, et cæt. iusques a ce que l'on soit descendu a 44; qui multipliera le dernier produit et donnera le nombre des ieux de \struck{1} 12 cartes, \struck{\ill{}} Mais il faut noter qu'il faut diuiser le dernier produit, ou celuy qui respond au nombre des cartes que l'on prend pour \uncertain{iouer}, par la combinaison \struck{de} ordi\textsuperscript{re} du mesme nombre de cartes, ce que i'ay dit cy deuant.
+
+Or pour appliquer ce que dessus au nombre des notes prises dans l'estendue de 36, ou 56 notes, et aux nombres des dictions prises dans les mesmes nombres ou dans tel aut\textsuperscript{re} que l'on voudra: et si l'on veut \uncertain{oster} la varieté des lieux, \uncertain{mon} \uncertain{effort} \uncertain{sera} \uncertain{tout} le nombre qui vient de la varieté des lieux, on n'estera point le nombre de toutes les dictions, chants, ieux, ou aut\textsuperscript{res}.
+
+\marginal{N\textsuperscript{a}}
+Mais pour scauoir le nombre de toutes les dictions, chants, ieux, ou aut\textsuperscript{res} que l'on voudra, ou de 2, 3, 4, 8, et cæt. iusques a 22, ou a tel aut\textsuperscript{re} nombre que l'on voudra, il faut assembler tous les nombres \uncertain{precedents}, ce que l'on void a la fin de la table precedente.
+
+\marginal{\uncertain{Voyez} ce qui a esté dit cy deuant sur le subiect mesme en l'exemple de 8 notes quand on les prend seulem\textsuperscript{t} deux a deux, 3 a 3, 4 a 4, 5 a 5, 6 a 6, 7 a 7, et 8 a 8 sans la varieté de l'ordre}
+L'on trouue aussy par ceste methode combien l'on peut f\textsuperscript{re} de chants ou de \uncertain{dictions} lors que l'on ne se sert pas de tous et combien l'on peut prendre 1 a 1, 2 a 2, ou 3 a 3 et cæt. de toutes de 22 notes ou lettres en les prenant iusques a 22 ou iusques a tel aut\textsuperscript{re} nombre que l'on veut, ce que l'on se propose. \ill{} de scauoir toutes les \uncertain{diuerses} qui se peuuent f\textsuperscript{re} les prenant en \uncertain{plusieurs} manieres, sans scauoir combien il y a de chants de deux, ou de 3 lettres et cæt. Il faut \uncertain{disposer} autant de nombres en progression geometrique double en commençant a l'vnité, combien il y a d'vnités dans le nombre total que l'on prend. par exemple si l'on prend 22 notes, il faut escrire autant de nombres en progression double \uncertain{selon} la
+\note{Feuille numérotée 23 à l'encre en haut à droite (série à l'encre, non reportée comme folio). La phrase vient de la fin de la vue 52. Arithmétique : $9240/6=1540$, nombre des combinaisons de 3 notes parmi 22 ; $36\times35=1260$ (le premier chiffre de « 1260 », au second emploi, ressemble à « 1268 ») ; $1260\times34=42840$, exact. Pour le jeu de 56 cartes dont on prend 12, il faut multiplier $56\times55\times\cdots\times45$ (douze facteurs) ; la feuille dit « iusques a ce que l'on soit descendu a 44 », ce qui ferait treize facteurs : erreur d'un rang, ou lecture à vérifier. Le passage sur les jeux de 12 à 36 cartes répète une ligne et reste mal lu. Les deux marques marginales « N\textsuperscript{a} » sont de la même main. L'angle inférieur droit est déchiré.}
+
+\page{54}
+
+somme de ces 22 nombres donne toutes les varietés des chants qui se peuuent f\textsuperscript{re} dans 22 notes, soit que chasq\textsuperscript{e} chant n'ayt qu'vne note, ou qu'il en ayt 2, 3, 4 et cæt iusq\textsuperscript{s} a 22, de sorte qu'il y en ayt tousiours quelqu'vne differente, car la varieté des lieux n'est pas gardée en ceste combinaison.
+
+\marginal{3\textsuperscript{me} table}
+Notez que lad. 3\textsuperscript{me} table se fait par la diuision de chasq\textsuperscript{e} nombre de la 2\textsuperscript{me} par chasq\textsuperscript{e} nombre de celuy de la p\textsuperscript{re}. notez qu'il suffit d'auoir fait ceste table iusques a l'vnziesme nombre parce que le 10 et le 12 sont semblables, le 9 et le 13. le 8. et le 14 et ainsy de suite.
+
+\marginal{prop. xj.\textsuperscript{a} libri septimi de Cantib. patris Mersenni}
+Dato quolibet notarum num°, inuestigare quot modis \uncertain{in} \uncertain{dato} num° binæ solummodo, vel ternæ, aut quaternæ t\textsuperscript{m} assumi possint.
+
+\ill{} \uncertain{propositum} \uncertain{distinctum} quot sint \uncertain{coniunctiones} datarum notarum in maiori numero sumptarum, quando sumuntur omnes \ill{}, \uncertain{scilicet} binæ, ternæ, \struck{quaternæ} \ill{} numero sumptarum, quando sumuntur omni \ill{}, \uncertain{scilicet} binæ, ternæ, quaternæ et cæt. \ill{} \ill{} \uncertain{ostendendum} \uncertain{quot} \ill{} \ill{} \uncertain{varietas}, quando binæ \uncertain{tantum}, vel ternæ aut quaternæ solummodo assumuntur. exempli gratia si quæratur \uncertain{quot} fieri possint conternationes \uncertain{ex} 22 notis, si combinationem \ill{} ternarii, scilicet 6, diuidas tertium numerum tabulæ secundæ \uncertain{relinquetur} 1540 qui demonstrat tres notas millies quingenties et quadragies diuersas sumi posse in numero 22 notarum diuersarum, et sic fiet tertia tabula \uncertain{diuidendo} \ill{} \ill{}
+
+\marginal{Propos. 12 du liure des chants du P. Mersenne}
+\begin{quote}
+combien l'on peut faire de chants differents d'vn nombre de notes prises dans tel autre nombre que l'on voudra soit que l'on prenne les notes toutes differentes en vn mesme nombre, ou toutes semblables, ou partie differentes et partie semblables y comprise aussy la varieté de l'ordre.
+\end{quote}
+
+\marginal{C'est la sixiesme table}
+Ceste combinaison est la plus generale de toutes, car elle monstre combien vn nombre de notes, ou d'autres choses prises dans tel aut\textsuperscript{re} nombre que l'on voudra, souffre de varietés: par exemple, combien 4 notes peuuent estre variées soit que l'on les prenne toutes differentes, ou partie differentes, partie semblables, ou toutes semblables, et que l'on garde la varieté des lieux ou de l'ordre; de sorte que ceste regle s'estend sur ce que l'on se peut imaginer dans toutes les varietés et les combinaisons des notes, et de toutes autres choses que l'on voud, car tout ce qui se dit des notes peut estre appliqué aux nombres aux lettres, aux soldats, aux fleurs, aux couleurs et cæt.
+
+Or la construction de la table est \uncertain{bien} \uncertain{aisée}, car supposé que l'on veuille scauoir combien 8 notes prises dans 22 peuuent f\textsuperscript{re} de chants il faut prendre le nombre de 22 pour le premier nombre des chants qui se pourra f\textsuperscript{re} d'vne seule note multipliée 22 fois, puis il faut quarrer 22 pour auoir le \add{nombre des} chants de 22 notes, scauoir 484, qu'il faut tousi\textsuperscript{rs}. multiplier par 22 iusques a ce que l'on paruienne aux chants de 8 notes, qui s'expriment par 54875873536, ce que l'on void dans la 6\textsuperscript{me} table, laquelle \uncertain{estend} tous les chants qui se peuuent f\textsuperscript{re} de 22 notes.
+
+Si l'on veut auoir les chants de plus de 22 notes, il faut multiplier le dernier nombre qui est vis a vis de 22 par 22 et le produit encore par 22 iusques a ce que l'on aye atteint le nombre que l'on desire.
+\note{Verso de la feuille 23. En haut à gauche, une trace grise ressemblant à « 65 » est sans doute l'empreinte, vue à l'envers, du « 23 » à l'encre du recto ; elle n'est pas transcrite. Arithmétique : la règle de symétrie de la troisième table (le 10\textsuperscript{e} nombre égal au 12\textsuperscript{e}, le 9\textsuperscript{e} au 13\textsuperscript{e}, le 8\textsuperscript{e} au 14\textsuperscript{e}) est juste pour $n=22$ ; $9240/6=1540$ ; $22^2=484$ ; $22^8=54875873536$, exact. Le texte dit « chants de 22 notes » pour 484, là où il s'agit des chants de deux notes : le sens demande « de 2 notes ». Le passage latin du milieu, sous la marge « prop. xj.\textsuperscript{a} », répète une ligne ; sa lecture reste faible. L'angle inférieur gauche est déchiré, sans perte de texte.}
+
+\page{56}
+\note{Feuille dépliée ; son dos (vue 55) porte le numéro « 24 » à l'encre. Douze colonnes numérotées de 1 à 12, chacune de 25 lignes. La colonne $k$ donne, à la ligne $r$, le nombre $\binom{r+k-1}{k}$ : chaque terme est la somme du terme au-dessus et du terme de même rang de la colonne précédente, comme l'expose la vue 57. Le dernier terme de la colonne 12 est $1251677700=\binom{36}{12}$. Toutes les cases lues sont conformes, sauf la quatrième ligne de la colonne 10, écrite 288 pour 286 ; le terme suivant, 1001, est juste, donc la faute n'a pas été reportée. Dans la colonne 6, beaucoup de chiffres sont repassés d'une encre plus noire, de même que quelques chiffres de la ligne 21 de la colonne 12. Des traits horizontaux marquent un palier dans chaque colonne.}
+
+\subsection*{Tabula 8\textsuperscript{a} \quad Tabella pulcherrima Et vtilissima Combinationis duodecim Cantilenarum.}
+
+\[
+\begin{array}{|r|r|r|r|r|r|r|r|r|r|r|r|}
+\hline
+1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 \\ \hline
+1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 \\
+3 & 6 & 10 & 15 & 21 & 28 & 36 & 45 & 55 & 66 & 78 & 91 \\
+4 & 10 & 20 & 35 & 56 & 84 & 120 & 165 & 220 & 288 & 364 & 455 \\
+5 & 15 & 35 & 70 & 126 & 210 & 330 & 495 & 715 & 1001 & 1365 & 1820 \\
+6 & 21 & 56 & 126 & 252 & 462 & 792 & 1287 & 2002 & 3003 & 4368 & 6188 \\
+7 & 28 & 84 & 210 & 462 & 924 & 1716 & 3003 & 5005 & 8008 & 12376 & 18564 \\
+8 & 36 & 120 & 330 & 792 & 1716 & 3432 & 6435 & 11440 & 19448 & 31824 & 50388 \\
+9 & 45 & 165 & 495 & 1287 & 3003 & 6435 & 12870 & 24310 & 43758 & 75582 & 125970 \\
+10 & 55 & 220 & 715 & 2002 & 5005 & 11440 & 24310 & 48620 & 92378 & 167960 & 293930 \\
+11 & 66 & 286 & 1001 & 3003 & 8008 & 19448 & 43758 & 92378 & 184756 & 352716 & 646646 \\
+12 & 78 & 364 & 1365 & 4368 & 12376 & 31824 & 75582 & 167960 & 352716 & 705432 & 1352078 \\
+13 & 91 & 455 & 1820 & 6188 & 18564 & 50388 & 125970 & 293930 & 646646 & 1352078 & 2704156 \\
+14 & 105 & 560 & 2380 & 8568 & 27132 & 77520 & 203490 & 497420 & 1144066 & 2496144 & 5200300 \\
+15 & 120 & 680 & 3060 & 11628 & 38760 & 116280 & 319770 & 817190 & 1961256 & 4457400 & 9657700 \\
+16 & 136 & 816 & 3876 & 15504 & 54264 & 170544 & 490314 & 1307504 & 3268760 & 7726160 & 17383860 \\
+17 & 153 & 969 & 4845 & 20349 & 74613 & 245157 & 735471 & 2042975 & 5311735 & 13037895 & 30421755 \\
+18 & 171 & 1140 & 5985 & 26334 & 100947 & 346104 & 1081575 & 3124550 & 8436285 & 21474180 & 51895935 \\
+19 & 190 & 1330 & 7315 & 33649 & 134596 & 480700 & 1562275 & 4686825 & 13123110 & 34597290 & 86493225 \\
+20 & 210 & 1540 & 8855 & 42504 & 177100 & 657800 & 2220075 & 6906900 & 20030010 & 54627300 & 141120525 \\
+21 & 231 & 1771 & 10626 & 53130 & 230230 & 888030 & 3108105 & 10015005 & 30045015 & 84672315 & 225792840 \\
+22 & 253 & 2024 & 12650 & 65780 & 296010 & 1184040 & 4292145 & 14307150 & 44352165 & 129024480 & 354817320 \\
+23 & 276 & 2300 & 14950 & 80730 & 376740 & 1560780 & 5852925 & 20160075 & 64512240 & 193536720 & 548354040 \\
+24 & 300 & 2600 & 17550 & 98280 & 475020 & 2035800 & 7888725 & 28048800 & 92561040 & 286097760 & 834451800 \\
+25 & 325 & 2925 & 20475 & 118755 & 593775 & 2629575 & 10518300 & 38567100 & 131128140 & 417225900 & 1251677700 \\
+\hline
+\end{array}
+\]
+
+\page{57}
+
+et si l'on veut scauoir combien il y a de chants iusques a 7, 8 ou tel aut\textsuperscript{re} nombre de notes que l'on voudra il faut seulem\textsuperscript{t}. adiouster lesd. nombres iusques a 7. ou 8 et cæt.
+
+\marginal{N\textsuperscript{a}.}
+Si de chasque nombre de lad. sixiesme table on oste chascun de ceux de la deuxiesme la combinaison des chants qui ont tousiours quelque note semblable demeurera toute seule, sans qu'il soit permis de changer l'ordre: par exemple, si l'on oste le nombre des chants de 3 notes de la 2\textsuperscript{me} table scauoir 9240 du troisiesme nombre de la 6\textsuperscript{me} table scauoir est de 10648 il restera 1408 p\textsuperscript{r} les chants de trois notes prises en 22 qui ont leurs notes partie semblables ou toutes semblables et par ainsy se fait la table septiesme
+\marginal{$\begin{array}{r} 10648 \\ 9240 \\ \hline 1408 \end{array}$}
+
+\marginal{Prop. xij.\textsuperscript{a} libri septimi de Cantibus patris Mersenni et prop. 16\textsuperscript{me} du liure des chants dud. pere}
+\begin{quote}
+Datis 36 notis ostendere quot ex iis Cantilenæ fieri possint si binæ, vel ternæ et cæt. solum assumantur
+\end{quote}
+
+Sint exempli 36 notæ \uncertain{totius} \uncertain{scalæ} \uncertain{duodecim} \uncertain{nouam} \uncertain{methodo} quærams, quolibet \ill{} aliud \uncertain{quærimus}, \uncertain{vel} \uncertain{plurium} notarum \ill{} sumi possint \ill{} quo numero \uncertain{procedendum} \uncertain{est} eodem modo. Sint \uncertain{ergo} notæ 36, sitq\textsuperscript{ue} propositus cantilenæ faciendæ duodecim notarum numerus, \uncertain{e} quibus in 36 sumptis cantilenæ \uncertain{fiunt}, dico 12 \uncertain{e} 36 demendas esse, quare, vna minus, sumo, \uncertain{atque} superstitem, dico 12 \uncertain{e} 36 demendas \ill{} 25 \uncertain{e} 36: deinde in prima columna scribo numeros omnes ab vnitate vsque 25 \struck{\ill{}} vt in tabula sequenti videre est. Secunda columna, quemadmodum et reliquæ sequentes incipiunt ab vnitate, sed secundus \uncertain{ipsius} secundæ columnæ numerus fit ab vnitate, et binario primæ columnæ, \uncertain{tertius} \uncertain{autem} \uncertain{est} tertius, tertius num° fit a secundo secundæ columnæ et 3° primæ, quartus a 3° 2\textsuperscript{æ} columnæ, et 4° 1\textsuperscript{æ}, et ita deinceps, donec ad vltimum primæ columnæ peruentum sit, \uncertain{scilicet} ad 2\textsuperscript{æ} columnæ terminum \uncertain{e} regione 25 primæ columnæ \ill{} 325 \uncertain{peruentum} fuerit. Tertia columna gignitur eodem modo ex prima et secunda columnæ numeris, et ita consequenter: quarta ex \uncertain{secunda} et tertiæ columnæ numeris, donec oriatur vndecima columna, \uncertain{cuius} numeri simul additi tribuunt numerum cantilenarum, quæ fiunt cum 12 notæ in 36 assumuntur, scilicet 1251677700 \uncertain{Haec} \uncertain{autem} summa \uncertain{reperitur} absq\textsuperscript{ue} numerorum vndecimæ columnæ additione, \uncertain{si} fiat 12\textsuperscript{a}. columna, cuius terminus vltimus \uncertain{praedictam} summam exhibet, quæ ad eo clara fient ex tabella, vt nulla alia \uncertain{indigeat} explicatione, dummodo lector attente \uncertain{primarios} numeros \uncertain{inspiciat} \ill{} videre est in tabula 8\textsuperscript{a}.
+\marginal{Tabula 8\textsuperscript{a}.}
+
+At vero hæc tabula nimis operosa \uncertain{est}, quamquam longe difficilior ab iis \uncertain{componitur}, qui \uncertain{vtuntur} additione ac substractione: \uncertain{ipsorum} namque columnæ numerum \uncertain{componunt}, \uncertain{qui} \uncertain{vtuntur} addition\textsuperscript{e} ac substractione: \ill{}, \uncertain{scilicet} columnæ numerum componunt \ill{} \uncertain{termino}, donec \uncertain{subtrahant} addunt \uncertain{vel} habeant 325 pro vltimo 2\textsuperscript{æ} columnæ termino; deinde subtrahunt \uncertain{ex} 325 \uncertain{e} regione 24 1\textsuperscript{æ} columnæ, \uncertain{id} \uncertain{est} 25 ex 325, vt superesse 300 habeant ante 325 \uncertain{e} regione 24, \uncertain{et} \uncertain{semper} 3° auferunt 24 ex 300, vt restet iis 276 statuant \uncertain{e} regione 23, \ill{} \uncertain{semper} \uncertain{procedunt} donec ad vnitatem, \uncertain{scilicet} ad \ill{} 2\textsuperscript{æ} columnæ terminum \uncertain{perueniant}, \uncertain{atque} \uncertain{ita} \uncertain{faciunt} \uncertain{reliquas} columnas vsq\textsuperscript{ue} ad \struck{\ill{}} vndecimam: \uncertain{quorum} \uncertain{quidem} \uncertain{longum} \uncertain{nimisque} laboriosum \uncertain{esse} fugerimus, non solum \uncertain{in} illa tabula absq\textsuperscript{ue} labore \uncertain{perficienda}, vt experientia \uncertain{probauit} \ill{}
+
+\uncertain{Vti} \uncertain{igitur} quanto sit facilior \uncertain{nostra} propositionum tabula, \uncertain{vel} sequens, quæ solis vndecim multiplicationibus \uncertain{perficitur}, si \uncertain{exempli} \uncertain{gratia} sumatur exemplum praecedens, \uncertain{in} multiplicemus 36 per 35, numerumque productum per 34, et ita deinceps, donec factæ fuerint vndecim multiplicationes, \uncertain{et} habeamus duodecim ordines, quorum 1\textsuperscript{us} \uncertain{erit} 36. secund\textsuperscript{us} 630, \uncertain{non} solo duodecimo terminus
+\note{Feuille numérotée 25 à l'encre en haut à droite. Arithmétique : $10648-9240=1408$ (soit $22^3$ moins $22\times21\times20$), exact, et la soustraction est posée aussi en marge. Le nombre $1251677700$ est bien le dernier terme de la douzième colonne de la table 8 (vue 56) ; c'est $\binom{36}{12}$. Les soustractions décrites, $325-25=300$ et $300-24=276$, sont exactes. Le second terme « 630 » est $\binom{36}{2}=36\times35/2$, non le produit $36\times35=1260$ : la phrase mêle donc produits et quotients, ou la lecture est à revoir. Le latin de cette page est lu très incomplètement ; deux passages paraissent écrits deux fois, et nous les donnons tels que nous les lisons. L'angle inférieur droit est déchiré.}
+
+\page{58}
+
+exhibebit numerum cantilenarum, quæ ex 12 notis fieri possunt, vt tabula præcedens \uncertain{docet}, \uncertain{et} quot fiant cantilenæ ex quolibet alio notarum num°, qui sit minor 12 \uncertain{nam} prima \uncertain{eius} ordo \uncertain{docet} quot fiant ex vna, \uncertain{scilicet} ex 36 notis: secundus quot ex 2 tertius ex 3 et ita de reliquis vsq\textsuperscript{ue} ad 12 notas.
+
+Adde si fiant 17 multiplicationes, \uncertain{scilicet} si vndecim præcedentibus sex aliæ sequentes adiungantur, numerus omnium cantilenarum \uncertain{producetur} \uncertain{earum}, quæ ex tot notis in 36 notis, siue notæ 12, siue 13, 14, 15 et cæt. vsq\textsuperscript{ue} ad 36 assumantur; \uncertain{nec} \uncertain{enim} opus est 18 ordines \uncertain{prolongandi}, \uncertain{eo} quod ordines qui sequuntur \uncertain{vsque} ad 36 decrescunt eadem ratione, qua a primo \uncertain{creuerunt} 36 vsq\textsuperscript{ue} a 18 \uncertain{creuerant}; \uncertain{nam} \uncertain{ordo} 19 \uncertain{respondet} 17\textsuperscript{o} ac 17, 20 \uncertain{respondet} 16\textsuperscript{o} et ita deinceps.
+
+At vero tollenda est \uncertain{vulgaris} combinatio ex quouis producto \uncertain{huius} tabulæ, \uncertain{vt} varietate ordinis \uncertain{sublata} oriantur. exempli gratia, secundus numerus, qui fit ex 35 ducto in 36, \uncertain{scilicet} 1260, diuidi debet per combinationem 2 \uncertain{notarum}, \uncertain{scilicet} per 2, vt habeatur 630; deinde tertius numerus factus ex 34 ducto in 1260 \uncertain{scilicet} 42840 diuidendus per combinationem 3, \uncertain{id} \uncertain{est} per 6, vt habeatur 7140, qui numerum cantilenarum \uncertain{exhibet} ex 3 notis in 36 sumptis ostendit: quod in singulis ordinibus præstandum est, vt gignatur tabula sequens, in qua \uncertain{continetur} ordinaria, quæ varietatem ordinis \uncertain{complectitur}, et omnia \uncertain{quæ} \uncertain{fieri} \uncertain{possunt}; \uncertain{haec} \uncertain{enim} \ill{} \uncertain{intuitu} tota \uncertain{difficultas} \uncertain{tollitur}, \uncertain{siquidem} tabula hæc 5 columnis constat, quarum 1\textsuperscript{a} \uncertain{continet} numeros in progressione naturali ab vnitate vsq\textsuperscript{ue} ad 20, ostenditque numerum notarum, ex quibus cantilena componitur. Secunda columna demonstrat numerum cantilenarum, qui fit ex dato notarum num°; exempli gratia, \uncertain{si} 4 primæ columnæ significat notas quatuor assumi, numerusque 2\textsuperscript{æ} 58905 e regione positus significat totidem cantilenas ex quatuor notis in 36 assumptis componi. tertia columna \uncertain{complectitur} \uncertain{combinationem} ordinariam \ill{} \ill{}, \uncertain{per} \uncertain{quam} quilibet numerus quartæ columnæ \uncertain{diuidendus} est, vt sublata \uncertain{tota} varietate ordinis gignantur numeri 2\textsuperscript{æ}. columnæ. \uncertain{Quinta} \uncertain{denique} columna \uncertain{docet} \uncertain{quantum} \uncertain{4}\textsuperscript{a}, \uncertain{exempli} \uncertain{gratia} 35 ducitur in 36 facit 1260, et 34 ducitur in 1260 facit 42840, qui significat totidem cantilenas \uncertain{quæ} fiunt ex tribus notis in 36 assumptis, si varietas locorum obseruatur, et ita deinceps. \uncertain{Ex} \uncertain{autem} tabula 8.\textsuperscript{a} præcedente non abiecta absque \uncertain{labore}
+\marginal{Tabula 9\textsuperscript{a}.}
+
+\marginal{\uncertain{Vsus} tabulæ 8\textsuperscript{æ}}
+Notandum est \uncertain{quod} hæc tabula 8\textsuperscript{a} solas ostendat cantilenas ex 12 notis in 36 sumptis \uncertain{compositarum}, nec \uncertain{vllum} alium numerum \uncertain{completatur}, si tot notæ quotlibet sumantur ex 25, aut alio quouis numero minori, vnico intuitu \uncertain{reperiri} in illa tabula, quot fieri possint cantilenæ: exempli gratia, si sumantur 11 notæ in 25 aufero 10 \uncertain{id} \uncertain{est} 11 vno minus ex 25 et superesse 15, \uncertain{vt} reperiam in 15\textsuperscript{a} linea xj.\textsuperscript{i} ordinis quæsitam varietatum multitudinem \uncertain{scilicet} \uncertain{quot} sint cantilenæ ex 11 notis in 25 sumptis, quæ nulla \uncertain{habent} \uncertain{ordinis} \uncertain{varietatem}: quæ quidem linea ostendit 4457400.
+
+Similiter si sumantur 12 notæ in 25 aufero 12 vno minus \uncertain{id} \uncertain{est} 11 ex 25, superesse 14, \uncertain{et} 14\textsuperscript{a} linea duodecimi ordinis, \uncertain{vel} 14 ordo \uncertain{12}\textsuperscript{æ} columnæ \uncertain{scilicet} 5200300 est numerus cantilenarum quæsitus.
+
+Si vero 13 notæ sumantur in 25, non sunt quærendæ 13, cum sint tantum duodecim ordines sed 12, \uncertain{quarum} varietas æqualis est varietati notarum \uncertain{13}, quemadmodum varietas 14 et 15 æqualis est varietati 11 et 10, et ita deinceps, vt prima obseruatio \uncertain{docet}.
+
+Si sumantur 12 in 24 notis, ex numerum qui \uncertain{haberi} possunt maximum \ill{} \uncertain{in} duodecima columna \uncertain{habebimus} \uncertain{quia} singulæ quotlibet notarum varietates in 25 notis sumptarum \uncertain{inueniuntur} numeri in 11 columnis \uncertain{correspondentibus}, \uncertain{et} regione 1\textsuperscript{æ} columnæ, quæ \uncertain{complectitur} numeros \uncertain{secundum} \uncertain{naturalem} \uncertain{dispositionem} ab vnitate vsq\textsuperscript{ue} ad 25, sicut in numerum 25 primæ columnæ ostendit 25 cantilenas fieri ex vna nota, ita 300 secundæ columnæ et 2300 tertiæ columnæ, \ill{}
+\note{Verso de la feuille 25 ; la trace grise en haut à gauche est l'empreinte, à l'envers, du « 25 » du recto. Arithmétique : $36\times35=1260$, $1260/2=630$ ; $1260\times34=42840$, $42840/6=7140$ ; $58905=\binom{36}{4}$ ; tous exacts. La lecture de la table 8 (vue 56) est juste : pour 11 notes prises dans 25, la 15\textsuperscript{e} ligne de la colonne 11 porte bien 4457400 ; pour 12 notes dans 25, la 14\textsuperscript{e} ligne de la colonne 12 porte 5200300 ; 300 et 2300 sont les termes de la 24\textsuperscript{e} ligne des colonnes 2 et 3. L'égalité énoncée entre 13 et 12 notes prises dans 25 est juste ($\binom{25}{13}=\binom{25}{12}$). La première ligne (« si sumantur 12 in 24 notis ») du dernier alinéa garde la leçon « 24 », alors que la suite parle de 25 notes. Le latin reste lu de façon très incomplète. L'angle inférieur gauche est déchiré.}
+
+\page{60}
+\note{Feuille dépliée ; son dos (vue 59) porte le numéro « 26 » à l'encre. Cinq colonnes. La colonne 1 donne le rang $k$ de 1 à 24. La colonne 2 donne $\binom{36}{k}$, symétrique autour de la ligne 18 ($9075135300$). La colonne 3 donne $k!$, et la colonne 4 le produit $36\times35\times\cdots\times(37-k)$, toutes deux jusqu'à la ligne 19. La colonne 5 donne le multiplicateur suivant, de 35 à 12. Les colonnes 3 et 4 sont exactes jusqu'à la ligne 19 ($19!=121645100408832000$, et le produit vaut $1045843337171591729971200000$). Une faute dans la colonne 2 : $\binom{36}{14}$ est écrit 3796297100 au lieu de 3796297200, et la ligne 22, qui le recopie, porte la même faute. Dans la colonne 4, un chiffre de la ligne 17 et un de la ligne 9 sont repassés.}
+
+\subsection*{Tabula 9\textsuperscript{a}. \quad Tabula methodica Conternationum, Conquaternationum et cæt. vtilissima}
+
+\[
+\begin{array}{|r|r|r|r|r|}
+\hline
+1 & 2 & 3 & 4 & 5 \\ \hline
+1 & 36 & 1 & 36 & 35 \\
+2 & 630 & 2 & 1260 & 34 \\
+3 & 7140 & 6 & 42840 & 33 \\
+4 & 58905 & 24 & 1413720 & 32 \\
+5 & 376992 & 120 & 45239040 & 31 \\
+6 & 1947792 & 720 & 1402410240 & 30 \\
+7 & 8347680 & 5040 & 42072307200 & 29 \\
+8 & 30260340 & 40320 & 1220096908800 & 28 \\
+9 & 94143280 & 362880 & 34162713446400 & 27 \\
+10 & 254186856 & 3628800 & 922393263052800 & 26 \\
+11 & 600805296 & 39916800 & 23982224839372800 & 25 \\
+12 & 1251677700 & 479001600 & 599555620984320000 & 24 \\
+13 & 2310789600 & 6227020800 & 14389334903623680000 & 23 \\
+14 & 3796297100 & 87178291200 & 330954702783344640000 & 22 \\
+15 & 5567902560 & 1307674368000 & 7281003461233582080000 & 21 \\
+16 & 7307872110 & 20922789888000 & 152901072685905223680000 & 20 \\
+17 & 8597496600 & 355687428096000 & 3058021453718104473600000 & 19 \\
+18 & 9075135300 & 6402373705728000 & 58102407620643984998400000 & 18 \\
+19 & 8597496600 & 121645100408832000 & 1045843337171591729971200000 & 17 \\
+20 & 7307872110 &  &  & 16 \\
+21 & 5567902560 &  &  & 15 \\
+22 & 3796297100 &  &  & 14 \\
+23 & 2310789600 &  &  & 13 \\
+24 & 1251677700 &  &  & 12 \\
+\hline
+\end{array}
+\]
+
+\end{document}

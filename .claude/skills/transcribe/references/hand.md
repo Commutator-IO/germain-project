@@ -1410,3 +1410,73 @@ restored from the algebra. Insertion marks: « * », « A », « # », « + », 
   \folio{} until a human has looked.
 - The writer's own pagination (« 1. », « 2. », « 1e », « N.o 1 ») is finer,
   top left or centre, sometimes repeated: notes.
+
+## Mersenne's « livre des chants » propositions (Français 12358)
+
+### The views
+
+- Colour, portrait, about 3500 × 5000. v. 3: « Suppl. fr. 3819 », certificate
+  « Volume de 44 Feuillets / les Feuillets 33–36 sont blancs / 3 Août 1894 ».
+  v. 101–104: blank leaf, back pastedown, parchment board with a printed
+  label « FR. 123… »; batch 6 skipped.
+- Large folded tables (v. 7, 61) and slips (v. 15, 19) are photographed from
+  both sides; the back is a mirror image. A part hidden under an overlapping
+  slip can be read mirrored on the back (v. 19/20). A mirror-image figure top
+  left of a verso is show-through of the recto's number.
+- Calculation sheets and slips are bound **into** sentences: v. 10 → 13,
+  v. 14 → 17, v. 42 → 49. Follow the sentence, not the view order.
+- Leaves 33–36 (v. 73–80) are blank, as the certificate says.
+
+| Views | Piece and hand |
+|---|---|
+| 9–23 | Props XIII–XVI « du 2me liure des chants »: a chant as a number in base 22 (22-letter alphabet A–I, L–V, X, Y, Z); fast cursive, statements in a larger round script |
+| 24–40 | extracts « du liure de la voix »: the best possible language (Baïf's alphabet, powers of 19), the Latin « Articulus IV quaestionis LVII In genesim », animal voices, the formation of consonants |
+| 41–60 | « Des combinaisons »; tables (subsets, 2^n, factorials to 64!, figurate numbers, C(36,k)); Latin props of « lib. VII de Cantibus »; 23-letter alphabet from v. 42 |
+| 61–71 | the folded tables for 22 notes; Latin use of the tables; « Tabella nouem notarum »; props xx–21 « du liure des chants en francois » |
+| 81–96 | Propositions I–VIII on the 40320 chants of the octave, fair copy in a second, regular cursive; Prop. VIII's table announced, not copied |
+
+### The hands
+
+- Batch 1–4 text: a very fast cursive; final -s as a looped x or a set s;
+  « que » as a large looped C standing alone; f^re faire, tous^rs, &c^a,
+  -em^t. Proposition statements in a larger round script, maybe the same
+  writer. Tables in a posed hand with retraced digits.
+- v. 81–96: a regular cursive: « & cæt » (\&cat.), the pour-sign p^r,
+  co^e comme, ē est, tous^rs, plus^rs, ord^re, necess^re, susd^s. A copy:
+  v. 84 names « le R. pere mersenne » in the third person.
+- The copyist's own notes begin « N^a » (nota), sometimes « Et », and object
+  to the text (« Je crois qu'il ya faute… »): \marginal. Margin letters repeat
+  each paragraph's subject; proposition titles are often only in the margin.
+- The Latin (v. 33–36, 51–58, 65–66) is far more abbreviated than the French:
+  expect heavy \ill{}. « V » + « or » + superscript is probably vero
+  (\uncertain{vero} until checked).
+
+| The stroke looks like | A pass settled on | Where |
+|---|---|---|
+| « y » in « du y^me liure » | 2 (table v. 7: « second liure ») | v. 9, 12, 14, 18 |
+| a square b before « mi » | bécarre, \natural | v. 7, 9, 10 |
+| a circle crossed by two strokes after « marqué » | the chant's mark, \Phi | v. 12, 13 |
+| a circled cross between text and margin | reference sign, \oplus | v. 42 |
+| strings of odd letters beside numbers | the « diction » of the chant in the 22- (later 23-) letter alphabet; check by computing | v. 12–22 |
+| a b-shaped 6 | 6 (12650 first reads 12850): recompute before trusting 6/8 | throughout |
+| X drawn like Σ or u | X | v. 12, 13 |
+| « AA » | a renvoi mark linking v. 25 to v. 29 | v. 25 |
+
+### Arithmetic as a check
+
+Every number is a sum of k·22^n, a factorial, a combination or a power:
+recompute all of it and note the disagreements. The copies err, and their
+totals can be right while entries are wrong (v. 90–91); a factorial table can
+carry an error forward (v. 48, from 39!). Long numbers in running text are
+compressed: crop at ≥1800 px across the number (27! on v. 70). Underlined
+wrong figures with corrections in the margin (v. 93) are contemporary checking:
+record both.
+
+### Numbers on the leaves
+
+- A thin ink series, top right of every recto, one per leaf or slip, table
+  sheets numbered on their back: 1 (v. 5) … 44 (v. 95), with 33–36 on the
+  blank v. 73–79. It ends at the certificate's 44 and has its blanks where the
+  certificate puts them — a strong case for the library's count — but it is
+  penned: no \folio{} until a human has looked.
+- « 328 » top centre of v. 9: another numbering, note only.

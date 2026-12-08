@@ -1,0 +1,878 @@
+% Français 12358, batch 2 — Gallica views 21–40.
+% Pass: Opus 5.5 (claude-opus-5-5), 2026-12-08 — first pass, unchecked against the views by a human.
+%
+% What the views are. Colour scans, portrait, one page per view, with the edge
+% of the facing leaf at the gutter (v. 28 wider: a table sheet). Every view was
+% first looked at as a 1000-px thumbnail; the written views were read as four
+% full-width bands at 2400 px, with tight crops (upscaled where needed) for the
+% numbers, struck words and margins. Read only from the local mirror. \page{N}
+% is always the view. Every number that can be computed was recomputed (values
+% of words in the 22-letter alphabet by the rules of props. XIV and XV, powers
+% of 19 and of 10, combinations and arrangements, sums); where the leaf and the
+% arithmetic disagree the leaf is transcribed and the disagreement noted.
+%
+% What the twenty views hold. Three groups of pieces, all extracts from
+% Mersenne's books, in French except the Latin of v. 33–36.
+%   (1) End of the « livre des chants » propositions begun in batch 1:
+%       Prop. XV concluded (the Ps. 138:19 verse coded in nine numbers) and
+%       Prop. XVI (deciphering a number into a chant or diction of given
+%       length: ZZZ, BAALAM/BALAAM, AARON, Aeneid VI 9, ARAN, CAM).
+%   (2) On the best possible language: « Propos. XII et XLVII du premier
+%       liure de la voix » (v. 24–31): the consonants and vowels counted,
+%       Baïf's alphabet, the tables A–D of syllables of 19 consonants and 10
+%       vowels, a general table of the powers of 19 (19^1 to 19^30, v. 28),
+%       the 30 consonants + 20 vowels count, accents; then « Propos. 2 du
+%       1er liure de la voix » (v. 31–33: whether the sounds of a language can
+%       answer naturally to the things signified, vowel by vowel, consonant
+%       by consonant, with Quintilian, Scaliger, Lipsius, Sturm, Keckermann,
+%       Vossius, Virgil, Homer) and a long Latin extract, « Articulus IV
+%       quaestionis LVII In genesim patris Mersennij » (v. 33–36: the
+%       pronunciation of letters, accents, vowels, diphthongs, consonants).
+%   (3) « De la preface au lecteur du liure de la voix » (v. 37–38: the
+%       monosyllables, the contents of the livre des chants, an idiom made of
+%       numbers: 8877690 characters, with the copyist's objection in the
+%       margin); « Propos. vij du liure de la voix » (v. 38: animal voices,
+%       the voices of the gamut governed by the planets); « prop. XLIII du
+%       liure de la voix » (v. 39–40: how the tongue and lips form vowels and
+%       consonants, the five Hebrew orders of consonants, the national
+%       languages). This last piece runs on into v. 41 (batch 3): v. 40 ends
+%       at the foot of the page on « Le C se fait par le mouuem^t. de la
+%       langue aux dents superieures, et toutes ».
+%
+%   v. 21–22  Leaf « 8 » and verso: Prop. XV concluded; Prop. XVI.
+%   v. 23     Leaf « 9 »: four lines (CAM), the rest of the page blank.
+%   v. 24     Verso of 9: start of the « meilleure langue » piece.
+%   v. 25–26  Leaf « 10 » and verso: consonants, vowels, Baïf, table A.
+%   v. 27     Leaf « 11 »: back of the table sheet, mirror show-through of
+%             v. 28 only. Not transcribed.
+%   v. 28     « Table Generalle de Dixneuf Consonnes » (19^1 … 19^30).
+%   v. 29–30  Leaf « 12 » and verso: tables B, C, D and the larger counts.
+%   v. 31–32  A leaf without a visible number (corner stained) and verso:
+%             end of the language piece, copyist's note, Prop. 2.
+%   v. 33–34  Leaf « 13 » and verso: end of Prop. 2; the Latin article.
+%   v. 35–36  Leaf « 14 » and verso: the Latin article continued and ended.
+%   v. 37–38  Leaf « 15 » and verso: the preface; Prop. VII.
+%   v. 39–40  Leaf « 16 » and verso: Prop. XLIII (runs on into v. 41).
+% No view of the batch is blank except v. 27 (show-through) and the lower
+% two thirds of v. 23 (blank, kept: the four lines are transcribed).
+%
+% The hands. One fast French cursive throughout, the same as batch 1 (final
+% -s as a looped x, n/u minims, superscript abbreviations: mouuem^t,
+% p^t particulierement, necess^res, tousi^rs, lesd^ts). The headings in the
+% margin (proposition numbers, « N\textsuperscript{a} » renvois, letters naming the subject of
+% each paragraph) are in the same hand. The notes beginning « N\textsuperscript{a} » (v. 31,
+% 33, 36, 37, 38) are a copyist's comments on what he copies (« Je crois
+% qu'il ya faute a ce nombre », « que cela n'est pas »). The Latin of v.
+% 33–36 is written faster and more abbreviated than the French; its reading
+% is very incomplete (most \ill{} of the batch are there). The table of v. 28
+% is in a posed hand. Spelling and abbreviations are kept; « & » is \&; u/v
+% as they appear; the long s is s.
+%
+% Notation. Baïf's special letters (v. 26) are approximated by the nearest
+% Unicode letters (ł, ŋ, ç, ę, è…) and described in notes. Greek is set in
+% Greek (v. 33, 36, 37, 38). The planetary signs of v. 38 are set as French
+% names in brackets (\add{Saturne}, \add{Lune}…), the sun as $\odot$, as in
+% Fr. 12357. The renvoi mark « AA » (v. 25 → v. 29) is kept as written.
+% Tables are set as arrays; computations are described in notes.
+%
+% Numbers on the leaves.
+%   - The ink series of batch 1 continues, top right of rectos: « 8 » (v. 21),
+%     « 9 » (v. 23), « 10 » (v. 25), « 11 » (v. 27, on the back of the table
+%     sheet), « 12 » (v. 29), none visible on v. 31 (stained corner), « 13 »
+%     (v. 33), « 14 » (v. 35), « 15 » (v. 37), « 16 » (v. 39); batch 3 has
+%     « 17 » on v. 41. Ink, so no \folio{} is written; given in notes.
+%   - « 10. » in the left margin of v. 26 is not part of the series (a
+%     paragraph or table number); given in a note.
+%   - Every other figure is content.
+%
+% Arithmetic. Exact everywhere except: v. 22, the margin columns give M the
+% value 12 (it is 11 in the 22-letter alphabet; the coded numbers use 11);
+% v. 29, table C writes 758500000 for 758100000 and table D 38910400000 for
+% 38410400000, and both sums are consistent with the wrong figures
+% (816487430 and 41455363360, instead of 816087430 and 40955363360); the
+% text's « trente sept billions » does not match table D's total. On v. 37
+% the copyist's marginal objection to 8877690 is not an arithmetic error on
+% either side: 8877690 counts numbers of 1 to 10 distinct digits not
+% beginning with 0, and the margin's 9864100, 3922632450 and 11111111110 are
+% each exact for their own rule.
+%
+% Model: Opus 5.5 (claude-opus-5-5).
+
+\documentclass[11pt,a4paper]{article}
+\input{../preamble/germain}
+
+\folder{fr-12358}
+\shelfmark{Français 12358}
+\batch{2}
+\pages{21}{40}
+\dating{1601-1700}
+\watermark{Lecture automatique\\non vérifiée}
+\foldertitle{Propositions extraites du « livre des chants du Père MERSENNE ».}
+
+\begin{document}
+
+\page{21}
+\note{En haut à droite, à l'encre, « 8 », de la même série que les « 1 » à « 6 » des vues 5 à 17 et le « (7 » du feuillet volant de la vue 19 ; aucun \texttt{folio} n'est écrit. Le texte reprend après la fin de la vue 18 (l'exemple ELIVD de la proposition XV), les feuillets volants des vues 19--20 étant reliés entre les deux. Au bord gauche, à mi-hauteur, le bord replié d'un feuillet volant (celui de la vue 19, semble-t-il) déborde sur la marge ; il ne porte ici aucune écriture lisible.}
+
+Secondement ceste maniere peut seruir a escrire des lettres difficiles a dechifrer, par exemple si l'on vouloit escrire ce verset, si occidis deus peccatores, viri sanguinum declinate a me, l'on trouuera \ill{} \uncertain{l'operation} semblable a la precedente l'on aura les neuf nombres qui suiuent pour les 9 dictions du verset
+\note{Le verset est le Ps. 138, 19 de la Vulgate. « \ill{} \uncertain{l'operation} » : un mot de six ou sept lettres à la fin de la ligne, puis un mot en tête de la suivante, lu avec doute.}
+
+\begin{quote}
+361: \quad 1371421453: \quad 34293:
+
+Si \quad occides \quad Deus
+
+15919222918517: \quad 195875: \quad 879296384835: \quad 174880186211: \quad 1: \quad 225
+
+peccatores \quad viri \quad sanguinum \quad declinate \quad a \quad me
+\end{quote}
+\note{Chaque nombre est écrit au-dessus de son mot ; sous les nombres, « occides » (le texte porte « occidis »). Les nombres ne sont pas ceux de la proposition XIV (rang parmi tous les chants) mais ceux de la proposition XV (rang parmi les dictions de même longueur) : la dernière lettre vaut son rang, chacune des autres un de moins que son rang, multiplié par la puissance de 22 de sa place, avec l'alphabet de 22 lettres de la table (A = 1 … Z = 22). Recalculés ainsi, les neuf nombres sont exacts : par exemple « Si » $= 16 \times 22 + 9 = 361$. Le cinquième est écrit « 19587 5 », avec un petit blanc ; le septième « 8792963848 35 ».}
+
+que l'on peut aussi appliquer aux notes du chant qui respond a ces paroles.
+
+\marginal{Proposition XVI\textsuperscript{me} du 2\textsuperscript{me} liure des chants du pere Mersenne}
+\note{Le chiffre du livre est tracé comme un « y », ainsi qu'aux vues 9 à 18.}
+
+\section*{Vn nombre estant donné trouuer quel chant ou quelle diction tient le rang dud\textsuperscript{t}. nombre parmy les chants ou les dictions qui ont vne mesme quantité de notes ou de lettres}
+\note{Énoncé de l'écriture plus grande et plus posée des énoncés précédents.}
+
+L'on trouue quel chant tient le rang d'vn nombre donné entre ceux qui ont mesme quantité de notes, si l'on remarque premierem\textsuperscript{t}. qu'il doibt tousi\textsuperscript{rs}. rester quelque nombre a la fin des operations, afin que le quotient ne soit iamais plus grand que 21, car il faut adiouster a chasque quotient, excepté quand a la derniere diuision il pourra rester 22, parce qu'il ne faut rien adiouster a ce reste. Or Il faut tousi\textsuperscript{rs}. diuiser le nombre donné par celuy de la table qui se trouue prochainement moindre; et si l'on diuise le nombre de ceste table se rencontre, l'on aura le dernier chant du reste \uncertain{soit}; par exemple, si l'on trouue 10648, qui est le nombre des chants de trois notes, l'on aura trois fois le sol de \textsuperscript{D} la sol; \struck{car} ce qu'on trouue ce chant en diuisant 10648 par 484 dont le quotient est 22, et partant qu'il ne reste rien l'on met 21 qui est vn sol, ou la lettre Z; le reste 484 estant diuisé par 22 le quotient est encores 22 de sorte qu'il faut prendre 21 qui vaudra 22 a cause de l'vnité qu'il faut adiouster, et l'on a encores vn sol ou vn Z, il reste 22.
+\note{« adiouster a chasque quotient » : l'unité n'est pas écrite ; la phrase suivante la nomme. « et si l'on diuise le nombre de ceste table se rencontre » : ainsi écrit, la construction est incomplète. « du reste \uncertain{soit} » : les derniers mots de la ligne, lus avec doute. Le « D » de « D la sol » est suscrit. Le compte est juste : ZZZ $= 22 + 21 \times 22 + 21 \times 484 = 10648$.}
+
+Si le nombre donné se diuise exactem\textsuperscript{t}. sans aucun reste par le nombre pris dans la table, il faudroit mettre la note signifiee par le quotient sans y rien adiouster \& autant de D sol qu'il y est requis pour accomplir le nombre des notes dont le chant doibt estre composé: par exemple 8712 se diuise exactem\textsuperscript{t}. par 484 dont le quotient est 18 qui respond a A la mi re, apres lequel il faut mettre deux D sol.
+\note{$8712 = 18 \times 484$, exact ; et $17 \times 484 + 21 \times 22 + 22 = 8712$ : la note de rang 18 suivie de deux notes de rang 22, comme dit le texte.}
+
+\marginal{auquel il faut adiouster vn qui \uncertain{fera} 22}
+
+Mais Il faut icy remarquer deux choses, dont la premiere est que si l'on ne peut diuiser par tous les nombres de la table moindres que le premier diuiseur, \uncertain{ce} qu'ils se trouueront plus grands que le nombre a diuiser, il les faut passer en mettant G vt autant de fois que l'on aura passé, ce que l'on fait lors qu'en la diuision le diuiseur est plus grand que le nombre a diuiser.
+\note{La note marginale, précédée d'un signe d'insertion, est en regard des lignes 2 à 4 de ce paragraphe ; le signe correspondant n'a pas été retrouvé dans le texte, et elle se rapporte peut-être au paragraphe précédent (« il reste 22 »). « G vt » : un G suivi de deux lettres brèves, lu d'après le sens (la plus basse note, qui vaut zéro hors de la dernière place).}
+
+Or les exemples qui suiuent feront mieux comprendre tout cecy que de plus longs discours.
+\note{Le bas de la page est blanc.}
+
+\page{22}
+\note{Verso du feuillet coté « 8 » ; aucun chiffre en tête. Les calculs de la marge gauche sont donnés après chaque paragraphe qu'ils accompagnent.}
+
+Soit donc le nombre proposé 5157999 lequel diuisé par 5153632 donne B ou la re, estant adiouté 1 au quotient, que l'on ne peut diuiser par les deux diuiseurs suiuants 234256 et 10648 c'est pourquoy ie mets deux A, et puis ie le diuise par 484 le quotient est 9 qui donne L et reste 11 qui ne peut estre diuisé par 22, ie mets donc A et puis 11, M de sorte que la diction est \struck{balaam} baalam et pour balaam il faudroit 5249475.
+
+\[
+\begin{array}{r|l}
+5157999 & \underline{5153632} \\ & 1 \\
+4367 & \underline{484} \\ 11 & 9
+\end{array}
+\qquad
+\begin{array}{lr}
+\text{B} & 2 \\ \text{A} & 1 \\ \text{A} & 1 \\ \text{L} & 10 \\ \text{A} & 1 \\ \text{M} & 12
+\end{array}
+\qquad
+\begin{array}{r|l}
+5249475 & \underline{5153632} \\ & 1 \\
+95843 & \underline{10648} \\ 011 & 9
+\end{array}
+\qquad
+\begin{array}{lr}
+\text{B} & 2 \\ \text{A} & 1 \\ \text{L} & 10 \\ \text{A} & 1 \\ \text{A} & 1 \\ \text{M} & 12
+\end{array}
+\]
+\note{Calculs de la marge gauche, en regard du paragraphe. Les nombres sont justes : $5157999 = 5153632 + 9 \times 484 + 11$ donne BAALAM, et $5249475 = 5153632 + 9 \times 10648 + 11$ donne BALAAM, avec la règle de la proposition XV (la dernière lettre à sa valeur, les autres à un de moins). Dans les deux colonnes de lettres, M est coté 12, alors que M est la onzième lettre et que le texte dit « 11, M » ; dans la seconde colonne, le M est écrit sur une autre lettre, et l'avant-dernier chiffre de 95843 est surchargé.}
+
+La seconde chose qu'il faut remarquer est que, escriuant en ceste maniere ou chifre, s'il se rencontre des dictions qui commencent par vn ou plusieurs A, il faut obseruer de combien de lettres la diction est composee en mettant vn point apres le nombre, et puis vn chifre qui monstre la quantité de lettres, par exemple en ce nombre 7536.5 le 5 qui est apres la diction monstre qu'elle est composee de 5 lettres c'est pourquoy l'on deburoit diuiser led\textsuperscript{t}. nombre par 234256 puis qu'il est le 5\textsuperscript{me} de la progression geometrique de 22 qui commence a l'vnité et puis par 10648, mais parce que l'on ne peut ie mets deux A, et puis Ie le diuise par 484, le quotient est 15, i'adiouste vn pour auoir 16 c'est a dire R il reste 276 lequel diuisé par 22 donne 12 qui respond a O en y adioustant 1 et parce qu'il reste 12, la lettre N acheue la diction Aaron.
+
+\[
+\begin{array}{r|l}
+7536 & \underline{484} \\ 2696 & 15 \\ 276 & \underline{22} \\ 56 & 12 \\ 12 &
+\end{array}
+\qquad
+\begin{array}{lr}
+\text{A} & 1 \\ \text{A} & 1 \\ \text{R} & 16 \\ \text{O} & 13 \\ \text{N} & 12
+\end{array}
+\]
+\note{$7536 = 15 \times 484 + 276$ et $276 = 12 \times 22 + 12$ : exact, et AARON donne bien 7536 par la règle de la proposition XV. « 2696 » et « 56 » sont des restes partiels de la division posée ; le premier « A » de la colonne de lettres est écrit sur un « I ».}
+
+L'on trouuera par ceste methode que les nombres suiuants representent les paroles de dessous
+
+\begin{quote}
+18-2: \quad 142709: \quad 1056105: \quad 160793-5: \quad 76453537: \quad 104473-5: \quad 3177671-6.
+
+at \quad pius \quad Eneas \quad arces \quad quibus \quad Altus \quad Apollo
+\end{quote}
+\note{Virgile, \emph{Énéide} VI, 9. Les sept nombres, recalculés par la règle de la proposition XV, sont exacts (« Eneas » sans A initial donne 1056105) ; les quatre dictions qui commencent par A portent le trait et le nombre de leurs lettres.}
+
+Car les nombres qui ont vn trait et vn chifre apres eux signifient les dictions qui commencent par A, et le chifre qui suit le trait monstre combien la diction a de lettres
+
+\marginal{Autre methode pour dechifrer}
+
+Il y a encores vne autre methode de dechifrer ces nombres, a scauoir en leur adioustant la difference du rang qu'ils tiennent dans le nombre total des dictions, et de celuy qu'elles tiennent dans le nombre des dictions d'vne esgale quantité des lettres; or ceste difference est l'addition des nombres des dictions composees de moins de lettres que de celles dont Il est question.
+
+Par exemple, ce nombre 7272-4: a 4 lettres, i'adiouste le nombre des dictions de 3 et 2 et d'vne lettre a scauoir 10648, 484, et 22, dont la somme fait 11154, laquelle adioustee a 7272 fait en tout 18426; lequel estant diuisé par 10648 l'on a 1 pour le quotient reste 7778, que ie diuise par 484 le quotient est 16 et reste 34 que je diuise par 22 le quotient est vn et reste 12 c'est pourquoy ie prens la 1. et la 16 et puis la 1 et la 12 lettre, qui donnent la diction Aran.
+
+\[
+\begin{array}{r}
+10648 \\ 484 \\ 22 \\ \hline 11154 \\ 7272 \\ \hline 18426
+\end{array}
+\qquad
+\begin{array}{r|l}
+18426 & \underline{10648} \\ 7778 & 1 \\
+7778 & \underline{484} \\ 2938 & 16 \\ 34 & \underline{22} \\ 12 & 1
+\end{array}
+\qquad
+\begin{array}{r}
+1 \\ 16 \\ 1 \\ 12
+\end{array}
+\]
+\note{Toutes les opérations sont exactes ; 2938 est un reste partiel. ARAN vaut 7272 par la règle de la proposition XV et 18426 par celle de la proposition XIV : la différence 11154 est la somme $22 + 484 + 10648$, comme le dit le texte.}
+
+Si le nombre estoit 979, le diuiseur trouué 484 me fait cognoistre que ce nombre a trois lettres puis que 484 est \uncertain{vis a vis} de 3 dans la table: Il faut donc adiouster au nombre donné le nombre des
+
+\[
+\begin{array}{r}
+484 \\ 22 \\ 979 \\ \hline 1485
+\end{array}
+\]
+\note{« \uncertain{vis a vis} » : deux mots brefs, lus d'après le sens. Addition de la marge, exacte. La phrase continue à la vue 23.}
+
+\page{23}
+\note{En haut à droite, à l'encre, « 9 », de la même série ; aucun \texttt{folio} n'est écrit. Quatre lignes en tête de page, puis la page est blanche : ce qui s'y voit plus bas est la transparence de la vue 24.}
+
+dictions d'vne et de deux lettres qui sont 22 et 484 qui font ensemble 506 lesquels adioustez a 979 font 1485, qu'il faut diuiser par 484 le quotient est 3, reste 33 que ie diuise par 22 le quotient est vn et reste 11 et consequemment ceste diction est Cam
+
+\[
+\begin{array}{r|l}
+1485 & \underline{484} \\ 33 & 3 \\
+33 & \underline{22} \\ 11 & 1
+\end{array}
+\qquad
+\begin{array}{r}
+3 \\ 1 \\ 11
+\end{array}
+\]
+\note{Calculs de la marge gauche ; le premier chiffre de 1485 est surchargé. Tout est exact : $22 + 484 = 506$, $979 + 506 = 1485 = 3 \times 484 + 22 + 11$, soit C, A, M ; et CAM vaut bien 979 par la règle de la proposition XV. La proposition XVI s'achève ici ; le reste de la page est blanc.}
+
+\page{24}
+\note{Verso du feuillet coté « 9 » ; aucun chiffre en tête. Une nouvelle pièce commence ici, tirée cette fois du livre « de la voix ». Au bord droit, les débuts de lignes de la vue 25 (« 2 v », « 3 v »…) appartiennent à la page en regard.}
+
+\marginal{Propos. XII et \struck{\uncertain{XL}} XLVII du premier liure de la voix du p. Mersenne}
+\note{Le chiffre barré devant « XLVII » est de deux traits ; la lecture « XL » est douteuse.}
+
+\section*{A scauoir si l'on peut inuenter la meilleure langue de toutes les possibles pour expliquer les conceptions de l'esprit}
+\note{Énoncé de l'écriture plus grande des énoncés. Sous la seconde ligne, en plus petit, « Propos. XII. ».}
+
+L'on aura ceste langue si l'on fait les dictions les plus courtes de toutes celles qui se peuuent imaginer, ce sont les \struck{monosyllabes} monosyllabes d'vne, de deux, et de trois lettres et premierement les 22 lettres de nostre alfabet peuuent seruir de 22 dictions; ou si l'on veut ioindre les dix sept consonantes aux cinq voyelles l'on aura 85 dictions qui commenceront par les consonantes, et 85 si l'on commence par les voyelles, c'est a dire 170. Et par ainsy l'on aura toutes les dictions monosyllabes de 2 lettres, on trouuera \add{apres} celles de 3 et de 4 lettres; et si le nombre des choses est plus grand que des dictions, on prendra celles de deux syllabes qui feront vn tresgrand nombre
+
+\[
+\begin{array}{ccccccccc}
+\text{b} & \text{c} & \text{d} & \text{f} & \text{g} & \text{h} & \text{K} & \text{l} & \text{m} \\
+1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 \\[4pt]
+\text{n} & \text{p} & \text{q} & \text{r} & \text{s} & \text{t} & \text{x} & \text{z} & \\
+10 & 11 & 12 & 13 & 14 & 15 & 16 & 17 &
+\end{array}
+\]
+\note{« apres » est écrit au-dessus de la ligne, à la fin, sans signe d'insertion ; il est mis ici à la place que le sens lui donne, entre crochets d'éditeur. Dans la marge gauche, sous le titre, les dix-sept consonnes numérotées de 1 à 17, les deux dernières (x, z) d'une encre plus noire. $17 \times 5 = 85$ et $2 \times 85 = 170$ : exact.}
+
+\subsection*{Propos. XLVII du liure de la voix du p. Mersenne}
+
+Si l'on pouuoit inuenter vne langue dont les dictions eussent leur signification naturelle de sorte que tous les hommes entendissent la pensee des autres a leur seule prononciation sans en auoir apris la signification, \uncertain{comme} ils entendent que l'on se resiouit lors que l'on rit, et que l'on est triste quand l'on pleure, ceste langue seroit la meilleure de toutes les possibles: car elle feroit la mesme impression sur tous les auditeurs, que feroient les pensees de l'esprit si elles se pouuoient immediatem\textsuperscript{t}. communiquer entre les hommes \uncertain{comme} entre les anges. Mais pource que le son des paroles n'a pas \uncertain{aucun} tel rapport auec les choses naturelles, morales et surnaturelles, que leur seule prononciation nous puisse faire comprendre leur nature, ou leurs proprietes a cause que les sons et les mouuem\textsuperscript{ts}. ne sont pas des characteres attachez aux choses qu'ils representent, auant que les hommes ayent conuenu ensemble, et qu'ils leur ayent imposé telle signification qu'ils ont voulu, et que les noms qu'Adam a imposé aux animaux sont aussy indifferents de leur nature a signifier les pierres, ou les arbres, que les animaux, ce que l'on aduouera si l'on examine iudicieusem\textsuperscript{t}. les vocables hebreux ou chaldeans, que l'on tient auoir esté prononcez par Adam, puis que les lettres, les syllabes et leur prononciation sont indifferentes, et ne signifient autre chose que ce que nous voulons, Il faudroit \uncertain{voir si} l'art et l'esprit des hommes peut inuenter la meilleure langue de toutes les possibles
+\note{« Propos. XLVII … » est centré au-dessus du texte, comme un titre ; le premier mot de la ligne suivante n'a pas l'écriture des énoncés. « comme » (deux fois) : un mot bref et abrégé, lu d'après le sens. « \uncertain{aucun} » : lecture douteuse. « \uncertain{voir si} » : deux mots brefs en fin de ligne.}
+
+Ce qui ne peut arriuer si l'on ne suppose premierem\textsuperscript{t}. que la meilleure langue est celle qui explique les notions de l'esprit le plus briefuem\textsuperscript{t}. et le plus clairement. En apres que les dictions qui ont moins de lettres \struck{ou} ou moins de syllabes sont les plus courtes, et que la langue qui sera composee de dictions plus briefues sera la meilleure, puis qu'elle arriuera plustost au but que l'on se propose dans les langues, qui consiste a expliquer et à mettre au dehors ce que l'on a dans l'esprit
+
+Cela estant supposé ie dis que la meilleure langue de toutes les possibles doibt estre composee de toutes les dictions qui se peuuent f\textsuperscript{re} d'vne lettre, et puis de celles de deux, de trois, et de 4 lettres, iusques a ce qu'il y ait vn assez grand nombre de dictions pour exprimer toutes les choses qui se peuuent cognoistre, et dont on peut parler
+
+Mais Il n'est pas necess\textsuperscript{re} de monstrer le nombre des dictions qui se peuuent f\textsuperscript{re} d'vne, de deux, de trois, de quatre lettres et c\textsuperscript{a}. dautant que les tables qui monstrent le nombre et la diuersité des chants, seruent aussy pour scauoir combien Il y a de dictions dans les 22 lettres de l'alfabet considerees en toutes les manieres possibles; par exemple le 1\textsuperscript{er} nombre de la table generale de 22 notes monstre qu'il n'y a que 22 dictions d'vne lettre; et le second nombre monstre que l'on en peut f\textsuperscript{re} 484 de deux lettres; et le troisiesme que l'on en peut f\textsuperscript{re} 10648 de trois lettres; et consequemment que l'on peut f\textsuperscript{re} vne langue dont nulle diction ne surpassera le nombre de trois lettres, qui aura 11154 dictions toutes differentes
+
+\[
+\begin{array}{r}
+22 \\ 484 \\ 10648 \\ \hline 11154
+\end{array}
+\]
+\note{Addition de la marge gauche, exacte.}
+
+Mais parce qu'il y a plusieurs assemblages de consonantes dans la table susd\textsuperscript{e}.
+\note{La phrase continue à la vue 25.}
+
+\page{25}
+\note{En haut à droite, à l'encre, « 10 », de la même série ; aucun \texttt{folio} n'est écrit. La page continue la phrase de la vue 24.}
+
+qui ne peuuent estre prononcees, Il faut vser d'vne autre methode pour f\textsuperscript{re} toutes les dictions prononcables, afin qu'il n'y ayt rien de superflu. Ce qui se fait en deux manieres.
+
+Premierem\textsuperscript{t}. en supposant qu'il n'y ayt que 16 consonantes, a scauoir b, d, f, g, h, K, l, m, n, p, q, r, s, t, x, z. Car les lettres S et K peuuent seruir en tous les lieux ou l'on met c, et z en tous les lieux ou l'on met \ill{}s.
+\note{« met \ill{}s » : avant le \emph{s} final, une lettre noyée dans une tache d'encre. La liste compte bien seize consonnes.}
+
+Cela estant posé, si l'on vse d'vne voyele \ill{} \ill{} cinq voyelles ord\textsuperscript{res}, ie dis premierem\textsuperscript{t}. que l'on peut f\textsuperscript{re} 160 dictions d'vne seule voyelle, et d'vne consonante, et puis en prenant 2, 3, 4, ou 5 voyeles auec vne seule consonante, l'on peut f\textsuperscript{re} autant de dictions differentes, que l'on void dans la table qui est a la marge, lesquelles peuuent estre toutes prononcees, ce que l'on experimentera en ce vocable aeriee qui a cinq voyelles. Or l'on en peut f\textsuperscript{re} trois cens mille semblables, car l'on en peut f\textsuperscript{re} cinquante mille de 4 voyelles, et d'vne consonante qui seront semblables a ces deux dictions aerée, aimee et consequemment l'on peut f\textsuperscript{re} vne langue toute entiere d'vne seule consonante accompagnee de cinq voyelles, pourueu qu'elle n'ayt que 359360 dictions
+\note{« \ill{} \ill{} » : deux mots brefs avant « cinq voyelles ». « aeriee », « aerée » : lus tels qu'écrits.}
+
+\[
+\begin{array}{lr}
+\text{vne consonante auec} & \\
+\text{vne voyelle} & 160 \\
+\text{2 voyelles} & 1200 \\
+\text{3 voyelles} & 8000 \\
+\text{4 voyelles} & 50000 \\
+\text{5 voyelles} & 300000 \\ \hline
+\text{somme totale} & 359360
+\end{array}
+\]
+\note{La table de la marge gauche, encadrée. Chaque nombre est $16 \times 5^{k} \times (k+1)$ pour $k$ voyelles (la consonne peut occuper chacune des $k+1$ places) : 160, 1200, 8000, 50000, 300000, tous exacts, et la somme 359360 est exacte.}
+
+Voyez en apres la methode de f\textsuperscript{re} ces tables en la seconde maniere de trouuer toutes les dictions prononcables en apres \ill{} que l'on \ill{} 19 consonnes et 10 voyelles en la deuxiesme page qui suit celle cy \uncertain{en ceste} marque \textbf{AA}
+\note{La marque est faite de deux A liés, d'une encre plus noire ; elle renvoie à la vue 27 ou au-delà (« la deuxiesme page qui suit »). Deux mots brefs n'ont pas été lus.}
+
+Et si l'on veut vn plus grand nombre de dictions et que l'on vueille vser de deux consonantes semblables, ou differentes l'on fera 3840 dictions auec vne seule voyelle, et deux consonantes, dont Il y en aura 160 d'inutiles a raison qu'elles ne se peuuent prononcer: \uncertain{comme} bba, abb: 38400 auec deux voyelles, dont Il y en aura 800 d'inutiles, \uncertain{comme} bbaa, ou aabb: auec trois voyelles Il y en aura 320000, mais 4000 seront inutiles semblables a bbaaa; et si l'on vse de 4 voyelles l'on aura 2400000 dictions, c'est a dire plus de deux millions, qui surpassent la multitude des dictions de la langue la plus feconde du monde, \struck{l'on en aura 1680000} car il n'y en a que 20000 d'inutiles, et si l'on y ioint cinq voyelles, l'on en aura 16800000, dont Il y en a 100000 d'inutiles ainsy qu'il se void par ceste table qui suit:
+
+\[
+\begin{array}{l|r|r}
+ & \text{Deux consonantes auec} & \text{Inutiles} \\ \hline
+\text{Auec vne voyelle} & 3840 & 160 \\
+\text{Auec deux voyelles} & 38400 & 800 \\
+\text{Auec trois voyelle} & 320000 & 4000 \\
+\text{Auec quatre voyelles} & 2400000 & 20000 \\
+\text{Auec cinq voyelles} & 16800000 & 100000 \\ \hline
+ & 19562240 & 124960
+\end{array}
+\]
+\note{Deux consonnes (256 couples) et $k$ voyelles donnent $256 \times 5^{k} \times \binom{k+2}{2}$ dictions : 3840, 38400, 320000, 2400000, 16800000, tous exacts. Les « inutiles » sont celles qui commencent ou finissent par deux consonnes semblables, $16 \times 5^{k} \times 2$ : 160, 800, 4000, 20000, 100000, exacts. Les deux sommes, 19562240 et 124960, sont exactes. Une tache d'encre touche les derniers zéros de 320000 et de 2400000.}
+
+L'autre maniere qui suit est tres generale, et contient toutes les manieres possibles de prononcer: car elle a 19 consones, et 10 voyelles, qui font le nombre de 29 characteres: car outre les cinq voyelles ord\textsuperscript{res} Il y en a cinq autres, a raison que la voyelle e se prononce en trois facons, a scauoir comme le scheua des hebreux, lequel est semblable aux deux points que nous appellons comma: et qui respond a l'e feminin, qui s'entend fort peu comme l'on void a la fin de ceste diction francoise Commande: l'autre se prononce auec vn accent aigu, comme il arriue a la fin de ceste autre diction malgré: et le troisiesme se prononce entre l'a et l'e, comme l'on void au premier e de ceste diction fete, que l'on escrit ordinairement auec s, feste quoy qu'on ne la prononce nullement: cest e se trouue aussy dans ces dictions \uncertain{arrez}, \uncertain{prestez}, et en mille autres semblables. Les 3 autres voyelles sont composees de 2 lettres, quoy que l'on n'y entende quasi qu'vne. dont la premiere est au, que les francois prononcent ordinairem\textsuperscript{t}. comme vn double oo, ou plustost comme vn o long; la seconde est ou, dont les Canadois et les autres sauuages d'Amerique vsent souuent
+\note{« fete » : l'\emph{e} porte un signe suscrit. La phrase continue à la vue 26.}
+
+\page{26}
+\note{Verso du feuillet coté « 10 » ; aucun chiffre en tête. Dans la marge gauche, à mi-hauteur, au-dessus d'un coin de papier déchiré et replié, « 10. » à l'encre : peut-être le chiffre du feuillet vu par transparence ou reporté, peut-être un renvoi au « 10 vocales » qui suit deux lignes plus bas ; il n'est pas compté.}
+
+a la fin de leurs dictions; et la troisiesme est eu, comme Il se void en la derniere syllabe de la diction dieu; de sorte qu'il faut necessairem\textsuperscript{t}. mettre ces dix voyelles a, e é ê, i, o, u, au, ou, eu afin qu'il n'y ayt nulle diction que l'on ne puisse escrire comme elle se prononce
+
+\marginal{a, e, é, ê, i, o, u, au, ou, eu}
+
+Quant aux dyphthongues et tryphthongues, elles sont composees des voyelles precedentes, c'est pourquoy ie ne les adiouste pas icy, ce sont oe, et oei, et les autres que i'ay rapportees dans le 13 article de la 57 question de la \struck{gen} genese que ie rapporte icy auec l'alfabet que Iean Antoine du baif a \struck{fait} composé
+\note{« i'ay rapportees » : la première personne est celle du texte copié ; les \emph{Quaestiones in Genesim} sont de Mersenne, que le copiste ne nomme pas ici.}
+
+\begin{quote}
+Condidit sequens alfabetum Ioannes Antonius Baifius, vt gallica metra graecorum instar conderet.
+
+10 vocales. a. e. è. ę. i. o. $\omega$. u. 8. \struck{\ill{}} υ. i. eu
+
+19 consonantes b. ç. d. f. v. K. j. h. K. l. \struck{\ill{}} ł. m. n. ŋ. p. r. s. z. t.
+
+11 Dyphthongi ai. e$\omega$. ei. ia. ię. iè. io. i$\omega$. œ. aę. ui
+
+2 Tryphtongi \struck{aei oęi} aei, oęi.
+
+Vocales breues e. o.
+
+Vocales longae ę. $\omega$. υ
+
+\textit{vocales} Ancipites a. è. i. u. 8.
+\end{quote}
+\note{L'alphabet de Baïf a des signes propres ; ils sont rendus par les lettres les plus proches : è pour un \emph{e} à crochet, ę pour un \emph{e} à queue, $\omega$ pour un \emph{o} ouvert en forme d'oméga, « 8 » pour le signe en huit (\emph{ou}), υ pour un \emph{v} arrondi suivi de « i. eu » (\emph{id est} eu), ł pour un \emph{l} barré (l mouillé), ŋ pour un \emph{n} à queue. Le premier « K » des consonnes porte un petit « g » au-dessus ; le second est le \emph{k}. Les mots barrés de la ligne des voyelles et de celle des consonnes sont recouverts d'encre. Les comptes sont justes : 10 voyelles, 19 consonnes, 11 diphtongues. « vocales » de la dernière ligne est écrit dans la marge, devant « Ancipites ».}
+
+Il y a 19 consonantes qui sont necessaires pour prononcer toutes sortes de vocables a scauoir b. ç. d. f. v. g. h. j. K. l. ł. m. n. ñ. p. r. s. z. t
+\note{Au-dessus du \emph{g}, « K ou » ; au-dessus du \emph{ñ}, « ou » et un signe : variantes de l'auteur.}
+
+Où il faut remarquer plusieurs choses
+
+Premierem\textsuperscript{t}. que le ç ne sert qu'a prononcer les syllabes que l'on escrit par ch, qui est vne forte aspiration et que ce que l'on escrit ordinairem\textsuperscript{t}. en ceste maniere ca. et qui se prononce Ka, se doibt escrire auec K, qui se prononce fortem\textsuperscript{t}. auec toutes les voyelles; et lors qu'il se prononce ça comme si l'on escriuoit sa, Il faut l'escrire auec S, qui se prononce de mesme facon auec toutes les voyelles tant au commencem\textsuperscript{t}. qu'au milieu, et a la fin des dictions: car l'on vze de Z en tous les lieux où S se prononce doucem\textsuperscript{t}. et mollem\textsuperscript{t}., comme en ceste diction aize au lieu d'aise
+
+Le K sert encore au lieu de q. ioint a l'u, lequel on met apres, lors qu'il faut prononcer les dictions semblables a la coniunction latine quare
+
+D'abondant Il y a deux l. et deux n., dont les vnes se prononcent plus fortem\textsuperscript{t}. et les autres plus mollement: c'est pourquoy l'on appelle les vnes dures, comme elles sont en ces dictions, lamour, et naiue, et les autres molles, grasses et mignonnes, comme l'on void en les vocables, oreille et magnifique, car la lettre L que l'on a accoustumé de doubler, et la lettre n, deuant laquelle on met vng g, se prononcent mollement: et il faut distinguer leurs characteres, (puis qu'ils ont vn autre son) comme font les espagnols qui mettent vne barre sur $\overline{\text{n}}$ pour signifier qu'il faut la prononcer doucement et mollem\textsuperscript{t}. comme l'on fait la syllabe francoise gnon dans ces \struck{deux} deux dictions compagnon et mignon.
+\note{« comme elles sont » : lu d'après le sens ; « lamour », « naiue » : lus tels qu'écrits.}
+
+Cela estant supposé, l'on void combien l'on peut f\textsuperscript{re} de dictions differentes d'vne, de deux, de trois, et de quatre lettres, et c\textsuperscript{a}. dans la table A, qui suit, laquelle monstre en combien de manieres les 19 consonnes peuuent estre variees, si l'on les prend toutes vne a vne, deux a deux, trois a trois, quatre a quatre, et cinq a cinq: mais parce que ces conionctions de consonnes ne peuuent seruir a f\textsuperscript{re} les dictions, si l'on n'y mesle des voyelles: la seconde table B fait voir combien l'on peut faire de dictions d'vne consonne, lors qu'il est permis d'vser d'vne, de deux, de trois, de quatre, ou de cinq voyelles prises dans les dix voyelles,
+
+\[
+\begin{array}{l|r|c}
+\text{A} & 19 & 1 \\
+ & 361 & 2 \\
+ & 6859 & 3 \\
+ & 130321 & 4 \\
+ & 2476099 & 5 \\ \hline
+ & 2613659 &
+\end{array}
+\]
+\note{La table A, encadrée, dans la marge gauche : les puissances de 19, de $19^{1}$ à $19^{5}$, toutes exactes, et leur somme 2613659, exacte. La phrase continue à la vue 29 : les vues 27 et 28 sont une grande table montée entre les deux pages.}
+
+\page{28}
+\note{Grande table sur une feuille à part, montée entre les vues 26 et 29 et dépliée ; son dos, qui porte à l'encre le chiffre « 11 » de la série des feuillets, est la vue 27. En haut à gauche, un « 11 » à l'envers transparaît du dos. La table est d'une main posée, aux chiffres soignés, chaque chiffre dans une case d'une grille tracée à l'encre, les nombres alignés à droite en escalier ; la colonne de droite, séparée par un double trait, numérote les lignes de 1 à 30.}
+
+Table Generalle de Dixneuf Consonnes
+
+\[
+\begin{array}{r|r}
+19 & 1 \\
+361 & 2 \\
+6859 & 3 \\
+130321 & 4 \\
+2476099 & 5 \\
+47045881 & 6 \\
+893871739 & 7 \\
+16983563041 & 8 \\
+322687697779 & 9 \\
+6131066257801 & 10 \\
+116490258898219 & 11 \\
+2213314919066161 & 12 \\
+42052983462257059 & 13 \\
+799006685782884121 & 14 \\
+15181127029874798299 & 15 \\
+288441413567621167681 & 16 \\
+5480386857784802185939 & 17 \\
+104127350297911241532841 & 18 \\
+1978419655660313589123979 & 19 \\
+37589973457545958193355601 & 20 \\
+714209495693373205673756419 & 21 \\
+13569980418174090907801371961 & 22 \\
+257829627945307727248226067259 & 23 \\
+4898762930960846817716295277921 & 24 \\
+93076495688256089536609610280499 & 25 \\
+1768453418076865701195582595329481 & 26 \\
+33600614943460448322716069311260139 & 27 \\
+638411683925748518131605316913942641 & 28 \\
+12129821994589221844500501021364910179 & 29 \\
+230466617897195215045509519405933293401 & 30 \\
+\end{array}
+\]
+\note{Les nombres sont les puissances de 19, de $19^{1}$ à $19^{30}$ : le nombre des assemblages des dix-neuf consonnes prises une à une, deux à deux, et ainsi de suite, comme la table A de la vue 26 pour les cinq premières. Tous les chiffres ont été lus un à un au fort grossissement et comparés aux puissances recalculées : les trente nombres sont exacts. Quelques chiffres sont repassés d'une encre plus noire (ligne 13, le cinquième chiffre ; ligne 20, les deux premiers). La table n'est pas appelée par son nom dans le texte des vues 21 à 40.}
+
+\page{29}
+\note{En haut à droite, à l'encre, « 12 », le second chiffre écrit sur un autre ou repassé ; de la même série (« 11 » est au dos de la table, vue 27). Aucun \texttt{folio} n'est écrit. La page reprend la phrase interrompue au bas de la vue 26 (la table des vues 27--28 est reliée entre les deux). Au bord gauche, le bord d'une autre feuille montée.}
+
+\[
+\begin{array}{l|r|c}
+\text{vne consonne auec} & & \text{voyelles} \\
+\text{B} & 380 & 1 \\
+ & 5700 & 2 \\
+ & 76000 & 3 \\
+ & 950000 & 4 \\
+ & 11400000 & 5 \\ \hline
+ & 12432080 &
+\end{array}
+\]
+\note{La table B, encadrée, en haut de la marge gauche. Chaque nombre est $19 \times 10^{k} \times (k+1)$ pour $k$ voyelles : 380, 5700, 76000, 950000, 11400000, tous exacts ; la somme 12432080 est exacte.}
+
+desquelles i'ay parlé cy dessus, dont il n'y en a nulle qui ne soit vtile, c'est a dire qui ne puisse estre prononcee.
+
+Or l'vsage de ces deux tables est si aisé, qu'il n'est pas besoing de l'expliquer: car la premiere colomne de la 1\textsuperscript{ere} table marquee A monstre le nombre des differentes conionctions des 19 consonnes precedentes; et la seconde colomne monstre combien l'on prend de consonnes a chasque diction
+\note{« colomne » et « marquee A » sont écrits au-dessus de la ligne, avec un signe d'insertion.}
+
+La premiere colomne de la seconde table marquee B monstre le nombre des dictions qui sont faites d'vne consonne iointe auec les voyelles; et la seconde enseigne combien Il y a de voyelles a chasq. diction
+
+La troisiesme table marquee C. est aussy facile que les autres, ou l'on void a la 1\textsuperscript{ere} colomne le nombre des dictions de deux consonnes, ausquelles on ioint vne, 2, 3, 4, ou 5 voyelles ainsy qu'il se void a la seconde colomne: mais parce qu'on ne peut proferer deux fois vne mesme consonne au commencement ou a la fin d'vn mot: i'ay marqué vis a vis de chasque nombre de ce \struck{nombre} des dictions de deux consonantes combien Il y en a d'inutiles
+
+\[
+\begin{array}{l|r|c|r}
+\text{Deux consonnes auec} & & \text{voyelles} & \text{mots inutiles} \\
+\text{C} & 10830 & 1 & 380 \\
+ & 216600 & 2 & 3800 \\
+ & 3610000 & 3 & 38000 \\
+ & 54150000 & 4 & 380000 \\
+ & 758500000 & 5 & 3800000 \\ \hline
+ & 816487430 & & 4222180
+\end{array}
+\]
+\note{La table C, encadrée, à droite du texte. Deux consonnes (361 couples) et $k$ voyelles donnent $361 \times 10^{k} \times \binom{k+2}{2}$ dictions : 10830, 216600, 3610000, 54150000 sont exacts, mais pour cinq voyelles le calcul donne 758100000, et la table porte 758500000 ; la somme 816487430 est juste pour les nombres écrits (avec le nombre exact elle serait 816087430). Les inutiles, $19 \times 10^{k} \times 2$, sont exacts, et leur somme 4222180 aussi.}
+
+\[
+\begin{array}{l|r|c|r}
+\text{Trois consones auec} & & \text{voyelles} & \text{mots inutiles} \\
+\text{D} & 274360 & 1 & 7600 \\
+ & 6859000 & 2 & 115400 \\
+ & 137180000 & 3 & \\
+ & 2400650000 & 4 & \\
+ & 38910400000 & 5 & \\ \hline
+ & 41455363360 & &
+\end{array}
+\]
+\note{La table D, encadrée, sous la précédente. Trois consonnes (6859) et $k$ voyelles donnent $6859 \times 10^{k} \times \binom{k+3}{3}$ dictions : 274360, 6859000, 137180000, 2400650000 sont exacts ; pour cinq voyelles le calcul donne 38410400000, et la table porte 38910400000. La somme 41455363360 est juste pour les nombres écrits (avec le nombre exact, 40955363360). Le « 8 » de 137180000 est repassé. Seules deux cases d'inutiles sont remplies, 7600 et 115400 ; la règle n'en est pas donnée et le calcul de la table C ($19 \times 10^{k} \times 2$) ne les redonne pas.}
+
+La quatriesme et derniere table marquee D, monstre le nombre des dictions que l'on peut f\textsuperscript{re} de trois consonnes meslees auec vne, deux, trois, 4 ou cinq voyelles; et parce que ce nombre est assez grand pour f\textsuperscript{re} telle langue que l'on voudra, pourueu qu'elle n'aye que trente sept billions de vocables, Il n'est pas necess\textsuperscript{re} de passer outre
+\note{« trente sept billions » : « sept » est écrit au-dessus de la ligne ; la table D en totalise plus de quarante et un.}
+
+\marginal{Methode de faire les tables precedentes tant en ceste page qu'aux \struck{\ill{}} deux pages precedentes cottez \textbf{AA}}
+\note{C'est la marque « AA » appelée à la vue 25 (« en la deuxiesme page qui suit celle cy ») : les pages qui suivent la vue 25 sont la vue 26 et, la table des vues 27--28 mise à part, la vue 29.}
+
+Or si l'on veut poursuiure toute la table iusques aux dictions de 19 consonnes Il faut suiure la mesme methode dont ie me suis seruy pour f\textsuperscript{re} les tables precedentes, qui consiste premierem\textsuperscript{t}. a prendre le nombre des variations de 3, 4, 5 et c\textsuperscript{a}. consonnes, telles que l'on les void dans la 1\textsuperscript{ere} table marquee A: par exemple s'il y a trois consonnes, il faut prendre 6859: secondem\textsuperscript{t}. il faut adiouster autant de zeros que l'on met de voyelles auec les trois consonnes parce que le nombre total des voyelles est icy dix de sorte que multipliant 10 par 10, vne fois ne fait qu'adiouster \struck{vn} deux zero, et chasque multiplication vn zero mais si c'estoit vn autre nombre de voyelles par exemple cinq et qu'il y eut 4 \struck{\ill{}} voyelles il faudroit multiplier 5 par 5 fait 25, puis le produit qui est 25 par 5 pour auoir 125 et led\textsuperscript{t}. produit par 5 pour auoir 625 par lequel \uncertain{dernier} nombre il faudroit multiplier la variation des consonnes ainsy que \uncertain{vous} les pouuez esprouuer aux tables de la premiere maniere de trouuer toutes les dictions possibles lors qu'il n'y a que seize consonantes en la deuxiesme page precedente.
+\note{« deux » est écrit au-dessus de « vn » barré. La « deuxiesme page precedente » est la vue 25, où sont les tables à seize consonnes et cinq voyelles.}
+
+Par exemple, s'il y a trois consonnes, et trois voyelles l'on aura ce nombre 6859000. troisiesme Il faut multiplier ce nombre par la combination ord\textsuperscript{re} des lettres qui est icy vingt par l'addition de six lettres, dans lesquelles Il y a trois lettres d'vne sorte, et trois autres d'vne autre, car puis que six est la combination du ternaire, Il faut multiplier 6 par 6 qui donne 36 dautant qu'il y en a 3 d'vne sorte et 3 d'vne autre, et par ce nombre 36 faut diuiser la combination de six choses differentes, c'est a dire 720, dont le quotient est 20 par lequel comme i'ay dit il faut multiplier 6859000 nombre cy deuant trouué et le produit sera 137180000. qui est le nombre des dictions possibles faites de trois consonnes et de trois voyelles, comme l'on void dans la quatriesme table marquee D
+\note{$720 / 36 = 20$ et $6859000 \times 20 = 137180000$ : exact.}
+
+\page{30}
+\note{Verso du feuillet coté « 12 » ; aucun chiffre en tête (un trait pâle en haut à gauche est la transparence du recto). Un petit trou dans le coin supérieur gauche.}
+
+Ie veux encores donner les dictions de quatre et de cinq \struck{voyelles} consonnes iointes auec vne, deux, trois, quatre, ou cinq voyelles, afin qu'il n'y ayt nulle langue qui \struck{n'en} n'ayt vne trop grande \struck{multit} multitude de vocables
+
+\[
+\begin{array}{l|r}
+\text{Dictions de 4 consonnes} & \\
+\text{Auec vne voyelle} & 6516050 \\
+\text{Auec 2} & 195481500 \\
+\text{Auec 3} & 4561235000 \\
+\text{Auec 4} & 91224700000 \\
+\text{Auec 5} & 1642044600000 \\ \hline
+ & 1738032532550
+\end{array}
+\qquad
+\begin{array}{l|r}
+\text{Dictions de 5 consonnes} & \\
+\text{auec vne voyelle} & 148565940 \\
+\text{auec 2} & 5199807900 \\
+\text{Auec 3} & 138661544000 \\
+\text{auec 4} & 3119884740000 \\
+\text{auec 5} & 62397694800000 \\ \hline
+ & 65661589457840
+\end{array}
+\]
+\note{Deux tables encadrées côte à côte. Quatre consonnes ($19^{4} = 130321$) et $k$ voyelles donnent $130321 \times 10^{k} \times \binom{k+4}{4}$ dictions, cinq consonnes ($19^{5} = 2476099$) $2476099 \times 10^{k} \times \binom{k+5}{5}$ : les dix nombres sont exacts, et les deux sommes 1738032532550 et 65661589457840 aussi. La première somme est écrite sous le cadre, avec un point après le septième chiffre et quelques chiffres repassés.}
+
+Et encores que ie n'aye mis que les dictions de cinq consonnes auec autant de voyelles ie veux neantmoins donner la methode de trouuer toutes les autres dictions qui peuuent estre composees de 19 consonnes, et de dix voyelles: ce que i'expliqueray par le nombre de dix consonnes, et autant de voyelles. Je dis donc que si la diction \struck{de} a vingt lettres, a scauoir \struck{de} dix consonnes et 10 voyelles, qu'il faut poursuiure la multiplication des consonnes par 19, iusques a ce que l'on ayt dix nombres, et que l'on ayt fait neuf multiplications, dont le produit sera 6131066257801. en apres il faut adiouster 10 zero a ce nombre, a raison des dix voyelles; et finalem\textsuperscript{t}. il faut multiplier ce nombre par la combination ord\textsuperscript{re} de vingt choses diuisee par le quarré de celle de 10 choses dont le quotient sera 184756, par lequel il faut multiplier led\textsuperscript{t}. nombre trouué 61310662578010000000000 et le nombre cherché sera 11327512775262815560000000000
+\note{$19^{10} = 6131066257801$, $20! / (10!)^{2} = 184756$ et $6131066257801 \times 184756 = 1132751277526281556$, suivi des dix zéros : exact. Le produit est écrit avec un blanc avant les zéros et terminé par une barre oblique.}
+
+Mais s'il n'y auoit que 8 voyelles, il faudroit seulem\textsuperscript{t}. adiouster huit zero au nombre susd\textsuperscript{t}., et multiplier ce nombre par la combination ord\textsuperscript{re} de 18 diuisee par le produit de la combination de 10 qui est 3628800 multiplié par la combination de 8, qui est 40320, à raison des dix consonnes et des huit voyelles
+\note{$10! = 3628800$ et $8! = 40320$ : exact.}
+
+Finalem\textsuperscript{t}. si les dictions estoient de 30 consonnes, et de 20 voyelles, Il faudroit poursuiure la multiplication des consonnes par 19 iusques a ce que l'on eut 30 nombres c'est a dire qu'il faudroit f\textsuperscript{re} 29 multiplications, et adiouster 20 zero au produit a cause du nombre des voyelles, et puis il faudroit multiplier ce nombre par la combinaison ordinaire de 50 choses, qui est le nombre des lettres de la diction apres qu'elle aura esté diuisee par le produit de la combinaison de 30 choses et de celle de 20 choses qui sont les 30 consonantes et les vingt voyelles qui est le nombre des lettres des dictions de 50 lettres, et le quotient de lad\textsuperscript{te}. diuision sera le nombre par lequel il faut multiplier le nombre auquel on aura adiousté vingt zero. et le produit sera le nombre cherché de la quantité des dictions qui se peuuent f\textsuperscript{re} de 50 lettres dont il y en aura trente consonnes et 20 voyelles
+\note{Les trente nombres de cette multiplication par 19 sont ceux de la table des vues 27--28, qui va jusqu'à $19^{30}$. Le produit final n'est pas écrit.}
+
+Si l'on se veut contenter des seules voyelles pour f\textsuperscript{re} vne langue entiere, il est tresaisé de scauoir combien l'on aura de dictions, car 10 estant multiplié neuf fois donnera toutes les dictions d'vne, de 2, de 3, de 4 lettres et c\textsuperscript{a}. et parce que chasq. multiplication adiouste vn zero on aura 10000000000, c'est a dire dix billions de vocables qui surpassent toutes les dictions grecques, latines, hebraiques, et arabesques, comme Il est aisé de \struck{f\textsuperscript{re}} monstrer par la comparaison de ces dictions auec les autres encores que la plus grande de ces dictions faites des voyelles n'aye que dix lettres, et que plusieurs dictions grecques, ou latines ayent vingt deux lettres, comme l'on void dans la diction Constantinopolitanorum
+\note{« 10000000000 » est $10^{10}$, le nombre des dictions de dix voyelles seulement, non la somme de toutes les longueurs que la phrase annonce ; le texte dit « dix billions ». « Constantinopolitanorum » a bien vingt-deux lettres. Le reste de la page est blanc.}
+
+\page{31}
+\note{Recto sans chiffre : le coin supérieur droit, où la série porte son numéro (« 12 » à la vue 29, « 13 » à la vue 33), est taché et ne montre rien, même à contraste forcé. Aucun \texttt{folio} n'est écrit. Le texte ne reprend pas la dernière phrase de la vue 30 (qui finit au milieu de la page, le reste blanc) : il revient à la meilleure langue de la proposition XLVII et passe à une autre proposition.}
+
+\marginal{N\textsuperscript{a}.}
+
+Mais puis que i'ay monstré que la meilleure langue est celle qui a ses dictions plus courtes, d'autant qu'elle explique plus promptem\textsuperscript{t}. les pensees, et les notions de l'esprit, et qu'il est constant que les dictions ne peuuent signifier naturellem\textsuperscript{t}., mais seulem\textsuperscript{t}. par artifice, c'est a dire en vertu de la volonté, et de l'institution des hommes, il faut voir si les dictions les plus courtes de toutes les possibles peuuent estre mises en vsage dans tout le monde, et par quel moyen cela peut arriuer
+\note{« les pensees » : le mot est surchargé d'une encre plus noire.}
+
+Mais auparauant il faut remarquer que les dictions precedentes peuuent encores estre variees, et consequemment multipliees a raison des differents accents et des temps, c'est a dire des briefues et des longues, et de toutes les differentes mesures, des tons et des chants differents de la musique
+
+Or il est tresaisé de scauoir combien tel nombre d'accents que l'on voudra prendre augmente le nombre des dictions precedentes, car si, par exemple, l'on prononce chasq. diction auec 10 accents differents pour signifier 10 choses differentes il faut seulem\textsuperscript{t}. multiplier le nombre des dictions par 10: par exemple, si l'on adiouste ces dix accents aux dictions d'vne consonante, et de deux voyelles, dont le nombre est 5700, comme l'on void dans la seconde table marquee B, l'on aura 57000 dictions: mais ie reserue plus\textsuperscript{rs}. autres considerations pour la proposition suiuante
+\note{5700 est bien le deuxième nombre de la table B (vue 29), et $5700 \times 10 = 57000$.}
+
+\marginal{N\textsuperscript{a}}
+
+Il n'y a pourtant rien dans la proposition 48\textsuperscript{me} qui est la suiuante que des exemples de ce que dessus et la table generale de dix neuf consones qui est cy contre
+\note{Remarque du copiste, qui juge le livre qu'il extrait. « la table generale de dix neuf consones » est celle des vues 27--28 (« Table Generalle de Dixneuf Consonnes »), reliée aujourd'hui entre les vues 26 et 29 et non en regard de cette page.}
+
+Il faut seulement noter que \struck{les} \add{le nombre des} diuerses dictions composees de \struck{cinquante} \add{vingt} lettres \struck{de 30} \add{a scauoir de 10} consonnes et de 10 voyeles n'est pas si grand \struck{qu'il seroit si} que si l'on prenoit \struck{cinquante} \add{vingt} lettres dans \struck{la somme} \struck{\ill{} nombre} les 29 lettres que l'on suppose dans ceste proposition, dautant que dans les dictions \struck{de 10 consonnes et d} precedentes l'on est astraint a vn certain nombre de consonnes et de voyelles, et dans l'autre l'on peut prendre des seules voyelles ou des seules consonnes
+\note{Paragraphe très corrigé : les mots entre crochets d'éditeur sont écrits au-dessus de la ligne par l'auteur, au-dessus des mots barrés ; ils ne sont pas des ajouts de l'éditeur. La première rédaction parlait de dictions de cinquante lettres (30 consonnes, 20 voyelles), comme la fin de la vue 30. Le jugement est juste : $\binom{20}{10} \times 19^{10} \times 10^{10} < 29^{20}$.}
+
+\marginal{Propos. 2 du 1\textsuperscript{er} liure de la voix du P. Mersenne}
+
+\section*{Determiner si les sons \struck{les} de voix, c'est a dire les voyelles, les consonnes les syllabes, et les dictions peuuent auoir vn tel raport auec les choses signifiees, que l'on puisse former vne langue naturelle}
+\note{Énoncé de l'écriture plus grande des énoncés ; « de » est écrit au-dessus de « les » barré.}
+
+Si les lettres signifient quelque chose naturellem\textsuperscript{t}. lors qu'elles sont prononcees ou escrites, il semble que l'on en puisse composer des vocables pour f\textsuperscript{re} vne langue naturelle, puis que les langues sont composees de dictions, et les dictions de lettres comme de leurs elemens: or plusieurs ont remarqué qu'il y a des lettres propres pour signifier la douceur, et la rudesse, et les autres qualitez des corps, et des actions, et passions: car les deux voyelles a et o sont propres pour signifier ce qui est grand, et plein: et parce que a se prononce auec vne grande ouuerture de la bouche, elle signifie les choses ouuertes, et les actions dont on vse pour ouurir, et pour commencer quelque ouurage. On croit aussy que ceste voyelle signifie l'amour qui ouure le cœur des amans pour se respandre les vns dans les autres
+
+\marginal{a.}
+\note{« a. » est en marge, en regard de la phrase sur la voyelle \emph{a}. Le bas de la page est blanc.}
+
+\page{32}
+\note{Verso de la vue 31 ; aucun chiffre en tête. Une grosse tache d'encre au coin supérieur gauche. Les lettres de la marge gauche (e, I, o, v, f, S. x, L r, m, n) répètent chacune la lettre dont traite l'alinéa en regard ; elles ne sont données qu'ici. Deux petites taches d'encre dans la marge, en regard de l'alinéa sur I.}
+
+La voyelle e signifie les choses deliees, et subtiles, \struck{Le} et est propre pour exprimer le dueil et la douleur, parce que la bouche se resserre en la prononcant: voyele qui sert pour descrire la misere. elle est bonne encores pour representer \uncertain{l'ergo}
+\note{« \uncertain{l'ergo} » : dernier mot de l'alinéa, lu tel qu'il paraît, sans que le sens le confirme.}
+
+La voyelle I signifie les choses tres minces et tres petites \uncertain{de la} comme la diction minime qui a deux I et vn e, et qui consequemment est plus propre pour signifier l'humilité que nulle autre diction: elle exprime aussy ce qui est penetrant comme le foudre, car ce qui est subtil penetre plus aisem\textsuperscript{t}. comme fait la pluye
+
+La voyelle O sert pour exprimer les grandes passions, lors que la prononciation est longue, comme Il arriue en ces paroles, ô patria! ô tempora! ô mores! et pour representer les choses qui sont rondes, parce que la bouche se forme en rond lors qu'elle la prononce
+
+La voyele V signifie les choses obscures et cachees, si l'on suit la nature de sa prononciation. Je laisse plus\textsuperscript{rs}. autres choses que l'on pourroit \add{dire} des voyeles dont i'ay desia parlé ailleurs, afin d'adiouster quelque chose des consonnes, qui sont propres pour exprimer les choses qu'elles representent, ou auec qui elles ont du rapport: par exemple
+
+F est propre pour representer le vent, et le feu; de la vient la diction latine flo et plus\textsuperscript{rs}. autres semblables.
+
+La lettre S, et x composé de c. et S. sont propres pour signifier les choses qui ont quelque chose d'aspre, comme les vents, et les tempestes, particulierem\textsuperscript{t}. quand elle est adioustee a r \struck{\ill{}} comme en la diction \uncertain{strideo}
+\note{« r » est écrit au-dessus d'un mot barré.}
+
+L signifie les choses \uncertain{humbles}, molles, liquides, au lieu que r signifie les choses aspres, rudes, dures, et raboteuses, et les actions vehementes, et impetueuses: on l'appelle lettre canine
+
+M. signifie ce qui est grand comme les \uncertain{marsouins}, et plus\textsuperscript{rs}. autres choses semblables. et de la vient que les romains l'ont appellee \uncertain{magnum}, et que les poetes de la \uncertain{bonne} ne prononcent point ceste lettre parce qu'elle est rude, comme l'on void en ces mots, monstrum horrendum ingens
+\note{« monstrum horrendum ingens » : Virgile, \emph{Énéide} III, 658. Trois mots de l'alinéa sont lus avec doute.}
+
+N. a vne signification contraire, car elle est propre pour exprimer les choses noires, cachees et obscures: Je laisse les autres lettres dont chascun pourra parler aisem\textsuperscript{t}. par sa propre experience, car leur prononciation monstre euidemment a quoy elles sont propres
+
+Quant aux syllabes et aux dictions composees des voyelles et des consonnes qui se suiuent de telle maniere qu'elles se prononcent doucem\textsuperscript{t}. et aisem\textsuperscript{t}., elles sont propres pour exprimer les choses douces, egales, et polyes: et les autres, dont la prononciation est rude et difficile sont propres pour signifier les choses dures et fascheuses. Or il suffit d'auoir touché ceste difficulté, parce que les grammairiens et les rhetoriciens en traictent plus au long, comme l'on peut voir dans Quintilien, Scaliger au 4 de sa poetique, Lipse, Sturmius, Keckerman, Vossius, et plusieurs autres.
+\note{Au-dessus de « qu'elles », deux mots suscrits (« qu'quand » ?), non intégrés.}
+
+L'on peut aussy considerer les vers dont les poetes ont vsé pour representer
+\note{La phrase continue à la vue 33.}
+
+\page{33}
+\note{En haut à droite, à l'encre, « 13 », de la même série ; aucun \texttt{folio} n'est écrit. Une tache d'encre au coin. La page continue la phrase de la vue 32.}
+
+au vif et au naturel ce qu'ils ont descrit, comme quand Virgile represente vn cheual qui court
+
+\begin{quote}
+Quadrupedante putrem sonitu quatit vngula campum
+\end{quote}
+
+Et Homere represente vne espee qui se rompt, dans le 3\textsuperscript{me} de l'Iliade
+
+\begin{quote}
+τριχθά τε \uncertain{καὶ} τετραχθὰ διατρυφὲν ἔκπεσε χειρός
+\end{quote}
+\note{Le vers de Virgile est \emph{Énéide} VIII, 596 ; « Quadrupedante » est écrit sur un premier essai surchargé. Le vers grec (\emph{Iliade} III, 363) est en capitales et minuscules mêlées, d'une main lente ; le deuxième mot est tracé comme « δαι », lu « καὶ » avec doute ; les accents sont donnés tels qu'ils se lisent.}
+
+Scaliger a rapporté les plus beaux vers de Virgile et d'Homere dans le 5 liure de sa poetique, ou il les compare tous deux ensemble, dont l'on peut tirer de l'esclaircissem\textsuperscript{t}. pour la langue naturelle, si elle est possible
+
+Je n'estime pas qu'il y ait aucune langue naturelle, si ce n'est que l'on die que les dictions qui se prononcent tardiuement, et qui ont plusieurs syllabes, signifient naturellem\textsuperscript{t}. les actions longues, et tardiues, et que ce que i'ay dit des lettres soit suffisant pour seruir de fondem\textsuperscript{t}. a vne langue naturelle, dont il seroit aisé de f\textsuperscript{re} la grammaire et le dictionnaire, si l'on vouloit la mettre en vsage: car toutes les dictions qui seroient composees des deux voyelles a et o, et des consonnes qui sonnent plus fort seroient destinees a exprimer les choses grandes, hautes, et esleuees; et celles que l'on composeroit des voyelles e, i, et u, signifieroient les actions, et les autres choses basses et rauallees
+
+\marginal{N\textsuperscript{a}}
+
+Si l'on desire scauoir les proprietes des voyelles et des consonnes Il faut voir le liure \struck{de} que Scaliger a fait des causes de la langue latine, Terentian, le dictionnaire de Martinius, les rhetoriciens qui ont traicté des lettres, et des syllabes, comme Vossius au 4 liure de ses institutions oratoires chapitre 2. Aristid. dans le 2 liure de la musique; et ce que i'en ay escrit dans le 4\textsuperscript{me} Article de la 57\textsuperscript{me} question sur la genese
+\note{« que » est écrit au-dessus de « de » barré.}
+
+\marginal{Articulus IV quaestionis LVII In genesim patris Mersennij}
+
+\subsection*{De pronuntiatione eorum quae canuntur et distincte audiri possint, et de litterarum, atque dictionum electione}
+\note{Titre centré, de l'écriture des énoncés ; « electione » est écrit au-dessus de la fin de la ligne. La note marginale identifie le passage latin qui suit comme l'article IV de la question LVII des \emph{Quaestiones in Genesim} de Mersenne.}
+
+Rebus ipsis conformari debet pronuntiatio, \ill{} \ill{} vbi vox quodammodo lata fluat, in certamine \ill{} totis viribus, et velut omnibus neruis intendi debet, atque sic in ira, et aspera, ac densa, et respiratione crebra; in inuidia facienda lentior, in blandiendo, fatendo, satisfaciendo, atque rogando lenis, leuis et summissa, in suadendo monendo, pollicitando, et in consolando grauis, in metu, et verecundia contracta, in adhortationibus fortis, in miseratione flexibilis, et flebilis, et consulto velut obscurior; quae licet Fabius oratori desideret, \uncertain{aliter} \uncertain{ergo} in musico requiri, si cantus perfectissime commouere, et finem suum assequatur.
+\note{Le latin est de la même main rapide, très abrégé (\emph{-ibus} en 9 suscrit, \emph{-que} en \emph{q;}) ; les abréviations sont résolues ici, ce qu'elles disent n'étant pas douteux, sauf où \texttt{uncertain} est posé. « Fabius » est Quintilien. Trois mots du début ne sont pas lus. La construction de la dernière proposition n'est pas sûre.}
+
+Itaque primo nobis spectanda veniunt, quae ad litteras attinent, ex quibus dictiones, voces, et cantilenae efficiuntur.
+
+\marginal{De virtute et significatione litterarum}
+
+Litterae vero sunt aut vocales, aut consonantes, aut ex vocalibus diphthongi compositae. Certum est autem quasdam vocales, atque consonantes aptiores esse, vt aliquid exempli gratia grandisonum et magnificum repraesentent, quam alias, de quibus \uncertain{sic} pauca dicam, constat litteram A optime exprimere, quod latum est, et clarum, ac illustre, ad quod littera O accedit, \uncertain{sic} \ill{} clari soni, licet per A vagiant infantes, pueri \uncertain{balbutiant} \ill{} et \ill{}; praesertim quod omnia \uncertain{hanc} litteram efferentes ga ga, et dolentes
+\marginal{A . O}
+\note{La phrase continue à la vue 34.}
+
+\page{34}
+\note{Verso du feuillet coté « 13 » ; aucun chiffre en tête (un trait pâle en haut à gauche est la transparence du recto). La page continue le latin de la vue 33 ; c'est, avec le bas de la vue 33, la partie la moins sûre de la lecture : la main est rapide et le latin très abrégé. Les signes d'accent et de quantité que le texte décrit sont dessinés dans la ligne ; ils sont rendus par les signes typographiques les plus proches.}
+
+ah, ah, cum autem in eadem dictione A et O reperiuntur, illustrius aliquid sonat, vt in lato, casto et c\textsuperscript{a}. grandius sonat, quam latus vel castus. Adde quod vocales \uncertain{eam} melius exprimant pro varijs consonantibus, quibus \uncertain{coniungentur}, sic enim r post A magnum quid sonat, \uncertain{parco}, arcus, non ita actus vel \uncertain{aptus}. Illustriorem etiam pronunciationem reduplicata consonans efficit, vt flamma, quam fama ob duplex m.
+
+\marginal{O.}
+
+O significat etiam gaudium, ouantes enim exultantes, sicut dolorem significamus addito h. oh. Verum obseruandum super vocalibus ab antiquis accentus quosdam fuisse collocatos, vt quilibet disceret quando eam vocalem longam esse, et quando breuem; sic enim \uncertain{verum} hanc (populus) aliter pronunciabant, cum arborem, aliter cum \uncertain{vrbem} significabat; quod duobus modis factum inuenio, vel in his lineolis — $\smile$ vtebantur. Vocant autem Martianus accentum animam vocis, et musicae seminarium, quapropter accentus minime debemus negligere, dum canimus, praesertim cum non desint, qui eos τόνους, et tenores vocant, ac si musicam ipsam constituerent. Itaque accentus vel \uncertain{prodit} \ill{} dictionem, et vocem, vel illam exprimit, vel longiorem duntaxat tollit, et demittit, ideoque dicitur acutus, grauis, aut circumflexus, acutus ita \ill{} ascendit ´, grauis descendit, circumflexus \uncertain{vtrosque} ad modum inuersi $\wedge$ vel antiqui signa graeci inuersi $\Omega$, quod nostro C simile fuisse dicitur, notari solet; quapropter Capella haec accentuum signa \ill{} appellauit, cui supino nota breuis syllabae \ill{} poterit $\smile$.
+\note{Les signes : un trait horizontal (longue) et un demi-cercle ouvert vers le haut (brève), rendus — et $\smile$ ; un accent aigu ; un chevron renversé et un signe en oméga renversé, rendus $\wedge$ et $\Omega$. « τόνους » est en grec dans la ligne.}
+
+Iam vero non accentu \struck{\ill{}} \add{linea} non vtimur, quem antiqui pro parte H sinistram ⊢, siue \uncertain{densum} pro dextram ⊣ notabant, quorum \ill{} H nunc significamus. Omitto notam coniunctionis, et disiunctionis, quibus iam non vtimur, aut certe \ill{} non omnino desint, quam pro spiritu leni graeci ita notant ’ dum aliquas litteras scribendo vel loquendo supprimimus, vt tanton' ne crimine dignum. et Mult' ill' et terris.
+\note{« linea » est écrit au-dessus d'un mot barré (entre crochets d'éditeur : ajout de l'auteur). Les deux moitiés de H sont dessinées ; elles sont rendues ⊢ et ⊣. « tanton' ne » : Virgile, \emph{Énéide} X, 668 ; « Mult' ill' et terris » : \emph{Énéide} I, 3, avec les élisions marquées par l'apostrophe.}
+
+Alio vero modo syllabas longas antiqui a breuibus distinguebant, idque litterae duplicis appositione, vt cum efferebant amaabam, faatum, maalum in \ill{} vt ab \uncertain{hoc} malo distinguerent. \uncertain{Foelix} quem pronunciationem certam, et \ill{} \ill{}, aliam vero breuem vnica vocali scribebant, vt sit tenuis, et correpta syllaba. Et quidem \ill{} notarum istarum restitui, alioquin in \ill{} ambiguum est, quando \ill{}, an legimus in praesenti, vel praeterito efferatur, an prima in palus, malus etc. sit longa, vel breuis? sunt qui voces istas Quotiens, vicensimus, formonsus et c\textsuperscript{a}. hinc natas esse putent, quod ita scriberent Quotiēs, vicēsimus, formōsus et c\textsuperscript{a}. vt \ill{} \ill{} illo longum iunioribus abbreuiatio visa fuerit. \ill{}, pronuntiatio certa \ill{} efficit. quapropter musici clare, et distincte singulas dictiones pronuntiare debent, et illis vocalibus in suis cantilenis vti, quae melius ad \uncertain{cum} accommodari possint, quam intendunt.
+\note{Dans « Quotiēs, vicēsimus, formōsus » la voyelle porte un trait suscrit (abréviation de la nasale), ce que l'exemple veut montrer.}
+
+\marginal{I}
+
+I in valet ad admirationem, vt \uncertain{hem}, sicut io ad triumphum, praeterea valet ad religionem, vt cum pij, vel dij efferuntur, et ad tractum designandum, vt it, \uncertain{nitis}, litora, \uncertain{eicere}, dicere, diripiunt Et c\textsuperscript{a}.
+\note{Le bas de la page est blanc.}
+
+\page{35}
+\note{En haut à droite, à l'encre, « 14 », de la même série ; aucun \texttt{folio} n'est écrit. La page continue le latin de l'article IV de la question LVII sur la Genèse (vues 33--34), lettre par lettre ; les lettres traitées sont répétées en marge (E, O, V, Diphtongi, R, L, f. S. Z, R. l., b. p. t. c. g. d. t.). Au bord gauche de la vue, une étroite bande de papier blanc (un onglet de montage) et la fin des lignes de la vue 34. La lecture de cette page est très incomplète : beaucoup de mots abrégés ne sont pas résolus et sont laissés illisibles.}
+
+\marginal{E}
+
+E potest esse signum gaudij vt cum dicimus euge, euoe et c\textsuperscript{a}. \ill{} vel dolorem \ill{}, vt in heu, hei, heu. E significat profunditatem, sicut I longitudinem, O rotunditatem, et A latitudinem. E ponitur saepe in iis, quae iudicium consultationem vel mediocrem \ill{} denotant; significat etiam humilitatem, et \ill{} in sequenti versu ponitur
+
+\begin{quote}
+Et petiere sibi, et voluere adiungere gentis
+\end{quote}
+
+Non desunt qui, qui E ambiguae inter I, et E pronuntient, imo et qui indifferenter quasi, vel quasi scribant, sicut aliquando nauebus pro nauibus occurrit, \ill{} \ill{} exprimit. Capella longum E \ill{} pronuntiandum ait, et breue, \ill{}. \ill{} \ill{} \ill{} pronuntiare I, vt E, et loquendo E accedere ad I. quod \ill{} scribunt pro ei quod est longum, vt \uncertain{amicieis}, \ill{} \ill{} pro \ill{}, \ill{} \ill{} omneis, naueis, \uncertain{balleis} \ill{}, pro omnes, naues, \uncertain{ballenae}. Alij pro \ill{} i duplicarunt, vt patet in optumus: et pluralem \ill{} pro ei scripserunt, puerei, illei \ill{} pro pueri, illi, vt distinguerent a genitiuo singulari pueri, et datiuo illi, qui cum non raro I magnum in fine dictionis posuerunt pro duplici I, vt otI pro otij, DIs pro diis
+\note{Le grand I final de « otI » et « DIs » est écrit en capitale dans la ligne.}
+
+\marginal{O.}
+
+Litteram O pari modo duplicarunt, vt aequiualet $\omega$ graeco, \ill{} hoc de arbore populus, \ill{} \ill{}. hinc \ill{} \ill{} \ill{}, \ill{}
+
+\marginal{V}
+
+\ill{} vocalis V, quae cum est longa \ill{} \ill{}, pronuntiatur vt ου graecum, \ill{} et Vau \ill{} hebraeorum, hinc pluit in praeterito sic efferetur plouit, quod Plautinus parasitus confirmat, dum ait
+
+\begin{quote}
+Tutu istic, inquam, vin' adferri noctuam
+
+Quae tu, tu, vsque dicat tibi?
+\end{quote}
+
+Noctuae vero nocturnae \ill{} est, quae, inquit Ausonius, \ill{} sonat V. quod vt melius significaret, duplici v. nonnumquam \ill{}, \ill{} \ill{} \ill{}, ius pro Ious. sed nec tam longum V pro ou \ill{} \ill{} \ill{}, \ill{} pro lumen \ill{}, \ill{} \ill{} \ill{} \ill{}, \struck{sonum} sonum pro sum. \ill{} \ill{} u pronuntiatum est, vt y, et vt o, vt y quando sonat \ill{}, \ill{} \ill{} \ill{} \ill{} i pro o in dictionibus fundus, dederunt, \ill{} et c\textsuperscript{a}. quapropter \ill{} \ill{} fondus, dedrom, \ill{}, adulescens et \ill{} adolescens. \ill{} \ill{} pro I, legimus in lachrumae, stupendia pro lachrymae, stipendia
+\note{Les vers de Plaute sont centrés, en écriture plus posée. Dans tout ce passage, les exemples sont en partie lisibles, la phrase qui les porte beaucoup moins.}
+
+\marginal{Diphtongi}
+
+De binis vocalibus sed diphthongis satis est, quod \uncertain{adoctae} \ill{} \ill{} vocalem \ill{} \ill{} \ill{} pronuntiari, sed partim, vt pronuntiatio velut \ill{} \ill{} audiatur, de quibus si plura volueris, lege Priscianum, et Lipsium cap. 11 de recta pronuntiatione latina
+
+\marginal{R}
+
+Superest vt nonnulla de consonantibus subiungamus, de quibus Lipsius \ill{}, sicut et Iulius \ill{} 4 \ill{}. cap. 47 \ill{} quam R. \ill{} \ill{} \ill{}, \ill{} \ill{} \ill{}, ideoque \ill{}, dum \ill{}, et horribiles \ill{} \ill{} \ill{}, \ill{} \ill{} litteram graecam \ill{} quintianus \ill{} \ill{} \ill{} dicere, \ill{} aliquid dicere
+
+\marginal{L}
+
+\ill{} L est littera mollis, et facilis vt in hoc versu patet
+
+\begin{quote}
+Mollia luteola pingit vaccinia caltha
+\end{quote}
+
+\marginal{f. S. Z \quad R. l. \quad b. p. t. c. g. d. t.}
+
+f est littera spiritu \ill{} \ill{} flatu \ill{}, \ill{} S; \ill{} Z, \ill{} R, n et l. tinniunt, b. p. t. c. g obscurius sonant. d \ill{} \ill{}, \ill{} facile, vt t. in fine pronuntiatur, sicut b \ill{}, quod b \ill{}, vt u \ill{}: \ill{} aliqui \ill{} pro bibere, obto pro opto, et c\textsuperscript{a}. dicunt. \ill{} \ill{} \ill{} \ill{}, \ill{} \ill{} \ill{} consonans m, n, b, g et c\textsuperscript{a}., \ill{} \ill{} vocalis e vel t, ac consonantes S, r, aut t, quibus \ill{} \ill{}
+\note{« Mollia luteola pingit vaccinia caltha » : Virgile, \emph{Bucoliques} II, 50, en écriture posée, centré. « \uncertain{adoctae} » : forme lue telle quelle. La phrase finale continue à la vue 36. Le bas de la page est blanc.}
+
+\page{36}
+\note{Verso du feuillet « 14 » ; pas de numéro. La page continue sans coupure le latin de l'article IV de la question LVII sur la Genèse (vues 33--35) : les consonnes et leurs effets (fin), puis les voyelles d'après un traité \emph{de musica}, puis les diphtongues. Aucune lettre marginale sur cette page, sauf le renvoi « N\textsuperscript{a} » et le nom d'Antonius Nebrissensis en bas à gauche. Comme pour la vue 35, la lecture est très incomplète.}
+
+formantur ac veluti sonora redduntur, tuba, tonitru, tundo, rumpo : \ill{} \ill{} \ill{} R, vel t quod sequitur, vt parco, orco, arcus, martis, \ill{} \ill{} \ill{} ante p. vt \ill{}, et ante b. vt orbem, ante m. arma, m et n. \ill{} b. plena sunt, verbo \uncertain{infandum}. quod et in aliis litteris deprehendere poteris, quae eo maiorem sonum \ill{} quo magis a sequentibus litteris \uncertain{iuuantur}, et \ill{} mollius sonat ante g \uncertain{plangere}, quam ante c anchora. Sic l ante m \ill{} mollius sonat, quam ante t alta : l ante m \ill{} \ill{}, \ill{} \ill{} denotat \ill{} et n. ante t, vt \uncertain{iuuentam}. Coniunctae consonantes nonnullae molliorem \ill{} vt ol, pl, fl, \ill{} placidus, \uncertain{fluctus} ; paulo fortiores sl. flatum, sic \ill{} fremitus, fragor ; mn. molle \ill{} omnia, st. signi stare, stupor, et violentiam denotat traho, contra \ill{} et ictu ponit ante oculos ; in multis mora significa\ill{} ob \ill{} difficultatem \ill{} \ill{} c. et s. vix.
+
+Videmus poetas \ill{} apte \ill{}, qui \ill{} optime \ill{}, ac veluti oculis subijciunt, \ill{} \ill{} \ill{} \ill{} a musica commoueri \ill{}.
+
+\uncertain{Aristides} lib. de musica loquens de vocalib. dicit. longae quidem magnificentiam \ill{} \ill{} dictionibus, breues autem et contractae demissum aliquid sapiunt. plura vero \ill{} de \ill{} vocalibus annotatione dignissima subiungo, quae \ill{} \ill{} \ill{} in compositione \ill{} decantandorum obseruari, mirabiles effectus \ill{} \ill{} vocales, quae grauiorem sonum \ill{}, quam \ill{} masculinae \ill{} \ill{}, aliae vero foemininae. Inter vocales longas ponitur ω, masculinae ω et α et magnificentiae, cum rotunditate, atque \ill{}, \ill{} \ill{} \ill{} \ill{} \ill{} \ill{} litteras axiomata geometrica obseruasse, quae \ill{} figuram rotundam \ill{} capaciorem, ac veluti magnificentiorem.
+
+Et quidem \ill{} magnum quod \ill{}, qui aliquod idioma \ill{}, \ill{} mathematicis \ill{} \ill{} \ill{} \ill{} \ill{} \ill{} \ill{} quid singulae dictiones, vel \ill{} litterae saltem \ill{} significare deberent \ill{} \ill{} a \ill{} ε, \ill{} ο \ill{} \ill{} masculum, \ill{} ε foemininum \ill{} \ill{} \ill{} \ill{} : at \ill{} \ill{} ad modulationem praestantissimum \ill{} \ill{} ad longum, et latum sonum aptum \ill{}. \ill{} \ill{} \ill{}, \ill{} foeminina \ill{} \ill{} \ill{} masculinum commutem, \ill{} \ill{} \ill{} \ill{} \ill{} foemininum \ill{} \ill{} masculinum \ill{} \ill{} \ill{} \ill{} η \ill{} \ill{} conuertunt.
+
+Diphthongi quae per ει efferuntur \ill{} sunt et omnino pathetici, atque effeminati, qui autem per ω efferuntur et masculae \ill{} \ill{} : in media \ill{} \ill{} \ill{} \ill{} \ill{} \ill{} \ill{} \ill{} \ill{} \ill{} \ill{} \ill{} natura.
+
+\ill{} a primis \ill{}, quod \ill{} \ill{} \ill{} \ill{} diphthongo \ill{} \ill{} \ill{} \ill{} per ε, secundum per α, tertium per η, quartum denique per ω. quae profecto satis superque ostendunt musicam tanta \ill{} \ill{} \ill{}, \ill{} quod \ill{}, \ill{} \ill{} compositis \ill{}, \ill{} \ill{} dictionem \ill{}, \ill{} \ill{} litteras \ill{}, quae ad affectus, quos musica commouere \ill{}, \ill{}, \ill{} \ill{} litteras a vel o longas \ill{} \ill{}, \ill{} quid magnificum sono \ill{} \ill{} \ill{} \ill{}. alia quae \ill{} \ill{} \ill{} \ill{} \ill{} \ill{} \ill{} \ill{} consonantibus \ill{}.
+
+\marginal{N\textsuperscript{a} Et Antonius Nebrissensis}
+\uncertain{Videatur} Antonius Nebrissensis \ill{} 1° de \ill{}, ac potestate litterarum, et 2° de \ill{} litterarum \ill{}.
+\note{Les lettres grecques (ω, α, ε, ο, η, ει) sont écrites en grec dans la ligne. Le renvoi « N\textsuperscript{a} » en marge, suivi d'« Et » en exposant, puis « Antonius Nebrissensis » répété à gauche de la dernière phrase, est de la même main que la page. Le paragraphe « Diphthongi… natura » se termine sur un mot seul, « natura », en début de ligne.}
+
+\page{37}
+\note{En haut à droite, à l'encre, « 15 », de la même série ; aucun \texttt{folio} n'est écrit. Nouvelle pièce : le titre est en marge, à gauche du premier paragraphe. Au bord gauche de la vue, la fin des lignes de la vue 36.}
+
+\marginal{De la preface au lecteur du liure de la voix}
+
+Il faudroit les monosyllabes Alemans, grecs et Latins, qui \uncertain{seruiroit} a \uncertain{mis} au commencem\textsuperscript{t}. de sa \uncertain{geographie}, qui monstre vn eschantillon de l'idiome du siecle, qu'il nomme \uncertain{sage}, et dont le langage seroit restitué par vne 47. proposition du liure \struck{des chants} de la voix quant aux dictions de la 48. prop., elles ne pourroient estre contenues en autant de rames de papier qu'il y a de grains de sable dans la mer.
+
+\struck{La 1\textsuperscript{re} page de} Le Liure des chants monstre tout ce qui depend des Combinaisons \struck{et est fort laborieuse} dans la 8\textsuperscript{me} pag. \uncertain{est} fort laborieuse, la 9\textsuperscript{me} apprend a chanter tout ce qui contient vt, re, mi, fa, sol, la. la 10\textsuperscript{me} monstre l'art des anagrammes des noms qui ont quelques lettres semblables, et la \uncertain{8\textsuperscript{me}} monstre celles qui sont toutes differentes : la 13\textsuperscript{me}, 14\textsuperscript{me}, 15\textsuperscript{me} et 16\textsuperscript{me} monstrent Liure \ill{} \ill{} de lecture, dont le dechiffrem\textsuperscript{t}. est impossible, si l'on n'est des disciples de l'algebre : et les autres enseignent en combien de manieres toutes sortes de chants peuuent estre variez en quelque nombre qu'on les puisse prendre. Quant a la 12 ou 13\textsuperscript{me} prop. elle enseigne la maniere de composer tel idiome que l'on voudra ; par exemple s'il estoit vray que la langue matrice, et celle dont les autres dependent, \ill{} \ill{} que de termes de 3 lettres, ce \ill{} arriue a l'hebraique, le 4 nombre de la table du tout ou les dictions possibles, monstre qu'il y a 10648 termes, ou mots primitifs dans cette Langue, qui ont tousiours trois lettres, quoy qu'il fust a propos d'y adiouster les 22 d'vne seule lettre, et les 484 de deux lettres, afin d'auoir le meilleur idiome de tous les possibles suiuant la 47 prop. du Liure de la voix, et d'augmenter le nombre des termes iusques a 11154 ausquelles il faudroit donner leurs propres significations. et s'il n'y a pas assez de dictions, il y faut adiouster celles de quatre lettres.
+\note{« \struck{La 1\textsuperscript{re} page de} » : barré d'un trait, « de » corrigé en « Le » au-dessus ; « et est fort laborieuse » est barré après « Combinaisons » et récrit après « 8\textsuperscript{me} pag. ». « la \uncertain{8\textsuperscript{me}} » : le chiffre en début de ligne est un 8 net, mais l'ordre (9\textsuperscript{e}, 10\textsuperscript{e}, puis 13\textsuperscript{e}--16\textsuperscript{e}) attendrait 11\textsuperscript{e} ou 12\textsuperscript{e} ; transcrit tel qu'écrit. « Liure » est ajouté au-dessus de la ligne. Calculs : $22^3 = 10648$, $22^2 = 484$, $22 + 484 + 10648 = 11154$, exacts ; ce sont les nombres de la vue 24. « le 4 nombre de la table » : $10648$ est le quatrième terme de la suite $1, 22, 484, 10648$.}
+
+Je n'ay pas voulu parler des differents characteres dont on peut vser pour auoir vne escriture belle, et reduire a cet idiome primitif, parce qu'il est aisé d'en inuenter tant que l'on voudra ; par exemple on peut se seruir des nombres, qui donneront 8877690 characteres, par lesquelz on signifiera autant de choses differentes, encores que l'on n'vse que des dix chiffres ordres, qui seruent pour conter depuis vn iusques a dix, de sorte que dix characteres feront l'alfabet entier de cette Langue, lequel seruira aussy bien aux Chinois qu'aux françois, et a toutes sortes de nations, car si l'on suppose que l'vnité signifie Dieu, c'est a dire l'estre independant et souuerain, et que les dix premiers nombres, a scauoir 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, signifient les dix perfections diuines et cet. chasque peuple lira cette escriture en sa propre Langue, c'est a dire que les grecs liront Θεός, les Juifs Adonai, les françois Dieu en voyant le 1\textsuperscript{er} nombre d'vn, et ainsy des autres choses. Je laisse les poinctz qui se peuuent mettre dessus, et a costé des nombres pour marquer les cas des noms, et les modes, les temps, et tout ce qui arriue aux differentes Conjugaisons des Verbes, qu'il est aisé de reduire a vne seule coniugaison, pour faciliter toutes sortes d'idiomes. On doit remarquer que tout ce que i'ay dit des dix premiers nombres peut estre accommodé aux dix 1\textsuperscript{ers} de chasque alfabet.
+\marginal{dit des dix charactheres}
+
+\marginal{N\textsuperscript{a} Je crois qu'il ya faute a ce nombre la 8877690 et je crois qu'il y doibt auoir 11111111110 ou bien 9864100. au lieu dud\textsuperscript{t}. 8877690. car si ce nombre estoit veritable il ne se seruiroit que de neuf caracteres bien que parle de dix et encores faudroit il que ce fut 3922632450. mais puis qu'il y a dix caracteres il faut que le vray nombre soit 11111111110 qui sont les dix caracteres de chiffre 1.2.3.4.5.6.7.8.9.0. car il faut qu'il y aye neuf multiplications de dix par soy mesme}
+\note{La note marginale « N\textsuperscript{a} … par soy mesme » court sur toute la hauteur de la marge gauche, à côté du paragraphe sur les nombres ; c'est la main du copiste qui commente (même « N\textsuperscript{a} » qu'aux vues 31, 33 et 36). Une seconde colonne marginale, plus près du texte, porte « dit des dix charactheres » à hauteur de « dix 1\textsuperscript{ers} de chasque alfabet » : sans doute une correction du texte (« aux dix 1\textsuperscript{ers} characteres »), placée ici en \texttt{marginal} faute de signe de renvoi. « 11111111110 » : dix bâtons puis un zéro, deux fois, comptés à la loupe.
+
+Calculs. Le nombre du texte, $8877690$, est le nombre des écritures de 1 à 10 chiffres tous différents dont le premier n'est pas 0, soit $\sum_{k=1}^{10} 9 \cdot \frac{9!}{(10-k)!} = 8877690$ : exact pour des nombres à chiffres distincts. Les nombres de la marge sont exacts aussi : $9864100 = \sum_{k=1}^{10} \frac{10!}{(10-k)!}$ (arrangements de 1 à 10 des dix chiffres, zéro compris en tête) ; $3922632450 = \sum_{k=1}^{10} 9^k$ (neuf caractères, répétitions permises, jusqu'à dix places) ; $11111111110 = \sum_{k=1}^{10} 10^k$ (dix caractères, répétitions permises). L'objection de la marge vient donc d'une autre règle de formation, non d'une erreur de calcul du texte.}
+
+Ceux qui voudront scauoir tous les mouuem\textsuperscript{ts}. ou les pieds \ill{} lesquelz chasque espece de danse peut estre faitte, \struck{et} trouueront les tables par \ill{} de la methode des chants toutes sortes de vers metriques, suiuant la maniere des grecs ; par exemple ce que l'on doibt chanter les odes de Pindare, d'Anacreon, et d'Horace et partant ceux qui \ill{} a ce dessein en donneront \uncertain{suffisam\textsuperscript{t}}. au publiq quand il leur plaira.
+
+\page{38}
+\note{Verso du feuillet « 15 » ; pas de numéro. La page termine la préface (premier paragraphe) puis donne, sous un titre en marge, un extrait de la proposition VII (« Propos. vij\textsuperscript{me} ») du livre de la voix. Au bord droit de la vue, le début des lignes de la vue 39.}
+
+\marginal{N\textsuperscript{a}}
+semblent a voir que les mouuem\textsuperscript{ts}. que j'ay attribué aux differentes especes des vers propres a danser, ou a chanter : car les marquant par les pieds metriques ne se rencontrent pas tousiours dans les exemples \uncertain{gardant} \uncertain{donc} plusieurs ou d'autres mouuem\textsuperscript{ts}. \uncertain{d'autant} que je monstre plusieurs d'autres exemples que ceux que j'ay mis, \uncertain{joint} que i'ay fait la \uncertain{conclusion}, mais il suffit que lesd\textsuperscript{ts}. mouuem\textsuperscript{ts}. puissent seruir aux mesmes especes.
+\note{Le premier mot de la page semble continuer la dernière phrase de la vue 37 ; la liaison n'est pas sûre. « N\textsuperscript{a} » en marge, à hauteur de la première ligne.}
+
+\marginal{Propos. vij\textsuperscript{me} du liure de la voix}
+\marginal{1}
+\section*{Les voix des animaux seruent pour signifier les passions de l'ame, mais elle ne signifie pas tousi\textsuperscript{rs}. le temperam\textsuperscript{t}. du corps.}
+\note{L'énoncé est décalé vers la droite, comme ceux des autres propositions ; « 1 » est écrit à gauche, contre la ligne. L'exposant « \textsuperscript{me} » de « vij » est ajouté au-dessus de « Propos. vij ».}
+
+L'experience enseigne la 1\textsuperscript{re} p\textsuperscript{tie}. de cette prop. ; car les oyseaux, les chiens, et les autres animaux font vn autre cry quand ilz se faschent, quilz se plaignent, ou quilz sont malades, que quand ilz se resiouissent, et se portent bien : et la voix est plus aiguë en la tristesse, et en la cholere, qu'en \ill{} des autres passions ; car la bile fait la voix aiguë, la melancholie, et le phlegme la font graue, et l'humeur sanguine la rend temperée de la sorte que l'aiguë \uncertain{respond} au feu, la graue a la terre et a l'eau, et la temperée a l'air.
+
+\uncertain{Gosselin} \ill{} la plus graue a Jupiter, qu'on appelle ὕπατος, c'est a dire souuerain, et de suite dans la main harmonique de Guy Aretin, dont \add{Saturne} gouuerne la seconde voix, la \add{Lune} la 3\textsuperscript{me}, \add{Mercure} la 4\textsuperscript{me}, \add{Vénus} la 5\textsuperscript{me}, le $\odot$ la 6\textsuperscript{me}, \add{Mars} la 7\textsuperscript{me}. \add{Jupiter} la 8\textsuperscript{me}, \add{Saturne} la 9\textsuperscript{me}, la \add{Lune} la 10\textsuperscript{me}, \add{Mercure} la 11\textsuperscript{me}, \add{Vénus} la 12\textsuperscript{me}, le $\odot$ la 13\textsuperscript{me}, \add{Mars} la 14\textsuperscript{me} et \add{Jupiter} la 15. Car il descend les planettes suiuant l'ordre qu'elles tiennent de la circonference au Centre et dispose les voix du Centre a la Circonference, c'est a dire qu'il descend de \add{Saturne} a la \add{Lune} et monte de l'vt iusques au la : de sorte que les voix les plus graues se rapportent aux planettes superieures, dont les cercles sont plus grands, et les plus aiguës aux planettes inferieures. A quoy il adiouste que les voix qui sont attribuées aux planettes benignes, c'est a dire a Jupiter et a Venus, font les parfaites consonances auec la voix la plus graue, ou la premiere, que celles qui rencontrent les planettes mediocrem\textsuperscript{t}. benignes, c'est a dire la Lune et Mercure, font les consonances imparfaites, et que celles qui rencontrent les planettes malignes, c'est a dire \add{Mars} et \add{Saturne} font les dissonances.
+\note{Les signes des planètes sont écrits dans la ligne ; ils sont rendus ici par leur nom entre crochets, et le soleil par $\odot$ (pratique de Fr. 12357). « Jupiter » et « Venus » en toutes lettres ne sont écrits ainsi qu'une fois, dans la phrase sur les planètes bénignes ; ailleurs, ce sont des signes. Le passage « de sorte que les voix les plus graues … planettes inferieures » est souligné. En marge, à hauteur de la liste des voix, une table de deux colonnes de nombres et une colonne de signes :
+\[
+\begin{array}{c|c|c}
+\text{Jupiter} & 1 & 8 \\
+\text{Saturne} & 2 & 9 \\
+\text{Lune} & 3 & 10 \\
+\text{Mercure} & 4 & 11 \\
+\text{Vénus} & 5 & 12 \\
+\odot & 6 & 13 \\
+\text{Mars} & 7 & 14
+\end{array}
+\]
+Elle s'accorde avec le texte : la voix la plus grave (la 1\textsuperscript{re}) est à Jupiter, chaque planète revient à 7 voix d'écart, et Jupiter prend aussi la 15\textsuperscript{e}. « \uncertain{Gosselin} » : premier mot de l'alinéa, lu d'après la forme. Sous la table, une seconde note du copiste : « N\textsuperscript{a} que cela n'est pas ». Elle vise sans doute l'attribution des voix, que la page ne discute pas davantage.}
+
+\marginal{N\textsuperscript{a} que cela n'est pas}
+
+Il dit encores que \add{Saturne} gouuerne les grandes voix qui sont enrouées, basses, et pesantes ; \add{Mars} les \uncertain{seditieuses}, qui sont aspres, \uncertain{facheuses}, et \uncertain{insolentes}, et que ces deux voix ne s'accordent jamais auec la premiere : que la \add{Lune} gouuerne les voix moyennes et p\textsuperscript{t}. la 3\textsuperscript{me}. \add{Mercure} les voix gayes, et plaines d'allegresse et p\textsuperscript{t}. la 5\textsuperscript{me}. \add{Vénus} les voix molles et lasciues et particul\textsuperscript{t}. la 5\textsuperscript{me}. \add{Jupiter} les douces et constantes et p\textsuperscript{t}. la 8\textsuperscript{me} et le $\odot$ et la \add{Lune} celles qui ont vne grace \uncertain{singuliere}.
+\note{« \add{Mercure} … la 5\textsuperscript{me}. \add{Vénus} … la 5\textsuperscript{me} » : le même chiffre 5 est écrit deux fois ; la table et la liste précédente donnent la 4\textsuperscript{e} à Mercure. Transcrit tel qu'écrit. La Lune est nommée deux fois (la 3\textsuperscript{e}, puis avec le soleil).}
+
+Quant aux voix differentes des animaux, il faudroit faire des particulieres obseruations pour scauoir si la voix des bœufs est plus aiguë que celle des autres lors qu'ilz sont en cholere, et qu'ilz sont emportez de quelqu'autre passion, et voir ce qu'il \ill{} congnoistre de leur temperam\textsuperscript{t}., ou du degré de leurs passions par leurs cris differentz, ou par leurs voix naturelles, dont on peut remarquer les interualles. par exemple, le Coucou fait vne tierce mineure en chantant dont la 1\textsuperscript{re} syllabe est plus aiguë que la seconde : et le mouglem\textsuperscript{t}. des \uncertain{vaches} est \uncertain{composé} de la diapason maieure, dont la 1\textsuperscript{re} partie est plus graue, et la seconde est la plus aiguë.
+
+\page{39}
+\note{En haut à droite, à l'encre, « 16 », de la même série ; aucun \texttt{folio} n'est écrit. Nouvelle pièce, dont le titre est en marge : la proposition XLIII du livre de la voix. Les ordres de consonnes sont numérotés en marge (1\textsuperscript{r}, 2\textsuperscript{me}… 5\textsuperscript{me}), les voyelles signalées par leur lettre (A, O, E, I, V). Au bord gauche de la vue, la fin des lignes de la vue 38.}
+
+\marginal{prop. XLIII du liure de la voix du pere Mersenne}
+\section*{Expliquer de quelz mouuem\textsuperscript{ts}. il faut remuer la langue ou les autres organes de la voix pour former les voyelles, les consonantes et les syllabes}
+\note{L'énoncé est écrit en trois lignes au milieu de la page, en tête ; le renvoi à la proposition XLIII est en marge, à sa gauche.}
+
+C'est vne chose aussy asseurée que la langue et les autres instrumens de la voix vsent de differents mouuem\textsuperscript{ts}. en prononçant les syllabes, et les lettres, qu'il est difficile de les expliquer, a raison que nous ne pouuons voir ces mouuemens, car encore que l'on experimente que la langue s'auance, et se retire, qu'elle s'enfle pour s'approcher du palais, et qu'elle s'abaisse pour former les voyelles, nous ne scauons pas de combien elle s'enfle, ou de combien elle s'allonge.
+
+L'on diuise toutes les lettres en voyelles, et en consonnes
+
+les Consonnes se subdiuisent en cinq ordres, \uncertain{suiuant} les Hebrieux
+
+\marginal{1\textsuperscript{r}}
+les labiales qu'ilz appellent Bumaph, parceque B, M, V, et P se prononcent auec les leures ; de la vient que plusieurs croyent, quoy qu'il se \uncertain{trompent}, que les perroquetz et les autres oyseaux qui parlent ne peuuent prononcer ces lettres, a raison qu'ilz n'ont point de leures
+
+\marginal{2\textsuperscript{me}}
+les autres s'appellent dentales, ou Zasthsarast, parceque Z, T, S, et R, ont besoing des dents pour estre prononcées ; et qu'il faut entendre des leures, car les oyseaux qui n'ont point de dents les prononcent aussy bien que les labiales, ce que l'on experimente, et consequemment ces parties ne sont pas necess\textsuperscript{res}. pour ces lettres.
+
+\marginal{3\textsuperscript{me}}
+le troisiesme ordre appartient aux lettres du palais que les Hebrieux appellent gicak, a raison que G, I, C, et K se prononcent auec le palais de la bouche :
+
+\marginal{4\textsuperscript{me}}
+les 4\textsuperscript{mes} \struck{prononcez} \uncertain{tiennent} \ill{} de la langue, ilz les appellent datlenats parceque \struck{d, l, n} D. T. L. et N se forment par le mouuem\textsuperscript{t}. de la langue.
+
+\marginal{5\textsuperscript{me}}
+Les 5\textsuperscript{mes} qu'ilz appellent gutturales, et ahhgang, parceque a, h, h, et gn, se prononcent du gosier, car ce sont quatre lettres d'aspiration
+\note{Les noms hébreux des cinq ordres sont lus d'après la forme : « Bumaph » (BUMP), « Zasthsarast » (ZSTR, la graphie est surchargée), « gicak » (GIKQ), « datlenats » (DTLN), « ahhgang » (aspiration). Dans la 2\textsuperscript{e} classe le texte écrit « Z, T, S, et R » ; dans la 4\textsuperscript{e}, « d, l, n » est barré et récrit « D. T. L. et N ». Dans la 5\textsuperscript{e}, les quatre lettres sont écrites « a, h, h, \uncertain{et} gn » ; la seconde est peut-être un \emph{ch}. « \struck{prononcez} » : « leur » est écrit au-dessus.}
+
+Il faut remarquer que les voyelles ne se forment que par la seule ouuerture du larynx, et de la glotte, qui n'a nulle autre vertu que de former les sons graues, et aigus, fortz et foybles, clairs et rauques : car les sons ne seroient nulle voyelle si l'on n'auoit point de langue
+
+\marginal{A}
+le plus simple abbaissement qui se fait au bout de la langue forme la voyelle A, lors qu'elle s'estend, et qu'elle soustient le sol
+
+\marginal{O}
+l'O se fait quasi par la mesme situation de la langue, car elle se retire et s'enfle fort peu vers le milieu du palais. mais les leures dont par \ill{} tant d'ouuerture pour faire l'A, que pour faire l'O, car elles se retraississent tant soit peu, et n'est pas possible de former l'O auec la mesme ouuerture des leures dont on vse pour former l'A. d'ou je conclus que les leures sont necess\textsuperscript{res}. pour former les voyelles, puis qu'il faut que la bouche s'ouure tant qu'elle peut pour former A, et que les deux leures facent la figure d'vne ouale pour former O.
+
+\marginal{E}
+Quant a l'e, la langue s'enfle et s'approche bien pres du palais pour la former, et la leure \struck{\ill{}} inferieure s'abaisse dauantage qu'a l'O et de sorte qu'elle estoit elle reprend sa situation naturelle, de sorte que les leures sont plus ouuertes a l'E qu'a l'O quoyque les dents ayent tousi\textsuperscript{rs}. mesme ouuerture
+
+\marginal{I}
+La langue touche au palais pour former I, et les leures sont leur ouuerture plus large qu'a la prononciation d'O
+
+\marginal{V}
+finalem\textsuperscript{t}. la langue fait quasi le mesme mouuem\textsuperscript{t}. en formant l'V \struck{\ill{}} qu'en formant l'E. quoy qu'elle touche vn peu plus le palais qu'en formant l'I. quant aux leures, elles retiennent la figure dont elles forment l'O et retraississent leur ouale
+\note{« la leure \struck{\ill{}} inferieure » : un mot barré sous une grosse tache d'encre. Les lettres marginales A, O, E, I, V repètent le sujet de chaque alinéa, comme à la vue 35.}
+
+\page{40}
+\note{Verso du feuillet « 16 » ; pas de numéro. Suite de la proposition XLIII (vue 39) : fin des voyelles, puis les consonnes, rangées en marge par lettre (B, M. P., F, X/CS, C/K, ph/f, h, Ch, C). La dernière ligne, sur le C, s'arrête au bas de la page ; la suite est à la vue 41 (feuillet « 17 », lot 3), qui commence au milieu de ce développement sur la formation des consonnes.}
+
+Si l'on chante en prononçant les voyelles on congnoistra mieux les mouuem\textsuperscript{ts}. que font les leures que l'on ne fait pas en parlant d'autant qu'en chantant ce mouuem\textsuperscript{t}. est plus sensible, ce qui est aussy a remarquer pour la formation des Consonnes
+
+On demande pourquoy il n'y a que cinq voyelles. On respond qu'il n'y a point d'autre raison de ce nombre, sinon parce que toutes les autres voyelles participent de ces cinq la, car s'il y en a quelque autre possible elle est entre A et l'vne des autres voyelles, a scauoir entre A et E, ou entre A et O ; A et I ; A et V et cet. de la vient que l'on peut former les mesmes voyelles en plusieurs manieres, ce qui arriue aux 3 ou 4 E françois, dont l'vn se prononce auec vne plus grande ouuerture des leures, et vne plus grande depression de la langue, a raison qu'il approche de l'A, et se peut escrire par ce charactere ē : lequel peut estre appellé masculin, parce que la prononciation est plus ferme, a raison de l'accent aigu que l'on luy donne, et se peut aussy é : et le dernier est le feminin qui s'entend fort peu, et qui se prononce comme le scheva des Hebrieux
+
+Les voyelles ont esté inuentées premier que les Consonnes car il appert par les articulations que les enfans commencent a \ill{} par les voyelles particulierem\textsuperscript{t}. par la lettre A.
+\note{« ce charactere ē » : un e surmonté d'un trait ; « é » : un e à l'accent aigu. Cf. les dix voyelles de la vue 25, où le scheva est déjà cité.}
+
+Les Consonnes se font par la compression de l'air qui est diuersem\textsuperscript{t}. batu, rompu, ou pressé par la langue, par les dents et par les leures ; car
+
+\marginal{B}
+le b se forme par les leures qui se pressent, et s'ouurent quasi en mesme temps, ce qui arriue semblablem\textsuperscript{t}. a M. et a P.
+
+\marginal{M. P.}
+
+\marginal{F}
+La lettre F se forme par la pression des dents superieures qui mordent \uncertain{vn peu} la leure inferieure : et parce que la prononciation de cette lettre commence par vne voyelle a scauoir par e, on la nomme demy voyelle, ce que l'on fait L, M, N, R. S pour la mesme raison.
+\note{« a M. et a P. » : le P. est recouvert d'une tache d'encre, lu d'après la marge « M. P. ».}
+
+\marginal{X \quad CS}
+\marginal{C \quad K}
+\marginal{\struck{ph} f \quad ph.}
+\marginal{h.}
+Il faut remarquer que toutes nos lettres ne sont pas necess\textsuperscript{res}., car l'on se peut seruir de CS au lieu de X, de C. au lieu de K, de ph. au lieu de f, l'on peut aussy quitter h. d'autant qu'elle n'est que d'aspiration, que l'on peut suppleer par l'accent aspré des grecs, qui se forme comme vne virgule renuersée en ceste sorte \textsuperscript{c}.
+
+Les Allemans ont encores retenu les lettres qui ont quasi vne semblable prononciation, a scauoir g. t. et p. qui se prononcent quasi comme c, d, b, \textsuperscript{t} car ceux qui ont d'vne langue plus rude, et qui ont la respiration et la voix plus forte, \uncertain{comme} les suisses et les alemans, prononcent p. pour b, t pour d, et c. pour g. ce qui tesmoigne vne grande egalité \uncertain{interne}. Ceux qui parlent gras et que les \uncertain{grecs} appellent traulos, changent aussy r en l, car au lieu de prononcer \uncertain{caual} il disent \struck{\ill{}} ou \uncertain{dlaual}. mais cette prononciation est l'vn des vices de la voix.
+\note{En marge, en face de ce paragraphe, deux colonnes : « X / C / \struck{ph} f / h. » et « CS / K / ph. ». Dans la première, « ph » est barré d'un trait épais avant « f ». « \textsuperscript{c} » : un petit c renversé au-dessus de la ligne, l'esprit rude. Dans « c, d, b, », un petit « t » est écrit au-dessus de la virgule finale. En marge à gauche de « il disent », un signe de renvoi et « Ch » : la lettre barrée sous la tache, dans la ligne, est peut-être « \uncertain{Chaual} » ; un renvoi « ^ » est écrit sous la ligne, à côté de la tache.}
+
+\marginal{Ch}
+
+La langue des alemans est propre pour la guerre, parce qu'elle est propre pour menacer, et pour reprimander
+
+L'espagnol est propre pour l'amour et pour parler a dieu a raison de sa grauité et de sa majesté
+
+L'Italien est propre pour l'eloquence et pour entretenir les dames
+
+Le françois est noble, et propre pour \uncertain{caresser} et pour faire des Complimens au \ill{} \ill{} \ill{}
+
+\marginal{C}
+Le C se fait par le mouuem\textsuperscript{t}. de la langue aux dents superieures, et toutes
+\note{La phrase s'arrête au bas de la page, au mot « toutes ». La vue 41 (lot 3) ne la reprend pas mot pour mot : elle commence par « les \uncertain{consones} changent selon le plus grand ou moindre effort des parties qui les forment », ce qui fait une suite possible (« et toutes les consones changent… »).}
+
+\end{document}

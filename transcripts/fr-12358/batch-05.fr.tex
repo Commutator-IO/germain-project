@@ -1,0 +1,500 @@
+% Français 12358, batch 5 — Gallica views 81–100.
+% Pass: Opus 5.5 (claude-opus-5-5), 2026-12-08 — first pass, unchecked against the views by a human.
+%
+% What the views are. Colour scans, portrait, one page per view, with the edge
+% of the facing leaf at the gutter. Every view was first looked at as a
+% thumbnail (the blank views also at stretched contrast); the written views
+% were read as four full-width bands at 2400 px, with tight crops for the
+% numbers, struck words, margins and tables. Read only from the local mirror.
+% \page{N} is always the view. Every number that can be computed (factorials,
+% powers, products, quotients, ranks of permutations, counts of intervals)
+% was recomputed; where the leaf and the arithmetic disagree the leaf is
+% transcribed and the disagreement noted.
+%
+% What the twenty views hold. A continuous fair copy, in French, of eight
+% propositions on the 40320 chants of the eight notes of the octave. View 81
+% does not start mid-text: it opens with « Premiere Proposition ».
+%   v. 81–82  Prop. I: all the chants of the eight notes, the seven species of
+%             octave and the twelve modes; 40320^8 and a quotient of 64!
+%             by it; table of chants of eight notes alike or different;
+%             arrangements 8 … 40320; powers of 8.
+%   v. 83–84  Prop. II: the clefs (twelve numbered staves), 282240 and
+%             483840 chants, 84 and 49 mains of paper; how the 40320 chants
+%             were written out « en 168 feuilles ».
+%   v. 85–86  Prop. III: the rank of a given chant (13706; a 10-note example,
+%             1256532); Corollaire.
+%   v. 87–89  Prop. IV: from a rank back to the chant (2166, 40272, 1203481).
+%   v. 90–91  Prop. V: how many of the 40320 chants hold octaves, sevenths,
+%             sixths, fifths, fourths — tables of counts.
+%   v. 92     Prop. VI: lexicographic order, next and previous chant.
+%   v. 93–94  Prop. VI continued: mains of paper for 9 to 15 notes; why the
+%             varieties grow (A B, A B C …); Corollaire on how often each note
+%             returns.
+%   v. 95–96  Prop. VII: uses of the varieties for practitioners. Prop. VIII:
+%             the table of combinations up to 64 — announced, not copied
+%             (« Lad^e table se trouuera a la page » with the page left blank).
+%   v. 97–100 Blank (v. 98 carries only an offset of v. 96). Not transcribed.
+%
+% The hand. One regular French cursive throughout, more even than the fast
+% cursive of batch 1: « & cæt » (set \&cat.), the pour-sign (p^r), co^e for
+% comme, ē for est, superscript endings (tous^rs, plus^rs, -em^t, ord^re,
+% necess^re, susd^s). Headings and some statements in a larger, more posed
+% script (v. 95), probably the same writer. The text speaks of « le R. pere
+% mersenne » in the third person (v. 84) but also in the first person of the
+% author (« i'ay donné … dans le 10^me chapitre du 3 liure de la verité des
+% sciences », v. 96): it is a copy. Spelling, u/v and abbreviations are kept;
+% long s is set s.
+%
+% Notation. Staves are described in notes, not transcribed note by note; the
+% bécarre is \natural. Margin sums and margin numbers are set with \marginal.
+%
+% Numbers on the leaves.
+%   - An ink series, top right of rectos: « 37 » (v. 81), « 38 » (v. 83),
+%     « 39 » (v. 85), « 40 » (v. 87), « 41 » (v. 89), « 42 » (v. 91),
+%     « 43 » (v. 93), « 44 » (v. 95, underlined). Penned, so given in notes
+%     and not as \folio. The certificate of v. 3 counts 44 leaves with
+%     ff. 33–36 blank; the agreement of this series with that count is not
+%     settled here. No pencilled or stamped foliation was seen on these views.
+%   - Every other figure is content.
+%
+% Model: Opus 5.5 (claude-opus-5-5).
+
+\documentclass[11pt,a4paper]{article}
+\input{../preamble/germain}
+
+\folder{fr-12358}
+\shelfmark{Français 12358}
+\batch{5}
+\pages{81}{100}
+\dating{1601-1700}
+\watermark{Lecture automatique\\non vérifiée}
+\foldertitle{Propositions extraites du « livre des chants du Père MERSENNE ».}
+
+\begin{document}
+
+\page{81}
+\note{En haut à droite, à l'encre, « 37 » ; aucun \texttt{folio} n'est écrit (voir l'en-tête). La vue commence par un titre et l'énoncé d'une proposition : ce n'est pas la suite d'un texte commencé avant. La main est une cursive plus régulière et plus lisible que celle des vues 9--18.}
+
+\section*{Premiere Proposition}
+
+\section*{Expliquer et descrire tous les chants qui peuuent estre faits des huit notes de l'octaue, et consequemment tous les airs qui se peuuent rencontrer dans les sept especes d'octaue et dans les douze modes}
+
+Encore que i'aye desia monstré combien l'on peut faire de chants differents de tel nombre de notes que l'on voudra, ie veux adiouster l'exemple de huit notes, d'autant qu'elles contiennent toute la musique, afin que ceux qui ont souuent besoing de composer des airs et des chants puissent faire tel nombre qu'ilz voudront sans se \uncertain{peyner} et sans estre de \uncertain{reditez} ou ilz sont ordinairem\textsuperscript{t}.
+\note{« sans estre de \uncertain{reditez} » : un signe en forme d'apostrophe est posé au-dessus de « estre » ; le mot suivant, de sept lettres environ, est lu avec doute, et la construction reste telle qu'elle se lit.}
+
+Or ie commence par le nombre des airs qui se peuuent faire de huit notes dont chacune soit huit fois repetee, afin que chasque air soit de 64 notes, dont l'on trouuera le nombre si l'on multiplie la Combination ord\textsuperscript{re}. de huit notes, qui est 40320 par soy mesme, et le produit encores par la mesme Combination, iusques a ce que l'on aye huit nombres, le premier y estant compris, c'est a dire iusques a ce que l'on aye fait sept multiplications, dont le dernier sera 6984964247141514123629140377600000000 par lequel il faut diuiser la Combination ord\textsuperscript{re}. de 64 notes pour auoir le nombre 31680056115005139624897139708645403888180759136000000 qui monstre le nombre des chants qui se peuuent faire de ces huit notes, lors qu'il est permis de repeter chasq. note iusques a 8 fois, c'est a dire huit fois l'vt, le re, le mi \&cat.
+\note{Le premier nombre est exact : $40320^{8} = 6984964247141514123629140377600000000$. Le second ne l'est pas : le quotient de $64!$ par $40320^{8}$ vaut 18165723931630806756964027928179555634194028454000000 (53 chiffres, comme celui de la page, mais d'autres chiffres) ; le nombre de la page, multiplié par $40320^{8}$, donnerait environ $2{,}213 \times 10^{89}$ au lieu de $64! \approx 1{,}269 \times 10^{89}$. La « Combination ordinaire » de 64 notes dont l'auteur se sert n'est pas écrite ici ; on ne peut dire où l'erreur est entrée. Les deux nombres sont suivis d'une barre oblique. « \&cat. » : ainsi abrégé (« et cætera »), ici et plus loin.}
+
+Mais quand il n'est pas permis d'vser de plus de 8 notes dans chasque chant, et que neantmoins l'on veut repeter vne ou plus\textsuperscript{rs} notes, 2, 3, ou 4 fois \&cat. par exemple, lors que l'on veut repeter 2 ou 3 fois l'vt, ou le re, ou le mi, ou le fa, ou le sol \&cat, la table suiuante monstre la multitude de chasq. chant, dont la premiere colomne a main droite monstre les chants qui repetent 2, ou plus\textsuperscript{rs} fois vne mesme note; et la seconde \uncertain{colomne} monstre le nombre des chants, dans lesquelz on repete 2, 3, ou plus\textsuperscript{rs} notes, 2, 3 ou plus\textsuperscript{rs} fois
+\note{« premiere colomne a main droite » : la table qui suit met en fait à gauche les chants où une seule note se répète. « la seconde \uncertain{colomne} » : le mot est abrégé.}
+
+\[
+\text{chants de huit notes differentes ou semblables}
+\]
+\[
+\begin{array}{r|l|r|l}
+40320 & \text{Toutes differentes} & & \text{parties differentes} \\
+ & & & \text{parties semblables} \\
+20160 & \text{2 semblables} & 10080 & 2.2.1.1.1.1. \\
+6720 & \text{3 semblables} & 5040 & 2.2.2.1.1. \\
+1660 & \text{4 semblables} & 2520 & 2.2.2.2 \\
+336 & \text{5 semblables} & 3360 & 2.3.1.1.1 \\
+56 & \text{6 semblables} & 1680 & 2.2.3.1. \\
+8 & \text{7 semblables} & 840 & 2.4.1.1. \\
+1 & \text{8 semblables} & 420 & 2.2.4. \\
+ & & 168 & 2.5.1. \\
+ & & 28 & 2.6. \\
+ & & 560 & 2.3.3. \\
+ & & 1120 & 3.3.1.1. \\
+ & & 280 & 3.4.1 \\
+ & & 56 & 3.5. \\
+ & & 70 & 4.4.
+\end{array}
+\]
+\note{Le titre de la table et ses en-têtes sont d'une écriture plus posée que le texte. La colonne de droite de chaque moitié donne les répétitions (« 2.2.1.1.1.1. » : deux notes doublées et quatre simples). Tous les nombres valent $8!$ divisé par le produit des factorielles des répétitions, et sont exacts, sauf « 1660 » (4 semblables), qui se lit nettement et doit valoir $8!/4! = 1680$. Une colonne vide sépare les deux moitiés. Au bas de la page, l'écriture de la vue suivante se voit en transparence.}
+
+\page{82}
+\note{Verso du feuillet coté « 37 » ; aucun chiffre en tête de page.}
+
+Si l'on prend les huit notes susd\textsuperscript{s}. toutes differentes, ou vne a vne, 2 a 2, 3 a 3, iusques a 8, l'on aura le nombre des chants, qui sont dans ceste 2 Table, dont les nombres qui sont a main gauche monstrent le nombre des chants, et les autres monstrent combien l'on prend de notes en chasq. chant.
+\note{« chasq. » est écrit dans la marge gauche, en tête de la dernière ligne.}
+
+\[
+\text{Table des chants tous differents de huit notes prises vne à vne, 2 à 2, \&cat.}
+\]
+\[
+\begin{array}{r|l}
+8 & 1. \\
+56 & 2 \\
+336 & 3 \\
+1680 & 4 \\
+6720 & 5 \\
+20160 & 6 \\
+40320 & \text{7 et 8}
+\end{array}
+\]
+\note{Le titre est de l'écriture posée de la table de la vue 81. Les nombres sont ceux des arrangements de $k$ notes prises parmi huit, $8!/(8-k)!$ : tous exacts. Le premier chiffre de 20160 est repassé.}
+
+Apres toutes ces Combinations il faut noter la generale, qui comprend toutes les autres car elle monstre combien l'on peut faire de chants de huit notes, lors qu'il est permis de les prendre toutes semblables, ou toutes differentes, ou parties semblables, et parties differentes, comme nous auons expliqué dans la table generale de vingt deux notes
+
+\[
+\text{Varieté generale de huit notes}
+\]
+\[
+\begin{array}{r|l}
+8 & 1 \\
+64 & 2 \\
+512 & 3 \\
+4096 & 4 \\
+32768 & 5 \\
+262144 & 6 \\
+2097152 & 7 \\
+16777216 & 8
+\end{array}
+\]
+\note{Les puissances de 8, de $8^{1}$ à $8^{8}$ : exactes. Comme la précédente, la table a une troisième colonne, vide.}
+
+J'ay icy voulu rapporter toutes ces varietez du nombre de huit, en faueur de tous les chants que l'on peut trouuer dans huit notes, encores qu'il soit facile de les trouuer par le moyen des reigles generales que i'ay expliquees dans vn autre lieu, ausquelles on peut adiouster la varieté qui vient des differentes especes de temps et de mesure, dont i'ay parlé ailleurs; ce qui est si aisé qu'il n'est pas necessaire d'en parler icy. c'est pourquoy ie veux proposer d'autres choses nouuelles sur le nombre de huit, afin de n'obmettre rien de tout ce qui peut donner de l'instruction et du contentement aux musiciens.
+\note{« en faueur de tous les chants » : la phrase est ainsi sur la page. Au bas de la page, la table de la vue 81 se voit en transparence.}
+
+\page{83}
+\note{En haut à droite, à l'encre, « 38 », de la même série que le « 37 » de la vue 81 ; aucun \texttt{folio} n'est écrit.}
+
+\section*{Seconde Proposition}
+
+\subsection*{Descrire tous les chants qui se peuuent faire des huit notes de l'octaue, lors que l'on les prend toutes huit dans chasque chant, et qu'il n'est pas permis de repeter 2, ou plusieurs fois vne note; c'est a dire donner tous les chants qui se peuuent faire de huit notes par la Combination ord\textsuperscript{re}. a scauoir 40320}
+
+Il est euident que huit notes, ou huit autres choses peuuent estre ioinctes differemment quarante mil trois cens vingt fois, encores qu'il ne soit pas permis de repeter vne note, 2, ou plusieurs fois, dont on ne peut apporter vne preuue plus certaine, et plus claire, que le denombrement desd\textsuperscript{s}. chants, qui sont icy descrits auec les notes ordinaires de la musique, afin que tous les praticiens se seruent de ceste grande varieté, pour trouuer, et pour composer toutes sortes de chants, qui se peuuent faire dans l'estendue de toutes sortes d'octaues, car encores que la Clef soit icy sur la premiere ligne d'en bas, afin de mettre les chants dans la premiere espece de l'octaue, l'on peut neantmoins commencer par telle note que l'on voudra; de sorte que l'exemple qui suit peut esgalem\textsuperscript{t}. seruir pour toutes sortes d'octaues, et consequemment pour tous les modes, comme ie demonstre dans ces lignes.
+\note{L'énoncé se termine par une barre oblique après « 40320 ».}
+
+\note{Deux portées de cinq lignes, divisées chacune en six cases par des barres et numérotées au-dessus de 1 à 12. Chaque case s'ouvre par une clef, chaque fois différente de place ou d'espèce (clefs d'\emph{ut}, de \emph{fa} et de \emph{sol} sur diverses lignes), et porte huit rondes montant par degrés conjoints, de la même figure dans les douze cases : l'octave écrite une fois, lue sous douze clefs.}
+
+sur \struck{les} lesquelles on void les 12 modes, et les sept especes d'octaue, sans qu'il soit besoing d'vn plus grand nombre de notes que de huit, car il faut seulem\textsuperscript{t}. changer les clefs, comme l'on void: ou si l'on ne veut point vser de clefs, il suffit de scauoir la note, par \struck{ou} laquelle l'on commence. Or si l'on prend les 7 especes d'octaues, dont la premiere fait le 1\textsuperscript{e}, et le 8\textsuperscript{me}. mode; la seconde, le 3\textsuperscript{me}. et le 10\textsuperscript{me} la 3\textsuperscript{me}, le 5\textsuperscript{me}, et le 12\textsuperscript{me}.; la quatriesme le 7\textsuperscript{me}; la Cinquiesme le 2\textsuperscript{me}. et le 9\textsuperscript{me}. la sixiesme, le 4\textsuperscript{me} et le 11\textsuperscript{me}, et la septiesme le 6\textsuperscript{me}. l'on aura 282240 chants dans cest exemple, quoy qu'il n'en exprime que la septiesme partie, car les changem\textsuperscript{ts}. de clefs font autant que si l'on escriuoit 7 fois les mesmes notes. Mais si l'on considere les 12 modes, l'on aura 483840 chants dans les huit notes qui suiuent, c'est a dire qu'elles seruiront autant que si l'on les repetoit 12 fois, et que les sept mains de papier contiennent autant que les 84 mains, a raison du changem\textsuperscript{t}. des clefs, quoy que l'on puisse escrire les 12 modes dans 49 mains de papier, a raison que le 1\textsuperscript{r} et le 8\textsuperscript{me}, le 2\textsuperscript{me} et le 9\textsuperscript{me}; le 3\textsuperscript{me} et le 10\textsuperscript{me}, le 4\textsuperscript{e} et le 11\textsuperscript{me}, et le 5\textsuperscript{me} et le 12\textsuperscript{me}, s'escriuent auec les mesmes clefs situees au mesme lieu: quant au 6\textsuperscript{me} et 7\textsuperscript{me} mode, leurs clefs ont leurs situations en des lieux differents, de sorte que toutes les clefs des 12 modes n'ont que 7 differentes situations, et consequemment, l'on chantera les chants de la premiere espece d'octaue, et du premier, et 8 mode par la premiere clef, qui est au commencement.
+\note{« lesquelles » : le premier mot, barré, est répété. « par \struck{ou} laquelle » : « laquelle » est écrit au-dessus de « ou » barré. Les nombres concordent : $282240 = 7 \times 40320$, $483840 = 12 \times 40320$, $84 = 12 \times 7$ et $49 = 7 \times 7$ mains, les 40320 chants tenant sept mains (voir la vue 84).}
+
+\page{84}
+\note{Verso du feuillet coté « 38 » ; aucun chiffre en tête de page. La phrase continue celle du bas de la vue 83.}
+
+des cinq lignes qui suiuent: l'on chantera \struck{ceux} ceux de la 5\textsuperscript{me} espece d'octaue, et du 2\textsuperscript{me} et 9\textsuperscript{me} mode par la 2\textsuperscript{me} clef: ceux de la 4\textsuperscript{me} espece d'octaue et du 7\textsuperscript{me} mode par la 3\textsuperscript{me} clef: ceux de la 2\textsuperscript{me} espece d'octaue et du 3\textsuperscript{me} et 10\textsuperscript{me} mode par la 4\textsuperscript{me} clef: ceux de la 6\textsuperscript{me} espece d'octaue et du 4\textsuperscript{me} et 11\textsuperscript{me} mode par la 5\textsuperscript{me} clef: ceux de la 3\textsuperscript{me} espece d'octaue et du 5\textsuperscript{me} et 12\textsuperscript{me} mode par la 6\textsuperscript{me} clef: et ceux de la \uncertain{4}\textsuperscript{me} espece d'octaue et du 7\textsuperscript{me} mode par la 7\textsuperscript{me} ou derniere clef.
+\note{Dans la marge gauche, en regard de ces lignes, une colonne de chiffres : 1, 5, 4, 2, 6, 3, 7 — les espèces d'octave dans l'ordre des clefs ; le 7 est repassé. Dans la dernière phrase, le chiffre de l'espèce est tracé à l'encre épaisse par-dessus un autre (un 4 sur un 7, ou l'inverse) ; la colonne de la marge et la vue 83 (« la septiesme le 6\textsuperscript{me} ») demandent la septième espèce, et la vue 83 le sixième mode, quand cette ligne porte « 7\textsuperscript{me} mode », comme la deuxième. Le « 5 » de « la 5\textsuperscript{me} clef » est surchargé.}
+
+\note{Une portée de cinq lignes divisée en sept cases, numérotées au-dessus « 1 2 7 4 5 6 7 » (le troisième chiffre lu tel qu'il est tracé ; la suite demande 3) ; chaque case porte une seule clef, à une hauteur différente : les sept situations des clefs dont parle le texte.}
+
+Icy se \uncertain{debuoient} escrire en nottes de musique les 40320 chants de l'octaue.
+
+le R. pere mersenne a fait escrire tous lesd\textsuperscript{s}. 40320 chants en 168 feuilles de papier en telle sorte que dans chasque feuille il y en a 240. c'est a scauoir 60 en chasque page qui est composee de 12 lignes et en chasque ligne il y en a cinq
+\note{Ces deux paragraphes sont de la main du texte, mais la phrase parle du « R. pere mersenne » à la troisième personne : celui qui écrit n'est pas l'auteur. Le compte est juste : $168 \times 240 = 40320$, $240 = 4 \times 60$, $60 = 12 \times 5$.}
+
+Or apres auoir apporté cest exemple \uncertain{tres} long de huit notes, ie veux adiouster plusieurs choses dont les musiciens pourront tirer du profit, et du contentement, a scauoir co\textsuperscript{e}. l'on peut dire le rang, et l'ordre que tient vn chant donné entre tous les chants; en second lieu vn nombre estant donné, comme il faut trouuer le chant qui luy respond: finalem\textsuperscript{t}. combien il y a de chants qui ayent l'interualle de l'octaue, et vne ou deux septiesmes, vne, 2, ou 3, sixiesmes; vne, 2, 3 ou 4 Cinquiesmes, et vne 2, 3, 4, ou 5 quartes \&cat.
+\note{Le bas de la page est blanc ; l'écriture de la vue 83 s'y voit en transparence.}
+
+\page{85}
+\note{En haut à droite, à l'encre, « 39 » ; aucun \texttt{folio} n'est écrit.}
+
+\section*{Troisiesme proposition}
+
+\subsection*{Vn chant estant donné trouuer le quantiesme il est dans la Combination ord\textsuperscript{re}.}
+
+Il faut premierem\textsuperscript{t}. scauoir de combien de notes le chant est composé. par exemple, si l'on suppose qu'il soit composé de huit notes comme est celuy cy.
+
+\note{Une portée de cinq lignes, une clef sur la ligne du bas, huit rondes et une double barre. Les notes ne sont pas transcrites une à une ; le texte qui suit les nomme : mi, mi, vt, fa, re, sol, fa, re.}
+
+La Combination ord\textsuperscript{re}. enseigne que l'on peut faire 40320 chants de ces huit notes: et si l'on oste la premiere note de ce chant, que les autres se peuuent varier en 5040 manieres: dont il s'ensuit que puisque chasque note demeurant au premier lieu l'on peut faire 5040 chants, que les deux premieres notes demeurant aussy, dans vn mesme lieu qu'il reste six notes qui se peuuent varier 720 fois et ainsy des autres.
+
+Cela estant posé il faut remarquer que cest air commence par mi, et consequemment qu'il y a 5040 vt, et autant de Re, qui le precedent; c'est pourquoy, il faut noter deux fois 5040; puis il faut conter 5040 p\textsuperscript{r} le second mi, et tout autant p\textsuperscript{r} chasque note, qui est soubs ce mi, a scauoir p\textsuperscript{r} vt, re, fa, sol, re, qui sont les cinq lieux ou l'on eust peu mettre la 2\textsuperscript{me} note, et partant il faut conter 5 fois 720, qui font 3600, qu'il faut mettre soubs 5040.
+\note{« lieux » est écrit au-dessus de la ligne. « conter 5040 p\textsuperscript{r} le second mi » : ainsi sur la page ; le calcul qui suit compte 720 pour chacune des cinq notes, et c'est 3600 que porte la marge. La seconde note du chant paraît être le mi aigu de l'octave (le septième degré), ce qui rendrait compte des cinq notes « soubs ce mi » ; cela n'est pas vérifié note à note sur la portée.}
+
+\marginal{$\begin{array}{r} 5040 \\ 5040 \\ 3600 \\ 24 \\ 2 \\ \hline 13706 \end{array}$}
+\note{Dans la marge gauche, l'addition des nombres du texte ; le « 3 » de 3600 est empâté. La somme est exacte.}
+
+La troisiesme note est vt, et parce que l'on ne le peut mettre plus bas, il le faut laisser; quoy que s'il eust esté a la 2\textsuperscript{me} ligne, ou dans quelque autre il eust fallu conter 120 fois, autant de fois, qu'il y eust eu de lignes ou l'on l'eust peu mettre
+
+La 4\textsuperscript{me} note est fa, et parce \struck{que} qu'au lieu dud\textsuperscript{t}. fa, l'on eust peu mettre lad\textsuperscript{t}. 4\textsuperscript{me} note au re, il faut conter 24 p\textsuperscript{r} led\textsuperscript{t}. lieu, qu'il faut mettre soubs 3600, d'autant qu'apres ce fa il y a 4 notes qui se peuuent varier en 24 manieres
+
+La 5\textsuperscript{me} note est re; qu'il faut obmettre, parce qu'il ne peut estre mis plus bas, et si l'on l'eust peu faire, il eust fallu conter six autant de fois.
+
+La 6\textsuperscript{me} note, est sol qui ne peut aussy estre mise plus bas, et si l'on l'eust peu f\textsuperscript{re}, l'on eust conté deux.
+
+Les 2 autres notes sont fa, re: et parce que l'on eust peu mettre re fa, il faut conter 2, a scauoir vn p\textsuperscript{r} re fa, et vn p\textsuperscript{r} fa, re: Or si l'on assemble tous ces nombres, l'on trouuera que le chant proposé est le 13706 chant des 40320, qui se peuuent faire de 8 notes
+\note{Le rang est juste : en comptant, pour chaque note, celles qui restent plus bas qu'elle, on a $2 \cdot 7! + 5 \cdot 6! + 0 + 1 \cdot 4! + 0 + 0 + 1 \cdot 1! = 13705$ chants avant celui-ci, qui est donc le 13706\textsuperscript{e} ; le « 2 » des deux dernières notes compte le chant lui-même.}
+
+Mais afin que la reigle soit generale, et que l'on puisse trouuer le lieu de chasque chant pris dans vn moindre, ou dans vn plus grand nombre de notes que huit, ie veux adiouster cest exemple d'vn chant de dix notes.
+
+\page{86}
+\note{Verso du feuillet coté « 39 » ; aucun chiffre en tête de page. La page s'ouvre sur l'exemple annoncé au bas de la vue 85.}
+
+\note{Une portée de cinq lignes, une clef de \emph{fa}, dix rondes et une double barre. Les notes ne sont pas transcrites une à une.}
+
+Desquelles l'on peut faire 3628800 chants differents: et parce que la premiere note de ce chant est au 4\textsuperscript{me} lieu, il faut multiplier la combination de 9 qui est 362880, par 3, car il faut tousiours multiplier par moins vn, si ce n'est lors que tout le reste des notes va de suite de haut en bas; or 362880 multiplié par 3, donne 1088640: et parce que la 2\textsuperscript{me} note de ce chant se pouuoit mettre en 4 lieux plus bas, il faut multiplier 40320, qui est la combination de 8 par 4, dont le produit est 161280, qu'il faut mettre soubs 1088640.
+\note{« haut » : les dernières lettres sont empâtées. $10! = 3628800$, $9! = 362880$, $3 \times 362880 = 1088640$, $4 \times 40320 = 161280$ : exacts.}
+
+La troisiesme note se pouuoit mettre en vn lieu plus bas, c'est pourquoy il faut mettre 5040 soubs 161280: la 4\textsuperscript{me} note se pouuoit mettre en deux lieux plus bas, il faut donc multiplier 720 par 2 dont le produit est 1440. la 5\textsuperscript{me} note se pouuoit mettre en vn lieu plus bas, c'est pourquoy il faut mettre 120: et parce que la 6\textsuperscript{me} note, ne peut estre plus bas, il ne faut rien mettre: la 7\textsuperscript{me} note se pouuoit mettre vn rang plus bas, et parce que les 3 notes qui suiuent sont de suite de haut en bas, il faut seulem\textsuperscript{t}. multiplier six par 2 p\textsuperscript{r} auoir 12; et tous ces nombres estans adioustez donnent 1256532, comme l'on void a la marge, lequel est le nombre cherché, qui monstre le rang que tient le chant de dix notes parmy tous les chants qui se peuuent composer de ces dix notes
+
+\marginal{$\begin{array}{r} 1088640 \\ 161280 \\ 5040 \\ 1440 \\ 120 \\ 12 \\ \hline 1256532 \end{array}$}
+\note{L'addition de la marge est exacte. Le compte entier se tient : $3 \cdot 9! + 4 \cdot 8! + 1 \cdot 7! + 2 \cdot 6! + 1 \cdot 5! + 0 + 1 \cdot 3! + 5 = 1256531$ chants précèdent, celui-ci est le 1256532\textsuperscript{e} ; les « 12 » de la fin réunissent les 6 de la septième note, les 5 des trois dernières, rangées de haut en bas, et le chant lui-même. Les notes de la portée n'ont pas été relues une à une pour contrôler les rangs qu'en donne le texte.}
+
+\section*{Corollaire}
+
+Il est tres aisé de trouuer la mesme chose dans tel autre nombre de notes que l'on choisira, par exemple dans 15, 20, et 30 notes: or ce que ie dis icy des chants, peut estre appliqué aux dictions qui sont faites d'autant de lettres differentes qu'il y a de notes; ce qui peut encores seruir p\textsuperscript{r} escrire par la musique tout ce que l'on voudra sans que l'on puisse deschiffrer les secrets, Mais la proposition qui suit enseigne comme il faut deschiffrer les mesmes secrets
+\note{Le bas de la page est blanc ; l'écriture de la vue 85 s'y voit en transparence. Un petit onglet de papier est collé à la marge gauche, en bas.}
+
+\page{87}
+\note{En haut à droite, à l'encre, « 40 » ; aucun \texttt{folio} n'est écrit.}
+
+\section*{Quatriesme Proposition}
+
+\subsection*{Vn nombre estant donné, trouuer le chant auquel il respond entre tous les chants qui se peuuent faire d'vn nombre donné de notes.}
+
+Ceste proposition est l'inuerse de la precedente, c'est pourquoy, l'on peut trouuer le Chant qui respond au nombre donné, pourueu qu'il ne soit pas plus grand que le nombre entier de la Combination; par exemple, pourueu qu'il ne surpasse pas 40320. p\textsuperscript{r} la Combination de huit notes ou 3628800 p\textsuperscript{r} celle de 10 notes
+
+Je suppose donc maintenant que l'on veuille scauoir le chant de huit notes, qui respond a 2166 c'est a dire le deux mille cent soixante sixiesme chant des 40320 que l'on peut faire de huit notes; or il faut prendre la Combination de sept choses, a scauoir 5040 par laquelle il faut diuiser 2166. mais parce que ceste diuision ne se peut faire, il faut le diuiser par la Combination de 6, qui est 720, et mettre la premiere note au lieu le plus bas. puis il faut diuiser 2166 par 720, le quotient est 3 et reste 6, c'est pourquoy, il faut mettre la 2\textsuperscript{me} note quatre rangs plus haut que la premiere c'est a dire au 5\textsuperscript{me} lieu, et laisser 3 rangs entre les deux notes.
+
+Il faudroit encores diuiser le reste, a scauoir 6 par 120, puis par 24, et finalem\textsuperscript{t}. par 6: Mais parce que la diuision estant faite par 6 il ne reste rien, il faut mettre les 3 notes suiuantes de bas en haut c'est a dire la premiere au plus bas lieu, s'il est possible lequel se rencontre icy au deuxiesme lieu, d'autant que la premiere note est au premier lieu; et les autres en suite. c'est pourquoy la 3\textsuperscript{me} note sera au 2\textsuperscript{me} lieu, la 4\textsuperscript{me} au 3\textsuperscript{me} et la 5\textsuperscript{me} au 4\textsuperscript{me} lieu. et p\textsuperscript{r} les 6. qui restent de la diuision ie mets les trois dernieres notes de haut en bas, d'autant que ces 3 notes ne se peuuent changer que de six facons: et consequem\textsuperscript{t}. la 6\textsuperscript{me} note sera a 8\textsuperscript{me} et dernier lieu, la 7\textsuperscript{me} au 7\textsuperscript{me} lieu, et la 8\textsuperscript{me} ou derniere au 6\textsuperscript{me} lieu, de sorte que le chant qui respond au nombre 2166 doibt estre escrit comme l'on le void icy.
+\note{$2166 = 3 \times 720 + 6$ : exact. Le chant obtenu occupe les degrés 1, 5, 2, 3, 4, 8, 7, 6, et c'est bien le 2166\textsuperscript{e} : $3 \cdot 6! + 2 \cdot 2! + 1 \cdot 1! = 2165$ chants le précèdent.}
+
+\note{Une portée de cinq lignes, une clef d'\emph{ut} sur la ligne du bas, huit rondes et une double barre ; les notes montent aux degrés que dit le texte. Une tache d'encre sous la portée, au début.}
+
+Soit encores donné le nombre 40272 si l'on desire scauoir quel chant luy respond
+
+Il faut diuiser 40272 par 5040, le quotient sera 7 et restera 4992. Or quand il reste quelque chose il faut tousiours adiouster vn au quotient: et quand il ne reste rien, il n'y faut rien adiouster, mais il faut mettre les notes qui restent de haut en bas.
+
+J'adiouste donc vn au quotient 7 p\textsuperscript{r} auoir huit. et consequemment la premiere note du chant que nous cherchons ē au 8\textsuperscript{me}, ou dernier lieu, il faut par apres diuiser le reste 4992 par 720, le quotient ē 6 et reste 672, c'est pourquoy ie mets la deuxiesme note au 7\textsuperscript{me} lieu, parce qu'il faut adiouster vn au quotient 6: puis ie diuise le reste 672 par 120, le quotient ē 5 et reste 72, partant ie mets la 3\textsuperscript{me} note au 6\textsuperscript{me} lieu, ie diuise encores 72 par 24, le quotient ē 3 et ne reste rien: ie mets donc la 4\textsuperscript{me} note au 3\textsuperscript{me} lieu, a cause qu'il ne reste rien, et puis ie mets tout de suite les 4 notes qui restent en commencant en haut et finissant en bas.
+\note{« ē » rend un petit \emph{o} surmonté d'un trait, l'abréviation de « est ». Les divisions sont exactes : $40272 = 7 \times 5040 + 4992$, $4992 = 6 \times 720 + 672$, $672 = 5 \times 120 + 72$, $72 = 3 \times 24$. Le chant obtenu (degrés 8, 7, 6, 3, 5, 4, 2, 1) est bien le 40272\textsuperscript{e}.}
+
+\page{88}
+\note{Verso du feuillet coté « 40 » ; aucun chiffre en tête de page.}
+
+Or le plus haut lieu qui n'est point occupé est le 5\textsuperscript{me}, partant ie mets la 5\textsuperscript{me} note au 5\textsuperscript{me} lieu, la 6\textsuperscript{me} au 4\textsuperscript{me}, la 7\textsuperscript{me} au 2\textsuperscript{me} lieu parce que le 3\textsuperscript{me} est occupé, et la derniere au premier de sorte que ie trouue que ce chant est le 40272 entre ceux qui se peuuent faire de huit notes.
+
+\note{Une portée de cinq lignes, une clef d'\emph{ut}, huit rondes et une double barre : le chant du nombre 40272.}
+
+Si l'on veut prendre le chant dans plus de huit notes il faut faire la mesme chose: par exemple, si l'on demande le quantiesme est ce chant qui est composé de 10 notes, dans les 3628800 chants qui se peuuent faire de 10 notes
+
+\note{Une portée de cinq lignes, une clef d'\emph{ut}, dix rondes ; une tache d'encre sur la sixième note.}
+
+Il faut premierem\textsuperscript{t}. remarquer que la premiere note est au 4\textsuperscript{me} rang, c'est pourquoy, il faut multiplier la Combination de 9, qui est 362880, par 3, car il faut tous\textsuperscript{rs} multiplier par vn moins que le nombre de la note, si ce n'est quand tout le reste des notes va de suite de haut en bas; or 362880 multiplié par 3, produit 1088640; et parce que la seconde note se pouuoit mettre en 4 lieux plus bas, il faut multiplier 40320 qui est la Combination de 8, par 4, le produit est 161280, que ie mets soubs 1088640
+
+\marginal{$\begin{array}{r} 1088640 \\ 161280 \\ 5040 \\ 1440 \\ 120 \\ 12 \\ \hline 1256532 \end{array}$}
+\note{L'addition de la marge, la même qu'à la vue 86, est exacte ; dans la somme, le « 5 » est repassé d'une encre plus noire.}
+
+la 3\textsuperscript{me} note se pouuoit mettre vn lieu plus bas, et partant ie mets 5040 soubs 161280. la 4\textsuperscript{me} note pouuoit estre en deux lieux plus bas, c'est pourquoy ie multiplie 720 par 2, le produit est 1440, la 5\textsuperscript{me} note se pouuoit mettre vn lieu plus bas, et partant ie mets 120; la 6\textsuperscript{me} note ne se peut mettre plus bas, c'est pourquoy il ne faut rien mettre p\textsuperscript{r} elle, la 7\textsuperscript{me} note se peut mettre vn lieu plus bas; mais les 3 qui suiuent sont de suite de haut en bas, c'est pourquoy ie multiplie 6 par 2, p\textsuperscript{r} auoir 12. Or tous ces nombres estans adioustez donnent 1256532, qui est le nombre que nous cherchons.
+\note{« de suite » est écrit au-dessus de la ligne, avec un signe d'insertion. Ce chant de dix notes et son calcul sont ceux de la vue 86, repris presque mot pour mot.}
+
+Mais si l'on demande quel chant pris dans dix notes respond a 1203481, il faut diuiser 1203481, par la Combination de 9, qui est 362880; le quotient ē 3, qui monstre qu'il faut laisser trois lieux au dessoubs de la premiere note, et la mettre au 4\textsuperscript{me} lieu: et la diuision estant faite, il reste 114841, que ie diuise par 40320 (qui ē la Combination de 8) le quotient ē 2 et reste 34201, ie mets donc la 2\textsuperscript{me} note au 3\textsuperscript{me} lieu, et laisse deux lieux au dessoubs (car i'ay dit cy dessus qu'il faut tous\textsuperscript{rs} adiouster vn au quotient, lors qu'il reste quelque \struck{chose} note apres la diuision, et puis ie diuise 34201, par 5040, qui ē la Combination de 7, le quotient ē 6, et reste 3961, c'est pourquoy ie mets la 3\textsuperscript{me} note au 7\textsuperscript{me} lieu de ceux qui restent, qui ē le 9\textsuperscript{me} en contant les 2 notes qui sont desia placees; et puis ie diuise 3961 par 720, le quotient ē 5, partant ie mets la 4\textsuperscript{me} note au 6\textsuperscript{me} lieu de ceux qui restent, qui ē le 8\textsuperscript{me}, reste 361, que ie diuise par 120 le quotient ē 3 et reste 1. ie
+\note{La parenthèse ouverte avant « car » n'est pas fermée. « par » est écrit au-dessus de la ligne avant « 120 ». Les divisions sont exactes : $1203481 = 3 \times 362880 + 114841$, $114841 = 2 \times 40320 + 34201$, $34201 = 6 \times 5040 + 3961$, $3961 = 5 \times 720 + 361$, $361 = 3 \times 120 + 1$. La phrase continue à la vue 89.}
+
+\page{89}
+\note{En haut à droite, à l'encre, « 41 » ; aucun \texttt{folio} n'est écrit. La phrase continue celle du bas de la vue 88.}
+
+mets donc la 5\textsuperscript{me} note au 4\textsuperscript{me} lieu de ceux qui restent qui est le 6\textsuperscript{me} et parce qu'il ne reste qu'vn, ie mets le reste des notes de bas en haut, a scauoir la 6\textsuperscript{me} note au plus bas, ou premier lieu, qui n'est point occupé, la 7\textsuperscript{me} au 2\textsuperscript{me} lieu, la 8\textsuperscript{me} au 5\textsuperscript{me} lieu parce que le 3\textsuperscript{me}, et le 4\textsuperscript{me} sont occupez, la 9\textsuperscript{me} au 7\textsuperscript{me} lieu, parce que le 6\textsuperscript{me} est occupé et finalem\textsuperscript{t}. la dixiesme ou derniere note, au 10\textsuperscript{me} ou dernier lieu, qui n'est point occupé par d'autre note, et consequemment le nombre 1207481. represente le chant qui suit ou vne diction de dix lettres, si l'on suppose vn alphabet composé de 10 characteres, dont on fait toutes les dictions possibles
+\note{« 1207481 » se lit nettement ; le nombre proposé à la vue 88 est 1203481, et c'est bien à 1203481 que répond le chant construit (degrés 4, 3, 9, 8, 6, 1, 2, 5, 7, 10 : $3 \cdot 9! + 2 \cdot 8! + 6 \cdot 7! + 5 \cdot 6! + 3 \cdot 5! = 1203480$ chants le précèdent). Le 7 de la page est une faute de plume.}
+
+\note{Une portée de cinq lignes, une clef d'\emph{ut}, dix rondes et une double barre : le chant ainsi construit.}
+
+Mais il n'est pas necessaire de parler de ces dictions, parce que i'ay dit ailleurs tout ce que l'on en peut scauoir
+\note{La phrase finit sur une barre oblique. Le reste de la page est blanc ; la table de la vue 90 s'y voit en transparence.}
+
+\page{90}
+\note{Verso du feuillet coté « 41 » ; aucun chiffre en tête de page. Les lettres « C, F » qu'on voit au bord droit de la vue appartiennent à la table du feuillet suivant (vue 91).}
+
+\section*{Cinquiesme Proposition}
+
+\subsection*{Determiner combien il y a de chants dans les 8 notes de l'octaue, qui ayent l'interuale de l'octaue, ou celuy de la septiesme, de la sixte, de la quinte \&cat. vne, deux, trois ou plus\textsuperscript{rs}. fois et combien de fois chasque interualle se repete dans les chants, qui se font de 8 notes}
+
+Encores que ceste proposition ne semble pas necessaire, elle est neantmoins assez agreable, et plus\textsuperscript{rs} seront bien aises de scauoir combien il y a de chants dans l'estendue d'vne octaue qui ont vne, ou deux septiesmes et vne ou deux sixiesmes afin de les euiter, a raison de la difficulté que l'on a à les entonner, ou pour d'autres raisons; or la table qui suit monstre combien de fois chasque interuale se trouue dans les 40320 chants que nous auons donnez dans la proposition; et parce que nous auons pris la premiere espece de l'octaue, elle marque lesd\textsuperscript{s}. interualles par les lettres de ceste octaue; par exemple C c. signifie l'interuale de l'octaue: C,B. ou D, c, celuy de la septiesme, et ainsy des autres; et les nombres qui sont vis a vis desd\textsuperscript{s}. lettres monstrent le nombre des chants, qui ont les interualles signifiez par les lettres par exemple, 2880, qui est vis à vis de C,B; D,c; signifie qu'il y a 2880 chants, qui ont les deux septiesmes, qui sont de C, à B; et de D, a c; c'est à dire de C sol fa vt à B fa $\natural$ mi ou de D la re sol à c sol vt fa.
+\note{« dans la proposition » : sans numéro ; les 40320 chants sont ceux de la deuxième proposition (vues 83--84). La phrase finit sur une barre oblique. Le signe carré dans « B fa $\natural$ mi » est le bécarre.}
+
+\[
+\begin{array}{l|l|r|r|l}
+ & \text{C, D, E, F, G, A, B, c.} & & & \\
+\hline
+ & \text{Octaues} & & & \\
+ & \text{C, c;} & 10080 & & \\
+ & \text{Septiesmes} & & & \\
+4.6. & \text{C, B; D, c;} & 2880 & 2 & 5760 \\
+ & \text{C, B;} & 7200 & 2 & 14400 \\
+ & \text{D, c;} & 7200 & & 20160 \text{ double du premier } 10080 \\
+ & \text{Sextes} & & & \\
+8.5 & \text{C, A; D, B; E, c;} & 960 & 3 & 2880 \\
+ & \text{C, A; D, B;} & 520 & 6 & 3120 \\
+ & \text{D, B; E, c;} & 520 & & \\
+ & \text{C, A; E, c;} & 520 & & \\
+ & \text{C, A;} & 8080 & 3 & 24240 \\
+ & \text{D, B;} & 8080 & & \\
+ & \text{E, c;} & 8080 & & 30240 \text{ triple du premier } 10080 \\
+ & \text{Quintes} & & & \\
+1.6.4. & \text{C, G; D, A; E, B; F, c;} & 384 & 4 & 1536 \\
+ & \text{C, G; D, A; E, B;} & 576 & 12 & 6912 \\
+ & \text{C, G; D, A; F, c;} & 576 & & \\
+ & \text{C, G; F, c; E, B;} & 576 & & \\
+ & \text{D, A; E, B; F, C;} & 576 & & \\
+ & \text{C, G; D, A;} & 1344 & 12 & 16128 \\
+ & \text{C, G; E, B;} & 1344 & & \\
+ & \text{C, G; F, c;} & 1344 & & \\
+ & \text{D, A; E, B;} & 1344 & & \\
+ & \text{D, A; F, c;} & 1344 & & \\
+ & \text{E, B; E, c;} & 1344 & & \\
+ & \text{C, G;} & 3936 & 4 & 15744 \\
+ & \text{D, A;} & 3936 & & \\
+ & \text{E, B;} & 3936 & & \\
+ & \text{F, c;} & 3936 & & 40320 \text{ quadruple du premier } 1008
+\end{array}
+\]
+\note{La table est tracée à la règle ; un long trait relie chaque groupe de lettres à son nombre. Les nombres « 4.6. », « 8.5 », « 1.6.4. » sont dans la colonne de gauche, en face de la première ligne des septièmes, des sixtes et des quintes ; leur sens n'est pas dit. La quatrième colonne donne le nombre d'intervalles que comptent ensemble les lignes de chaque groupe, et la cinquième le produit ; les totaux, soulignés, sont écrits à droite des derniers produits. Le dernier nombre, « 1008 », touche le bord de la page : un dernier chiffre est peut-être caché par la reliure. « D, A; E, B; F, C; » : le dernier C est majuscule ; « E, B; E, c; » : la ligne demande « F, c ». Le « 4 » de 30240 est repassé.}
+\note{Contrôle, en comptant parmi les 40320 ordres des huit notes ceux où les deux notes de chaque intervalle se suivent : les nombres des octaves, des septièmes et des quintes sont exacts, ainsi que les produits et les totaux (20160, 30240, 40320, soit deux, trois et quatre fois 10080). Pour les sixtes, deux nombres sont faux : les chants qui ont exactement deux des trois sixtes sont 1920 pour chaque paire (la page porte 520), ceux qui n'en ont qu'une 5280 (la page porte 8080) ; les produits 3120 et 24240 suivent les nombres faux, mais leur somme avec 2880 retombe sur le total juste, 30240, car $6 \times 1920 + 3 \times 5280 = 6 \times 520 + 3 \times 8080 = 27360$.}
+
+\page{91}
+\note{En haut à droite, à l'encre, « 42 » ; aucun \texttt{folio} n'est écrit. La table de la vue 90 continue ici, avec les quartes.}
+
+\[
+\begin{array}{l|r|r|l}
+\text{Quartes} & & & \\
+\hline
+\text{C, F; D, G; E, A; F, B; G, c;} & 48 & & \\
+\text{C, F; F, B; D, G; G, c;} & 48 & 9 & 432 \\
+\text{C, F; F, B; B, E; E, A;} & 144 & 16 & 2304 \\
+\text{C, F; F, B; G, C; E, A;} & 144 & & \\
+\text{C, F; D, G; G, C; E, A;} & 144 & & \\
+\text{F, B; D, G; G, C; E, A;} & 144 & & \\
+\text{C, F; F, B; D, G;} & 240 & 18 & 4320 \\
+\text{C, F; F, B; G, c;} & 240 & & \\
+\text{C, F; F, B; E, A;} & 240 & & \\
+\text{C, F; D, G; G, C;} & 240 & & \\
+\text{F, B; D, G; G, c;} & 240 & & \\
+\text{D, G; G, c; E, A;} & 240 & & \\
+\text{C, F; D, G; E, A;} & 624 & 12 & 7488 \\
+\text{F, B; D, G; E, A;} & 624 & & \\
+\text{F, B; G, c; E, A;} & 624 & & \\
+\text{C, F; F, B;} & 336 & 4 & 1344 \\
+\text{D, G; G, c;} & 336 & & \\
+\text{C, F; D, G;} & 1392 & 8 & 11136 \\
+\text{C, F; G, c;} & 1392 & & \\
+\text{F, B; D, G;} & 1392 & & \\
+\text{F, B; G, c;} & 1392 & & \\
+\text{C, F; E, A;} & 912 & 8 & 7296 \\
+\text{F, B; E, A;} & 912 & & \\
+\text{D, G; E, A;} & 912 & & \\
+\text{G, c; E, A;} & 912 & & 13248 \\
+\text{C, F;} & 3312 & 4 & \\
+\text{F, B;} & 3312 & & \\
+\text{D, G;} & 3312 & & \\
+\text{G, c;} & 3312 & & 2832 \\
+\text{E, A;} & 2832 & & 50400 \text{ quintuple du premier nombre } 10080.
+\end{array}
+\]
+\note{Au-dessus de la première ligne, de petits chiffres sont posés sur les intervalles : 1 sur C, F ; 3 sur D, G ; 5 sur E, A ; 2 sur F, B ; 4 sur G, c. Le « C, F » de la cinquième ligne est repassé à l'encre épaisse et récrit « C, F » dans la marge gauche. Les nombres de la deuxième colonne glissent peu à peu au-dessus de leurs lignes ; on les rend ici dans l'ordre, un par ligne, ce qui donne dix-huit nombres pour les dix-huit lignes qui suivent le groupe des 240. Les produits $13248 = 4 \times 3312$ et 2832 sont écrits à la hauteur de la dernière ligne du groupe qui précède le leur, et rendus ainsi ; 2832 est porté seul dans la dernière colonne, sans multiplicateur.}
+\note{Contrôle, comme pour la vue 90 (les quatre intervalles F, B compris, que la table compte comme une quarte) : les nombres des lignes à cinq et à quatre quartes sont exacts (48, 48, 144), et aussi 1392 et 624 ; plusieurs autres ne le sont pas. « B, E » de la troisième ligne n'est pas une quarte de cette octave ; la ligne qui manque est C, F; F, B; D, G; E, A, qui vaut bien 144. Dans le groupe des 240, « C, F; F, B; E, A » et « D, G; G, c; E, A » valent 144 ; la ligne C, F; G, c; E, A (624) manque au groupe suivant, dont le multiplicateur 12 compte pourtant quatre lignes. Les chants qui n'ont que C, F et F, B, ou que D, G et G, c, sont 432 (la page porte 336) ; ceux qui n'ont que deux quartes dont E, A sont 1008 (912) ; ceux qui n'en ont qu'une, 3216 (3312), et 2640 pour E, A seule (2832). Tous les produits suivent les nombres de la page, et leur somme, 50400, est juste : les cinq quartes se rencontrent ensemble $5 \times 10080$ fois.}
+
+Or il suffit d'auoir monstré combien il y a de chants qui ont vn ou plus\textsuperscript{rs} des cinq premiers interualles de l'octaue, et qu'il y a la 4\textsuperscript{me} partye des chants qui ont l'interualle de l'octaue: que la septiesme est 20160 repetee dans les chants, la quinte 30240, et la quarte 50400, sans qu'il soit besoing de nombrer les tierces, qui n'y sont que 63 fois, dont il y a huit chants, qui ont 6 tierces, d'autant que l'on n'entonne pas ordinairem\textsuperscript{t}. les tierces, ny les tons, ou, demitons dans les chants, ou l'on \uncertain{entre} les autres interualles.
+\note{Ce paragraphe et le suivant sont écrits par-dessus les colonnes de la table, qui descendent jusqu'au bas de la page. « la 4\textsuperscript{me} partye » : $10080 = 40320/4$. « la quinte 30240 » : dans la table, 30240 est le total des sixtes ; celui des quintes est 40320. « 63 fois » et « huit chants, qui ont 6 tierces » sont transcrits tels qu'ils se lisent ; la page ne dit pas comment ils sont comptés.}
+
+D'ou il faut conclure que chasque binaire de sons ou de notes se ioignent ensemble 10080 fois, comme monstre la reigle generale, qui consiste a diuiser le nombre des differentes situations, c'est a dire de la Combination ord\textsuperscript{re}. 40320, par le nombre des sons qui est icy 8, et a doubler le quotient à raison que deux sons se ioignent autant de fois en descendant qu'en montant
+\note{$40320/8 = 5040$, et $2 \times 5040 = 10080$ : exact. Le bas de la page est blanc ; l'écriture de la vue 92 s'y voit en transparence.}
+
+\page{92}
+\note{Verso du feuillet coté « 42 » ; aucun chiffre en tête de page. Les chiffres « 83, 108, 151…, 2270, 32… » qu'on voit au bord droit de la vue appartiennent à la marge du feuillet suivant (vue 93).}
+
+\section*{Sixiesme Proposition}
+
+\subsection*{Expliquer la maniere dont il faut vser en variant les notes d'vn chant donné pour euiter la confusion, et p\textsuperscript{r} n'obmettre aucune sorte de combination ou de conionction.}
+
+Encores que l'exemple precedent de la Combination et des varietez de huit notes face voir la maniere dont il faut proceder p\textsuperscript{r} rencontrer toutes les varietez possibles, neantmoins ie l'explique icy par discours afin que ceux qui voudront prendre la peine de trouuer, et descrire les varietez des chants composez de 10, de 12, et de 15, ou autre plus grand nombre de notes, suiuent l'ordre naturel, qui est le plus facile, et qui n'obmet nulle varieté.
+
+Or il n'y a point de meilleur moyen p\textsuperscript{r} euiter l'embarras, la Confusion et la difficulté de ces varietez, que de s'imaginer que l'on arrange des nombres, qui se suiuent d'vn ordre naturel, co\textsuperscript{e} font, 1, 2, 3, 4, 5, 6, 7, 8, car ilz monstrent que ceste disposition est la premiere des varietez, ou des combinations, parce que l'on ne peut les disposer autrement que la so\ill{} de ces nombres ne soit plus grande que la precedente, le second rang de nombres doibt seulem\textsuperscript{t}. changer l'ordre des deux derniers en ceste maniere 1, 2, 3, 4, 5, 6, 8, 7: les 3 derniers nombres a scauoir 6, 7, 8, peuuent estre variez 6 fois, c'est a dire 4 \struck{autres} fois, outre les deux precedentes varietez co\textsuperscript{e} l'on void icy, 768, 786, 867, 876 \uncertain{et au rebours}, de sorte que la sixiesme ou la derniere varieté, \struck{et le plus} 876, est le plus grand nombre de tous par ou l'on void que cest ordre commence par le moindre nombre et finit par le plus grand
+\note{« la so\ill{} » : la fin du mot passe dans la reliure. « 876 » est écrit au-dessus de la ligne, après « 867 » ; les mots qui suivent sont lus avec doute.}
+
+Apres que l'on a varié les 3 derniers nombres, ou les 3 dernieres notes, il faut changer le 4 nombre, qui est icy 5, et mettre le nombre suiuant, c'est a dire 6 en sa place, parce qu'il est le moindre des autres; l'on aura 6578 puis il faut varier 578 en 6 facons, co\textsuperscript{e} i'ay dit cy dessus: et apres il faut donner le premier rang au 6, et le mettre au lieu du 4\textsuperscript{me}, et faire la mesme chose au 7, et au 8 afin d'auoir 24 varietez. et puis il faut mettre le 5 au 5\textsuperscript{me} rang au lieu de 4, en ceste maniere 54678, et changer 4678 en 24 facons co\textsuperscript{e} i'ay dit cy deuant, si l'on suit tous\textsuperscript{rs} cest ordre, l'on ne se troublera nullement, et l'on n'obmettra nulle des varietez possibles
+\note{« 6578 » : la page ne donne que les quatre derniers chiffres de l'arrangement, et le paragraphe parle tantôt des places, tantôt des chiffres ; il est transcrit tel quel.}
+
+Or il faut remarquer qu'il est aisé de trouuer le nombre qui doibt suiure, quand le precedent est donné, parce que c'est le plus grand qui suit immediatem\textsuperscript{t}.; par exemple que le nombre precedent soit 32415786 Je dis que 32415867 suit immediatem\textsuperscript{t}. apres, car puis que 7 demeurant où il est, il n'y en a point de plus grand, il faut changer et mettre 8 en sa place; et celuy d'apres ē 32415876
+
+Mais p\textsuperscript{r} auoir le precedent il faut prendre celuy qui ē immediatem\textsuperscript{t}. moindre que celuy qui est donné a scauoir 32415768, et si l'on veut encores auoir celuy qui precede immediatem\textsuperscript{t}., l'on aura 32415687: l'autre precedent ē 32415678, et l'autre ē 32415678
+
+Si l'on prend les 5 derniers nombres, a scauoir 15678, il ne s'y trouue point de moindre, parce que les moindres se rencontrent les premiers, c'est pourquoy il faut changer le 4\textsuperscript{me} nombre, et mettre 1 en sa place pour auoir 32187654
+\note{Les suivants et les précédents sont justes : après 32415786 viennent 32415867 et 32415876 (le « 4 » de ce dernier est surchargé) ; avant lui, 32415768, 32415687, 32415678, puis 32187654. Le nombre « 32415678 » est écrit deux fois de suite ; le second aurait dû être 32187654, que donne la phrase suivante. Le chiffre changé est le 4, en troisième place, que le texte appelle « le 4\textsuperscript{me} nombre ».}
+
+\page{93}
+\note{Feuillet coté « 43 » à l'encre en haut à droite (série de pages à l'encre, non transcrite comme \texttt{folio}).}
+
+Ce qui suffit p\textsuperscript{r} comprendre la maniere de combiner, et de trouuer toutes les varietez possibles, de chasque multitude de nombres de notes, de lettres, ou d'autres choses données, particulierem\textsuperscript{t}. si l'on entend ce que i'ay dit dans les autres propositions.
+
+Mais il n'est pas necess\textsuperscript{re} de se mettre en peine de changer vn plus grand nombre, ny de trouuer la varieté des chants d'vn plus grand nombre de notes que celuy qui est icy varié, tant parce que les 8 notes que i'ay prises p\textsuperscript{r} exemple, contiennent quasi toute la musique, et l'estendue ord\textsuperscript{re} des simples voix, que parce qu'il est difficile d'auoir la patience qui seroit necess\textsuperscript{re} p\textsuperscript{r} varier les chants de 9, 10, 11, 12, ou d'vn plus grand nombre de notes, car il faudroit 63 mains de papier semblables aux 7 mains qui contiennent les 8 notes precedentes, p\textsuperscript{r} escrire toutes les varietez d'vn chant composé de 9 notes, et p\textsuperscript{r} noter les varietez d'vn chant de 10 notes, il faudroit 630 mains de papier; il en faudroit 6930 mains p\textsuperscript{r} escrire les chants de 11 notes, 70160 p\textsuperscript{r} escrire ceux de 12 notes; et si l'on vouloit escrire les varietez de 15 notes il faudroit 227026800 mains de papier; et qu'il faut tellem\textsuperscript{t}. entendre qu'il y ait tous\textsuperscript{rs} vn nombre esgal de varietez en chasque main, c'est a dire 5760, et consequemment que chasq. page tienne tous\textsuperscript{rs} 60 chants, et chasque ligne 5 chants differents, soit que chasque chant aye seulem\textsuperscript{t}. 8 notes ou 9, 10, ou 15 notes; car si chasque ligne n'auoit que 40 notes, co\textsuperscript{e} il arriue dans l'exemple de 8 notes, il faudroit beaucoup plus de papier que ie n'ay dit p\textsuperscript{r} les chants de 9, 10, ou 15 notes, au lieu des 322860 notes de nos 40320 chants, qui remplissent 7 mains de papier, les 40320 chants de 15 notes donnent 604804 notes c'est a dire quasi deux fois autant, et consequemment il faudroit plus de quatre cens millions de mains de papier semblables a celles cy p\textsuperscript{r} escrire les chants de 15 notes; et par consequent nul ne \uncertain{pourroit} escrire toutes ces varietez en moins de 621991 ans, encores qu'il escriue chasq. iour vne main de papier, et qu'il y mette 5040 chants.
+\marginal{$\begin{array}{rl} 83160 & \text{p}^{\text{r}}\ 12\\ 1081080 & \text{p}^{\text{r}}\ 13\\ 15135120 & \text{p}^{\text{r}}\ 14\\ 227026800 & \text{p}^{\text{r}}\ 15. \end{array}$}
+\marginal{$\begin{array}{r} 322560\\ 604800 \end{array}$}
+\note{Les nombres « 70160 », « 322860 » et « 604804 » sont soulignés dans le texte, et la marge gauche porte en regard, d'une encre et d'une main qui semblent les mêmes, les valeurs justes : 83160 (pour 12 notes), 322560 et 604800. La marge ajoute aussi les mains pour 13 et 14 notes, que le texte ne donne pas. Le nombre de mains est $n!/5760$ : 63, 630, 6930, 83160, 1081080, 15135120 et 227026800 sont justes pour 9 à 15 notes ; « 70160 » est fautif. Les 40320 chants de 8 notes font $8 \times 40320 = 322560$ notes, et ceux de 15 notes font $15 \times 40320 = 604800$ ; le rapport est 1,875, « quasi deux fois ». Dans « plus de quatre cens millions », la lecture « quatre cens » est sûre ; le calcul donne $227026800 \times 1{,}875 = 425675250$ mains. Les 621991 ans sont $227026800/365$, soit une main par jour sur le compte de 227026800 mains et non sur celui de quatre cents millions. La main y compte 5040 chants au lieu des 5760 dits plus haut. Le verbe « \uncertain{pourroit} » est mal formé.}
+
+Il faut encores remarquer p\textsuperscript{r} l'intelligence des combinations de tel nombre de choses que l'on voudra, que la raison p\textsuperscript{r} laquelle le nombre de leurs varietez s'augmente si fort, quoyque le nombre de choses que l'on varie croisse si peu, ne se doibt prendre d'ailleurs, que de ce que l'on adiouste de nouveau, co\textsuperscript{e} il se monstre par l'exemple de la combination de 2, 3, 4, 5, et 6 choses.
+
+Car deux choses ne peuuent se ioindre differem\textsuperscript{t}. qu'en 2 manieres, co\textsuperscript{e} l'on void aux deux premieres lettres de l'alphabet, qui ne peuuent se ioindre qu'en faisant A B et B A, il arriue que la 3 lettre C, estant adioustée, qu'elle peut estre 2 fois au dernier lieu, deux fois au 2\textsuperscript{me}, et 2 fois au premier A·B·C; B·A·C; A·C·B; B·C·A; C·A·B; C·B·A· et consequemment que trois choses reçoiuent 6· differentes \uncertain{coniontions}.
+
+Semblablem\textsuperscript{t}. si l'on adiouste la 4 lettre, D. l'on trouuera qu'elle peut estre 6 fois au p\textsuperscript{r} lieu, 6 fois au 2\textsuperscript{me}, 6 fois au 3\textsuperscript{me}, et 6 fois au dernier, de sorte que 4 choses se peuuent varier en 24 manieres.
+
+Et si l'on adiouste la 5\textsuperscript{me} lettre E, elle sera 24 fois au commencem\textsuperscript{t}, 24 fois au 2\textsuperscript{me} rang, 24 fois au 3\textsuperscript{me}, 24 au 4\textsuperscript{me}, et 24 fois au 5\textsuperscript{me}; et consequemment 5 choses se varient 120 fois. finalem\textsuperscript{t}. si l'on adiouste
+\note{Le bas de la page reste blanc après « si l'on adiouste » ; la phrase continue au verso (vue 94).}
+
+\page{94}
+\note{Verso du feuillet coté « 43 » ; aucun chiffre en tête de page. La phrase continue celle du recto (vue 93).}
+
+la 6\textsuperscript{me} lettre F, elle se mettra 120 fois en chasque rang, co\textsuperscript{e} l'on void dans l'exemple de 6 notes de musique, vt, re, mi, fa, sol, la; que i'ay mis ailleurs, dans lequel l'vt est repeté 120 fois, tant au 1\textsuperscript{er}, qu'au 2, 3, 4, 5 et 6 rang: ce qui arriue aussy a chasque lettre, et a chasque chose, c'est pourquoy l'on peut dire que chasque chose est d'autant plus vtile qu'elle se ioint a vn plus grand nombre d'autres choses.
+
+Par exemple que le soldat qui ne peut seruir qu'en vne facon lors qu'il est tout seul, peut seruir en 720 manieres differentes, lors qu'il est auec cinq autres soldats.
+
+D'où il est aisé de conclure en combien de manieres vn atome rond ou quarré peut seruir p\textsuperscript{r} composer les corps, si l'on suppose le nombre des atomes qui doibuent entrer dans la composition, et le nombre des corps qui doibuent estre composez: ce que l'on peut appliquer a vne infinité de subiects, c'est a dire à toutes sortes de choses qui peuuent estre nombrées.
+
+\section*{Corollaire}
+
+L'on peut inferer plus\textsuperscript{rs} choses de ceste proposition, par exemple, que les musiciens scauront combien de fois ilz doibuent prononcer chasq. note de musique dans toutes les varietez d'vn chant, si tost qu'ilz cognoistront le nombre des notes dont le chant est composé, car puisq. chasq. note d'vn chant de 6 notes se repete 120 fois, il est certain que chasq. note d'vn chant de 7 notes se repetera 720 fois, c'est a dire autant de fois que les 6 notes se peuuent varier; de sorte que la combination du nombre immediatem\textsuperscript{t} precedent \uncertain{designe} combien de fois se repete chasq. note du nombre qui suit; par exemple la combination ou le nombre des varietez de 7 notes est 5040 et consequemment chasq. note du chant des 8 notes d'vne octaue se repete 5040 fois, co\textsuperscript{e} l'on void dans l'exemple precedent, dans lequel vt, se repete 5040 fois d'autant qu'il se met 720 fois au commencement, et tout autant de fois au 2, 3, 4, 5, 6, 7 et 8 rang, car \add{vt} se met autant de fois au commencement des chants de 8 notes, co\textsuperscript{e} il se met dans tous les lieux des chants de 7 notes, ce qui conuient semblablem\textsuperscript{t}. aux notes re, mi, fa \&cat.; d'où il est aisé de conclure combien il y a de varietez dans chasq. combination par exemple puisq. l'vt se repete 5040 fois dans les varietez de 8 notes, 5040 multiplié par 8 monstre que les varietez de 8 notes contiennent 40320 chants.
+\note{« vt » est ajouté au-dessus de la ligne, sur une tache d'encre, après « car ». Le compte « 720 fois au commencement » est faux : dans les 40320 chants de 8 notes, vt est 5040 fois ($7!$) en tête, et 5040 fois à chacun des autres rangs ; 720 ($6!$) est le nombre de chants où il est en tête et où une note donnée est en deuxième place. La même erreur revient, régulière, plus bas : le texte donne $(n-2)!$ pour le nombre de fois qu'une note se met à un rang donné, quand c'est $(n-1)!$, et il la pose en règle à la fin de la page. Le reste est juste : 120 ($5!$) pour 6 notes, 720 pour 7, 5040 pour 8, $5040 \times 8 = 40320$.}
+
+Et parce que chasq. varieté tient 8 notes, il s'ensuit qu'il faut escrire chasq. note 40320 fois et consequemment que ce nombre multiplié par 8, monstre qu'il a fallu escrire 322560 notes dans les 7 mains de papier p\textsuperscript{r} escrire toutes les varietez que 8 notes differentes peuuent endurer.
+\note{Ici le nombre est juste, 322560, là où le recto (vue 93) écrit « 322860 ».}
+
+Si l'on adioustoit vne 9\textsuperscript{me} note, elle se repeteroit 40320 fois dans les varietez de 9 notes, et se trouueroit 5040 fois au commencement, et autant de fois dans les autres lieux, car la combination de 9 notes a 362880 varietez, qui ne peuuent estre escrites \uncertain{qu'auec} 9 fois autant de notes, ou de charactères.
+
+Et finalem\textsuperscript{t}. si l'on varie vn chant composé des sons d'vne dixiesme, chascune de ses notes se repetera 362880 fois et par consequent elle se mettra 40320 fois au commencem\textsuperscript{t} et autant de fois aux autres rangs: par où l'on void que la combination du nombre moindre de 2 vnitez donne le nombre des fois que chasq. note ou autre chose se peut mettre au commencem\textsuperscript{t}., ou au milieu, ou a la fin, ou dans quelque autre rang que ce soit des varietez proposées.
+\note{$9! = 362880$ est juste. Une note donnée est en tête de 40320 ($8!$) des chants de 9 notes, et non 5040 ; et de 362880 ($9!$) des chants de 10 notes, et non 40320. La règle finale, « le nombre moindre de 2 vnitez », généralise cette erreur ; elle est transcrite telle quelle. Le bas de la page est blanc.}
+
+\page{95}
+\note{Feuillet coté « 44 » à l'encre, souligné, en haut à droite (série de pages à l'encre, non transcrite comme \texttt{folio}). Le titre et l'énoncé sont d'une écriture plus posée et plus grande que le texte, peut-être de la même main.}
+
+\section*{Septiesme Proposition}
+
+\subsection*{Expliquer les vtilitez que les Praticiens peuuent tirer des 8 notes, et de tous leurs Chants.}
+
+Je trouue que les 40320 chants qui sont faits de 8 notes differentes en contiennent beaucoup de mauuais, co\textsuperscript{e} ceux qui ont vne, ou deux septiesmes, ou vne, 2, ou 3 \uncertain{sextes} maieures; neantmoins il n'y a nul chant qui ne puisse seruir a quelque chose; par exemple, a \uncertain{representer}, ou a exprimer quelque passion, ou affection d'esprit; et dont on ne puisse vser p\textsuperscript{r} \uncertain{faire} de bons chants en adioustant quelques notes p\textsuperscript{r} remplir les interualles des septiesmes, et des \uncertain{sextes}, ou les autres selon le dessein que l'on aura.
+
+Or l'vne des vtilitez que l'on peut tirer de ces varietez consiste en l'inuention des differentes modulations, et dans les idées que le Compositeur aura en voyant plus\textsuperscript{rs} chants qu'il ne s'estoit iamais imaginez, car il n'importe qu'il ne les approuue pas en tous leurs interualles, pourueu qu'il y rencontre quelque chose de particulier, dont il puisse tirer de la lumiere p\textsuperscript{r} l'employer aux differents subiects qu'il traicte, et dont il puisse enrichir ses inuentions et ses fantaisies.
+
+L'autre vtilité ē p\textsuperscript{r} varier vn subiect autant de fois qu'il est possible, sans que personne y puisse adiouster aucune varieté, ce que le musicien fera sans confusion et sans se perdre lors qu'il entendra ce discours, par le moyen duquel les praticiens peuuent commencer les varietez d'vn nombre donné de sons, ou de notes par tout où ilz voudront; par exemple, ilz peuuent commencer les chants de 8 notes par le 5040, et poursuiure iusques a la fin, ou rebrousser et descendre iusques au commencement, ou garder tel autre ordre qu'ilz voudront sans manquer a aucune varieté: et consequem\textsuperscript{t}. ilz pourront surmonter tous les autres praticiens qui n'auront pas ceste cognoissance, quelque genie, ou bon naturel, qu'ilz puissent auoir, toutes et quantes fois qu'il sera question de varier tel chant que l'on voudra.
+
+Quant aux mouuem\textsuperscript{ts} et aux temps differents, il est aisé de les appliquer aux modulations precedentes, afin de donner le mouuement ou la mesure à chasque chant selon la dignité du subiect. Mais ce discours appartient au liure de la Rithmique, qui contient la science des mouuem\textsuperscript{ts} et des temps.
+
+Je laisse plus\textsuperscript{rs} autres vtilitez que chascun peut retirer de la varieté des 8 notes, au lieu desquelles on peut vser des 8 premiers nombres, qui peuuent aussy estre variez en 40320 manieres: ce que l'on peut encores appliquer aux 8 premieres lettres de l'alphabet, françois, \uncertain{Grec}, hebreu et Arabe, qui font 40320 dictions differentes, dont on peut vser p\textsuperscript{r} former vn idiome entier, particulierem\textsuperscript{t}. si l'on adiouste toutes les dictions qui se \uncertain{peuuent faire} d'vne, de deux, de 3, de 4, de 5, de 6, et de 7 lettres.
+
+Mais la principale vtilité qui se peut tirer de ces varietez consiste à discerner, et a cognoistre, les meilleurs chants, et les plus agreables de ces 40320 varietez, dont le premier, \uncertain{est de donner} plaisir d'auantage à plus\textsuperscript{rs} qu'aucuns des autres: Quoy qu'il semble que l'on ne puisse iuger absolum\textsuperscript{t}. quel est le meilleur ou le plus agreable, d'autant que ce qui plaist, ou desplaist d'auantage aux vns, plaist ou desplaist moins aux autres, selon qu'ilz sont differemment passionez, disposez ou \uncertain{preoccupez}.
+\note{La page s'arrête là ; le quart inférieur est blanc. Le nombre « 5040 » désigne ici un rang dans la suite des 40320 chants, non un compte. « sextes » : le mot, deux fois, se lit « soptes » ou « sextes » ; il ne peut s'agir des septièmes, nommées juste avant.}
+
+\page{96}
+\note{Verso du feuillet coté « 44 ». Le « 44 » souligné qu'on voit en haut à gauche, à rebours, est le chiffre du recto vu par transparence ; il n'est pas transcrit. Cachet rouge de la Bibliothèque nationale (« R. F. », « Manuscrits ») au bas de la page, à droite.}
+
+Il peut neantmoins arriuer que ceux que l'on iuge ordinairem\textsuperscript{t}. les pires, seront pris par quelques vns p\textsuperscript{r} les meilleurs, et qu'il n'y a nul chant entre les 40320 des huit notes, qui ne puisse tellem\textsuperscript{t}. agréer à quelque oreille, qu'elle le preferera à tous les autres.
+
+Car il est des oreilles co\textsuperscript{e} des gousts dont les vns se plaisent aux saueurs aigres, et piquantes, et les autres aux douces et aux fades puisque l'on experimente que les chants qui vsent souuent de grands interualles plaisent plus a quelques vns, que ceux qui vont par degrez conioints: ce que l'on peut encores appliquer aux autres sens exterieurs, puisq. les yeux differents font choix de differentes couleurs, et que l'odeur qui agrée a l'vn blesse l'autre.
+
+Si l'on vouloit composer vn idiome de chants au lieu de dictions, il seroit aisé d'vser des 40320 chants p\textsuperscript{r} autant de differentes dictions, ou sentences, et consequemment d'enseigner, et d'apprendre toutes les sciences sans autre langage que celuy de l'orgue, du luth, ou de tel autre instrument que l'on voudra, mais ie laisse toutes ces considerations, parce qu'il est aisé de se les imaginer, et plus\textsuperscript{rs} autres semblables selon le dessein, et l'estude d'vn chascun: et parce que la table des Combinations ord\textsuperscript{res}. ē necessaire p\textsuperscript{r} trouuer les autres, et p\textsuperscript{r} plus\textsuperscript{rs} operations d'arithmetique ie la mets dans la proposition qui suit, afin que l'on voye combien chasq. nombre de sons, de notes, ou d'autres choses peut estre varié depuis vn iusques a 64.
+
+\section*{Proposition huitiesme}
+
+\subsection*{Expliquer la table des combinations et son vtilité}
+
+Encores que i'aye donné la table des combinations de toutes les choses qui se peuuent ioindre ensemble depuis 1 iusques a 50 dans le 10\textsuperscript{me}. chapitre du 3 liure de la verité des sciences, et qu'il suffise d'adiouster icy celle des plus grands nombres de choses, ce que ie fais depuis 50 iusques a 64, à raison que l'on a besoing de la combination, ou des varietez de 64 choses p\textsuperscript{r} l'vne des difficultez que i'ay proposées, neantmoins ie repete les autres afin que l'on les voye toutes en mesme temps.
+\note{Les 64 choses renvoient au calcul de la première proposition (vue 81), qui divise le nombre des arrangements de 64 notes par $40320^8$.}
+
+\begin{quote}
+Table des combinations ou varietez de 64 choses
+\end{quote}
+
+Lad\textsuperscript{e}. table se trouuera a la page
+\note{Le numéro de page n'a jamais été écrit : un blanc suit « a la page », fermé par un trait oblique. La table n'est pas copiée dans ces vues ; les quatre vues suivantes (97 à 100) sont blanches.}
+
+\end{document}
