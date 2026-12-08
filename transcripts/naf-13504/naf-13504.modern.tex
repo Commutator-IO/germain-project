@@ -1,0 +1,1118 @@
+% NAF 13504 — lecture modernisée du volume entier.
+%
+% Pass: Opus 5.5 (claude-opus-5-5), 2026-12-08 — first pass, unchecked against
+% the views by a human, and an interpretation rather than a record. Where this
+% file and the transcriptions differ in substance, the transcriptions
+% (batch-01.fr.tex to batch-05.fr.tex) are the record.
+%
+% Sources read: the five batch transcriptions of this volume, in full, twice —
+% once for the mathematics, once for the apparatus — with their header
+% comments. All five were transcribed on 2026-12-08, first pass, Opus 5.5.
+% Together they cover views 1–100. Batch 6 (views 101–108) is the binding only
+% and is recorded « skipped » in transcripts/status.json: there is no text
+% there, and the volume's written leaves are completely transcribed. No image
+% was consulted, and no printed edition (d'Alembert's Opuscules, the Œuvres
+% complètes, or anyone's transcription) was used to fill a gap, settle a word
+% or check a claim. The notes of batch 4 at v. 61 and of batch 5 at v. 81 and
+% 85 were written before the neighbouring batches were read; this reading
+% joins the pieces they could not see.
+%
+% What the volume turned out to be. Two pieces in one hand, on small leaves
+% inlaid or hinged in modern mounts, rectos only:
+%
+%   v. 9        title leaf « Appendice contenant quelques remarques relatives
+%               à differens endroits de ce VIIe volume », printer's
+%               instructions (f. 1r)
+%   v. 11–13    remark « sur la page 16, art. 40, lig. 8 »: a sign (ff. 2r–3r)
+%   v. 15–25    « sur le LIIe Mem. §. 11. p. 45 »: a biased coin (ff. 4r–9r)
+%   v. 27–29    « sur la p. 171 art. 134 »: attraction of a spheroid
+%               (ff. 10r–11r)
+%   v. 31–37    « sur le LIII memoire art. 134 p. 172 »: errata, logarithmic
+%               integrals (ff. 12r–15r; v. 34 a struck verso calculation)
+%   v. 39–47    « Remarque pour la page 34 »: springs, tenacity (ff. 16r–20r)
+%   v. 49–51    « Remarque pour la p. 96 »: elliptic arcs (ff. 21r–22r)
+%   v. 53–61    « Remarque pour l'art. 112 du LIIIe memoire », arts 1–6:
+%               attraction of a mountain, plumb line (ff. 23r–27r); v. 61
+%               ends « fin du Septieme Volume »
+%   v. 63–95    « Sur l'integration de quelques équations differentielles »,
+%               « §. XIII » struck, « IV », arts 1–15 (ff. 28r–44r)
+%
+% Folios are the stamped foliation 1r–44r of the transcriptions' \folio{}
+% marks; section titles cite them in prose, \pagerange{} cites views.
+%
+% Notation translated, each with a footnote at first use: ddz, ddt, dx² →
+% second derivatives; « Log. » → log (natural); « cos. », « sin. » → cos,
+% sin; « c » of A c^(Nz) → e; the leaf's primes on ξ', ρ', σ', ϖ', ϖ'' (names
+% of other functions, not derivatives) → indices ξ_1, ρ_1, σ_1, ϖ_1, γ_1;
+% « intégrable » → exact / having an algebraic integral, as the context
+% requires. Conventions of the transcription kept and footnoted: z for the
+% long-tailed ʒ glyph (angle z of v. 53–61, coefficient z of art. 4–6,
+% multiplier z of art. 11); ς for the S-shaped letter of v. 23–25; γ for the
+% j-shaped letter of v. 69–77; ρ for the looped-g letter; « < » for the
+% L-shaped sign of v. 45.
+%
+% Modern names attached where the statement coincides: second derivative and
+% signed curvature; St. Petersburg game (the formula of Ω coincides with its
+% expectation for a coin of bias ω, limited to n throws — the leaf does not
+% name the game); prior density over an unknown probability; Euler–Bernoulli
+% bending law, elastica, threshold (rigid-hardening) moment–curvature law;
+% incomplete elliptic integrals F and E, Fagnano's theorem (for the relation
+% of v. 49 between x and u); Newton's shell theorem; deflection of the
+% vertical, Bouguer plate; Riccati equation; variation of constants; adjoint
+% system; left eigenvector and characteristic equation; amplitude-dependent
+% frequency of nonlinear oscillations (Lindstedt–Poincaré, footnoted as
+% later).
+%
+% Every computation was redone; the recomputations are this reading's own.
+% Departures from the leaf, each footnoted at its place: A = 2(2^n − 1), not
+% 2^n − 1 (v. 15); « Ω très grande pour ω très petit » restated as a limit
+% in n (v. 17); Ω' written for ω in « depuis Ω' = 1/2 + ς jusqu'à Ω' = 1/2 −
+% ς » (v. 25); the condition Ω'(1/2) = 0 read as coherent with v. 23, against
+% the transcription's suspicion of a lacuna (v. 23); the hypothesis tying u
+% to x, unstated on v. 31–33, supplied; the fraction inverted in the first
+% line of v. 33; « intégrable » read as « with algebraic integral » once u is
+% tied to x (v. 31, 35); the factor 2n dropped in the integration by parts
+% (v. 49); n restricted to 0 < n < 1 for an ellipse (v. 51); the element of
+% v. 55, whose weight r cos u du and factor − r cos z sin u belong to two
+% different frames; the order « d'abord r, ensuite u » (v. 55); the claim of
+% art. 3 (v. 57) that the attraction perpendicular to CD is horizontal; the
+% radius called r in art. 4 (v. 57); the neglect of a² in art. 6 (v. 61),
+% which fails beneath D; the sign of the two η-terms and the mixed powers of
+% dx in the long equation of v. 73; ν for η in art. 5 (v. 71); ϖ'' and ϖ' for
+% one coefficient (v. 73–79); ξ for z in « ddt + ξ dt dx » (v. 85); the
+% integrated equation of v. 89 (missing dz², sign of α'², the hypothesis α
+% constant and φ a function of t alone). Implicit hypotheses supplied:
+% λδ − μν ≠ 0 (art. 3), ρ ≠ 0 and σ ≠ 0 (art. 6), constant coefficients and
+% distinct roots (art. 15), |M| > A where the spring bends (v. 41–45).
+%
+% Attribution. The catalogue's title names d'Alembert; a pencil « d'alembert »
+% (doubtful) is on v. 9. The leaves say « nos opuscules », « Tome VII »,
+% « ma Dynamique », « j'ai donné … dans les mem. de Berlin de 1747 ». That
+% the collection is most likely d'Alembert's Opuscules mathématiques is
+% stated once, as an inference from the leaves, footnoted as such; the
+% printed book was not consulted, and nothing is said about whether these
+% remarks were printed. The only date used is the leaf's own: the second
+% piece cites « les mem. de Petersbourg de 1777 » and says « il y a plus de
+% trente ans » of a memoir of 1747. \dating is the catalogue's, verbatim.
+\documentclass[11pt,a4paper]{article}
+\input{../preamble/germain}
+
+\folder{naf-13504}
+\shelfmark{NAF 13504}
+\pages{1}{100}
+\dating{1701-1800}
+\watermark{Lecture automatique\\interprétation non vérifiée}
+\foldertitle{Jean Le Rond d'Alembert. Notes mathématiques. NAF 13504 — lecture modernisée du volume entier}
+
+\begin{document}
+
+\section*{Résumé}
+
+\begin{resume}
+Ces feuillets sont de la main d'un géomètre qui prépare le septième tome d'un
+recueil de ses propres mémoires. Le premier feuillet porte un titre :
+« Appendice contenant quelques remarques relatives à differens endroits de ce
+VII\textsuperscript{e} volume ». Il porte aussi deux consignes pour
+l'imprimeur : l'appendice ira « à la fin du Tome VII », avec pour titre courant
+« appendice ». Suivent sept remarques. Chacune renvoie à une page, à un article
+ou à un mémoire numéroté du volume (« LII\textsuperscript{e} Mem. »,
+« LIII\textsuperscript{e} memoire »), et le dernier feuillet de la série se
+termine par « fin du Septieme Volume ». Une seconde pièce, de la même main,
+vient ensuite : « Sur l'intégration de quelques équations différentielles »,
+en quinze articles.
+
+Les remarques de l'appendice sont des corrections et des compléments. Deux
+sont des errata : un signe qu'on pourrait croire faux et qui ne l'est pas,
+des signes et des lettres à changer à la page 172. Les autres reprennent un
+point du volume pour le pousser plus loin. Un jeu de pile ou face où la pièce
+n'est pas parfaite : faut-il compter toutes les valeurs de sa probabilité
+comme également possibles ? Non, répond l'auteur, car une pièce réelle est
+presque équilibrée ; il faut pondérer. L'attraction d'un sphéroïde : elle ne
+s'intègre par des arcs de coniques qu'« en partie ». Un ressort dont les
+fibres ont une ténacité : elles résistent sans plier jusqu'à un seuil.
+Une somme d'arcs d'ellipse. Enfin l'attraction d'une montagne et la
+déviation du fil à plomb qu'elle produit. L'auteur dit lui-même ce qu'il fait :
+« Je ne fais qu'indiquer ces differentes remarques, \& les calculs qui doivent
+en resulter », et, à la fin de la remarque sur les ressorts, « nous invitons
+les Geometres à perfectionner nos vues à ce sujet, si elles leur paroissent
+bien fondées ».
+
+La seconde pièce part d'un souvenir : « j'ai donné, il y a plus de trente ans,
+dans les mem. de l'acad. de Berlin, la methode d'integrer certaines équations
+lineaires à plusieurs variables, en multipliant ces équations par des
+coefficiens constans indeterminés ». L'idée nouvelle est de prendre ce
+multiplicateur variable. Pour un système linéaire de deux équations du premier
+ordre, on cherche une combinaison \(t+\xi u\) qui vérifie à elle seule une
+équation du premier ordre. La condition sur \(\xi\) est une équation de
+Riccati. Une seule solution particulière de cette équation suffit ensuite
+pour tout intégrer par quadratures. L'auteur l'étend à une équation du second
+ordre, qu'il réécrit en système avec des fonctions arbitraires, puis à
+plusieurs équations et à des ordres plus élevés. Il ajoute un complément à une
+méthode de 1769 pour les équations non linéaires du second ordre, et répond
+à une remarque de Lexell sur sa \emph{Dynamique}. Pour des coefficients
+constants, sa méthode de 1747 revient à chercher les vecteurs propres d'une
+matrice.
+
+Presque tout est juste dans le fond. Cette lecture corrige en note quelques
+erreurs : un facteur 2 dans le jeu de pile ou face, un facteur \(2n\) dans une
+intégration par parties, deux signes dans une longue équation, et une
+intégrale première où manquent des \(dz^2\) et un signe. Elle signale aussi
+un élément de volume mal assemblé dans le calcul de la montagne, et une phrase
+sur la déviation du fil à plomb qui ne vaut qu'en un point du sommet. Quels
+noms chercher : le jeu de Saint-Pétersbourg et les lois a priori sur une
+probabilité inconnue ; l'élastique d'Euler et la loi de flexion
+d'Euler–Bernoulli ; les intégrales elliptiques et le théorème de Fagnano ; le
+théorème de Newton sur les sphères et la déviation de la verticale ;
+l'équation de Riccati, la variation des constantes, les vecteurs propres et
+l'équation caractéristique.
+
+\keywords{errata, St. Petersburg game, biased coin, prior distribution, attraction of a spheroid, logarithmic integrals, integration by parts, elastica, Euler–Bernoulli bending law, yield threshold, elliptic integrals, arc length of an ellipse, Fagnano's theorem, attraction of a mountain, deflection of the vertical, Newton's shell theorem, linear differential systems, integrating multipliers, Riccati equation, variation of constants, adjoint system, eigenvectors, characteristic equation, nonlinear oscillations}
+\end{resume}
+
+\section*{Ce que le volume contient}
+
+\pagerange{1}{100}
+Cent vues ont été transcrites, en cinq lots. Les vues 101 à 108 sont la
+reliure : le sixième lot est noté « skipped » dans le registre des
+transcriptions, et rien n'y est écrit. Les vues 1 à 3 sont le plat, le
+contreplat (étiquette « FR. / NOUV. ACQ. / 13504 ») et une garde marbrée. Les
+vues 4 à 8 sont des gardes modernes, avec la cote « Naf 13504 », la mention
+« Acq 18725 » et le cachet de la Bibliothèque nationale. Les vues 97 à 100 sont
+des feuilles de montage vides. Tous les versos des feuillets écrits sont
+blancs, sauf deux : la vue 34 porte un petit calcul barré, et la vue 96 un
+grand « 236 » à l'encre brune, sans texte.
+
+Les feuillets anciens sont petits. Chacun est encarté dans une fenêtre d'une
+feuille de montage ou monté sur onglet, et n'est écrit qu'au recto, dans une
+colonne à droite ; la marge de gauche reçoit les additions, appelées par une
+croix, une double croix ou un astérisque. Une seule main écrit le texte, une
+cursive rapide du XVIII\textsuperscript{e} siècle. Au crayon, de biais, dans la
+marge de la vue 9, on lit « d'alembert », avec doute.
+
+Plusieurs séries de numéros se superposent. La seule qui serve ici est la
+foliotation estampée au numéroteur, de 1 à 44, une par recto écrit, de la
+vue 9 à la vue 95 : la vue \(2f+7\) est le folio \(f\) recto.\footnote{Les
+transcriptions marquent ces numéros comme folios, de 1r à 44r, chacun lu
+sur sa vue, par décision du
+coordinateur du 8 décembre 2026.} Les autres sont notées pour mémoire : une
+série ancienne à l'encre brune pâle, « 1a », 2 à 9, sur les feuillets qui
+ouvrent une remarque (vues 11 à 35) ; une série à l'encre noire, « 1. » à
+« 10. », sur les vues 39 à 61 ; une série au crayon, qui la double et continue
+jusqu'à la vue 95 ; une série « 181 » à « 197 » sur les feuillets de la
+seconde pièce (vues 63 à 95). Deux notes encadrées en marge, « 385 Ccc. »
+(vue 15) et « 393 Ddd. » (vue 61), répondent chacune à un signe placé dans le
+texte. La transcription les rapproche d'une marque de typographe (page et
+signature de cahier). C'est une inférence ; le feuillet ne dit pas ce
+qu'elles sont, et cette lecture n'en tire rien sur l'impression de ces
+remarques.\footnote{Lecture « 385 Ccc. » : la boucle d'abord lue comme un
+\emph{e} en exposant prolonge la barre du 5 ; après le \emph{C} un trait
+vertical haut, puis deux \emph{c}, lecture douteuse. « Ddd » est douteux
+aussi.}
+
+Le volume tient donc deux pièces :
+\begin{itemize}
+\item l'appendice au tome VII (ff. 1r à 27r, vues 9 à 61) : un titre et sept
+remarques, la dernière en six articles ;
+\item « Sur l'intégration de quelques équations différentielles » (ff. 28r à
+44r, vues 63 à 95), en quinze articles numérotés.
+\end{itemize}
+Rien n'indique que la seconde pièce fasse partie de l'appendice : la vue 61
+s'achève sur « fin du Septieme Volume », et la vue 63 ouvre un titre nouveau,
+numéroté comme un paragraphe, « §. XIII » corrigé en « §. IV ».
+
+\section*{I. L'appendice au tome VII (ff. 1r à 27r, vues 9 à 61)}
+
+\pagerange{9}{61}
+\subsection*{Le titre et les consignes (f. 1r, vue 9)}
+
+\pagerange{9}{9}
+Le feuillet porte en grandes lettres : « Appendice contenant quelques remarques
+relatives à differens endroits de ce VII\textsuperscript{e} volume ». Sous un
+trait viennent deux consignes : « Cet appendice doit être à la fin du Tome
+VII. » et « En titre courant appendice ».\footnote{« VII\textsuperscript{e} »
+est ajouté au-dessus de la ligne, en capitales plus posées : addition de
+l'auteur. « Tome VII. » est en capitales grasses, de la même encre. Au pied du
+feuillet, au crayon, un signe comme un 4 à queue et un petit « 4 » ou « H »,
+de sens inconnu.} L'auteur parle ailleurs de « nos opuscules » (vues 25 et 61),
+d'un tome IV, d'un tome VI et d'un tome II de ce recueil, de ses mémoires
+numérotés en chiffres romains, de « ma Dynamique » et de ses mémoires de
+Berlin. Le recueil le plus probable est celui des \emph{Opuscules
+mathématiques} de d'Alembert, dont le catalogue porte le nom.\footnote{C'est
+une inférence tirée des feuillets : le mot « opuscules », la numérotation des
+tomes et des mémoires, les renvois à une \emph{Dynamique} et aux mémoires de
+Berlin de 1747, et le titre du catalogue. Cette lecture n'a pas confronté ces
+remarques au livre imprimé, et ne dit pas si elles y ont été imprimées.}
+Toutes les remarques renvoient à des pages, des articles et des figures de
+ce tome VII, qui ne sont pas sur les feuillets. Là où une remarque dépend de
+ce qu'elle corrige, cette lecture le dit et ne le reconstitue pas.
+
+\subsection*{1. Un signe qui n'est pas une faute (ff. 2r à 3r, vues 11 à 13)}
+
+\pagerange{11}{13}
+La remarque porte « sur la page 16, art. 40, lig. 8 ». Il s'agit d'une courbe
+\(AM\), celle d'un ressort (« fig. 1 »), dont l'arc \(AM\) est noté \(s\). La
+courbe est « convexe vers la tangente horisontale en \(B\) ». Le texte imprimé
+écrit
+\[
+\frac{d^2z}{ds^2}=\frac{1}{A}\,\frac{d\omega}{ds},
+\]
+et la remarque explique pourquoi ce n'est pas \(\frac{d^2z}{ds^2}=-\frac1A\frac{d\omega}{ds}\),
+« comme on pourroit d'abord le penser ».\footnote{Le feuillet écrit
+\(\frac{ddz}{ds}=\frac{d\omega}{A}\) : différentielles secondes, \(ds\)
+constant. On écrit ici des dérivées par rapport à \(s\). La lettre transcrite
+\(z\) est un \emph{z} à longue queue, comme un ʒ ; la transcription la rend
+par \(z\), convention qu'on garde. Le \(\omega\) est un \emph{w} arrondi, la même
+lettre que dans la remarque suivante. « AM » et « (fig. 1) » sont écrits
+au-dessus de la ligne.} Le long de \(AM\), \(dz/ds\) diminue quand \(s\)
+augmente, donc \(d^2z/ds^2<0\). La relation établie dans le texte imprimé
+porte, selon la remarque, sur la grandeur positive \(-d^2z/ds^2\) : on doit
+« faire \(-\frac{ddz}{ds}=-\frac{d\omega}{A}\) et par conséquent
+\(\frac{ddz}{ds}=\frac{d\omega}{A}\) ».\footnote{Un mot biffé après « on doit »
+se devine « prendre », avec doute.}
+
+Le raisonnement est juste sous une condition qu'il ne dit pas : que
+\(-\frac1A\frac{d\omega}{ds}\) soit la grandeur positive que l'article 40
+égale à la courbure, autrement dit que \(\omega/A\) décroisse le long de
+\(AM\). Ce que représentent \(\omega\) et \(A\) est dans le texte imprimé, non
+sur ces feuillets. Avec une courbure signée, comme on l'écrit aujourd'hui, la
+question ne se pose pas : la formule porte son signe et vaut pour toutes les
+positions de la courbe.
+
+\subsection*{2. Une pièce qui penche : le LII\textsuperscript{e} mémoire (ff. 4r à 9r, vues 15 à 25)}
+
+\pagerange{15}{25}
+La remarque porte « sur le LII\textsuperscript{e} Mem. §. 11. p. 45. ».\footnote{« § »
+est écrit comme deux \emph{s} longs liés ; « 11 » peut se lire « II ».} Elle
+étudie une quantité \(\Omega\) qui dépend d'un nombre \(\omega\) compris entre
+0 et 1 et du « nombre des coups » \(n\) :
+\[
+\Omega=\frac{2\omega\bigl[1-2^n(1-\omega)^n\bigr]}{1-2(1-\omega)}
+=2\omega\sum_{k=0}^{n-1}\bigl(2(1-\omega)\bigr)^k
+=\sum_{k=0}^{n-1}\omega(1-\omega)^k\,2^{k+1}.
+\]
+La première forme est celle du feuillet ; les deux autres sont un calcul de
+cette lecture.\footnote{Dans la formule, le signe entre « 1 » et « \(2^n\) »
+est sous une goutte d'encre ; un court trait au-dessus se lit comme un moins,
+et c'est ce que donne la même quantité récrite à la vue 17.} La dernière
+forme dit ce qu'est \(\Omega\). Une pièce tombe sur une face avec la
+probabilité \(\omega\), et le jeu s'arrête à la première fois qu'elle tombe
+sur cette face ; s'il s'arrête au coup \(k+1\), il paie \(2^{k+1}\). Le jeu
+est limité à \(n\) coups. Alors \(\Omega\) est l'espérance du gain. C'est le
+jeu de Saint-Pétersbourg, avec une pièce qui n'est pas forcément
+équilibrée.\footnote{Le feuillet ne nomme pas le jeu ; il ne dit pas non plus
+que \(\Omega\) est une espérance. Le nom est attaché ici parce que la formule
+coïncide avec cette espérance ; le contexte du mémoire imprimé n'est pas sur
+les feuillets. Pour \(\omega=\frac12\), on trouve \(\Omega=n\), la valeur
+classique.}
+
+L'article 1 développe \(\Omega\) pour \(\omega\) petit :
+\(\Omega=\omega(A+B\omega+C\omega^2+\cdots)\), où les coefficients sont « très
+grands et même infinis, si le nombre des coups est indéfini ». Le premier vaut
+\[
+A=2\,(1+2+4+\cdots+2^{n-1})=2\,(2^n-1).
+\]
+Le feuillet écrit \(A=1+2+4+\cdots=2^n-1\).\footnote{Le facteur 2 qui précède
+\(\omega\) dans la formule de \(\Omega\) a été oublié : \(A\), coefficient de
+\(\omega\), est la limite de \(\Omega/\omega\) en 0, soit
+\(2\sum_{k<n}2^k=2(2^n-1)\). La conclusion, que \(A\) croît sans borne avec
+\(n\), n'en dépend pas. « \&c. » après « \(A\), \(B\), \(C\), » est écrit
+au-dessus de la ligne ; « indéfini » est corrigé de « infini » par
+l'auteur.} L'auteur ajoute qu'« en supposant \(\omega\) très petit,
+\(\Omega\) doit être très grande, et que neanmoins \(\Omega\) doit être
+\(=0\) si \(\omega=0\) ». Les deux énoncés portent sur des limites
+différentes. Pour \(n\) fixé, \(\Omega\) tend vers 0 avec \(\omega\). Pour
+\(\omega\) fixé entre 0 et \(\frac12\), \(\Omega\) croît sans borne quand
+\(n\) augmente, comme \(\bigl(2(1-\omega)\bigr)^n\). C'est en ce second sens
+que \(\Omega\) est « très grande ».\footnote{« par la nature de la
+supposition, et en partant de la théorie ordinaire des probabilités » est
+écrit dans la marge et appelé par une croix : addition de l'auteur. Un
+« que » est biffé devant « \(\Omega\) doit être très grande ».}
+
+L'article 2 intègre :
+\[
+\int\Omega\,d\omega=\frac{A\omega^2}{2}+\frac{B\omega^3}{3}+\cdots
+\qquad\text{et}\qquad
+\int\Omega\,d\omega=\int\frac{2\omega\bigl[2^n(1-\omega)^n-1\bigr]}{1-2\omega}\,d\omega,
+\]
+« quantité qui s'intègre aisément par les methodes connues ». C'est exact :
+le numérateur s'annule en \(\omega=\frac12\), et la fraction est un polynôme
+en \(\omega\), la somme écrite plus haut.
+
+L'article 3 en vient au point. Si l'on ne sait rien de la pièce, on peut
+prendre la moyenne de \(\Omega\) sur toutes les valeurs de \(\omega\), soit
+\(\frac1\omega\int_0^\omega\Omega\,d\omega\) avec \(\omega=1\), c'est-à-dire
+\(\int_0^1\Omega\,d\omega\). « Mais cette reduction suppose que tous les cas
+sont ici également possibles, et c'est ce qui n'est pas. » La pièce est
+construite, « au moins très probablement », de manière à n'avoir que peu de
+penchant pour une face. Les cas \(\omega=0\) et \(\omega=1\) sont « impossibles
+ou presque impossibles ». Le cas \(\omega=\frac12\) exactement est « aussi
+presque impossible », car il supposerait « une perfection presque
+inadmissible ».\footnote{« presq » est biffé après « ne sera » ; « (au moins très
+probablement) » est en marge, sans signe d'appel ; « seule de ses deux » est
+ajouté au-dessus de la ligne. Le « 1 » de « \(=1\) » est un I majuscule à
+barres.} Il faut donc multiplier \(\Omega\) par une quantité \(\Omega'\) nulle
+pour \(\omega=0\) et \(\omega=1\), nulle encore pour \(\omega=\frac12\), et très
+petite partout sauf quand \(\omega=\frac12+\varsigma\), avec \(\varsigma\) très
+petit, positif ou négatif.\footnote{Après « qu'elle soit encore », une tache
+couvre un signe ou un mot court, devant « \(=0\) lorsque \(\omega=\frac12\) ».
+La transcription la marque comme une lacune, parce que la condition
+contredirait la suite. Lue avec la phrase précédente, où \(\omega=\frac12\)
+exactement est « presque impossible », la condition est cohérente : la
+quantité est nulle au point \(\frac12\) lui-même et grande tout près. Avec une
+densité, un point isolé n'a de toute façon aucun poids, et la condition ne
+change rien au calcul. La lettre transcrite \(\varsigma\) est un signe en forme
+de \emph{S} ouvert, à crochet en haut ; son identification à un sigma final
+est une convention de la transcription, qu'on garde. « pour rendre la solution
+plus exacte » est une addition marginale de l'auteur.} Le dénominateur
+\(\omega\) devient alors \(\int\Omega'\,d\omega\), à peu près \(2\varsigma\),
+puisque \(\Omega'\) est voisin de 1 sur un intervalle qui va de
+\(\omega=\frac12-\varsigma\) à \(\omega=\frac12+\varsigma\).\footnote{Le
+feuillet écrit « depuis \(\Omega'=\frac12+\varsigma\), jusqu'à
+\(\Omega'=\frac12-\varsigma\) » : la lettre est deux fois \(\Omega'\), là où
+il faut \(\omega\). « à peu près » remplace « presque », biffé ; un mot
+biffé devant « laquelle » ne se lit pas.}
+
+En termes d'aujourd'hui, la valeur proposée est
+\[
+\frac{\int_0^1\Omega(\omega)\,\Omega'(\omega)\,d\omega}{\int_0^1\Omega'(\omega)\,d\omega},
+\]
+la moyenne de \(\Omega\) pour une loi a priori de densité proportionnelle à
+\(\Omega'\) sur la probabilité inconnue \(\omega\). La différence est grande.
+Avec la loi uniforme, \(\int_0^1\Omega\,d\omega=\sum_{k=0}^{n-1}\frac{2^{k+1}}{(k+1)(k+2)}\),
+qui croît comme \(2^{n+1}/n^2\) : les pièces qui ne montrent presque jamais la
+face gagnante font tout le résultat. Avec une densité concentrée près de
+\(\frac12\), sur une largeur petite devant \(1/n\), la moyenne reste voisine
+de \(\Omega(\frac12)=n\).\footnote{Ces deux valeurs sont un calcul de cette
+lecture, à partir de \(\int_0^1\omega(1-\omega)^k\,d\omega=\frac{1}{(k+1)(k+2)}\).
+Le feuillet ne fait pas le calcul : « Je ne fais qu'indiquer ces differentes
+remarques, \& les calculs qui doivent en resulter ».} L'auteur renvoie pour des
+« recherches à peu près du même genre » au « To. IV de nos opuscules p. 74
+\& suiv. » et au « tome II p. 57 et suiv. ».\footnote{Un mot biffé devant
+« trouvera » ne se lit pas (un \emph{p} initial). « tome II » : chiffres romains,
+le second écrit de deux jambages.}
+
+\subsection*{3. L'attraction d'un sphéroïde, intégrée « en partie » (ff. 10r à 11r, vues 27 à 29)}
+
+\pagerange{27}{29}
+La remarque « sur la p. 171 art. 134. » précise ce que veut dire, dans le
+texte imprimé, « j'ai integré par des arcs de sections coniques la
+differentielle de l'attraction d'un spheroïde ». L'élément d'attraction est le
+produit d'une différentielle \(f(x)\,dx\) par une quantité logarithmique ou
+circulaire \(L(x)\). Seule la différentielle \(f(x)\,dx\) se ramène à des arcs
+de coniques, c'est-à-dire, dans le langage d'aujourd'hui, à des intégrales
+elliptiques. Reste à intégrer le produit \(f(x)L(x)\,dx\), « ce qui est le plus
+difficile ». Par parties, si \(F\) est une primitive de \(f\),
+\(\int fL\,dx=FL-\int F\,L'\,dx\) : il faut encore intégrer une intégrale
+elliptique multipliée par une fonction élémentaire, ce qui en général ne se
+ramène plus à des arcs de coniques. L'auteur dit seulement donner « dans cet
+art. 134 quelques vues pour essayer de resoudre cette difficulté. c'est là tout
+ce que je me propose ».\footnote{« par des arcs de sections coniques » est une
+addition marginale de l'auteur. Plusieurs mots biffés ne se lisent pas ; les
+deux dernières lignes, où l'on devine « par moi d'une part », sont annulées
+par l'auteur.}
+
+\subsection*{4. Errata et intégrales logarithmiques : le LIII\textsuperscript{e} mémoire (ff. 12r à 15r, vues 31 à 37)}
+
+\pagerange{31}{37}
+La remarque « sur le LIII memoire art. 134 p. 172. » commence par deux errata :
+« à la seconde ligne de cette page, il faut \(-\) au lieu de \(+\) », et « à la
+premiere \(u\) au lieu de \(u'\) ». Elle en ajoute un troisième à la fin : « dans
+cette même page lig. 7 il faut mettre \(-D\,dx\sqrt{x}\), au lieu de
+\(+D\,dx\) ». Ces corrections portent sur le texte imprimé ; cette lecture ne
+peut pas les vérifier.\footnote{Les deux premiers errata sont des additions
+marginales, appelées par une double croix et un astérisque ; « mais » (douteux)
+et un second mot y sont biffés. « on doit » (douteux) est biffé devant « il
+faut » à la vue 37. « cette page » désigne sans doute la page 172 du titre :
+inférence de la transcription.}
+
+Elle donne ensuite « la preuve de ce qu'on avance en cet endroit ». On note
+\[
+L(x)=\log\frac{\sqrt{x}+1}{\sqrt{x}-1}\qquad(x>1),
+\]
+et l'on suppose \(X\,dx-V\,du=d\xi\), où \(\xi\) est une quantité
+algébrique.\footnote{Le feuillet écrit « Log. » : c'est le logarithme népérien.
+Pour \(0<x<1\), il faut lire \(\log\frac{1+\sqrt x}{1-\sqrt x}\), et pour
+\(x<0\) la quantité devient un arc de cercle : c'est la « quantité
+logarithmique ou circulaire » de la remarque précédente. Le radical est un
+\emph{V} penché sans barre. Les signes moins de \(X\,dx-V\,du\) et des
+numérateurs \(\sqrt x-1\) sont sous des taches, récrits au-dessus.} Le feuillet
+calcule \(X\,dx\,L(x)+V\,du\,L(u)\), et fait apparaître une constante \(A\)
+sous le logarithme. Le calcul ne tient que si \(u\) est lié à \(x\) par
+\[
+L(u)=\log A-L(x),\qquad\text{soit}\qquad
+\frac{\sqrt u+1}{\sqrt u-1}=A\,\frac{\sqrt x-1}{\sqrt x+1}.
+\]
+Le feuillet ne l'écrit pas ; c'est sans doute ce qu'avance le texte imprimé,
+et c'est la seule lecture qui rende ses formules exactes.\footnote{L'article 3
+(vue 35) écrit la relation analogue pour \(X\,dx+V\,du\). Sans elle, les
+lignes des vues 31 à 33 ne sont pas des identités.} Alors
+\(V\,du=X\,dx-d\xi\) et \(L(u)=\log\bigl(A\frac{\sqrt x-1}{\sqrt x+1}\bigr)\),
+d'où
+\[
+X\,dx\,L(x)+V\,du\,L(u)
+=X\,dx\,L(x)-d\xi\,\log\Bigl(A\frac{\sqrt x-1}{\sqrt x+1}\Bigr)+X\,dx\,\log\Bigl(A\frac{\sqrt x-1}{\sqrt x+1}\Bigr),
+\]
+et, puisque \(L(x)+\log\bigl(A\frac{\sqrt x-1}{\sqrt x+1}\bigr)=\log A\),
+\[
+X\,dx\,L(x)+V\,du\,L(u)=X\,dx\,\log A-d\xi\,\log\Bigl(A\frac{\sqrt x-1}{\sqrt x+1}\Bigr).
+\]
+C'est le calcul du feuillet.\footnote{À la première ligne de la vue 33, le
+second terme est écrit \(d\xi\,\log A\bigl(\frac{\sqrt x+1}{\sqrt x-1}\bigr)\),
+la fraction renversée ; la ligne suivante, et le calcul, demandent
+\(\frac{\sqrt x-1}{\sqrt x+1}\), que le feuillet écrit en effet aussitôt
+après. Une ligne entière est biffée entre les deux membres de la vue 31, et
+plusieurs mots biffés de la vue 33 ne se lisent pas.} La première partie
+s'intègre en \(\log A\int X\,dx\). La seconde se réduit par parties : pour
+\(z\) fonction de \(x\),
+\[
+\int d\xi\,\log z=\xi\log z-\int\frac{\xi\,dz}{z}.
+\]
+Comme \(\xi\) et \(z\) sont algébriques, la dernière intégrale est celle d'une
+différentielle algébrique : le logarithme a disparu de sous le signe \(\int\).
+C'est ce que le feuillet appelle réduire « à un seul signe
+d'integration ».\footnote{Ici \(z\) est la lettre à longue queue de la
+remarque 1. Entre \(\int\) et \(\xi\), un trait épais, peut-être un premier
+\(\int\) empâté.}
+
+L'article 3 (vue 35) généralise. Si \(B\,X\,dx+V\,du=d\xi\), alors
+\(V\,du\,L(u)=d\xi\,L(u)-B\,X\,dx\,L(u)\), et
+\[
+X\,dx\,L(x)+V\,du\,L(u)=X\,dx\,\bigl(L(x)-B\,L(u)\bigr)+d\xi\,L(u).
+\]
+Le premier terme se réduit à \(C\,X\,dx\) si
+\(L(x)-B\,L(u)=C\), constante, que l'auteur écrit « pour plus de facilité »
+\(\log E\) ; on en tire \(\frac{\sqrt u+1}{\sqrt u-1}\) en fonction de \(x\). Pour
+\(B=1\), cas de \(X\,dx+V\,du\), on trouve
+\(\frac{\sqrt u+1}{\sqrt u-1}=A\frac{\sqrt x+1}{\sqrt x-1}\), comme le
+feuillet ; pour \(B=-1\), on retrouve la relation supposée plus
+haut.\footnote{Le feuillet écrit le \(A\) devant la racine du numérateur, sans
+parenthèse ; c'est un facteur de toute la fraction. Le dénominateur
+\(\sqrt x-1\) est récrit sous une tache ; une autre tache, entre « \(+\) » et
+« \(V\) », couvre peut-être un coefficient ; l'\emph{E} de « Log. E » est récrit
+sur une lettre noyée.} Le petit calcul barré du verso (vue 34),
+\(D=\frac1B\) et
+\(\frac1C\,\frac{\sqrt x+1}{\sqrt x-1}=\bigl(\frac{\sqrt u+1}{\sqrt u-1}\bigr)^{1/D}\),
+est la même relation résolue, avec \(C\) pour \(E\) : il est exact.\footnote{Le
+signe du dénominateur de droite y est lu « \(-\) » par analogie, avec doute.}
+
+Une précision. Une fois \(u\) lié à \(x\), \(X\,dx-V\,du\) n'a plus qu'une
+variable et a toujours une primitive. « Intégrable » doit donc s'entendre
+comme à l'article 1 : la primitive \(\xi\) est algébrique. C'est cette
+hypothèse qui fait disparaître les logarithmes de sous le signe
+\(\int\).
+
+\subsection*{5. Les ressorts et la ténacité des fibres (ff. 16r à 20r, vues 39 à 47)}
+
+\pagerange{39}{47}
+« Il n'est pas facile de determiner la theorie des ressorts en les regardant
+en partie comme des leviers, et en partie comme des corps flexibles. » La
+remarque « pour la page 34 » propose de voir le ressort comme une suite de
+leviers infiniment petits \(AB\), qui tournent autour de charnières
+circulaires infiniment plus petites \(AC\). Au point \(C\) agit la force du
+poids moins celle de l'élasticité, et cette force est « detruite par la
+resistance ou tenacité des fibres en \(C\) ».\footnote{« appendice » est biffé
+en tête ; un mot court après « 34 » est sous une tache. « en partie », « ou
+peuvent se mouvoir circulairement », « resistance ou » sont des additions
+marginales de l'auteur ; « aussi » est ajouté au-dessus de la ligne. En marge :
+« fig. 55 n\textsuperscript{o}. 2 ». La figure n'est pas sur les feuillets.}
+
+Si la force du ressort est en raison inverse du rayon de courbure \(R\), on a
+en chaque point
+\[
+M=\frac{K}{R}+A,
+\]
+où \(M\) est le moment du poids, \(K\) l'élasticité et \(A\) le moment constant
+dû à la ténacité.\footnote{Le feuillet appelle d'abord \(A\) « la force constante
+qui vient de la tenacité », puis, à la vue 45, « le moment constant \(A\) » :
+c'est bien un moment.} La loi \(M=K/R\) est celle de la flexion
+d'Euler–Bernoulli, où \(K\) est la rigidité en flexion. L'auteur y ajoute un
+seuil. Puisque \(A\) est « simplement une force de resistance, \& non pas une
+force active », il n'y a pas de flexion tant que le moment du poids, moins
+\(K/R\), reste partout inférieur à \(A\).\footnote{Le signe lu « \(<\) » est un
+angle en forme de \emph{L} ; le sens demande « plus petit que » : lecture de
+la transcription. « simplement » est déplacé par l'auteur, de après « force »
+à avant « une force ».} Là où le ressort ne plie pas, \(K/R=0\), et la
+condition s'écrit \(|M|\le A\). La loi complète est donc \(K/R=M-A\) là où
+\(M>A\), \(K/R=M+A\) là où \(M<-A\), et \(1/R=0\) ailleurs. C'est la forme
+d'une loi moment–courbure à seuil, avec écrouissage linéaire, comme on en
+écrit aujourd'hui pour les rotules plastiques ; le rapprochement porte sur la
+forme de la loi, non sur sa justification physique.
+
+Selon le feuillet, cela « ne donne point d'autre difference dans l'equation de
+l'Elastique (art. 45 p. 18) qu'un terme \(Bx\) ajouté à la constante \(C\) ».
+On le voit ainsi, si l'équation imprimée est la forme une fois intégrée de
+celle de l'élastique. Avec \(\varphi\) l'angle de la tangente avec l'axe des
+\(x\), on a \(1/R=d\varphi/ds=d(\sin\varphi)/dx\) ; donc \(K/R=M-A\) s'intègre
+en
+\[
+K\sin\varphi=\int M\,dx-A\,x+C,
+\]
+et le seuil ajoute bien un terme \(Bx\), avec \(B=-A\), à la
+constante.\footnote{Cette dérivation est de cette lecture ; l'équation de
+l'article 45 n'est pas sur les feuillets. Elle suppose que \(M\) garde le même
+signe et dépasse \(A\) sur toute la partie fléchie ; sinon le terme change de
+signe ou disparaît, comme on l'a dit. Le feuillet écrit « l'Elastique » :
+la courbe élastique, ou élastique d'Euler. Un trait couvre un signe entre
+« 45 » et « p. ».} Reste la constante \(C\). L'auteur la fixe en supposant
+(« fig. 1 ») la tangente en \(B\) parallèle aux \(x\), « car on ne voit pas de
+raison pourquoi le ressort feroit en \(B\) un angle aigu avec \(BD\) ». C'est
+une condition au bord choisie, non déduite.\footnote{« de tenacité » est une
+addition marginale ; une tache en forme de \emph{B} ne cache rien que le sens
+demande.}
+
+L'auteur donne cette solution « d'après la theorie ordinaire », et ajoute
+qu'on peut appliquer de même sa propre théorie (« art. 9 et suiv. »), en
+ajoutant pour l'équilibre le moment constant \(A\). Il conclut : « nous ne
+voulons que faire voir ici de quelle maniere on peut faire entrer cette
+tenacité dans la solution du problême ; \& nous invitons les Geometres à
+perfectionner nos vues à ce sujet, si elles leur paroissent bien
+fondées ».\footnote{« mais » est ajouté au-dessus de la ligne.}
+
+\subsection*{6. Une somme d'arcs d'ellipse : remarque pour la p. 96 (ff. 21r à 22r, vues 49 à 51)}
+
+\pagerange{49}{51}
+La remarque part d'une intégration par parties.\footnote{Le titre est en
+marge : « Remarque pour », « appendice » biffé, « la p. 96 », puis un mot ou un
+numéro court noyé sous les hachures, peut-être un chiffre romain en II ; rien
+de sûr. « On peut », au pied de la vue 49, est répété en tête de la vue 51 :
+réclame.} Pour \(0<n<1\),
+\[
+\int n\,d(xu)\,\log\bigl(B(1-nu^2)\bigr)
+=n\,xu\,\log\bigl(B(1-nu^2)\bigr)+2n^2\int\frac{x\,u^2\,du}{1-nu^2},
+\]
+car \(d\log(1-nu^2)=-\frac{2nu\,du}{1-nu^2}\). Il reste à intégrer
+\(\int\frac{x\,u^2\,du}{1-nu^2}\), à un facteur constant près.\footnote{Le
+feuillet écrit « donne à integrer \(\int\frac{nxu^2\,du}{1-nuu}\) » : le
+facteur constant est \(2n^2\), non \(n\). Cela ne change rien à la nature de
+l'intégrale, qui seule importe ici. « Log.\((B-Bnuu)\) » est écrit ainsi ; on
+a mis \(B\) en facteur.} Avec la valeur
+\(x=\frac{\sqrt{1-u^2}}{\sqrt{1-nu^2}}\), qui vient du texte imprimé, elle
+devient
+\[
+\int\frac{u^2\sqrt{1-u^2}}{(1-nu^2)^{3/2}}\,du .
+\]
+L'auteur affirme, en posant \(u^2=z\) et \(1-nu^2=t\), « par les mem. de Berlin
+1746 », que cette intégrale « depend d'arcs de sections coniques ». C'est
+juste. Avec \(u=\sin\theta\) et \(k^2=n\), elle s'écrit
+\(\int\frac{\sin^2\theta\cos^2\theta}{(1-k^2\sin^2\theta)^{3/2}}\,d\theta\),
+qui se ramène aux intégrales elliptiques incomplètes de première et de seconde
+espèce, \(F(\theta,k)\) et \(E(\theta,k)\), et à un terme algébrique. La
+troisième espèce, qu'on pourrait craindre à cause du dénominateur, se réduit
+ici aux deux autres, parce que son paramètre est égal à \(k^2\).\footnote{Calcul
+de cette lecture. On écrit
+\(\frac{s^2(1-s^2)}{1-k^2s^2}=\frac{s^2}{k^2}-\frac{k^2-1}{k^4}\bigl(1-\frac{1}{1-k^2s^2}\bigr)\),
+avec \(s=\sin\theta\), et l'on utilise
+\(\int\frac{d\theta}{(1-k^2\sin^2\theta)^{3/2}}=\frac{1}{1-k^2}\Bigl(E(\theta,k)-\frac{k^2\sin\theta\cos\theta}{\sqrt{1-k^2\sin^2\theta}}\Bigr)\).
+Ce sont les intégrales que le XVIII\textsuperscript{e} siècle ramenait aux arcs
+d'ellipse et d'hyperbole.}
+
+Puis : « On peut observer (ce qui donne de l'extension au calcul dont il
+s'agit) » que
+\[
+\int\frac{\sqrt{1-nx^2}}{\sqrt{1-x^2}}\,dx-\int\frac{\sqrt{1-nu^2}}{\sqrt{1-u^2}}\,du
+\]
+représente « ou la difference de deux arcs d'Ellipse qui vont en sens
+contraires, ou la somme de deux arcs qui vont dans le même sens, en ajoutant
+s'il est necessaire, une constante convenable ». Avec \(x=\sin\theta\), la
+première intégrale est \(E(\theta,k)\), l'arc de l'ellipse de demi-axes 1 et
+\(\sqrt{1-n}\) compté depuis l'extrémité du petit axe ; de même pour \(u\).
+Une différence de deux tels arcs comptés du même sommet est un arc. Comme
+\(E(\pi-\theta)=2E(\tfrac\pi2)-E(\theta)\), une différence s'écrit aussi
+comme une somme d'arcs comptés de sommets opposés, plus une constante. C'est
+l'énoncé du feuillet, exact pour \(0<n<1\).\footnote{Pour \(n<0\) ou \(n>1\),
+les arcs sont ceux d'autres coniques ou demandent une autre normalisation ; le
+feuillet ne précise pas.}
+
+Une remarque, qui n'est pas sur le feuillet : la relation
+\(x=\sqrt{1-u^2}/\sqrt{1-nu^2}\) de la vue 49 s'écrit
+\(x^2+u^2-n\,x^2u^2=1\). C'est exactement celle de deux points conjugués de
+Fagnano sur l'ellipse, pour lesquels \(E(x)+E(u)-E(1)=n\,xu\), en notant
+\(E(x)\) l'intégrale de 0 à \(x\) : la somme des deux arcs est algébrique. Le
+théorème de Fagnano est antérieur aux feuillets ; le feuillet ne le cite
+pas.
+
+\subsection*{7. L'attraction d'une montagne et le fil à plomb (ff. 23r à 27r, vues 53 à 61)}
+
+\pagerange{53}{61}
+La remarque « pour l'art. 112 du LIII\textsuperscript{e} memoire » compte six
+articles.\footnote{« appendice » est biffé en tête ; après « l'art. », un
+nombre est noyé sous des traits (peut-être « 96 », lecture non retenue par la
+transcription), et « 112 » est écrit à la suite.} On note \(G\) la constante de
+la gravitation et \(\delta\) la densité ; le feuillet prend \(G\delta=1\) sans le
+dire, sauf à l'article 4.
+
+\emph{Article 1.} Un cercle de centre \(C\) et de rayon \(r\) attire un point
+\(D\) situé à la hauteur \(a\) au-dessus de son plan, dont le pied \(B\) est à la
+distance \(b\) de \(C\). L'élément de cercle d'angle \(z\) compté depuis \(CB\)
+est à la distance \(\sqrt{a^2+b^2-2br\cos z+r^2}\) de \(D\). L'attraction de
+cet élément selon \(BD\) est
+\[
+\frac{r\,a\,dz}{(a^2+b^2-2br\cos z+r^2)^{3/2}},
+\]
+et parallèlement à \(CB\),
+\(\frac{r\,(b-r\cos z)\,dz}{(a^2+b^2-2br\cos z+r^2)^{3/2}}\), dirigée de \(B\)
+vers \(C\) quand elle est positive.\footnote{La lettre \(z\) est ici encore le
+\emph{z} à longue queue, rendu \(z\) par convention. L'élément est un élément
+de longueur \(r\,dz\) : l'épaisseur \(dr\) est sous-entendue jusqu'à
+l'article 2.} On pose \(CD=\rho\) et \(\widehat{BCD}=u\), donc
+\(a=\rho\sin u\) et \(b=\rho\cos u\). La composante de l'attraction
+perpendiculaire à \(CD\), dans le plan \(BCD\), est alors
+\[
+\frac{r\,dz}{(\rho^2-2\rho r\cos u\cos z+r^2)^{3/2}}\times\bigl(-r\cos z\sin u\bigr).
+\]
+Le calcul le confirme : la composante du vecteur qui va de \(D\) à l'élément,
+sur la direction perpendiculaire à \(CD\), vaut \(-r\cos z\sin u\), les termes
+en \(\rho\) se détruisant.\footnote{Le feuillet est très corrigé. La première
+rédaction, barrée dans le texte, avait un dénominateur
+\(r^2(2-2\cos u\cos z)^{3/2}\) et un facteur \(-\rho\cos z\sin u\) ; la leçon
+retenue, en marge et appelée par une double croix, est celle qu'on donne. Une
+seconde tentative marginale, \(\frac{r\,dz}{(2\rho\rho-2\rho r\cos u\cos z)^{3/2}}\)
+« après les reductions », est annulée par l'auteur. Le \(\rho\) a la forme d'un
+\emph{g} ouvert à queue bouclée.}
+
+\emph{Article 2.} Le point \(D\) est maintenant sur une sphère, ou une
+demi-sphère, de rayon \(\rho\) et de centre \(C\), qu'on imagine faite
+« d'une infinité de grands cercles de cette sphere, passant par le centre
+\(C\) ». L'élément d'attraction perpendiculaire à \(CD\) est écrit
+\[
+\frac{r\,dz}{(\rho^2-2\rho r\cos u\cos z+r^2)^{3/2}}\times(r\cos u\,du)\times\bigl(-r\cos z\sin u\bigr),
+\]
+à intégrer en \(r\), puis en \(u\) avec \(\cos u=x\), ce qui donne
+\(\frac{x\,dx}{(A+Bx)^{3/2}}\), puis en \(z\), où il faut « la rectification
+des sections coniques ».\footnote{« sphere ou », « \& qu'on imagine une
+infinité de grands cercles de cette sphere, passant par le centre \(C\), et
+attirant le point \(D\) » et la fraction sont des additions marginales de
+l'auteur. La première rédaction de l'élément, barrée, avait \(r\,dz\,dr\) au
+numérateur. Dans « \(r\cos z\) », l'\emph{r} est écrit sur un \(\rho\) noyé. Un
+mot biffé se lit « aisément », avec doute.}
+
+Cet élément mêle deux repères. Le facteur \(-r\cos z\sin u\) est celui de
+l'article 1, où \(u\) est l'angle de \(CD\) avec le plan d'un cercle fixe.
+Le poids \(r\cos u\,du\) est l'épaisseur d'une tranche entre deux parallèles,
+où \(u\) est la latitude de l'élément. Dans aucun repère les deux ne valent à
+la fois.\footnote{Si les cercles tournent autour du diamètre perpendiculaire
+au plan \(BCD\), \(u\) garde le sens de l'article 1 et le facteur
+\(-r\cos z\sin u\) est juste, mais l'épaisseur de la tranche est
+\(r\,|\cos z|\,du\), non \(r\cos u\,du\). Si \(u\) est la latitude de
+l'élément, l'épaisseur \(r\cos u\,du\) est juste, mais la composante cherchée
+est \(r\sin u\), non \(-r\cos z\sin u\). On garde ici le second repère, parce
+qu'il donne exactement la forme \(\frac{x\,dx}{(A+Bx)^{3/2}}\) annoncée.} Voici
+un calcul correct qui suit le chemin annoncé. Prenons \(D\) sur l'équateur
+d'une sphère de centre \(C\) et de rayon \(\rho\), et repérons l'élément de
+volume par sa distance \(r\) au centre, sa latitude \(u\) et sa longitude
+\(z\) comptée depuis le méridien de \(D\). Sa distance à \(D\) est
+\(\sqrt{\rho^2-2\rho r\cos u\cos z+r^2}\), son volume
+\(r^2\cos u\,dr\,du\,dz\), et la composante de son attraction selon l'axe
+des pôles, perpendiculaire à \(CD\), est
+\[
+\frac{r^3\cos u\,\sin u\,dr\,du\,dz}{(\rho^2-2\rho r\cos u\cos z+r^2)^{3/2}}.
+\]
+Avec \(x=\cos u\), on a \(\cos u\sin u\,du=-x\,dx\), et l'intégration en \(u\)
+porte sur \(\frac{x\,dx}{(A+Bx)^{3/2}}\), avec \(A=\rho^2+r^2\) et
+\(B=-2\rho r\cos z\). Cette forme apparaît si l'on intègre en \(u\) avant
+\(r\) ; dans l'ordre du feuillet, \(r\) d'abord, on obtient d'autres
+fonctions.\footnote{L'intégrale en \(r\), \(\int\frac{r^3\,dr}{(r^2-2\rho rc+\rho^2)^{3/2}}\)
+avec \(c=\cos u\cos z\), donne des termes algébriques et un logarithme ;
+l'intégration en \(u\) qui suit n'a plus la forme annoncée. L'ordre est
+indifférent pour le résultat.} L'intégration finale en \(z\) amène des
+intégrales elliptiques ; cette lecture ne la refait pas dans le cas général.
+
+\emph{Article 3.} « Ceci pourroit servir à trouver la deviation du fil à
+plomb, par l'attraction d'une montagne spherique, en un point quelconque \(D\)
+de cette montagne. » La raison donnée est que \(CD\) est très petit devant le
+rayon de la Terre, de sorte que l'attraction perpendiculaire à \(CD\) le serait
+aussi, à peu près, au rayon terrestre, et donnerait la déviation
+horizontale.\footnote{« à très peu près » est une addition marginale de
+l'auteur.} Cette raison ne tient pas. La petitesse de \(CD\) permet seulement
+de regarder les verticales comme parallèles sur toute la montagne. La déviation
+du fil à plomb est l'angle, très petit, que fait la verticale apparente avec la
+vraie, soit à très peu près \(F_h/g\), où \(F_h\) est la composante horizontale
+de l'attraction de la montagne et \(g\) la pesanteur. Or la composante
+perpendiculaire à \(CD\) n'est horizontale que si \(CD\) est vertical, au
+sommet de la montagne, où elle est nulle par symétrie. En un point quelconque,
+\(F_h\) combine les composantes parallèle et perpendiculaire à \(CD\).
+
+\emph{Article 4.} « Si le pendule est au pied de la montagne supposée de la
+densité \(\delta\), l'attraction horizontale est alors la moitié de
+l'attraction d'une sphere du rayon \(r\) \& de la densité \(\delta\). » C'est
+exact. Une boule complète attire un point de sa surface comme si sa masse
+était au centre (théorème de Newton), soit \(\frac43\pi G\delta\rho\). Au pied
+d'une demi-boule posée sur le sol, les deux moitiés symétriques par rapport au
+sol donnent la même composante horizontale, qui vaut donc
+\(\frac23\pi G\delta\rho\). La déviation au pied est alors
+\[
+\frac{F_h}{g}=\frac{\frac23\pi G\delta\rho}{\frac43\pi G\Delta R_T}=\frac12\,\frac{\delta}{\Delta}\,\frac{\rho}{R_T},
+\]
+avec \(\Delta\) la densité moyenne et \(R_T\) le rayon de la Terre : « ce qui
+rend la deviation facile à calculer ».\footnote{Le feuillet écrit « du rayon
+\(r\) » : le rayon de la montagne est \(\rho\) aux articles 1 et 2, et \(r\) y est
+la variable d'intégration. La formule de la déviation est un calcul de cette
+lecture. « supposée de la densité \(\delta\) » est une addition marginale ; le
+\(\delta\) est un \emph{d} rond à haste recourbée.} Au pied, la composante
+perpendiculaire à \(CD\) est la composante verticale, qui ne fait pas dévier
+le fil.
+
+\emph{Article 5.} Dans l'intégrale de l'article 2, les termes qui dépendent de
+la rectification des coniques « doivent s'evanouir s'il est question d'une
+sphere entiere, \& même d'un hemisphere où le point \(D\) seroit placé de
+telle sorte que l'angle \(DCB\) fût \(=0\) ». Pour la sphère entière, la
+composante perpendiculaire à \(CD\) est nulle tout entière, par le théorème de
+Newton. Pour la demi-sphère avec \(D\) au pied, le feuillet a raison aussi :
+la composante verticale se calcule sans intégrale elliptique, et vaut
+\(\frac43G\delta\rho\).\footnote{Calcul de cette lecture, par le théorème de
+la divergence : l'attraction de la demi-boule \(H\) en \(D\) vaut
+\(-\oint_{\partial H}\frac{\mathbf n}{|x-D|}\,dS\), à \(G\delta\) près. Pour la
+composante verticale et un rayon 1, le disque de base donne son potentiel en
+un point du bord, 4, et la calotte donne \(\int_0^\pi\!\!\int_0^\pi\frac{\sin^2\alpha\,\sin\beta}{2\sin(\alpha/2)}\,d\beta\,d\alpha=\frac83\).
+La différence est \(\frac43\). Le même calcul redonne pour la composante
+horizontale \(\frac23\pi\), la valeur de l'article 4.} L'auteur ajoute qu'il
+« pourroit de même arriver » que ces termes s'évanouissent pour un angle
+\(DCB\) fini : « c'est un calcul que nous nous contentons d'indiquer, et dont
+le resultat pourroit être plus simple qu'on ne le croiroit d'abord ». Cette
+lecture ne tranche pas ; c'est une conjecture du feuillet.\footnote{Trois
+groupes de mots sont biffés, lus avec doute « dans l'expression »,
+« s'evanouissent » et « mais ».}
+
+\emph{Article 6} (vue 61). Si l'on ne regarde plus la montagne comme
+sphérique, « mais comme une masse d'une grande etendue par rapport à sa
+hauteur, ainsi que nous l'avons fait dans le Tome VI de nos opuscules p. 86 et
+suiv. », on peut prendre \(a\) très petit devant \(r\) et \(b\), et l'attraction
+selon \(BD\) est censée
+\[
+\frac{r\,a\,dz}{(b^2-2br\cos z+r^2)^{3/2}} ;
+\]
+l'intégration totale dépend toujours de la rectification des coniques.
+L'approximation est bonne loin du pied \(B\) de la perpendiculaire, non tout
+près. La quantité \(b^2-2br\cos z+r^2\) est le carré de la distance de
+l'élément à \(B\) : elle s'annule en \(B\), et l'intégrale en \(r\,dr\,dz\) de
+l'expression approchée diverge au voisinage de ce point. Il faut y garder
+\(a^2\). La région voisine de \(B\) donne alors une contribution finie, du même
+ordre que l'attraction d'une plaque mince illimitée (plaque de
+Bouguer).\footnote{Un mot d'une dizaine de lettres est biffé après « 6. »,
+un autre après « regarder » ; ni l'un ni l'autre ne se lit. Le \(a\) et le
+\(b\) sont soulignés. En marge, la note encadrée « 393 Ddd. » répond à un
+crochet placé devant le signe \(=\).}
+
+Au pied de la vue 61, d'une encre plus brune et d'un tracé plus posé : « fin du
+Septieme Volume ».\footnote{Que ce soit la main du titre de la vue 9 n'est pas
+établi par la transcription.}
+
+\section*{II. « Sur l'intégration de quelques équations différentielles » (ff. 28r à 44r, vues 63 à 95)}
+
+\pagerange{63}{95}
+\subsection*{Le multiplicateur variable (art. 1 et 2, vues 63 à 67)}
+
+\pagerange{63}{67}
+Le titre est suivi de « §. IV », corrigé de « §. XIII ».\footnote{« XIII » est
+barré d'un trait, « IV » écrit au-dessus, de l'encre du texte. Une double
+croix est écrite au-dessus de « Sur » et une autre devant « §. ». Au-dessus du
+« 181 », un mot court de l'encre du texte, lu « veu » avec doute.} L'article 1
+rappelle : « j'ai donné, il y a plus de trente ans, dans les mem. de l'acad.
+de Berlin, la methode d'integrer certaines équations lineaires à plusieurs
+variables, en multipliant ces équations par des coefficiens constans
+indeterminés, \& en les ajoutant ensemble. on pourroit plus generalement
+supposer que le coefficient multiplicateur soit variable, ce qui donneroit
+l'integration dans plusieurs cas. »
+
+Soit le système, où \(\rho\) et \(\sigma\) sont des fonctions de \(x\) :
+\[
+\frac{dt}{dx}+\rho\,u=0,\qquad \frac{du}{dx}+\sigma\,t=0.
+\]
+On multiplie la seconde équation par une fonction \(\xi(x)\) et l'on ajoute.
+Comme \(\frac{d}{dx}(t+\xi u)=\frac{dt}{dx}+\xi\frac{du}{dx}+u\frac{d\xi}{dx}\),
+\[
+\frac{d}{dx}(t+\xi u)+\Bigl(\rho-\frac{d\xi}{dx}\Bigr)u+\sigma\xi\,t=0.
+\]
+Si le dernier groupe est proportionnel à \(t+\xi u\), le coefficient étant
+\(\sigma\xi\), on a une équation du premier ordre pour la seule quantité
+\(w=t+\xi u\) : \(\frac{dw}{dx}+\sigma\xi\,w=0\), qui s'intègre en
+\(w=c\,e^{-\int\sigma\xi\,dx}\). La condition est
+\[
+\rho-\frac{d\xi}{dx}=\sigma\,\xi^2,
+\]
+celle du feuillet.\footnote{Le feuillet écrit les équations en différentielles,
+\(dt+\rho u\,dx=0\), et la condition « \(\rho-\frac{d\xi}{dx}=\xi\times(\sigma\xi)\) ».
+La lettre \(\rho\) a la forme d'un \emph{g} ouvert à queue bouclée ; la
+transcription la lit \(\rho\) d'après la liste de la vue 69, lecture que le
+tracé seul ne tranche pas. Sous l'article, deux lignes d'un calcul barré,
+« \(t+\xi u=\) » et « \(\frac{1}{\sigma\xi}=\) », en partie illisibles.} C'est une
+équation de Riccati pour \(\xi\). Elle ne rend pas le problème plus facile en
+général. Le changement \(\xi=\frac{1}{\sigma v}\frac{dv}{dx}\) la ramène à
+\(\frac{d^2v}{dx^2}-\frac{1}{\sigma}\frac{d\sigma}{dx}\frac{dv}{dx}-\rho\sigma\,v=0\),
+qui est l'équation de \(u\) elle-même. La méthode réussit quand on sait trouver
+une solution particulière de l'équation de Riccati ; c'est le sens de
+« l'integration dans plusieurs cas ».
+
+L'article 2 multiplie aussi la première équation par une fonction, que le
+feuillet note \(\xi'\) et qu'on note ici \(\xi_1\).\footnote{L'accent du
+feuillet ne marque pas une dérivée : \(\xi'\) est une autre fonction
+inconnue. Il en va de même, plus loin, de \(\rho'\), \(\sigma'\), \(\varpi'\),
+\(\gamma'\) et \(\varpi''\), qu'on écrit avec des indices.} On obtient
+\[
+\frac{d}{dx}(\xi_1t+\xi u)+\Bigl(\rho\xi_1-\frac{d\xi}{dx}\Bigr)u+\Bigl(\sigma\xi-\frac{d\xi_1}{dx}\Bigr)t=0,
+\]
+intégrable de la même façon si
+\[
+\frac{\rho\xi_1-\frac{d\xi}{dx}}{\xi}=\frac{\sigma\xi-\frac{d\xi_1}{dx}}{\xi_1},
+\]
+comme le feuillet. C'est une seule condition pour deux fonctions : on peut en
+fixer une, et \(\xi_1=1\) redonne l'article 1.
+
+\subsection*{Deux équations quelconques du premier ordre (art. 3, vue 69)}
+
+\pagerange{69}{69}
+Soient
+\[
+\lambda\,du+\nu\,dt+(\rho u+\sigma t)\,dx=0,\qquad
+\delta\,dt+\mu\,du+(\varpi u+\gamma t)\,dx=0,
+\]
+où \(\lambda,\nu,\rho,\sigma,\delta,\mu,\varpi,\gamma\) sont des fonctions de
+\(x\).\footnote{La lettre transcrite \(\varpi\) est un \(\omega\) surmonté
+d'une barre. Celle transcrite \(\gamma\) a la forme d'un \emph{j} à tête
+recourbée vers la gauche ; elle est distincte du \(\eta\) des vues 71 à 77, et
+sa lecture \(\gamma\) est une convention de la transcription, qu'on garde.
+« \(\delta\,dt+\) » et « pour faire evanouir \(dt\), » sont des additions
+marginales de l'auteur.} On élimine \(dt\) en multipliant la première par
+\(\delta\), la seconde par \(\nu\), et en retranchant ; on élimine \(du\) avec
+\(\mu\) et \(\lambda\). On obtient
+\[
+du+(\rho_1u+\sigma_1t)\,dx=0,\qquad dt+(\varpi_1u+\gamma_1t)\,dx=0,
+\]
+avec par exemple \(\rho_1=\frac{\rho\delta-\varpi\nu}{\lambda\delta-\mu\nu}\) et
+\(\sigma_1=\frac{\sigma\delta-\gamma\nu}{\lambda\delta-\mu\nu}\). Il faut
+\(\lambda\delta-\mu\nu\neq0\), ce que le feuillet ne dit pas : sinon les deux
+équations ne déterminent pas \(du\) et \(dt\).\footnote{Calcul et hypothèse
+de cette lecture.} Sur ce système on opère comme à l'article 2, en prenant si
+l'on veut l'un des multiplicateurs égal à 1.
+
+\subsection*{Une équation du second ordre (art. 4 à 9, vues 71 à 79)}
+
+\pagerange{71}{79}
+\emph{Article 4.} Soit
+\[
+\frac{d^2t}{dx^2}+z\,\frac{dt}{dx}+\nu\,t+T=0,
+\]
+où \(z\), \(\nu\), \(T\) sont des fonctions connues de \(x\).\footnote{Le
+feuillet écrit \(ddt+z\,dt\,dx+\nu t\,dx^2+T\,dx^2=0\), \(dx\) constant. La lettre
+\(z\) est encore le \emph{z} à longue queue, ici un coefficient ; on garde
+la convention.} « On sait que si cette équation est integrable dans le cas de
+\(T=0\), elle le sera aussi en prenant pour \(T\) telle fonction de \(x\) qu'on
+voudra. » C'est exact : connaissant deux solutions indépendantes de l'équation
+sans second membre, on obtient la solution générale de l'équation complète
+par quadratures, par la variation des constantes.
+
+\emph{Article 5.} On écrit l'équation sans second membre sous la forme
+\[
+\frac{d^2t}{dx^2}+(\mu+z)\frac{dt}{dx}-\mu\frac{dt}{dx}+(\eta+\nu)\,t-\eta\,t=0,
+\]
+avec \(\mu\) et \(\eta\) fonctions arbitraires de \(x\).\footnote{Le feuillet
+écrit « \(\mu\) et \(\nu\) étant des fonctions quelconques » : la seconde
+lettre a la forme du \(\nu\), alors que la fonction introduite est \(\eta\). On
+lit \(\eta\).}
+
+\emph{Article 6.} On introduit une inconnue nouvelle \(u\) par
+\[
+\frac{dt}{dx}+\rho\,u+\sigma\,t=0,
+\]
+avec \(\rho\) et \(\sigma\) arbitraires, non nulles.\footnote{L'hypothèse
+\(\rho\neq0\), \(\sigma\neq0\) est de cette lecture : on divise par l'une et
+l'autre.} En dérivant,
+\(\frac{d^2t}{dx^2}=-\rho\frac{du}{dx}-u\frac{d\rho}{dx}-\sigma\frac{dt}{dx}-t\frac{d\sigma}{dx}\).
+On porte cette valeur dans le terme \(\frac{d^2t}{dx^2}\) ; dans
+\(-\mu\frac{dt}{dx}\), on met \(\frac{dt}{dx}=-\rho u-\sigma t\) ; dans
+\(-\eta\,t\), on met \(t=-\frac{1}{\sigma}\bigl(\frac{dt}{dx}+\rho u\bigr)\). En
+divisant par \(-\rho\), il vient
+\[
+\frac{du}{dx}+\frac{u}{\rho}\frac{d\rho}{dx}+\frac{\sigma}{\rho}\frac{dt}{dx}+\frac{t}{\rho}\frac{d\sigma}{dx}
+-\mu u-\frac{\mu\sigma}{\rho}t-\frac{\mu+z}{\rho}\frac{dt}{dx}-\frac{\eta+\nu}{\rho}t
+-\frac{\eta}{\sigma\rho}\frac{dt}{dx}-\frac{\eta}{\sigma}u=0.
+\]
+Le feuillet divise par \(\rho\) et non par \(-\rho\) : son équation est
+l'opposée de celle-ci, avec deux fautes.\footnote{(1) Les deux derniers
+termes, qui viennent de \(-\eta\,t\), y ont le même signe qu'ici, alors qu'ils
+devraient changer de signe avec les autres : on a
+\(-\eta t=+\frac{\eta}{\sigma}\bigl(\frac{dt}{dx}+\rho u\bigr)\), et le feuillet
+écrit \(-\frac{\eta\,dt\,dx}{\sigma\rho}-\frac{\eta\rho u\,dx^2}{\sigma\rho}\) là
+où il faut \(+\frac{\eta\,dt\,dx}{\sigma\rho}+\frac{\eta\rho u\,dx^2}{\sigma\rho}\).
+(2) Les quatre premiers termes sont divisés par \(\rho\,dx\), les autres par
+\(\rho\) seulement : l'équation mêle des termes en \(dx\) et en \(dx^2\). Une
+tache, juste après « \(-du\) », couvre peut-être un \(dx\) ; il en manquerait
+d'autres. « et de \(t\) » est une addition marginale de l'auteur ; un mot
+biffé après « \(dt\), » se lit « et ».} On l'écrit, « pour abreger »,
+\[
+\frac{du}{dx}+\varpi_1\frac{dt}{dx}+\varpi\,u+\gamma\,t=0,
+\]
+avec, d'après le calcul juste,
+\[
+\varpi_1=\frac{1}{\rho}\Bigl(\sigma-\mu-z-\frac{\eta}{\sigma}\Bigr),\qquad
+\varpi=\frac{1}{\rho}\frac{d\rho}{dx}-\mu-\frac{\eta}{\sigma},\qquad
+\gamma=\frac{1}{\rho}\Bigl(\frac{d\sigma}{dx}-\mu\sigma-\eta-\nu\Bigr).
+\]
+Ces valeurs sont de cette lecture ; le feuillet ne les écrit pas.\footnote{Le
+feuillet note ce coefficient \(\varpi''\) à la vue 73, puis \(\varpi'\) aux vues
+75 à 79 : c'est le même, écrit ici \(\varpi_1\). Une grosse tache couvre ce qui
+suit « \(\varpi''dt\) ». Le \(\gamma\) est encore la lettre en forme de \emph{j}.
+Ce \(\varpi\) et ce \(\gamma\) ne sont pas ceux de l'article 3.}
+
+\emph{Article 7.} On multiplie la première équation,
+\(\frac{dt}{dx}+\rho u+\sigma t=0\), par une fonction inconnue \(\xi\), et
+l'on ajoute :
+\[
+\frac{d}{dx}\bigl(u+(\xi+\varpi_1)t\bigr)+(\varpi+\rho\xi)\,u
++\Bigl(\sigma\xi+\gamma-\frac{d\xi}{dx}-\frac{d\varpi_1}{dx}\Bigr)t=0.
+\]
+L'équation « sera evidemment integrable » si le dernier groupe est
+proportionnel à \(u+(\xi+\varpi_1)t\), soit
+\[
+\varpi+\rho\xi=\frac{\sigma\xi+\gamma-\frac{d\xi}{dx}-\frac{d\varpi_1}{dx}}{\xi+\varpi_1},
+\]
+comme le feuillet.\footnote{« \(+\rho\xi u)\,dx\) » est une addition marginale
+de l'auteur ; « la » est ajouté au-dessus de la ligne. Deux biffures dans la
+seconde égalité ne se lisent pas.} C'est de nouveau une équation de Riccati en
+\(\xi\) : \(\frac{d\xi}{dx}=\sigma\xi+\gamma-\frac{d\varpi_1}{dx}-(\varpi+\rho\xi)(\xi+\varpi_1)\).
+
+\emph{Article 8.} Les fonctions \(\rho\), \(\sigma\), \(\mu\), \(\eta\) sont
+arbitraires, « on voit que cette équation de condition renferme plusieurs
+indeterminées, par le moyen desquelles on pourra peut-être parvenir, au moins
+en plusieurs cas, à l'integration ». Le « peut-être » est juste. Le choix de
+ces fonctions ne change pas la difficulté de fond : la solution générale de
+l'équation de Riccati vaut celle de l'équation du second ordre de départ. Il
+donne seulement plus de chances de deviner une solution
+particulière.\footnote{« peut-être » est écrit « peut être », sans trait
+d'union.}
+
+\emph{Article 9.} Connaissant \(\xi\), l'article 7 donne
+\(u+(\xi+\varpi_1)t=c\,e^{-\int(\varpi+\rho\xi)\,dx}\), donc \(u\) en fonction
+de \(t\) et de \(x\), au premier degré en \(t\). En portant cette valeur dans
+\(\frac{dt}{dx}+\rho u+\sigma t=0\), on a une équation linéaire du premier
+ordre en \(t\), qui « s'integrera par les methodes connues ». C'est exact, et
+l'on obtient la solution générale, avec deux constantes : une seule solution
+particulière \(\xi\) suffit.
+
+\subsection*{Plusieurs équations, ordres plus élevés (art. 10 à 12, vues 81 à 85)}
+
+\pagerange{81}{85}
+« Nous laissons aux Geometres a pousser plus loin ces vues, qui pourroient
+s'etendre a plus de deux équations, et aux équations differentielles d'un
+ordre plus elevé, pourvu que les inconnues et leurs differences n'y fussent
+elevées qu'au 1\textsuperscript{er} degré. » L'article 11 dit comment. Soit un
+système linéaire du premier ordre en \(t,u,y,\ldots\). On le multiplie par
+\(\xi_1=1\), \(\xi\), \(z\), etc., on ajoute, et l'on demande que le résultat
+s'écrive\footnote{La transcription lit le deuxième multiplicateur \(\xi\), avec doute.
+Le troisième est la lettre à longue queue rendue \(z\) partout dans le volume ;
+ici c'est un multiplicateur, et la lecture \(\zeta\) reste possible. On garde
+\(z\), selon la convention de la transcription.}
+\[
+\frac{d}{dx}(t+\xi u+z\,y+\cdots)+X\,(t+\xi u+z\,y+\cdots)=0.
+\]
+En notation d'aujourd'hui, si le système est \(Y'=-M(x)Y\) et
+\(\Lambda=(1,\xi,z,\ldots)\) le vecteur ligne des multiplicateurs, la
+condition est \(\Lambda'=\Lambda M-X\Lambda\). La première composante donne
+\(X\), les autres forment un système de Riccati pour \(\xi,z,\ldots\). C'est
+le système adjoint, normalisé. L'article 12 ramène les équations d'ordre
+plus élevé à des systèmes du premier ordre, « en introduisant de nouvelles
+inconnues, comme on a fait ci dessus ».\footnote{Le feuillet renvoie à
+« l'équation \(ddt+\xi\,dt\,dx\) \&c. \(=0\) » : c'est l'équation de l'article 4,
+dont le coefficient est \(z\), non \(\xi\).}
+
+\subsection*{Un complément à la méthode de 1769 (art. 13, vues 87 à 89)}
+
+\pagerange{87}{89}
+« J'observerai qu'il faut ajouter quelquechose à la methode que j'ai donnée
+sur ce sujet (mem. acad. 1769 p. 108), pour completter cette methode. » Il
+s'agit d'équations du second ordre
+\[
+\frac{d^2t}{dz^2}+\alpha\,t+\varphi=0,
+\]
+avec la valeur \(\alpha'\) de \(dt/dz\) donnée en \(z=0\).\footnote{Ici \(z\)
+est la variable, un \emph{z} simple à queue courte ; \(\alpha'\) est un nom,
+non une dérivée. Le début de l'article est biffé et récrit : « j'observerai »,
+un mot lu « encore » avec doute, et « en finissant » sont barrés.} On
+multiplie par \(dt\) et l'on intègre. Si \(\alpha\) est constant, si
+\(\varphi\) ne dépend que de \(t\), et si \(t=0\) en \(z=0\), on trouve
+\[
+\Bigl(\frac{dt}{dz}\Bigr)^2+\alpha\,t^2+2\int_0^t\varphi\,dt-\alpha'^2=0,
+\]
+c'est-à-dire, en différentielles,
+\(dt^2+\alpha t^2dz^2+2\,dz^2\!\int\varphi\,dt-\alpha'^2dz^2=0\). Si
+\(t(0)=t_0\neq0\), la constante est \(\alpha'^2+\alpha t_0^2\).\footnote{Tel
+qu'il se lit, le feuillet écrit
+« \(dt^2+\alpha t\) [tache] \(dt+2\,dz^2\int\varphi\,dt+\alpha'^2=0\) » : il manque
+\(dz^2\) à côté de \(\alpha t^2\) (sous la tache) et à côté de \(\alpha'^2\), et
+le signe devant \(\alpha'^2\) doit être moins. La transcription le signale.
+Le feuillet dit aussi \(\varphi\) « fonction donnée de \(t\) et de \(z\) » : si
+\(\varphi\) dépend de \(z\), \(\int\varphi\,dt\) se prend le long de la solution,
+et la relation n'est plus une intégration. Un petit « 2 » est écrit entre le
+\(+\) et l'\(\alpha\).} On substitue ensuite cette valeur de \(dt^2\) dans les
+différentiations successives.
+
+La raison : « en faisant \(t=Ac^{Nz}\), la valeur de \(\alpha'\) doit influer
+sur celle de \(N\) ; comme il est aisé de le voir en integrant l'équation
+\(ddt+\alpha t\,dz^2+B\,tt\,dz^2\) \&c. \(=0\) ».\footnote{\(c\) est la base des
+logarithmes népériens, \(e\).} Pour l'équation linéaire, \(N^2=-\alpha\) ne
+dépend pas des conditions initiales. Dès qu'il y a un terme non linéaire, comme
+\(B\,t^2\), la période ou l'exposant dépend de l'amplitude, donc de
+\(\alpha'\) : l'intégrale première donne
+\((dt/dz)^2=\alpha'^2-\alpha t^2-\frac23Bt^3\), dont la période dépend de
+\(\alpha'\). C'est la dépendance de la fréquence en l'amplitude des
+oscillations non linéaires, que les méthodes de Lindstedt et de Poincaré
+traiteront au XIX\textsuperscript{e} siècle.\footnote{Ces méthodes sont
+postérieures aux feuillets ; le feuillet ne les annonce pas.}
+
+\subsection*{Les mémoires de 1769, Lexell, et les coefficients constants (art. 14 et 15, vues 91 à 95)}
+
+\pagerange{91}{95}
+L'article 14 rappelle une méthode « donnée, ou plutôt indiquée dans les mem. de
+l'académie de 1769 p. 137 », pour intégrer « très facilement, quand cela est
+possible », les équations différentielles d'un degré quelconque où l'inconnue
+et ses différences sont linéaires, et ajoute : « D'autres Geometres se sont
+depuis exercés avec succès sur le même objet ».\footnote{« quand cela est
+possible » est une addition marginale de l'auteur ; « lineaires » (douteux)
+est biffé une première fois, et un mot court est sous une tache après
+« remarquer ». « 14 » est sans point.}
+
+L'article 15 répond à Lexell. Dans les mémoires de Pétersbourg de 1777,
+« M\textsuperscript{r} Lexell remarque avec raison » que la méthode de « ma
+Dynamique » pour intégrer plusieurs équations différentielles linéaires du
+second ordre ne s'applique pas quand les équations contiennent des
+différentielles d'ordres divers. Mais l'auteur a donné depuis, « dans les
+mem. de Berlin de 1747 \& ailleurs », une méthode générale, « fondée sur la
+multiplication de toutes les équations par des coefficiens constans et
+indeterminés, après les avoir toutes reduites à des équations differentielles
+du premier ordre ; ce qui est très facile ».\footnote{« j'ad » est biffé avant
+« j'ajouterai » ; « sur » est remplacé par « relativement à » ; « toujours » est
+biffé devant « très facile ». « d'une autre maniere » et « savant » sont des
+additions de l'auteur : Lexell fait lui-même usage du même moyen « d'une autre
+maniere » dans « le savant memoire » qu'il a donné.}
+
+Pour des coefficients constants, c'est juste, et c'est l'idée des valeurs
+propres. Le système réduit s'écrit \(Y'=MY\), avec \(M\) constante. Si
+\(\Lambda\) est un vecteur ligne constant tel que \(\Lambda M=s\Lambda\),
+alors \((\Lambda Y)'=s\,\Lambda Y\), d'où \(\Lambda Y=c\,e^{sx}\). Les valeurs
+possibles de \(s\) sont les racines de l'équation caractéristique
+\(\det(M-sI)=0\). Si ces racines sont distinctes, on obtient autant de
+combinaisons \(\Lambda Y\) que d'inconnues, et le système est intégré. Les
+racines multiples demandent un complément, que le feuillet ne mentionne
+pas.\footnote{Hypothèses de cette lecture : coefficients constants, que le
+feuillet suppose en disant les multiplicateurs « constans », et racines
+distinctes.} La pièce s'arrête là, sur « très facile », au tiers inférieur
+d'un feuillet laissé blanc.
+
+\section*{Ce que les feuillets disent de leur auteur et de leur date}
+
+\pagerange{9}{95}
+Le titre du catalogue nomme d'Alembert, et un crayon tardif écrit
+« d'alembert », avec doute, sur le premier feuillet. Les feuillets eux-mêmes
+ne portent pas de nom. Ils sont de quelqu'un qui parle de « nos opuscules »,
+d'un « Tome VII » qu'il prépare, de « ma Dynamique », de méthodes qu'il a
+données dans les mémoires de Berlin de 1747 et dans ceux de l'Académie de
+1769. Tout cela s'accorde avec l'attribution du catalogue ; cette lecture ne
+va pas plus loin.
+
+La seule date que donnent les feuillets est relative. La seconde pièce cite
+« les mem. de Petersbourg de 1777 » et dit « il y a plus de trente ans » d'un
+mémoire de Berlin que l'article 15 date de 1747. Elle n'est donc pas antérieure
+au volume de 1777 qu'elle cite. L'appendice ne porte aucune date. Le catalogue
+donne le XVIII\textsuperscript{e} siècle.
+
+\end{document}
