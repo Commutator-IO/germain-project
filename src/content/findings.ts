@@ -1289,4 +1289,274 @@ export const FINDINGS: Finding[] = [
     settle:
       'Compare the hand of the four notes with a dated Lalande autograph. Only a person can make the identification.',
   },
+  // NAF 13504 — find-novelty pass, 8 December 2026, Opus 5.5 (claude-opus-5-5),
+  // the model that wrote naf-13504.modern.tex. Printed books were SEARCHED, not
+  // copied: t. VII of the Opuscules through the archive.org OCR of a
+  // Google-digitised copy (bub_gb_azTSmh0X7QAC), the Petersburg Acta through
+  // archive.org OCR (actaacademiaesci01impe). No image of NAF 13504 was read.
+  // Result of the pass: both pieces of the volume are printed in Opuscules
+  // mathématiques t. VII (1780), so no mathematical entry is proposed; what
+  // remains is about the object.
+  {
+    id: 'naf-13504-printed-in-opuscules-vii',
+    cote: 'naf-13504',
+    pages: 'views 9–95 (ff. 1r–44r)',
+    kind: 'codicological',
+    claim:
+      "Both pieces of NAF 13504 are printed in d'Alembert's Opuscules mathématiques t. VII (Paris, Jombert, 1780): « Sur l'intégration de quelques équations différentielles » (views 63–95) as § III of the fifty-fifth memoir, pp. 377–383, and the « Appendice » (views 9–61) at pp. 384–395. The leaves are therefore an autograph of printed texts, not unpublished texts.",
+    basis:
+      "Every heading and page reference on the leaves recurs in the printed table and text of t. VII: « page 16, art. 40, lig. 8 », « LIIe Mem. §. 11 [II]. p. 45 », « p. 171 art. 134 », « LIII memoire art. 134 p. 172 », « page 34 », « p. 96 », « art. 112 du LIIIe memoire »; the LIIe memoir of t. VII has a § II on probabilities and a § III on differentials reducible to arcs of conic sections; the LIIIe is on the attraction of elliptic spheroids. The articles of both pieces run in the same order and with the same numbering in print, down to the Lexell reference of art. 15 and the closing « très facile ».",
+    ours:
+      "The page-by-page match, made by searching the OCR, and only that. The text of both pieces is d'Alembert's printed text. The departures the modernised reading footnotes (A = 2^n − 1 for 2(2^n − 1) at v. 15, the factor 2n at v. 49, the sign and dz² of v. 89, the « horizontal » attraction of v. 57) are, as far as the OCR shows, in the printed text as well, so they are remarks on the 1780 text, not on an unpublished draft. The OCR also settles three readings of the transcription without any image: the lacuna under the blot of v. 23 is not one in print (the condition is printed without an extra word); the third multiplier of art. 11 (v. 83) is printed as ζ; the long-tailed letter of remark 1 (v. 11–13) is printed as y.",
+    literature: [
+      "d'Alembert, Opuscules mathématiques t. VII, Paris 1780, archive.org bub_gb_azTSmh0X7QAC (OCR, djvu.txt) — read 8 December 2026: title page (Tome VII, 1780), Table des titres, pp. 371–395, the « Fautes à corriger » after p. 395, and the Academy's approbation for t. VII and VIII signed by Condorcet in July 1780. A second archive.org copy (opusculesmathma01alemgoog) has no text file (404).",
+      "Issue #9 of this project, as relayed in issue #14: NAF 13504 absent from Œuvres complètes vols I/4a, I/6 and I/7 — those are not the volumes that would hold it: the Opuscules are série III of the Œuvres complètes.",
+      "BnF catalogue (SRU, 8 December 2026): of the Œuvres complètes edition of the Opuscules, only t. I (III/1, 2008) and t. III (III/3, 2011) are catalogued; no volume for t. VII. The HAL abstract of III/1 (hal-00923751) was seen; it announces the further tomes, nothing on t. VII.",
+      "dalembert.academie-sciences.fr (the Œuvres complètes site) — refused: « temporary shutdown » page on 8 December 2026.",
+      'BnF Archives et manuscrits, notice cc6209w (NAF 13504): « Notes mathématiques », XVIIIe s., 44 f., 225 × 158 mm; no mention of the Opuscules.',
+      'HAL API: no record citing « 13504 » with d\'Alembert. Google Books API — refused (quota exceeded). Persée full-text search — returned only facet lists, no usable hits.',
+    ],
+    status: 'matched',
+    settle:
+      "Collate the leaves against page images of t. VII, pp. 377–395 (Gallica or archive.org), rather than the OCR, and list the variants. Three places where the OCR seems to differ from the leaves are worth checking first: « il n'y aura pas de flexion » (v. 45; the OCR shows no « pas »), « mem. de Berlin 1746 » (v. 49; OCR reads 1745) and « Tome VI … p. 86 » (v. 61; OCR illegible). The edition's own contribution then becomes a collation and a modern reading of a printed text.",
+  },
+  {
+    id: 'naf-13504-casting-off-marks',
+    cote: 'naf-13504',
+    pages: 'view 15 (f. 4r) and view 61 (f. 27r)',
+    kind: 'codicological',
+    claim:
+      "The two boxed marginal notes of NAF 13504, « 385 Ccc. » on view 15 and « 393 Ddd. » on view 61, mark exactly where pages 385 and 393 of Opuscules t. VII begin, and those are the first pages of the gatherings signed Ccc and Ddd. The leaves are therefore the copy from which the Appendice was set, marked in the printing house; no source searched here says that the printer's copy of any part of the Opuscules survives.",
+    basis:
+      "On view 15 the note answers a box drawn round « étant » in the text; printed p. 385 begins with that word and carries the signature Ccc at its foot. On view 61 the note answers a bracket placed before the « = » of the formula of art. 6; printed p. 393 begins with that sign and carries the signature Ddd. The gatherings are of eight pages (Bbb on p. 377, Ccc on 385, Ddd on 393), and the Appendice begins on p. 384, so these are the only two sheet starts that fall inside the Appendice; both are marked, and nothing else is.",
+    ours:
+      "The match of the two marks with the printed page breaks and signatures, made on the OCR, and the inference that they are compositor's or casting-off marks. The letters after 385 and 393 are doubtful on the leaves (\\uncertain{cc}, \\uncertain{Ddd} in the transcription); the numbers are not. The transcription had already guessed « a printer's page and signature mark » without seeing the book. Whose hand the marks are in is not established. The § III leaves (views 63–95) carry no such mark, and the page-like ink series 181–197 on them, the 1a–9 and 1.–10. series, and the « 236 » of view 96 remain unexplained.",
+    literature: [
+      'Opuscules mathématiques t. VII (1780), archive.org bub_gb_azTSmh0X7QAC OCR — read: page heads 384–395 and signature lines « Op. Mat. Tom. VII. Bbb / Ccc / Ddd ». The page images were not looked at.',
+      'BnF notice cc6209w (NAF 13504) and the Gallica record of the volume: no mention of printer\'s copy or of the Opuscules.',
+      'Not searched, and the first places this claim can fail: the introductions of Œuvres complètes III/1 (2008) and III/3 (2011) on the manuscripts of the Opuscules; Irène Passeron\'s Inventaire analytique de la correspondance (2009) and the correspondence with Jombert; any census of d\'Alembert manuscripts (Institut de France, Archives de l\'Académie des sciences). The Œuvres complètes site, which would list them, refused (shut down).',
+    ],
+    status: 'candidate',
+    settle:
+      "Look at the page images of t. VII, pp. 384–386 and 392–393, to confirm the page breaks fall at « étant » and at « = »; then ask the Groupe D'Alembert (série III editors) whether printer's copy of any tome of the Opuscules is known, and whether NAF 13504 is in their census of manuscripts.",
+  },
+  {
+    id: 'naf-13504-copy-differs-from-print',
+    cote: 'naf-13504',
+    pages: 'views 9, 61, 63',
+    kind: 'codicological',
+    claim:
+      "NAF 13504 does not hold the whole printed Appendice: printed t. VII has two remarks more (on the LIIIe memoir, art. 156, p. 168, and on the LVe memoir, § II), and the leaves write « fin du Septieme Volume » under the remark on art. 112 (view 61), where print continues with those two. The leaves also number the integration piece « §. XIII » corrected to « IV », where the printed table gives it as § III of the LVe memoir, and bind it after the Appendice, where print has it before.",
+    basis:
+      "View 61 ends art. 6 of the art. 112 remark and then « fin du Septieme Volume », in a browner, steadier ink. The seven remarks on the leaves come in the order printed, which the « Fautes à corriger » of t. VII put down to an oversight of the printer and set right in the table; on the leaves they fall into two packets numbered separately, an old pale-brown series « 1a », 2–9 on views 11–35 and a black series « 1. »–« 10. » on views 39–61. View 63: « XIII » struck, « IV » written above in the ink of the text.",
+    ours:
+      "The comparison with print. Whether the two missing remarks were sent on other leaves, added in proof, or lost from this volume, the leaves do not say; nor do they say what « XIII » and « IV » counted. That the two packets show the order of the copy as sent to the printer is an inference, and the modern mounts make the present binding order no evidence of it.",
+    literature: [
+      'Opuscules mathématiques t. VII (1780), archive.org OCR — read: Table des titres (LVe memoir, § III on p. 377; the Appendice with nine remarks), pp. 377–395, and the « Fautes à corriger », which give the right order of the remarks.',
+      'Not searched: the Œuvres complètes volume for t. VII (not in the BnF catalogue on 8 December 2026); the literature on the manuscripts of the Opuscules.',
+    ],
+    status: 'candidate',
+    settle:
+      'Check whether the two remarks missing here (LIIIe Mém. art. 156; LVe Mém. § II) survive in manuscript elsewhere — the first place is the census of the Groupe D\'Alembert — and look at the printed § III on the page images to see whether a struck number is visible there too.',
+  },
+  {
+    id: 'naf-13504-lexell-1777-memoir',
+    cote: 'naf-13504',
+    pages: 'views 91–95 (ff. 42r–44r)',
+    kind: 'historical',
+    claim:
+      "The « mem. de Petersbourg de 1777 » that art. 15 answers is Lexell's « De methodis quae adhiberi possunt ad integrandas aequationes differentiales lineares, quas differentialia plurium variabilium ingrediuntur », Acta Academiae Scientiarum Imperialis Petropolitanae pro anno 1777, pars prior, from p. 61; the leaves of the integration piece are thus later than that volume and earlier than the approbation of t. VII in July 1780. This is a bracket for the writing of the leaves, not a priority claim: the method answered is printed in 1780.",
+    basis:
+      "Dated sources only. Art. 15 cites « les mem. de Petersbourg de 1777 » and Lexell by name, and says Lexell finds the method of « ma Dynamique » inapplicable to equations with differentials of different orders. Lexell's memoir, § 2, names d'Alembert's Dynamique and says that it is not clear to him how its method applies when first differentials dx, dy, dz occur beside the second ones, still less for higher orders — the remark art. 15 grants. Terminus ante quem: the approbation for t. VII and VIII, dated July 1780 and signed by Condorcet, printed in t. VII.",
+    ours:
+      "The identification of the memoir, and the bracket. The printing date of the 1777 pars prior was not checked (the archive.org copies give 1777 and 1778 in their metadata). The heading of the memoir is legible in the OCR only as « Auctore » followed by a garbled name, and the table of the volume, in the OCR, sets it under a dash after Euler; the attribution to Lexell rests on art. 15 itself and on the match of content, and should be checked on the page image. The leaves of the Appendice carry no date.",
+    literature: [
+      'Acta Academiae Scientiarum Imperialis Petropolitanae pro anno 1777, pars prior, archive.org actaacademiaesci01impe (OCR) — read: table of Mathematica (p. 61) and the opening sections of the memoir. Pars posterior (actaacademiaesci02impe) searched for Lexell: astronomical memoirs only.',
+      'Opuscules mathématiques t. VII (1780), archive.org OCR — read: the approbation of July 1780; § III art. 15, pp. 382–383.',
+      'Not searched: the Euler and Lexell bibliographies (Eneström index; the Euler Archive) to rule out that the memoir is Euler\'s; the d\'Alembert–Lagrange and d\'Alembert–Lexell correspondence (Passeron, Inventaire analytique, 2009).',
+    ],
+    status: 'candidate',
+    settle:
+      'Open the page image of the Acta for 1777, pars prior, p. 61, and read the author line; then the d\'Alembert correspondence inventory for a letter that mentions Lexell\'s memoir, which could narrow the bracket.',
+  },
+  // Français 22519 — find-novelty pass, 8 December 2026, Opus 5.5 (claude-opus-5-5),
+  // the model that wrote fr-22519.modern.tex. Read: the six batch transcriptions and the
+  // modernised reading (batches 4–6 through their headers and the reading's account of
+  // them). Web-search-engine scraping was refused by the session's permission classifier;
+  // searches went through archive.org, Open Library search-inside, HAL, Persée, Crossref,
+  // Gallica SRU and the BnF notice. Charbonneau's catalogue could not be located online.
+  {
+    id: 'fr-22519-ink-series-is-foliation',
+    cote: 'fr-22519',
+    pages: 'views 4–102 (ink numbers 1–73)',
+    kind: 'codicological',
+    claim:
+      "The large ink numbers at the top right of the rectos of Français 22519, 1 (view 4) to 73 (view 102), are the foliation the literature cites: the BnF notice gives the volume « 73 feuillets », and Grattan-Guinness 1972 cites it as « BN MFF 22519/23-33 », « 22519/50 » and « 22519/70-73 ». Those three citations fall on views 35–46, 69 and 98–102. The literature searched gives folios only, never views.",
+    basis:
+      "The transcriptions read the series as one number a leaf, rectos only, through all hands: 1–10 (views 4–20), 11–27 (views 21–39, absent on 32, 34, 40), 28–35 (views 41–48), 44–54 and 56 (views 61–79), 57–71 (views 81–99), 72–73 (views 101–102). The checks are exact. Grattan-Guinness puts φ(x + y√−1) − φ(x − y√−1) on f. 50, and view 69, numbered « 50. », carries « z = φ(x+y√−1) − φ(x−y√−1) » in its margin. He puts notes on the sine-series coefficients on ff. 70–73, and views 98–102, numbered 70 to 73, hold the cosine-coefficient quotients and the sheets « N.o 1 » and « N.o 2 » (the sine-series system).",
+    ours:
+      "The folio-to-view concordance. Three numbers were not read: « 5 » on view 12 is a blotted mark, « 39 » is not seen (view 55 carries « M... 60 » in another hand), and « 55 » is not seen (views 77–78, a leaf with no visible number). The transcriptions follow project practice and write no \\folio{} for an ink series. This entry argues that this volume is an exception and does not change that.",
+    literature: [
+      'BnF, Archives et manuscrits, notice of Français 22519 (ark:/12148/cc52274p/cd0e376): « XIX Recherches de géométrie. 73 feuillets », microfilm MF 34981. Read 8 December 2026. No content description and no bibliography.',
+      "I. Grattan-Guinness (with J. R. Ravetz), Joseph Fourier 1768–1830 (MIT Press, 1972), archive.org josephfourier17600ivor: a lending-only item, NOT read. Only Open Library's public search-inside snippets were seen, on 8 December 2026. They show « BN MFF 22519/ 23-33 deals with the curvature of lines », « BN MFF 22519 contains many sheets of calculation, mostly concerned with this method of determining the coefficients », « φ(x+y√−1) − φ(x−y√−1) in 22519/50 », « notes on the calculation of (9.14) may be found in BN MFF 22519/70-73 » and, in the list of manuscripts, « 22519. Principles of geometry; notes on trigonometric series. 73 folios. »",
+      'L. Charbonneau, Catalogue des manuscrits de Joseph Fourier (1993/94). NOT found: Crossref returned nothing, the OpenAlex search was paused, Numdam search failed (HTTP 400/404), and HAL returned nothing. Not read.',
+    ],
+    status: 'candidate',
+    settle:
+      "Open Grattan-Guinness 1972 at the three citations, and Charbonneau's catalogue at Fr 22519. If either gives views, or a concordance of folios to the Gallica views, this becomes `matched`. One thing to check in Grattan-Guinness: his range 23–33 for « the curvature of lines » runs one leaf past the curve notes, which end at « 32. » (view 45); f. 33 (view 46) is the first sheet of the cosine-coefficient calculations. That is either a loose range or a sign that his numbering differs by one somewhere.",
+  },
+  {
+    id: 'fr-22519-calculations-are-theorie-drafts',
+    cote: 'fr-22519',
+    pages: 'views 46–102 (ff. 33–73)',
+    kind: 'codicological',
+    claim:
+      "The calculation leaves of Français 22519 are working drafts for passages printed in Fourier's Théorie analytique de la chaleur (1822) and, as Grattan-Guinness 1972 records, for his 1807 memoir. They cover the cosine coefficients of 1 = a cos y + b cos 3y + … (art. 171–181), the sine series of an odd function (art. 207–209) and heat exchanged between n disjoint masses in a row (Chap. IV, sect. II, art. 247–266). Grattan-Guinness already says that the volume holds many sheets on this method, so the identification itself is not new.",
+    basis:
+      "View 46 (f. 33) writes the same seven equations in a … g up to 13¹² as Théorie art. 172 (pp. 169–170). It then eliminates g with the factors (13² − k²), and then f with (11² − k²), as art. 172–174 do; the result is the product that art. 173 evaluates by Wallis's theorem (view 68 writes Wallis's product). View 61 has the slab of art. 163–171 and the series of art. 181, π/(2√2) = 1 + 1/3 − 1/5 − 1/7 + …. Views 101–102, « N.o 1 » and « N.o 2 », set out the system A = a + 2b + 3c + …, B = a + 2³b + … of art. 207. They write the reductions a_{n−1} = a_n(n² − 1), b_{n−1} = b_n(n² − 2²), … of art. 208, and the alternating sum A − BΠ₁ + CΠ₂ − … of products of inverse squares of art. 209 (P, Q, R in print). The vessel leaves (views 50, 83–90, 95, 97) use the printed notation: view 83 has q + 2 = 2 cos u and q = −2 Sin V u, where art. 250–261 print q + 2 = 2 cos u and q = −2 sin. vers. u.",
+    ours:
+      "The match article by article, view by view, done here against the 1822 text. The reading's recomputations and the errors it notes on the leaves are also ours: π/8 for π/4 on view 67, the three-vessel modes of view 95, and the system in consecutive powers (views 69, 77), which has no limit. Nothing is dated: the Republican month names on view 67 carry no year, and the leaves may come before or after 1807.",
+    literature: [
+      "Fourier, Théorie analytique de la chaleur (Paris, 1822), archive.org thorieanalytiq00four, full OCR read on 8 December 2026 at art. 171–181 (pp. 167–180), 207–209 (pp. 210–219) and 247–266 (Chap. IV, sect. II, pp. 282–310), and at the table of contents.",
+      "Grattan-Guinness 1972, seen only in Open Library search-inside snippets (lending-only item, NOT read): « BN MFF 22519 contains many sheets of calculation, mostly concerned with this method of determining the coefficients » and « notes on the calculation of (9.14) may be found in BN MFF 22519/70-73 ». His (9.14) is not seen; it is presumably the 1807 memoir's equation for the sine coefficients.",
+      'NOT read: Herivel, Joseph Fourier: the man and the physicist (1975), archive.org josephfourierman0000heri, lending-only; Dhombres and Robert, Fourier (1998), not online; Charbonneau 1993/94, not located.',
+    ],
+    status: 'matched',
+    settle:
+      "Settled in substance: Grattan-Guinness ties the volume's calculations to the coefficient method and ff. 70–73 to (9.14). What would remain open is whether he, or Charbonneau, matches the vessel leaves (views 50, 73–75, 81–90, 95–97) and the slab (view 61) to the 1807 memoir. If neither does, the view concordance with the Théorie can go on the site as this edition's description, not as a finding.",
+  },
+  {
+    id: 'fr-22519-fourier-polar-developable-theorem',
+    cote: 'fr-22519',
+    pages: 'views 35–39 (ff. 23–27); also 12–16, 41–45',
+    kind: 'codicological',
+    claim:
+      "Views 35–39 of Français 22519 set out in writing the theorem that nineteenth-century geometers name after Fourier. The curve and the edge of regression of its polar developable exchange their two flexions: one's angle of contingence is the other's angle between osculating planes. Lancret printed the theorem in 1805 as Fourier's and « alors inédit »; Saint-Venant 1845 says Fourier « a communiqué verbalement » it to Lancret. Grattan-Guinness 1972 already cites these leaves (22519/23–33, « the curvature of lines »), so the leaves are not unknown.",
+    basis:
+      "View 38 compares « les flexions de la proposée avec celles de la ligne qui est le lieu des centres sphériques ». It concludes « ainsi ces deux courbes n'ont fait qu'échanger leurs flexions ». It adds that the second such edge has the flexions of the curve and that its elements are parallel to the curve's; view 39 says the flexions appear « alternativement dans l'ordre direct et dans l'ordre renversé ». View 37 cites Monge's memoir « lu à l'académie des sciences de paris en 1771 » for the polar developable and the centres of the osculating spheres. The vocabulary « première » and « seconde flexion » is Lancret's, as Chasles reports it.",
+    ours:
+      "The match with the theorem as Chasles, Saint-Venant and Serret state it, and the modern reading (curvature and torsion exchanged, provided neither vanishes). Views 35–40 are in a fourth hand, a regular cursive that the transcriptions do not attribute. The leaves could therefore be a copy, and nothing here says that Fourier wrote them or when. In one sentence of view 38 the order of the interlined words is uncertain, but the conclusion is not.",
+    literature: [
+      "Chasles, Rapport sur les progrès de la géométrie (1870), archive.org rapportsurlespro00chasuoft, OCR read: § III, Lancret. Lancret's 1802 memoir (read 6 floréal an X, Savants étrangers t. I, 1805) recalls « ce beau théorème de Fourier, alors inédit »: the first flexion of the involute equals the second flexion of the « développée par le plan », and conversely.",
+      "Saint-Venant, Mémoire sur les lignes courbes non planes (1845), archive.org mmoiresurleslig00saingoog, OCR read: Fourier « a communiqué verbalement à Lancret une propriété intéressante, mais souvent mal énoncée » of the edge of regression of the polar surface. Saint-Venant also observes that the reciprocity holds for the angles and not for the radii.",
+      "P. Serret, Théorie nouvelle géométrique et mécanique des lignes à double courbure (1860), archive.org thorienouvelleg00serrgoog, OCR read at pp. 17–19. The table of contents has « théorème de Fourier »; the text states the exchange of angles of contingence and torsion and marks it « (Fourier.) ».",
+      "Séances des écoles normales, Débats, t. I (new edition, 1800), archive.org bub_gb_PUKBXDdlgSgC, OCR read at pp. 148–150. Fourier asks Monge about the developable surfaces and the memoir Monge had written on them (« 17[7]1 », OCR doubtful); Monge describes the developable formed by the successive normal planes of a curve of double curvature.",
+      "Grattan-Guinness 1972, search-inside snippets only (NOT read): Fourier's interest in curvature dated « first at Monge's early meetings at the Ecole Normale. [See 1800a. The early (?) manuscript BN MFF 22519/ 23-33 deals with the curvature of lines.] ». His index gives Lancret at pp. 22–23.",
+      "NOT read: Lancret, « Mémoire sur les courbes à double courbure », Savants étrangers t. I (1805), pp. 416–454 (not found in OCR; Coolidge, A history of geometrical methods, cites p. 419 for the credit to Fourier, seen in a snippet); Dhombres and Robert 1998.",
+    ],
+    status: 'matched',
+    settle:
+      "Matched: Grattan-Guinness cites these folios. The one point worth a look is whether he or Dhombres and Robert identify ff. 23–27 as Fourier's own statement of the theorem Lancret printed, which would close the entry. It would also be worth comparing Lancret's p. 419 wording with view 38 to see whether the leaves are Fourier's draft, a copy, or written after Lancret.",
+  },
+  {
+    id: 'fr-22519-geometry-as-limit-of-spherical',
+    cote: 'fr-22519',
+    pages: 'views 8, 10, 18–34 (ff. 3–22)',
+    kind: 'mathematical',
+    claim:
+      "Fourier's printed definitions of 1795 (École normale, Débats) define the plane as the points equidistant from two points and the straight line as the points equidistant from three. The leaves on the « Principes de la géométrie » in Français 22519 carry that programme further than the literature searched records. They define a curve's length as the limit of inscribed polygons under repeated bisection and prove from it that the straight line is the shortest, with the triangle inequality explicitly not resting on that property. They also propose to found plane and solid geometry as the limit of spherical geometry as the radius grows without bound, with the square and the cube obtained as limits.",
+    basis:
+      "Views 18–20 and 27–30, a fair copy corrected by the small hand, say « il est nécessaire d'introduire cette notion de limite dès l'origine même de la géométrie des courbes »; the triangle inequality is said to be « nullement fondée sur la propriété qu'a la ligne droite d'être la plus courte », and the proof ends « q.e.d. ». The plane is defined on view 8 (draft) and view 27 (copy). The straight line, view 8 and view 28, is the locus in a plane of points equidistant from two points of that plane; this is not the three-point definition of 1795. View 31 carries a later pencil title, « Elements de géométrie plane fondés sur la géométrie sphérique », and builds a regular spherical quadrilateral, scaled to chord 1, whose limit « nous appellerons ligne droite ». View 33 says « Toutes les propositions de la géométrie plane se déduisent ainsi des propositions correspondantes de la géométrie sphérique » and gets the cube as the limit of « figures de six faces ». View 34 admits « il est incertain si l'on trouveroit la même limite en prenant d'autres valeurs initiales ».",
+    ours:
+      "The modern names: rectifiable curve, perpendicular bisector plane and horosphere; the horosphere is offered only as a name to search, and the leaves mention neither it nor the parallel postulate. Ours too is the critique that the construction presupposes Euclidean space, and the observation that the leaves seem to answer the Débats objections (Monge: too complicated; Debrun: distance presupposes the line). The leaves define equidistance by superposition « indépendante de la nature des lignes », but reading this as a reply to Debrun is interpretation. The attribution is the volume's title only. The leaves are in at least three hands: a rapid draft hand, a copyist's ronde, and a small correcting hand. The drafts of views 31–34 are hard to read and have many \\uncertain{} words, though not in the sentences quoted.",
+    literature: [
+      "Séances des écoles normales, Débats, t. I (new edition, 1800), archive.org bub_gb_PUKBXDdlgSgC, OCR read at pp. 28–34, first séance of descriptive geometry (11 pluviôse [an III]). Fourier proposes plane = equidistant from two points, line = equidistant from three, circle = at a given distance from two; Monge answers that the definition is rigorous but not simple; Bénoni-Debrun objects that it begs the notion of distance. There is no definition of length, no limit and no spherical construction.",
+      "Grattan-Guinness 1972, search-inside snippets only (NOT read): the list of manuscripts calls the volume « Principles of geometry; notes on trigonometric series. 73 folios. » No snippet showed a discussion of ff. 3–22, and searches for « spherical geometry », « definition of the straight line » and « equidistant from » did not return those pages.",
+      "Persée, searched 8 December 2026 for Fourier + « ligne droite » + « école normale »: J. Dhombres, « L'enseignement des mathématiques par la “méthode révolutionnaire” », Revue d'histoire des sciences 33 (1980) is reported in the search result to mention the Monge–Fourier exchange on the straight line. It was seen only in the search result, NOT read. No result concerns Fourier's geometry manuscripts. HAL (API) returned nothing for Fourier with « géométrie sphérique », « ligne droite » or « 22519 ».",
+      "Fourier to Bonard, letters printed in the Bulletin de la Société des sciences historiques et naturelles de l'Yonne 12 (1858), archive.org bulletindelasoci12yonn, OCR searched: an early interest in « certaines propositions d'Euclide », and, on 29 brumaire an X, « l'étude de la géométrie; je n'ai … publié aucune de mes recherches ». Nothing specific to these leaves.",
+      'NOT read: Dhombres and Robert, Fourier (1998), the place where this claim most likely fails; Herivel 1975; Charbonneau 1993/94; Dhombres (ed.), L\'École normale de l\'an III. Leçons de mathématiques (1992). The BnF notice of Français 22521, « Théorie des parallèles et statique », suggests a companion volume that was not looked at.',
+    ],
+    status: 'candidate',
+    settle:
+      "Read Dhombres and Robert 1998 on Fourier and the foundations of geometry, and Grattan-Guinness 1972 wherever he cites 22519 below f. 23. If either describes the length-as-limit argument or the spherical-limit construction, this becomes `matched`. If neither does, open Français 22521, « Théorie des parallèles », before saying anything: the spherical-limit programme may be developed or dropped there.",
+  },
+  // fr-12358 — Français 12358, first harvest, 8 December 2026, on claude-opus-5-5,
+  // the model that wrote transcripts/fr-12358/fr-12358.modern.tex. All five batches
+  // and the reading were read first (batch 1 and the reading whole; batches 2–5
+  // through their headers, every \marginal, statement, « N^a » note and the notes
+  // on numbers). Search conditions: requests sent with the User-Agent
+  // « germain-project-bibcheck ». Reached and searched: the BnF OAI records and
+  // Archives et manuscrits notices of Fr 12358 (cc43549t) and Fr 24256 (cc531046);
+  // Gallica full-text search (services/ContentSearch) and page OCR (texteBrut) of the
+  // Harmonie universelle t. I (bpt6k5471093v) and of La vérité des sciences (1625,
+  // bpt6k8704603v); on archive.org, the OCR of the same Harmonie (Google scan of the
+  // Gallica copy, bub_gal_ark_12148_bpt6k5471093v), of the Harmonicorum libri
+  // (fmarinimersennio00mers) and of de Waard, Correspondance t. V
+  // (correspondancedu0005paul); E. Coumet, « Mersenne : dénombrements, répertoires,
+  // numérotations de permutations », Mathématiques et sciences humaines 38 (1972),
+  // 5–37, PDF on Numdam (MSH_1972__38__5_0); HAL and Crossref searches. Refused, and
+  // not attempted further: Persée (an « altcha » challenge on the PDF of Beaulieu,
+  // « Découverte d'un livre de Mersenne », RHS 1982) and OpenEdition Books (an
+  // « Anubis » challenge on the 2016 reprint of Coumet 1972, books.pufc.13808).
+  // Paywalled and NOT read: Knobloch 1974 (Sudhoffs Archiv 58) and 2002 (in
+  // Mathematics and Music, Springer), Coumet's 1968 thesis (published by the PUFC,
+  // HAL hal-02331178, no file). Old OCR was searched, so a figure it mangled can be
+  // missed; where a number is cited below from print, the Gallica OCR and the
+  // archive.org OCR agree on it unless said otherwise.
+  {
+    id: 'fr-12358-octave-propositions-fr-24256',
+    cote: 'fr-12358',
+    pages: 'views 81–96 (with v. 50 and v. 51)',
+    kind: 'codicological',
+    claim:
+      "The eight propositions on the 40320 chants of the octave in Français 12358 (views 81–96) are a copy of the propositions that frame the table of Français 24256, Mersenne's « gros volume » of all permutations of eight notes. Coumet (1972) described Fr 24256, gave the titles and folios of its eight propositions and printed parts of props. 3, 4, 6 and 7; neither he nor de Waard (t. V) cites Fr 12358, which would be a second witness to the text, the only one for props. 1, 2, 5 and 8 in full.",
+    basis:
+      "The titles of the copy's props. I–VIII agree with the eight titles Coumet prints from Fr 24256, in the same order, including prop. VIII's « table des combinations ou varietez de 64 choses ». The copy's prop. III works the example Coumet quotes from Fr 24256: the chant that is « le 13706 » of the 40320. At view 84, between prop. II and prop. III, the copy writes « Icy se debuoient escrire en nottes de musique les 40320 chants de l'octaue », then a sentence in the third person: « le R. pere mersenne a fait escrire tous lesds. 40320 chants en 168 feuilles de papier », 240 to the sheet, 60 to the page, 12 lines of 5. In Fr 24256 the table stands at exactly that place, between props. 2 and 3, ff. 3v–339v (Coumet). The copy's figures give 40320/60 = 672 pages = 168 sheets of 4 pages = 336 leaves, and ff. 3v–339v are 673 pages. Prop. VIII ends « Lade. table se trouuera a la page », the number left blank. Fr 24256 has 353 leaves (BnF), the table of 64 at ff. 348r–349r (Coumet). The copy's prop. VIII cites only the « 3 liure de la verité des sciences », which is the clue Coumet uses to date Fr 24256 before the 1636 books.",
+    ours:
+      "The identification of views 81–96 with the text of Fr 24256, made from Coumet's titles and extracts and from the arithmetic of the layout. Nobody here has opened Fr 24256 (it is on Gallica, btv1b52511806q, 726 views), so the identity of the text, and the 60 chants to a page, are inferred, not collated. « debuoient » at view 84 is read with doubt. The copy names no source for these pages; view 50's « liure des varietez de l'octaue » is printed text of the Harmonie (see fr-12358-follows-the-1636-prints), not the copyist's.",
+    literature: [
+      "Coumet, « Mersenne : dénombrements, répertoires, numérotations de permutations », Mathématiques et sciences humaines 38 (1972), 5–37, Numdam PDF — read in full text: the appendix « Le manuscrit des chants de 8 notes » (pp. 32–35) identifies the « livre des varietez de l'Octave » of the Harmonie universelle with Fr 24256 (ex Minimes 19), gives the eight propositions' titles with folios (table ff. 3v–339v; prop. 3 ff. 340r–341r; prop. 4 ff. 341v–343r; prop. 5 f. 344; prop. 6 ff. 345r–346v; prop. 7 ff. 347v–348v; table of 64 ff. 348r–349r), prints extracts of props. 3, 4, 6, 7 and analyses the 13706 example (§ E). The searchable text has no « 12358 », no « 12357 », no « 3819 ».",
+      "de Waard, Correspondance du P. Marin Mersenne, t. V (1959), archive.org full text — read at pp. 138–139: identifies the « gros volume manuscrit » of Mersenne's annotated Harmonie with Fr 24256 (« manuscrit de 353 pages, provenant des Minimes ») and cites the Harmonicorum libri for the « 168 papyri foliis ». No « 12358 » or « 3819 » in the volume.",
+      "Mersenne, Harmonicorum libri (1636), Lib. VII, prop. 6, p. 123, archive.org OCR — read: the 40320 permutations « quam 168 papyri foliis complexus sum, a me facile impetrabit ». The 168 sheets are therefore in print; the 240/60/12×5 layout and the third-person sentence of view 84 were not found in the Harmonicorum or in the Harmonie universelle t. I (searched for « 168 », « feuilles », « rames », « 40320 »).",
+      "BnF OAI record and Archives et manuscrits notice of Fr 24256 (cc531046) — read: 353 feuillets, songs added at ff. 351–353; nothing on the propositions. BnF notice of Fr 12358 (cc43549t) — read: no reference to Fr 24256.",
+      "HAL (« 12358 » AND Mersenne; « 24256 » AND Mersenne) and Crossref (Mersenne combinatorics) — nothing citing Fr 12358.",
+      "NOT read: Knobloch, « Marin Mersennes Beiträge zur Kombinatorik », Sudhoffs Archiv 58 (1974), and « The Sounding Algebra » (2002); Coumet's 1968 thesis (Œuvres d'Ernest Coumet, PUFC); the 2016 OpenEdition reprint of Coumet 1972 (bot challenge). Any of these may cite Fr 12358 as a copy of Fr 24256.",
+    ],
+    status: 'candidate',
+    settle:
+      "Open Fr 24256 on Gallica at ff. 1r–3v and 340r–349r and read them against views 81–96: if the text is the same, the copy is identified; note in particular whether f. 3r carries a sentence like « Icy se debuoient escrire » (then the copy's exemplar was not Fr 24256 itself) and how many chants stand on a page of the table. Then look in Knobloch 1974 and Coumet's thesis for « 12358 » or « Suppl. fr. 3819 »; a mention there makes the entry matched.",
+  },
+  {
+    id: 'fr-12358-follows-the-1636-prints',
+    cote: 'fr-12358',
+    pages: 'views 7–71',
+    kind: 'codicological',
+    claim:
+      "The extracts of views 7–71 follow the printed books, not an earlier state of the « livre des chants »: their proposition numbers and statements are those of the Harmonie universelle (1636), Livre premier de la voix and Livre second des chants, of the Harmonicorum libri VII, and of La vérité des sciences (1625), and several numbers the modernised reading corrects as the copyist's slips are the printed book's own errors. The copy is not cited in the literature searched, so this relation is unrecorded.",
+    basis:
+      "Numbers and statements agree with the printed table of contents and text of the Harmonie, t. I: Livre second des chants XIII–XVI at pp. 136, 140, 141, 142, with near-verbatim text (the prop. XIII preamble, the 14-note chant and SRQPQSSTXQRQPO, Psalm 72, « Musique », ELIVD = 1037128, the Psalm 138 numbers); IX (720 chants of six notes, p. 110, the copy's statement being the printed body's, not its table of contents), XI, XII, XVI, XVII, XVIII, XX (the duo), XXI (the best of the 24 chants of the fourth). Livre de la voix VII, XII, XLIII, XLVI, XLVII agree; the preface prints 8877690. Errors in print that the copy repeats: in Livre de la voix prop. XLVII, table C ends 758500000 and table D 38910400000, the « inutiles » of D are only 7600 and 115400, and the text says « 37 bilions » (Gallica OCR, view 397); in Livre second des chants XIV the « sanctorum » number is 9367645904, ten digits (view 470); in the Harmonicorum VII, p. 123, the number of permutations is misprinted 40302 (Coumet 1972, p. 33, n. 1), which the copy writes in the line, strikes, and corrects to 40320 in the margin (view 51). La vérité des sciences prints the doubling « 16777168 lequel est le double de 8388584 » (Gallica OCR, view 582), which is what views 49–50 copy and what the copyist's margins object to (« Je n'approuue pas cest article », « Je doubte de la verité de ceste proposition »). The copy's own slips, by contrast: « canticum » 7662611433 where the print has 7662611473 (view 470). Departures from the print: the copy calls « Propos. 2 du 1er liure de la voix » the printed Prop. L (p. 75, « langue naturelle »); where the print sends the reader to the « 6 proposition » for the table and the system, and says « la troisiesme proposition » for the 151351200 variations, the copy writes « 12me », « 13me » and « viijme ».",
+    ours:
+      "The collation, done here against OCR only, and its consequence for the edition: the modernised reading's footnotes on tables C and D, on « trente sept billions », on « sanctorum » and on the struck 40302 should say that the error is in print and was copied, not made by the copyist. The ink number at view 51 is read « 40302 » or « 40305 ». The copy's cross-references are read as the copyist's corrections of the print; that they come from another state of the text is not excluded, only unsupported. The factorial table of view 48 (wrong from 39!) could not be collated: the OCR of the printed table of 23! to 64! in Livre second des chants prop. VIII is unreadable.",
+    literature: [
+      "Mersenne, Harmonie universelle, t. I (1636), Gallica bpt6k5471093v — searched in Gallica's OCR (views 328, 397, 470, 471 read) and in the archive.org OCR (tables of propositions of the Livre de la voix and the Livre second des chants, and the bodies of the propositions cited above).",
+      "Mersenne, Harmonicorum libri (1636), Lib. VII, archive.org OCR — searched for props. 5–7 and the 168 sheets.",
+      "Mersenne, La vérité des sciences (1625), Gallica bpt6k8704603v — OCR of views 579–583 read (23 letters, 8388584, 16777168).",
+      "BnF notice of Fr 12358 (cc43549t) and OAI record — read: old shelfmark « Supplément français 3819 » (settling the last digit the transcription read with doubt), 44 feuillets, and « Même écriture que celle du volume précédent », i.e. the hand of Fr 12357, the copy of Mersenne's notes in his annotated Harmonie (see fr-12357-copy-of-annotations). Nothing on the sources of the extracts.",
+      "Coumet 1972 (Numdam) — read: discusses the printed combinatorics of all three books and La vérité des sciences pp. 539–550 (after Clavius), without citing Fr 12358; no mention of the 16777168 doubling.",
+      "de Waard, Correspondance t. V, archive.org — no « 12358 ».",
+      "NOT read: Knobloch 1974 and 2002; Coumet's thesis; the 1963 CNRS facsimile's introduction (Lesure); Fabbri, « Genesis of Mersenne's Harmonie universelle: the manuscript Livre de la nature des sons », Nuncius 2007, the place where an earlier state of the books would be discussed.",
+    ],
+    status: 'candidate',
+    settle:
+      "Collate on the page images of the 1636 Harmonie (Gallica) the five printed readings quoted here (views 397, 470, 471 and the « Propos. 2 » / Prop. L heading), and Harmonicorum p. 123 for 40302. If the print has them, the reading's footnotes should be amended. Then check Fabbri 2007 for any manuscript state of the Livre de la voix in which the « langue naturelle » proposition is No. 2; if there is one, the copy's « Propos. 2 » becomes evidence of that state rather than a slip.",
+  },
+  {
+    id: 'fr-12358-ink-foliation',
+    cote: 'fr-12358',
+    pages: 'views 5–95 (ff. 1–44)',
+    kind: 'codicological',
+    claim:
+      "In Français 12358 the thin ink figure at the top right of each recto, 1 (view 5) to 44 (view 95), is the volume's foliation: it counts the table sheets as leaves, its ff. 33–36 are the blank views 73–80, and it ends at 44, as the 1894 certificate (« Volume de 44 Feuillets / les Feuillets 33–36 sont blancs ») and the BnF record (44 feuillets) say. No printed citation of the volume by folio was found to test it.",
+    basis:
+      "The batch transcriptions read one ink number per recto: 1 (v. 5), 2 (v. 9), 3 (v. 11), 4 (v. 13), 5 (slip, v. 15), 6 (v. 17), 8 (v. 21) … 17 (v. 41) … 23 (v. 53) … 31 with « 32 » beside it (v. 69), 32 (v. 71), 38 (v. 83), 44 (v. 95); the batch headers give the full run. Views 72–80 are blank, as the certificate says of ff. 33–36. A « (7 » at the end of a heading on the slip of view 19 is probably f. 7. The « 328 » of view 9 is another series.",
+    ours:
+      "The concordance of views and folios, from the transcriptions' reading of the ink figures. The transcriptions wrote no \\folio{} because the series is ink; a human look at views 19 and 69 is needed before folios are used.",
+    literature: [
+      "BnF OAI record oai:bnf.fr:gallica/ark:/12148/btv1b525185132 and notice cc43549t — read: « 44 feuillets », no folio for any piece.",
+      "de Waard, Correspondance t. V; Coumet 1972 — no citation of Fr 12358, by folio or otherwise.",
+    ],
+    status: 'candidate',
+    settle:
+      "Look at views 19 and 69 to settle the « (7 » and the doubled « 31/32 »; the \\folio{} marks can then be written. The entry becomes matched if any printed source cites Fr 12358 by folio consistently with this series.",
+  },
 ];
