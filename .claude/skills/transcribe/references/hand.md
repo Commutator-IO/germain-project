@@ -1343,3 +1343,70 @@ The leaves cite « nos opuscules »; which collection the « Tome VII » and the
   Kind unknown; notes only.
 - Pale brown ink sheet numbers « 1a », 2–9 (v. 11–35); small pencil figures
   10–36 (v. 39–95), duplicating them and running on. Notes only.
+
+## Joseph Fourier's papers, XIX: Recherches de géométrie (Français 22519)
+
+### The views
+
+- v. 4: modern title leaf « Fourier. / XIX. / Recherches de Géométrie. »;
+  v. 6: wrapper slip; v. 9: microfilm card « NOMBREUX VERSOS BLANCS ».
+  v. 103–104: blank verso with the stamp « BIBLIOTHÈQUE IMPÉRIALE MSS. »,
+  blank guard; no certificate.
+- Most leaves are photographed sideways and some upside down (v. 46, 60, 61,
+  77, 78, 102): look at the thumbnail at 0, 90 and 180° before cropping, and
+  say so in a note. A leaf can hold two blocks tête-bêche (v. 57).
+- Heavy ink goes through thin paper. A recto carrying only its posed number
+  plus mirrored writing is show-through of the next verso: check by mirroring
+  that verso (horizontal or vertical flip; test both), then skip it. Duplicate
+  photographs occur (v. 76 = v. 75). Bands of neighbouring leaves on guards
+  show at the top of views: not transcribed.
+
+| Views | Piece |
+|---|---|
+| 8–20 | « Principes de la géométrie » (drafts); « Notes sur les developpées des lignes courbes »; « Notions élémentaires de la Géométrie » (fair copy corrected by the small hand); v. 11 a central-force calculation |
+| 21–40 | curve length as a limit; « Notes sur les élémens de la géométrie sphérique » I–XX; « Sur les élémens de la géométrie »; curves of double curvature (v. 37 cites Monge, 1771) |
+| 41–45 | « Notes sur les propriétés des lignes courbes » |
+| 46–102 | calculation leaves on trigonometric series and heat: truncated infinite systems for the coefficients of a cos x + b cos 3x + … = 1, infinite products, ∂z/∂t = k ∂²z/∂x² (v. 57), the slab z = Σ a e^{−ϖx} cos ϖy (v. 61), vessels exchanging heat (v. 73–75, 90, 95); v. 67 Republican months and an account; v. 94 a list of academic collections |
+
+### The hands
+
+- Within one dossier: a small, fast, heavily struck draft hand; a steadier
+  form of it; a posed round hand; a large calligraphic ronde (fair copy) in
+  pale ink that leaves « — » blanks, filled in by the small hand; a regular
+  cursive. Give each a working label in the header and attribute none.
+  Transcribe the corrected layer; put the fair copy's deletions in \struck{}.
+- The draft hand does not read at 2400-px bands: use native-resolution tiles
+  (about 1500 px columns, 700 px rows, 120 px overlap). Tight zigzag strikes:
+  a reading only as \uncertain{}, else \ill{}.
+- Pencil titles in a later hand go in \note{}, never \section.
+- Spelling: diffinitions, apperçoit, reconnoître, conclurra, polyhedre, arrête
+  (arête), hyppotenuse, quarré, encor, tems, différens, completter.
+
+| The stroke looks like | A pass settled on | Where |
+|---|---|---|
+| a round ∂-shaped d | the ordinary d, in words and differentials; a rounder ∂ is kept for systems and partial differences on the same page | v. 8–20; v. 94, 95 |
+| a looped π | \varpi, the half-circumference (« ϖ = 1/4 circonf. », v. 61); π where the leaf writes π (v. 58) | throughout |
+| a closed hooked figure like h, b, ʒ or a long s | 5, including in subscripts; read it from the run 2, 3, 4, 5, 6 and mark it | throughout |
+| a 3 closed into a 0 in subscripts | 3 | v. 101–102 |
+| 9 like g; 7 like 1; zero as a small o | 9, 7, 0 | v. 41–80 |
+| α as a looped 2, a double loop or a « ce » ligature; β like 3 or b | α, β | v. 46–98 |
+| « &c » as an α-like loop, or a 2-like figure with a tail | \&c — the second shape also serves as a quantity (v. 102): tell apart by syntax | throughout |
+| a capital P with a grave accent | ∫P dz | v. 11 |
+| a large looped capital P over columns of products | \mathcal{P}, a sum of products | v. 102 |
+| K | k, said once | v. 81–100 |
+| bars and slashes over factors | brackets: \overline, slashes kept as written | v. 41–80 |
+| numbers as exponents before a letter (3²b, 5⁴c) | a labelling device, as written | v. 98 |
+
+Products of factors are written without parentheses, joined by points
+(« 7²−1.9²−1.11²−1 »): transcribe with \overline or note it, and say which.
+Blots fall on signs and first letters: \ill{} inside math, never a sign
+restored from the algebra. Insertion marks: « * », « A », « # », « + », « ✗ ».
+
+### Numbers on the leaves
+
+- A large posed ink figure in the leaf's own top right (couched or upside down
+  on turned leaves), one per recto, title leaf and slip included: 1 (v. 4) …
+  73 (v. 102), no 39 or 55 seen. Foliation-like but penned: notes only, no
+  \folio{} until a human has looked.
+- The writer's own pagination (« 1. », « 2. », « 1e », « N.o 1 ») is finer,
+  top left or centre, sometimes repeated: notes.

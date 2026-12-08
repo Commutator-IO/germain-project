@@ -1,0 +1,771 @@
+% Français 22519, batch 5 — Gallica views 81–100.
+% Pass: Opus 5.5 (claude-opus-5-5), 2026-12-08 — first pass, unchecked against the views by a human.
+%
+% What the views are. Greyscale scans, about 5540 × 7870, one page per view;
+% the leaves are hinged on modern guards, and several are written across the
+% leaf, so the view is landscape (v. 83, 84, 86, 88, 92, 93, 98). Every view
+% was first looked at as a 1000-px thumbnail; the written views were read as
+% tiles at 2400 px (12 % overlap), with tight crops for numbers, struck
+% groups and blots, and flopped or rotated crops to tell the page's own ink
+% from show-through and offset. Read only from the local mirror. \page{N} is
+% always the view.
+%
+% What the twenty views hold. Calculations only, without a word, except
+% v. 94. View 81 does not start mid-text: it is the recto of a leaf whose
+% calculations begin at its head; whether they continue a sheet of batch 4
+% was not checked (batch 4 was not read).
+%
+%   v. 81     « 57 »: a, b, c, d as sums m₁ + n₁ cos ku + …; the system in
+%             s₁ … s₄; elimination by cosines of multiples of u.
+%   v. 82     « 58. »: recto, blank but for its number and mirrored
+%             show-through. Not transcribed.
+%   v. 83     Verso of 58, landscape: the recurrences m_{n+1} = m_n(q+2) −
+%             m_{n−1}, 2 cos u = q + 2, q = −2 Sin V u, « demi circ. ».
+%   v. 84     « 59. », sideways: q_n r = k(q_{n−1} − h q_n + q_{n+1}), p = r/k
+%             + h, the recurrence q_{n+1} = p q_n − q_{n−1} and its solution in
+%             sines.
+%   v. 85     « 60 », upside down: blank but for its number and mirrored
+%             show-through. Not transcribed.
+%   v. 86     Verso of 60, landscape: α = m₁e^{ht} …, the system h m_i =
+%             −k((m_i − m_{i+1}) − (m_{i−1} − m_i)), series in q with
+%             products n+1·n·n−1.
+%   v. 87     « 61. »: the polynomials hⁿα − hⁿ⁻¹a − … (binomial
+%             coefficients), α = a(g+1)/(1 + 3g + g²).
+%   v. 88     « 62. », sideways: n = 5, q + 2 = 2 cos u, 5u = ϖ, a circle
+%             divided into arcs u … 6u; α = m₁ + n₁e^{−2kt Sin V u} + …;
+%             struck trials in a cos 4u − b.
+%   v. 89     « 63. »: expansions of Sin (n+1)x and Sin nx in powers of
+%             cos x and Sin x, (1 − x²/2 + &c)ⁿ = cos xⁿ, a circle with
+%             ∂ Sin x, ∂x cos x, cos nx.
+%   v. 90     « 64. »: a/α … f/ω, coefficients (1 − dm)/(+dm), the system
+%             dα = −dm(α − β) … dω, α = c₁e^{ht} …, dm = k dt; an addition
+%             1000 + 500 + … in the margin.
+%   v. 91     « 65 »: quotients of products of even numbers, α = 2·4/4·6 …
+%             ε, α/β … with struck common factors.
+%   v. 92     « 66 », landscape, read with the view turned 180°: n^{n−2},
+%             1 − 9 + 9·8/1·2 − …, (1 − 1)⁹, an expansion of g⁷ − (9/1){…}.
+%             Everything else on the view is mirrored show-through.
+%   v. 93     Verso of 66, landscape: α = 2/6, β = 1/10 …, products of even
+%             numbers, the table α … ε = 1/3, 1/10, 1/35, 1/126, 1/462.
+%   v. 94     « 67 »: a list of words — « Collections académiques »,
+%             « Sciences à completter », « descriptions à completter »,
+%             « berlin. », « petersbourg. », « transactions philosophiques »,
+%             « annales de chimie », with « Combien de volumes » and « prix »
+%             — then partial differential equations: ∂u/∂t = u(r+k) +
+%             ∂²u/∂x² with u = ∫z∂x, ∂z/∂x + k∂z/∂y = 0 and ∂²z/∂x² +
+%             k∂²z/∂y² = 0 tried with z = φ(u), u = kx − y.
+%   v. 95     « 68. »: three boxes a, b, c; the same exchange scheme as v. 90
+%             for three bodies (α − (α − β)dm …), ∂α = −∂m(α − β) …, dm = k∂t;
+%             α = m₁e^{ht} …, the equations for m₁, m₂, m₃, the cubic h³ +
+%             (1+3k)h² + (2k+k²)h = 0, k = 1 and h² + 4h + 3 = 0, 5k² + 2k − 3
+%             = 0; h = 0, m = 1, 3, −4; α = c + m₁e^{ht} + n₁e^{h't} …; a
+%             parabola.
+%   v. 96     « 69 »: blank but for its number, mirrored show-through and
+%             offset blots (the h-lines and h/k = 9 of v. 97 read mirrored at
+%             the right). Not transcribed.
+%   v. 97     Verso of 69: h² + 4kh + 3k² = 0, h = −k, h = −3k; h/k = 9; a
+%             small U-shaped figure. Pale offset of v. 95's layout and a
+%             diagonal trail of blots, not transcribed.
+%   v. 98     « 70. », sideways, number in the bottom-right corner of the
+%             view: α/β … α/ε as quotients of even numbers; recurrences
+%             3²b, 5⁴c, 7⁶d, 9⁸e, 11¹⁰f with quotients of even numbers, then
+%             with binomial-type quotients 4·5/1·2 …; the equations 0 = 3a +
+%             3²b, 0 = 4·5a + 3⁴b(2·5) + 5⁴c(2·3) … to the sixth.
+%   v. 99     « 71. »: blank but for its number and the show-through of
+%             v. 100's figures, upside down at the foot. Not transcribed.
+%   v. 100    Verso of 71: one line, 6·7/1·2·3, 3⁴·3·5, 243 / 5 / 238 ·
+%             6·7/123.
+%
+% The hands. One writer throughout, as far as this pass can tell, a small
+% fast hand in black ink, like that of v. 11 in batch 1. The
+% volume's title gives the papers to Fourier; this pass does not attribute
+% the hand. Spelling as written on v. 94: « completter », « berlin »,
+% « petersbourg » in lower case.
+%
+% Notation, fixed for the batch. The d of the hand is the looped round d
+% (shaped like ∂); it is set d where the page reads as ordinary differentials
+% (v. 83–93, the dm of v. 95), and ∂ on v. 89 (∂ Sin x), v. 94 and in the boxed system of
+% v. 95, where the page itself distinguishes it. α is
+% written as a « ce » ligature or a looped 2, β like a 3; the 3 is often
+% ʒ-shaped and the 5 has an h-shaped and a long-s form, so subscripts 3 and
+% 5 are told apart by the sequence, as noted. ℘ (a looped 8) and ϖ (the half
+% circumference) as on v. 83 and 88. « Sin V » (versed sine) as written.
+% Vincula over factors (\overline) as written; products like « n+1·n·n−1 »
+% carry no brackets on the page and get none here. cos xⁿ is a power of the
+% cosine. On v. 98, numbers set as exponents before a letter (3²b, 5⁴c …)
+% are rendered as written. K is a capital in the hand, set k.
+%
+% Numbers on the leaves, and which kind.
+% - The large posed ink series, top right of rectos in the leaf's sense (so
+%   in a corner of the view, couched or upside down, on leaves written
+%   across): « 57 » (v. 81), « 58. » (v. 82), « 59. » (v. 84, bottom right,
+%   couched), « 60 » (v. 85, upside down), « 61. » (v. 87), « 62. » (v. 88,
+%   couched), « 63. » (v. 89), « 64. » (v. 90), « 65 » (v. 91, the 5 as a
+%   long s), « 66 » (v. 92, tilted), « 67 » (v. 94), « 68. » (v. 95),
+%   « 69 » (v. 96), « 70. » (v. 98, couched), « 71. » (v. 99). One per leaf;
+%   no folio is read, and no \folio{} is written (as in batch 1).
+% - Versos carry no number: v. 83 (58), 86 (60), 93 (66), 97 (69), 100 (71).
+%   The versos of 57, 59, 61, 62, 63, 64, 65, 67, 68, 70 are not among the
+%   views (blank versos, per the microfilm card of v. 9, are not scanned —
+%   this pass does not check that).
+% - No writer's pagination, no date. On v. 81, three blurred pencil strokes
+%   below the leaf (« 111 » ?), out of focus, not read.
+% - Inside the calculations only: the addition 1000, 500, 400 … on v. 90.
+%
+% The catalogue gives no dating: \dating{} is left empty, and this pass
+% infers no date.
+%
+% Skipped views: 82, 85, 96, 99 (each blank but for the posed number, with
+% only show-through or offset from the neighbouring pages).
+%
+% Apparatus. 42 \ill{}, of which 9 inside \struck{}: v. 84 ×1, v. 86 ×5,
+% v. 87 ×4 (1 struck), v. 88 ×1 (struck), v. 90 ×1, v. 91 ×2, v. 93 ×3,
+% v. 94 ×7 (1 struck), v. 95 ×14 (4 struck), v. 98 ×4 (2 struck); most are
+% signs under blots or heavy rewriting. 15 \uncertain{}: v. 89 ×2, v. 92 ×2,
+% v. 93 ×2, v. 94 ×2, v. 95 ×4, v. 98 ×3.
+
+\documentclass[11pt,a4paper]{article}
+\input{../preamble/germain}
+
+\folder{fr-22519}
+\shelfmark{Français 22519}
+\batch{5}
+\pages{81}{100}
+\dating{}
+\watermark{Lecture automatique\\non vérifiée}
+\foldertitle{Collection des papiers du mathématicien FOURIER. XIX Recherches de géométrie.}
+
+\begin{document}
+
+\page{81}
+\note{Feuillet de papier ancien monté sur onglet, le bord droit et le bas effrangés. Calculs seulement, sans un mot, à l'encre noire, dans la moitié supérieure et sur la droite de la page. En haut à droite, à l'encre, le grand chiffre posé « 57 » de la série qui court dans le volume (voir l'en-tête) ; aucun folio n'est porté. Sous le bord inférieur du feuillet, sur l'onglet ou le fond, trois traits flous au crayon (« 111 » ?), hors de la netteté de la prise de vue : non lus.}
+
+\[ a = m_1 + n_1 + p_1 + q_1 \]
+\[ b = m_1 + n_1 \cos u + p_1 \cos 2u + q_1 \cos 3u \]
+\[ c = m_1 + n_1 \cos 2u + p_1 \cos 4u + q_1 \cos 6u \]
+\[ d = m_1 + n_1 \cos 3u + p_1 \cos 6u + q_1 \cos 9u \]
+\note{Dans les lignes de $b$, $c$ et $d$, l'indice de $m$ est surchargé d'un gros trait d'encre (un 1 récrit sur un 2, un 3 et un 4, ou l'inverse) ; il est rendu par $m_1$, comme à la ligne de $a$, sans certitude. Un trait horizontal sous ces quatre lignes.}
+
+\[ \struck{s_1 m_1 + s_2 m_2 + s_3 m_3 + s_4 m_4} = 0 \]
+\[ \struck{s_1 p_1} \]
+\[ s_1 + s_2 + s_3 + s_4 = 0 \qquad \struck{a s_1 +}\, b s_2 + c s_3 + d s_4 = n_1 \left\{ s_1 + s_2 \cos u + s_3 \cos 2u + s_4 \cos 3u \right\} \]
+\[ s_1 + s_2 \cos 2u + s_3 \cos 4u + s_4 \cos 4u = 0 \]
+\[ s_1 + s_2 \cos 3u + s_3 \cos 6u + s_4 \cos 9u = 0 \]
+\note{Les deux premières lignes sont biffées d'un trait ondulé ; dans la première, les indices de $m$ (2, 3, 4) sont lus sous la rature. Devant « $s_1 + s_2 + s_3 + s_4 = 0$ », un point gras. Dans la deuxième équation de la colonne, l'indice de $s_3$ et celui de $s_4$ sont surchargés, et le dernier cosinus se lit « $\cos 4u$ » où la suite des lignes voisines attendrait $\cos 6u$ ; transcrit tel quel. À droite, « $a s_1 +$ » est biffé.}
+
+\[ s_1 = 1 \]
+\[ 1 + s_2 + s_3 + s_4 = 0 \]
+\[ 1 + s_2 \cos 2u + s_3 \cos 4u + s_4 \cos 6u = 0 \qquad 1 + t_1 + t_2 = s_2 \left( 1 + t_1 \cos 2u + t_2 \cos 3u \right) \]
+\[ 1 + s_2 \cos 3u + s_3 \cos 6u + s_4 \cos 9u = 0 \qquad 1 + \theta_1 + \theta_2 = s_3 \left( 1 + \theta_1 \cos 4u + \theta_2 \cos 6u \right) \]
+\[ \begin{cases} 1 + t_1 \cos 4u + t_2 \cos 6u = 0 \\ 1 + t_1 \cos 6u + t_2 \cos 9u = 0 \end{cases} \qquad 1 + T_1 + T_2 = s_4 \left( 1 + \theta_1 \cos 6u + \theta_2 \cos 9u \right) \]
+\[ \begin{cases} 1 + \theta_1 \cos 2u + \theta_2 \cos 3u = 0 \\ 1 + \theta_1 \cos 6u + \theta_2 \cos 9u \end{cases} \]
+\[ \begin{cases} 1 + T_1 \cos 2u + T_2 \cos 3u = 0 \\ 1 + T_1 \cos 4u + T_2 \cos 6u = 0 \end{cases} \]
+\note{« $s_1 = 1$ » est écrit dans la marge gauche, à hauteur de la troisième équation du groupe précédent ; un trait horizontal sépare les deux groupes. Dans la ligne de $s_4$, la parenthèse contient $\theta_1$ et $\theta_2$, non $T_1$ et $T_2$ ; transcrit tel quel. Devant la première accolade, un signe surchargé d'un pâté. Dans la deuxième accolade, la seconde ligne n'a pas de « $= 0$ », et le premier $\theta_1$ est empâté.}
+
+\[ \cos 9u - \cos 6u + t_1 \left( \cos 9u \cos 4u - \cos 6u \cdot \cos 6u \right) = 0 \]
+\[ \left( \cos 6u - \cos 4u \right) + t_2 \left( \cos 6u \cdot \cos 6u - \cos 9u \cdot \cos 4u \right) = 0 \]
+\[ s_2 = 1 + \]
+\note{La parenthèse de la première ligne est marquée par un trait au-dessus du facteur de $t_1$, à la manière du temps. Dans la seconde, le $\cos$ après le signe $-$ est surchargé. « $s_2 = 1 +$ » reste inachevé ; un long trait horizontal traverse la page dessous.}
+
+\[ \alpha \qquad dm \qquad \beta \]
+\[ \frac{\alpha}{1+dm} \qquad \frac{\alpha}{1+dm} \qquad \struck{\beta} + \alpha\, dm \qquad \beta + \frac{\alpha\, dm}{1+dm} \qquad \frac{\beta + (\alpha+\beta)\, dm}{(1+dm)^2} \]
+\[ \frac{\frac{\alpha\, dm}{1+dm} + \beta}{1+dm} \]
+\note{Ces calculs sont dans la moitié droite de la page, en face des cosinus. Le premier $\alpha$ de la ligne « $\alpha$ $dm$ $\beta$ » est surchargé. Dans la troisième expression, le $\beta$ du numérateur est biffé d'une boucle, et le dénominateur manque.}
+
+\[ \frac{\struck{\alpha + \frac{\beta\, dm}{1+dm}}}{1+dm} \qquad \alpha + \qquad \frac{\alpha + \frac{\beta\, dm}{1+dm}}{1+dm} \qquad \frac{\alpha + \frac{\beta\, dm}{1+dm}}{1+dm} \]
+\[ \frac{\alpha + (\alpha+\beta)\, dm}{1+dm} \qquad \frac{\alpha + (\alpha+\beta)\, dm}{(1+dm)^2} \qquad \frac{\beta}{1-} \]
+\[ \alpha \qquad \beta \]
+\note{Sous un second long trait. La première expression est biffée ; devant le « $+$ » qui suit, un pâté couvre une lettre. « $\frac{\alpha + (\alpha+\beta)dm}{(1+dm)^2}$ » : le premier $\alpha$ de la parenthèse est surchargé (un $\beta$ récrit en $\alpha$ ?). « $\frac{\beta}{1-}$ » reste inachevé. Plus bas, $\alpha$ et $\beta$ isolés, et sous eux un petit carré dessiné à la plume, sans lettres. Le reste du feuillet est blanc.}
+
+\page{83}
+\note{Verso du feuillet numéroté « 58. » (vue 82), photographié en largeur : les calculs sont écrits perpendiculairement au sens du recto et se lisent droits sur la vue. Calculs à l'encre noire, sans autre mot que « demi circ. ». Aucun numéro. En haut de la vue, au-dessus du feuillet, dépasse le bord d'un autre feuillet portant des calculs (« $d = y + \frac{x}{\mu}$ », « $a = q\,{}^0b$ »…), qui ne fait pas partie de cette page et n'est pas transcrit ici. Une colonne tracée à la plume sépare les calculs de gauche, et un trait horizontal le haut du bas de la page.}
+
+\[ m_1 = m_1 \]
+\[ m_2 = m_1(q+1) \]
+\[ m_3 = m_2(q+2) - m_1 \]
+\[ m_4 = m_3(q+2) - m_2 \]
+\[ m_5 = m_4(q+2) - m_3 \]
+\[ m_n = m_{n+1} \]
+\note{À la cinquième ligne, l'indice du premier membre a la même forme que celui de $m_3$ : le 3 et le 5 se ressemblent dans cette main ; la suite des lignes donne 5.}
+
+\[ \begin{array}{ccl} 1 & a & c = b\,\overline{q+2} - a \\ q+1 & b & d = c\,\overline{q+2} - b \\ & c & \text{\&c} \\ & d & \\ & e & \begin{array}{cc} q+2 & -1 \\ \hline r & -1 \\ \hline 2\cos u & -1 \end{array} \\ & f & \\ & g & \end{array} \]
+\[ \wp \qquad 2\cos u = q+2 \qquad q = -2\,\text{Sin V}\,u \]
+\note{« \&c » : un signe bouclé suivi d'un trait, lu ainsi avec doute. « Sin V » est écrit avec un grand V après « Sin » (sinus verse, semble-t-il) ; transcrit tel quel. Le signe isolé « $\wp$ » suivi d'un point, une boucle en forme de 8 ouvert, est le même que celui qui ouvre les lignes suivantes ; il est rendu par $\wp$.}
+
+\[ \wp \sin u = \overline{b - 2a\cos u}\, \text{Sin}\, mu + a\, \text{Sin}\, \overline{m+1}.u \]
+\[ \wp \sin u = \overline{b - 2a\cos u}\, \text{Sin}\, \overline{m-1}\,u + a\, \text{Sin}\, mu \]
+\note{Le facteur $b - 2a\cos u$ est souligné dans la première ligne et surligné dans la seconde ; un trait est tiré entre les deux.}
+
+\[ \varpi = \text{demi circ.} \]
+\[ \frac{h}{k} = q \qquad q = -2\,\text{Sin V}\,u \qquad h = -2k\,\text{Sin V}\,u \qquad e^{-2kt\,\text{Sin V}\,u} \]
+\[ \alpha = m_1 e^{-2kt\,\text{Sin}\,\struck{\text{V}}\,\text{V}\frac{\varpi}{n}} + n_1 e^{-2kt\,\text{Sin V}\,2\frac{\varpi}{n}} + p_1 e^{-2kt\,\text{Sin V}\,3\frac{\varpi}{n}} + \text{\&c} \]
+\note{Dans la colonne de droite. Le $\varpi$ est un pi cursif surmonté d'une boucle. La lettre du premier membre de la dernière ligne a la forme d'un $\alpha$ ; dans le premier exposant, le V est surchargé. Cette ligne et les deux précédentes, d'une encre plus lourde, traversent le papier et se voient à l'envers sur la vue 82.}
+
+\[ 2\cos u = 2 + q \qquad a = 1 \qquad b = 1 + q \]
+\[ 1 + q - 2 - q = b - 2a\cos u = -1 \]
+\[ \wp \sin u = \text{Sin}\, mu - \text{Sin}\, \overline{m-1}\,u \]
+\[ m_n \sin u = \left( \text{Sin}\, nu - \text{Sin}\, \overline{n-1}.u \right) m_1 \]
+\[ \frac{m_n}{m_1} \sin u = \text{Sin}\, nu - \text{Sin}\, \overline{n-1}\,u \]
+\[ \frac{m_{n+1}}{m_1} \sin u = \text{Sin}\, \overline{n+1}\,u - \text{Sin}\, nu \]
+\[ \struck{\text{Sin}\, \overline{n+1}\,u} \]
+\[ \text{Sin}\, \overline{n+1}\,u - \text{Sin}\, nu = \text{Sin}\, nu - \text{Sin}\, \overline{n-1}.u \]
+\[ \struck{\text{Sin}\, nu = 0} \qquad nu = k\varpi \]
+\[ \struck{nu = k\varpi} \qquad u = \frac{k\varpi}{n} \]
+\[ \struck{k = 0, 1, 2, 3, 4, 5, \text{\&c}} \qquad u = 0,\ \frac{\varpi}{n}\ \ \frac{2\varpi}{n}\ \ \frac{3\varpi}{n} \]
+\note{Au-dessous du trait horizontal, dans la moitié gauche. « $\frac{m_n}{m_1}\sin u = …$ » est suivi d'une parenthèse fermante sans ouvrante. La ligne biffée sous $\frac{m_{n+1}}{m_1}$ est barrée d'un trait ondulé, ses derniers signes illisibles. Les trois écritures de la colonne de gauche, en bas, sont biffées de gros traits ; on y lit, sous la rature, « $\text{Sin}\, nu = 0$ », « $nu = k\varpi$ » et la suite des entiers. Un pâté d'encre au-dessous.}
+
+\note{Au milieu de la page, une figure : un cercle coupé par un diamètre horizontal ; sur la demi-circonférence supérieure, des points marqués « u », « 2u », « 3u », « 4u », « 5u », « 6u », « 7u », « 8u », et « 9u » au-dessous du diamètre, à droite ; de chaque point part un trait horizontal puis un trait vertical vers le point suivant, en escalier, et une ligne brisée joint les points ; « 8u » est sur le diamètre.}
+
+\page{84}
+\note{Recto d'un nouveau feuillet, photographié en largeur : les calculs sont écrits perpendiculairement au sens du feuillet, et le grand chiffre posé « 59. » de la série du volume se trouve, couché, dans le coin inférieur droit de la vue (voir l'en-tête) ; aucun folio n'est porté. Calculs seulement, à l'encre noire, en trois colonnes séparées de traits verticaux en haut de la page et une longue colonne à droite. Au milieu et en bas de la page paraissent, très pâles, les traces d'autres calculs (de longs produits de facteurs), qui ne sont pas de l'encre de cette page : transparence ou décharge d'une autre feuille ; elles ne sont pas transcrites.}
+
+\[ q_1 r = k(q_0 - h q_1 + q_2) \qquad a = q_0 e^{rt} \qquad q_2 = q_1\left(\frac{r}{k} + h\right) - q_0 \]
+\[ q_2 r = k(q_1 - h q_2 + q_3) \qquad q_3 = q_2\left(\frac{r}{k} + h\right) - q_1 \]
+\[ q_3 r = k(q_2 - h q_3 + q_4) \]
+\[ q_4 r = k(q_3 - h q_4 + q_5) \]
+\[ q_n r = k(q_{n-1} - h q_n + q_{n+1}) \qquad q_{n+1} = q_n\left(\frac{r}{k} + h\right) - q_{n-1} \]
+\[ q_n = q_{n+1} \]
+\note{Dans la première ligne, l'indice 0 est récrit sous une lettre empâtée. Dans la quatrième, l'indice de $q_5$ a la forme de celui de $q_3$ (le 3 et le 5 se ressemblent dans cette main) ; la suite des lignes donne 5. Sous ces lignes, un court trait épais.}
+
+\[ \frac{r}{k} + h = p \qquad \begin{array}{l} q_2 = p q_1 - q_0 \\ q_3 = p q_2 - q_1 \\ q_4 = p q_3 - q_2 \\ \text{- - - - -} \\ q_{n+1} = p q_n - q_{n-1} \\ q_{n+1} = q_n \end{array} \]
+
+\[ q_n = A x^n + B y^n \]
+\[ x^{n+1} = p\,x^n - x^{n-1} \]
+\[ x^2 = p x - 1 \]
+\[ x = -\tfrac{1}{2} p \pm \sqrt{\frac{p^2}{4} - 1} \]
+\[ p = 2\cos u \]
+\[ x^2 - 2x\cos u = -1 \]
+\[ x = \cos u + \sin u \sqrt{-1} = e^{u\sqrt{-1}} \]
+\[ y = \cos u - \sin u \sqrt{-1} = e^{-u\sqrt{-1}} \]
+\note{Colonne de droite. Dans « $x^{n+1} = p\,x^n - x^{n-1}$ », un pâté couvre un signe entre $p$ et $x^n$. Dans « $x = -\frac{1}{2}p \pm$ … », le signe $-$ devant $\frac{1}{2}p$ est ainsi sur la page.}
+
+\[ \struck{q_n = A \sin n\cdots} \]
+\[ q_n = A \sin nu + B \sin \overline{n-1}.u \]
+\[ \sin \overline{n+1}\,u = 2\cos u \sin nu - \sin \overline{n-1}\,u \]
+\[ \sin nu \cos u + \sin u \cos nu = 2\cos u \sin nu - \sin nu \cos u + \sin u \cos nu \]
+\[ \struck{2\cos} u = \]
+\note{La première ligne est biffée d'un trait épais ; seuls « $q_n = A \sin n$ » se lisent. Dans les deux suivantes, le $u$ après $n$ est récrit sous un pâté ; un pâté couvre aussi le début de la troisième. Dans la quatrième, cinq traits obliques barrent un à un les termes $\sin nu \cos u$, $\cos u \sin nu$ (après « $2\cos u$ »), $\sin nu \cos u$ et $\sin u \cos nu$ qui se détruisent : la ligne se réduit ainsi. « $\struck{2\cos} u =$ » reste inachevé.}
+
+\[ q_0 \qquad \struck{A \sin} \qquad - B \sin u = \ill{} \]
+\[ -B \sin u = q_0 = 1 \]
+\[ A \sin u = q_1 \]
+\[ q_n = \frac{q_1 \sin nu - q_0 \sin \overline{n-1}.u}{\sin u} = \frac{q_1 \sin \overline{n+1}\,u - q_0 \sin nu}{\sin u} \]
+\[ \Delta \sin nu = q_1 \Delta \sin \overline{n+1}.u \]
+\[ q_1 = \frac{\Delta \sin nu}{\Delta \sin \overline{n+1}.u} \]
+\[ 2\cos u = p = \frac{r}{k} + h = \frac{r}{k} + g + 2 \]
+\note{Après « $-B\sin u =$ », un gros pâté d'encre prolongé d'un trait biffé couvre le second membre, illisible. Dans le premier $q_n =$ …, le $n-1$ du surligné est surchargé ; il est lu ainsi d'après la forme. Le second $\Delta$ du dénominateur de $q_1$ est surchargé, et le dénominateur $k$ de la dernière ligne est récrit sous un pâté. Le reste de la page est blanc, sauf ces traces pâles.}
+
+\page{86}
+\note{Verso du feuillet numéroté « 60 » (vue 85), photographié en largeur ; les calculs se lisent droits sur la vue. Calculs seulement, à l'encre noire, sans un mot ; la page est partagée en compartiments par des traits à la plume (un cadre à gauche, un trait horizontal au milieu, un trait vertical à droite). Aucun numéro. En haut de la vue, au-dessus du feuillet, dépasse le bord d'un autre feuillet, avec quelques signes et des pâtés ; non transcrit. Dans la marge de droite, très pâles, les traces d'autres calculs (« $q_1 r = k(q_0 - hq_1 + q_2)$ »…), qui ne sont pas de l'encre de cette page ; non transcrites.}
+
+\[ \alpha = m_1 e^{ht} + \cdots \qquad d\alpha = h m_1 e^{ht}\, \struck{dt} \]
+\[ \beta = m_2 e^{ht} \cdots \qquad d\beta = h m_2 e^{ht}\, \struck{dt} \]
+\[ \gamma = m_3 e^{ht} \cdots \qquad d\gamma = h m_3 e^{ht}\, \struck{dt} \]
+\[ \delta = m_4 e^{ht} \cdots \qquad \text{- - - -} \]
+\note{Le $d$ des différentielles est le $d$ rond de la main. Le « $dt$ » de chacune des trois différentielles est barré d'un trait horizontal.}
+
+\[ \begin{array}{l} \text{\&c} \\ h m_1 = -k(m_1 - m_2) \\ h m_2 = -k\big(m_2 - m_3 - (m_1 - m_2)\big) \\ h m_3 = -k\big((m_3 - m_4) - (m_2 - m_3)\big) \\ h m_4 = -k\big((m_4 - m_5) - (m_3 - m_4)\big) \\ \vdots \\ \struck{h m_i = -k\big((m_i - m_{i+1}) - (m_{i-1} - m_i)\big)} \\ h m_{i-1} = -k\big((m_{i-1} - m_i) - (m_{i-2} - m_{i-1})\big) \\ h m_i = -k\big(0 \quad - (m_{i-1} - m_i)\big) \end{array} \]
+\note{Ces lignes sont encadrées d'un trait à la plume ; « \&c », signe bouclé, est écrit sur le trait du haut du cadre. Une colonne de points verticaux mène de la ligne de $m_4$ à la ligne biffée.}
+
+\[ \begin{array}{l} h m_1 = -k(m_1 - m_2) \\ h(m_1 + m_2) = -k(m_2 - m_3) \\ h(m_1 + m_2 + m_3) = -k(m_3 - m_4) \\ h(m_1 + m_2 + m_3 + m_4) = -k(m_4 - m_5) \\ \text{- - - - -} \\ h(m_1 + m_2 + \cdots m_{i-1}) = -k(m_{i-1} - m_i) \\ h(m_1 + m_2 + m_3 + \cdots m_i) = 0 \\ \hline m_{i+1} = m_i \end{array} \]
+\note{Dans l'avant-dernière ligne, le second terme est surchargé d'un pâté.}
+
+\[ \struck{m_1 = m_1} \qquad \struck{m_2 = A_0 + A_1 h} \]
+\[ \frac{h}{k} = q \qquad \begin{array}{ll} m_1 = m_1 & \\ m_2 = m_1(q+1) & Q_1 \\ m_3 = m_1(q^2 + 3q + 1) & Q_2 \\ m_4 = m_1(q^3 + 5q^2 + 6q + 1) & Q_3 \\ m_5 = m_1(q^4 + 7q^3 + 15q^2 + 10q + 1) & Q\,4 \end{array} \]
+\note{Les deux premières lignes, en haut, sont barrées d'une croix de Saint-André. Dans la dernière, l'indice du premier membre a la même forme que le 3 ; la suite donne 5. Le 5 de « $5q^2$ » et de « $15q^2$ » a une autre forme, en h, qui est celle du 5 dans cette main.}
+
+\[ m_n = m_1\left( q^{n-1} + A q^{n-2} + B q^{n-3} + C q^{n-4} + D q^{n-5} + \text{- - - -} + 1 \right) \]
+\[ A = 2n - 3 \]
+\[ m_n = m_1\left( 1 + Aq + Bq^2 + Cq^3 + Dq^4 + \cdots \right) \]
+\[ A = \frac{n-1\cdot n}{2} \qquad A = \frac{n\cdot n-1}{1\cdot 2} \]
+\[ B = \frac{n-2\cdot n-1\cdot n\cdot n+1}{2\cdot 3\cdot 4} \qquad B = A\cdot \frac{n-2\cdot n+1}{3\cdot 4} \]
+\[ C = \frac{n-3\cdot n-2\cdot n-1\cdot n\cdot n+1\cdot n+2}{2\cdot 3\cdot 4\cdot 5\cdot 6} \qquad C = B\cdot \frac{n-3\cdot n+2}{5\cdot 6} \]
+\[ \text{\&c} \]
+\note{Les facteurs comme « $n-1$ » sont des facteurs entiers, liés par le point de la multiplication, sans parenthèses, comme sur la page. Dans la formule de $C$ en $B$, le dernier facteur du numérateur se lit « $n+2$ » avec doute (« $n+1$ » ?).}
+
+\[ m_n = m_1\left( 1 + \frac{n\cdot n-1}{2} q + \frac{n+1\cdot n\cdot n-1\cdot n-2}{2\cdot 3\cdot 4} q^2 + \frac{n+2\cdot n+1\cdot n\cdot n-1\cdot n-2\cdot n-3}{2\cdot 3\cdot 4\cdot 5\cdot 6} q^3 + \text{\&c} \right) = 0 \]
+\[ m_{n+1} = m_1\left( 1 + \frac{n+1\cdot n}{2} q + \frac{n+2\cdot n+1\cdot n\cdot n-1}{2\cdot 3\cdot 4} q^2 + \frac{n+3\cdot n+2\cdot n+1\cdot n\cdot n-1\cdot n-2}{2\cdot 3\cdot 4\cdot 5\cdot 6} q^3 + \text{\&c} \right) \]
+\[ 0 = \frac{q}{2}\left(\frac{\ill{}}{\ill{}}\right) + \frac{q^2}{2\cdot 3\cdot 4}\, n+1\cdot n\cdot n-1 \left\{ 2\cdot 2 \right) + \frac{q^3}{2\cdot 3\cdot 4\cdot 5\cdot 6} (2\cdot 3)\left( n+2\cdot n+1\cdot n\cdot n-1\cdot n-2 \right) + \text{\&c} \]
+\[ 0 = \ill{}\, q + n+1\cdot n\cdot n-1\cdot \frac{q^2}{2\cdot 3} + n+2\cdot n+1\cdot n\cdot n-1\cdot n-2\, \frac{q^3}{2\cdot 3\cdot 4\cdot 5} + \left( n+3\cdot n+2\cdot n+1\cdot n\cdot n-1\cdot n-2\cdot n-3 \right) \frac{q^4}{2\cdot 3\cdot \ill{}} \]
+\note{Le « \&c » isolé au-dessus de la première ligne y renvoie peut-être. Dans la première ligne, le dernier facteur du dénominateur de $q^3$ est couvert d'un pâté ; « 6 » d'après la suite. Dans la troisième, le facteur de $\frac{q}{2}$ est empâté, illisible au numérateur et au dénominateur, l'accolade ouverte devant « $2\cdot 2$ » se ferme par une parenthèse, et le dernier signe se lit « \&c » avec doute. Dans la dernière, le coefficient de $q$ est couvert d'un pâté, et la fin du dénominateur de $q^4$ disparaît sous une grande tache d'encre au bord du feuillet.}
+
+\[ \begin{array}{ll} q_1 & h = 0 \\ q_2 & h_1 = q_1 k \\ q_3 & h_2 = q_2 k \\ q_4 & \end{array} \]
+\note{Devant $q_1$, un trait épais (un pâté étiré).}
+
+\[ \alpha = m_1 + n_1 e^{q_1 kt} + p_1 e^{q_2 kt} + \ill{}\, e^{q_3 kt} + \text{\&c} \]
+\[ \beta = m_2 + n_2 e^{q_1 kt} + p_2 e^{q_2 kt} + \text{- - - -} \]
+\[ \gamma = m_3 + n_3 e^{q_1 kt} + p_3 e^{q_2 kt} + \text{- - - -} \]
+\[ \delta = m_4 + n_4 e^{q_1 kt} + p_4 e^{q_3 kt} + \text{- - - -} \]
+\note{Dans le compartiment du bas, à gauche. Dans la première ligne, $m_1$ et $n_1$ sont récrits d'une encre plus lourde, et un gros pâté couvre le coefficient du quatrième terme ; l'exposant de ce terme est récrit. Le $\gamma$ de la troisième ligne est sous un pâté. Dans la dernière, l'indice du second exposant se lit 3 où les lignes précédentes ont 2 ; transcrit tel qu'il se lit.}
+
+\[ \struck{a = m_1 + n_1 + p_1 + \cdots} \qquad a = m_1 + n_1 + p_1 + \cdots \]
+\[ \struck{b = m_1 \varphi_1(q_1) + n_1 \cdots} \qquad b = m_1 \varphi_1(q_1) + n_1 \varphi_1(q_2) + p_1 \varphi_1(q_3) + \cdots \]
+\[ c = m_1 \varphi_2(q_1) + n_1 \varphi_2(q_2) + p_1 \varphi_2(q_3) + \cdots \]
+\[ q_1 = 0 \]
+\[ \varphi_1(0) = \varphi_2(0) = \varphi_3(0) = \varphi_4(0) = \text{\&c} \]
+\[ n m_1 = a + b + c + d + \text{\&c} \]
+\[ m_1 = \frac{1}{n}\left\{ a + b + c + d + \text{\&c} \right\} = m_2 = m_3 = m_4 = m_5\ \text{\&c} \]
+\note{Les deux lignes de gauche sont biffées de traits croisés ; la première se lit sous la rature comme celle de droite, la seconde seulement à son début. Au-dessus de « $\varphi_3(0)$ », un second « \&c ». Dans la ligne de $c$, l'indice du premier $q$ est surchargé. Dans la dernière ligne, l'indice de $m_5$ a la forme du 3.}
+
+\page{87}
+\note{Recto d'un nouveau feuillet, écrit dans le sens du feuillet. En haut à droite, à l'encre, le grand chiffre posé « 61. » (voir l'en-tête) ; aucun folio n'est porté. Calculs seulement, à l'encre noire, dans la moitié supérieure ; le bas de la page est blanc. Deux lettres distinctes alternent dans les polynômes : un $a$ romain et une lettre en forme de « ce » liée, qui est celle de la première colonne (le $\alpha$) ; elle est rendue par $\alpha$.}
+
+\[ \begin{array}{ll} a & a \\ \alpha & \alpha \\ \beta & h\alpha - a \\ \gamma \text{ —} & h^2\alpha - ha - \alpha \\ \delta \text{ - -} & h^3\alpha - h^2 a - 2h\alpha + a \\ \varepsilon \text{ - -} & h^4\alpha - h^3 a - 3h^2\alpha + 2ha + \alpha \\ & h^5\alpha - h^4 a - 4h^3\alpha + 3h^2 a + 3h\alpha - a \\ & h^6\alpha - h^5 a - 5h^4\alpha + 4h^3 a + 6h^2\alpha - 3ha - \alpha \\ & h^7\alpha - h^6 a - 6h^5\alpha + 5h^4 a + 10h^3\alpha - 6h^2 a - 4h\alpha + a \\ & h^8\alpha - h^7 a - 7h^6\alpha + 6h^5 a + 15h^4\alpha - 10h^3 a - 10h^2\alpha + 4ha + \alpha \\ & h^9\alpha - h^8 a - 8h^7\alpha + 7h^6 a + 21h^5\alpha - 15h^4 a - 20h^3\alpha + 10h^2 a + 5h\alpha - a \\ & h^{10}\alpha - h^9 a - 9h^8\alpha + 8h^7 a + 28h^6\alpha - 21h^5 a - 35h^4\alpha + 20h^3 a + 15h^2\alpha - 5ha - \alpha \end{array} \]
+\note{Le $\beta$ de la première colonne est récrit d'une encre plus lourde. Dans la dernière ligne, l'exposant de $h^{10}$ est surchargé d'une tache. Sous la dernière ligne, quelques points, puis un long trait horizontal.}
+
+\[ h\alpha - a = h^2\alpha - ha - \alpha \]
+\[ \alpha = \frac{a(h+1)}{h - h^2 + 1} \qquad \struck{\ill{}} = g + 1 = h' \]
+\[ g + 2 = h\,\struck{x} \qquad \struck{h = h' + 1} \]
+\[ g + 2 = h \qquad g = h - 2 \]
+\[ \struck{1 - h\cdots} \]
+\[ \struck{\alpha = -ah} \]
+\[ \alpha = \frac{a(g+1)}{1 + \overline{g+2}\ \ill{}\ \overline{g+2}^{\,2}} = \frac{a(g+1)}{1 + 3g + g^2} \]
+\[ \ill{} + g - g^2 - \ill{} \]
+\[ -1 - 3g - g^2 \]
+\note{Le mot biffé devant « $= g + 1$ » est couvert d'un trait épais. « $h = h' + 1$ » est surchargé de traits qui semblent le biffer ; lecture douteuse. La ligne « $1 - h$… » est barrée d'un grand trait courbe. Dans le dénominateur, le signe entre les deux $\overline{g+2}$ est couvert d'un pâté. Le premier terme de l'avant-dernière ligne et son dernier terme sont sous de gros pâtés ; dans la marge gauche, à la même hauteur, une autre tache en forme de 3. Le calcul donne $1 + (g+2) - (g+2)^2 = -1 - 3g - g^2$ ; la page écrit au second membre $1 + 3g + g^2$, transcrit tel quel.}
+
+\page{88}
+\note{Recto d'un nouveau feuillet, photographié en largeur : les calculs sont écrits perpendiculairement au sens du feuillet, et le grand chiffre posé « 62. » de la série du volume se trouve, couché, dans le coin inférieur droit de la vue (voir l'en-tête) ; aucun folio n'est porté. Calculs seulement, à l'encre noire, sans un mot, en compartiments séparés de traits à la plume. Le « 5 » de cette page a deux formes, l'une en h, l'autre en s long ; « Sin » est souvent abrégé en « Si » ou « S ». Le signe placé en exposant de $e$ dans le premier compartiment, une boucle en forme de $\alpha$, est rendu par $\alpha$ ; il semble tenir lieu de l'exposant écrit en entier à la première ligne, ce que la page ne dit pas.}
+
+\[ n = 5 \qquad \frac{h}{k} = q \qquad q + 2 = 2\cos u \qquad q = -2\,\text{Sin V}\,u \qquad 5u = \varpi \]
+\note{Le 5 de « $n = 5$ » est récrit sur un autre chiffre. À droite, une figure : un cercle coupé d'un diamètre horizontal ; les points de division portent, sur la demi-circonférence supérieure, « u », « 2u », « 3u », « 4u », « 5u » et « 6u », et autour du cercle les nombres 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 à l'extérieur, 7, 8, 9 en chiffres gras au-dessous ; un petit triangle rectangle est tracé entre les points « u » et « 2u ».}
+
+\[ \alpha = m_1 + n_1 e^{ht} + p_1 \text{\&c} \]
+\[ \alpha = m_1 + n_1 e^{-2kt\,\text{Sin V}\,u} + p_1 e^{-2kt\,\text{Sin V}\,2u} + q_1 e^{-2kt\,\text{Sin V}\,3u} + r_1 e^{-2kt\,\text{Sin V}\,4u} \]
+\[ \beta = m_1 + n_1\,\text{Sin}\,u\, e^{\alpha} + p_1\,\text{Sin}\,2u\, e^{\alpha} + q_1\,\text{Sin}\,3u\, e^{\alpha} + r_1\,\text{Sin}\,4u\, e^{\alpha} \]
+\[ \gamma = m_1 + n_1\,\overline{\text{Sin}\,2u - \text{Sin}\,u}\, e^{\alpha} + p_1\,\overline{\text{Sin}\,4u - \text{Sin}\,2u}\, e^{\alpha} + q_1\,\overline{\text{Sin}\,6u - \text{Sin}\,3u}\, e^{\alpha} + r_1\,\overline{\text{Sin}\,8u - \text{Sin}\,4u}\, e^{\alpha} \]
+\[ \delta = m_1 + n_1\,\overline{\text{Sin}\,3u - \text{Sin}\,2u}\, e^{\alpha} + p_1\,\overline{\text{Sin}\,6u - \text{Sin}\,4u}\, e^{\alpha} + q_1\,\overline{\text{Sin}\,9u - \text{Sin}\,6u}\, e^{\alpha} + r_1\,\overline{\text{Sin}\,12u - \text{Sin}\,8u}\, e^{\alpha} \]
+\[ \varepsilon = m_1 + n_1\,\overline{\text{Sin}\,4u - \text{Sin}\,3u}\, e^{\alpha} + p_1\,\overline{\text{Sin}\,8u - \text{Sin}\,6u}\, e^{\alpha} + q_1\,\overline{\text{Sin}\,12u - \text{Sin}\,9u}\, e^{\alpha} + r_1\,\overline{\text{Sin}\,16u - \text{Sin}\,12u}\, e^{\alpha} \]
+\note{Lignes encadrées, sous un trait. Dans la ligne de $\delta$, le 6 et le 4 du terme en $p_1$ sont récrits, et un pâté couvre le trait au-dessus. À droite de la deuxième ligne, une grosse tache d'encre.}
+
+\[ \struck{\text{Sin}\,u}.\ \alpha = m_1 + \frac{n_1}{\text{Sin}\,u}\, e^{-2kt\,\text{Sin V}\,u} \cdot \text{Sin}\,u \]
+\[ \struck{\text{Sin}\,u}.\ \beta = m_1 + \frac{n_1}{\text{Sin}\,u}\, e^{-2kt\,\text{Sin V}\,u} \cdot \text{Sin}(2u - \text{Sin}\,u) \]
+\[ \struck{\text{Sin}\,u}.\ \gamma = m_1 + \frac{n_1}{\text{Sin}\,u}\, e^{-2kt\,\text{Sin V}\,u} (\text{Sin}\,3u - \text{Sin}\,2u) \]
+\[ \struck{\text{Sin}\,u}\ \delta = m_1 + \frac{n_1}{\text{Sin}\,u}\, e^{-2kt\,\text{Sin V}\,u} (\text{Sin}\,4u - \text{Sin}\,3u) \]
+\[ \struck{\text{Sin}\,u}.\ \varepsilon = m_1 + \frac{n_1}{\text{Sin}\,u}\, e^{-2kt\,\text{Sin V}\,u} (\text{Sin}\,5u - \text{Sin}\,4u) \]
+\note{Compartiment de gauche, au milieu de la page. Le facteur écrit devant chaque ligne est biffé. Dans la ligne de $\beta$, la parenthèse s'ouvre après le premier « Sin » : transcrit tel quel. Dans celle de $\delta$, le 4 est récrit.}
+
+\[ \struck{a = m_1 + n_1 + p_1 + q_1 + r_1 + \cdots} \]
+\[ \struck{b = m_1 + n_1 \frac{\cos u}{\sin u} + p_1 \frac{\cos 2u}{\sin 2u} + q_1 \frac{\cos 3u}{\sin 3u} + r_1 \frac{\cos 4u}{\sin 4u}} \]
+\[ \struck{c = m_1 + n_1 \cos 2u} \]
+\note{En haut à droite, ces trois lignes sont barrées de deux longs traits obliques. Le premier dénominateur est lui-même biffé d'un trait épais.}
+
+\[ a = m_1 + n_1 + p_1 + q_1 + r_1 + \cdots \]
+\[ b = m_1 + n_1 \cos u + p_1 \cos 2u + q_1 \cos 3u + r_1 \cos 4u + \cdots \]
+\[ c = m_1 + n_1 \cos 2u + p_1 \cos 4u + q_1 \cos 6u + r_1 \cos 8u + \cdots \]
+\[ d = m_1 + n_1 \cos 3u + p_1 \cos 6u + q_1 \cos 9u + r_1 \cos 12u + \cdots \]
+\[ e = m_1 + n_1 \cos 4u + p_1 \cos 8u + \cdots \]
+\[ f = m_1 + n_1 \cos 5u + \cdots \]
+\[ g = m_1 + \text{- - -} \]
+
+\[ (s_1 + s_2 + s_3 + s_4 + \cdots) = 0 \]
+\[ s_1 + s_2 \cos 2u + s_3 \cos 3u + s_4 \cos 4u + \cdots = 0 \]
+\[ s_1 + s_2 \cos 3u + s_3 \cos 6u + \text{- - -} = 0 \]
+\[ n_1 + \frac{s_1 a + s_2 b + s_3 c + \cdots}{s_1 + s_2 \cos u + s_3 \cos 2u + s_4 \cos 3u + \cdots} \]
+\[ s_1 = 1 \]
+\note{Colonne de droite, séparée par un trait vertical. Devant les deux premières lignes, des pâtés. Dans la deuxième, l'indice de $s_2$ et celui de $s_3$ sont récrits ; dans la troisième, le dernier cosinus est surchargé (« $\cos 6u$ » lu avec doute). Dans la quatrième, le signe après $n_1$ se lit « $+$ ». Au-dessous, une figure : une courbe ondulée au-dessus d'une droite horizontale, avec une vingtaine d'ordonnées verticales ; les pieds des premières sont marqués « 0 », « u », « 2u », « 3u », « 4u ».}
+
+\[ a = m_1 + n_1 + p_1 + q_1 + r_1 \]
+\[ b = m_1 + n_1 \frac{\text{Sin}\,2u - \text{Sin}\,u}{\text{Sin}\,u} + p_1 \frac{\text{Sin}\,4u - \text{Sin}\,2u}{\text{Sin}\,2u} + q_1 \frac{\text{Sin}\,6u - \text{Sin}\,3u}{\text{Sin}\,3u} + r_1 \frac{\text{Sin}\,8u - \text{Sin}\,4u}{\text{Sin}\,4u} \]
+\[ c = m_1 + n_1 \frac{\text{Sin}\,3u - \text{Sin}\,2u}{\text{Sin}\,u} + p_1 \frac{\text{Sin}\,6u - \text{Sin}\,4u}{\text{Sin}\,2u} + q_1 \frac{\text{Sin}\,9u - \text{Sin}\,6u}{\text{Sin}\,3u} + r_1 \frac{\text{Sin}\,12u - \text{Sin}\,8u}{\text{Sin}\,4u} \]
+\[ d = m_1 + n_1 \frac{\text{Sin}\,4u - \text{Sin}\,3u}{\text{Sin}\,u} + p_1 \frac{\text{Sin}\,8u - \text{Sin}\,6u}{\text{Sin}\,2u} + q_1 \frac{\text{Sin}\,12u - \text{Sin}\,9u}{\text{Sin}\,3u} + r_1 \frac{\text{Sin}\,16u - \text{Sin}\,12u}{\text{Sin}\,4u} \]
+\[ e = m_1 + n_1 \frac{\text{Sin}\,5u - \text{Sin}\,4u}{\text{Sin}\,u} + p_1 \frac{\text{Sin}\,10u - \text{Sin}\,8u}{\text{Sin}\,2u} + q_1 \frac{\text{Sin}\,15u - \text{Sin}\,12u}{\text{Sin}\,3u} + r_1 \frac{\text{Sin}\,20u - \text{Sin}\,16u}{\text{Sin}\,4u} \]
+\note{Compartiment du milieu. Devant « $a =$ », un mot ou un signe couvert d'un trait épais. Dans la ligne de $b$, le 3 du terme en $q_1$ est récrit, et le numérateur du terme en $r_1$ est couvert en partie d'un gros pâté ; « $\text{Sin}\,8u - \text{Sin}\,4u$ » se lit au travers, le 4 récrit. Dans celle de $c$, le dernier chiffre du premier « Sin » du terme en $p_1$ est récrit sur un autre.}
+
+\[ a + b + c + d + e = m_1 5 + 0 \]
+\[ m_1 = \tfrac{1}{5}(a + b + c + d + e) \]
+\note{Au-dessous, à gauche, un second cercle coupé d'un diamètre, avec cinq petits traits de division sur la circonférence, et à côté « $a\cos 4u - b$ » isolé. Le 5 de la première ligne est récrit d'une encre plus lourde.}
+
+\[ \struck{a\cos 4u - b = m_1(1 - \cos 4u) + n_1 (\cdots)} \]
+\[ \struck{a\cos 4u - b = m_1(\cos 4u - \ill{}) + n_1(\cos 4u - u) + p_1 \cos(4u - 2u) + q_1 \cos(4u - 3u)} \]
+\[ \struck{a\cos 8u - b = m_1(\cos 8u - 1) + n_1 \cos(8u - 4u) + p_1 \cos 8.} \]
+\[ a\cos 4u - b = m_1(\cos 4u - 1) + n_1(\cos 4u - \cos u) + p_1(\cos 4u - \cos 2u) + q_1(\cos 4u - \cos 3u) \]
+\[ a\cos 8u - b = m_1(\cos 8u - 1) + n_1(\cos 8u - \cos 2u) + p_1(\cos 8u - \cos 4u) + q_1(\cos \]
+\note{Les trois premières lignes sont biffées : la première d'un trait ondulé, la fin illisible ; les deux suivantes d'un long trait oblique. Dans la deuxième, un pâté couvre le second terme de la parenthèse de $m_1$. Dans les deux dernières, de gros traits obliques sont tirés sur le chiffre de « $\cos 4u$ » au début de la seconde ligne et sur certains signes des parenthèses ; ils semblent des corrections plutôt que des ratures. La dernière ligne s'arrête sur « $q_1(\cos$ ».}
+
+\page{89}
+\note{Recto d'un feuillet, en hauteur ; en haut à droite, le grand chiffre posé « 63. » de la série du volume (voir l'en-tête). Calculs seulement, à l'encre noire, sans un mot. La moitié inférieure de la page est blanche ; on y voit, pâles, des calculs qui transparaissent du verso ou d'un feuillet voisin, non transcrits. Comme ailleurs dans ces feuillets, $\cos x^{n}$ et $\text{Sin}\,x^{3}$ notent les puissances du cosinus et du sinus.}
+
+\[ \text{Sin}\,\overline{n+1}\,x = \overline{n+1}\,\cos x^{n}\,\text{Sin}\,x - \frac{(n+1)n(n-1)}{2\,.\,3}\cos x^{n-2}\,\text{Sin}\,x^{3} + \frac{(n+1)(n)(n-1)(n-2)(n-3)}{1\ \,2\ \,3\ \,4.\ 5}\cos x^{n-4}\,\text{Sin}\,x^{5} \]
+\[ \text{Sin}\,nx = n\cos x^{n-1}\,\text{Sin}\,x - \frac{n(n-1)(n-2)}{2\,.\,3}\cos x^{n-3}\,\text{Sin}\,x^{3} + \frac{n(n-1)(n-2(n-3)(n-4)}{2\,.\,3\,.\,4\,.\,5}\cos x^{n-5}\,\text{Sin}\,x^{5} \]
+\note{Dans la première ligne, « cos » est écrit en petit au-dessus de la ligne, entre $\overline{n+1}$ et $x^{n}$. Dans la seconde, l'exposant $n-5$ est récrit d'un trait épais ; la parenthèse après $n-2$ manque : transcrit tel quel.}
+
+\[ \frac{\text{Sin}\,\overline{n+1}\,x - \text{Sin}\,nx}{\text{Sin}\,x} = \text{Sin}\,x\bigl((n+1)\cos x^{n} - n.\cos x^{n-1}\bigr) - \text{Sin}\,x^{3}\Bigl(\frac{(n+1)n(n-1)}{1.\,2.\,3}\cos x^{n-2} - \frac{n(n-1)(n-2)}{1.\,2.\,3}\cos x^{n-3}\Bigr) + \text{Sin}\,x^{5}\bigl(\cos x^{n-4} - \cos x^{n-5}\bigr) \]
+\note{Le $n$ de « $\text{Sin}\,nx$ » au premier membre est récrit sur un autre signe. Le second membre est souligné d'un long trait, comme un numérateur, sans dénominateur écrit. Le $x$ de $\cos x^{n-2}$ est récrit d'un trait épais.}
+
+\[ = n(\cos x^{n} - \cos x^{n-1}) - \overline{\text{Sin}\,x}^{\,2}\,n\,(\cos x^{n-2} - \cos x^{n-3}) + \overline{\text{Sin}\,x}^{\,4}\,n^{5}(\cos x^{n-4} - \cos x^{n-5}) \]
+\note{Un pâté couvre le $n$ qui suit $\overline{\text{Sin}\,x}^{\,2}$ ; il pourrait porter un exposant, que le pâté cache. L'exposant 4 du dernier terme est récrit d'un trait épais sur un autre chiffre ; le $+$ qui le précède porte un point au-dessus.}
+
+\[ \Bigl(1 - \frac{x^{2}}{2} + \uncertain{\text{\&c}}\Bigr)^{n} = \cos x^{n} = 1 - \frac{nx^{2}}{2} + \text{\&c}\cdots \]
+\[ \frac{1 - \overline{n-1}\,x^{2}}{2} \]
+\note{Le signe final de la parenthèse, au premier membre, a la boucle du « \&c » de cette main ; il pourrait aussi être un 2. La seconde ligne est écrite sous « $1 - \frac{nx^{2}}{2}$ », plus petite. À droite, quelques points et petits traits isolés.}
+
+\[ n\,\frac{x^{2}}{2} - x^{2}n^{3}\Bigl(\uncertain{n} - \overline{n-2}\,\frac{x^{2}}{2} - n + n\,\frac{(n-3)x^{2}}{2}\Bigr) \]
+\note{Un long trait vertical, recourbé, traverse la fraction $\frac{x^{2}}{2}$ du premier terme : rature ou signe d'intégration, la page ne le dit pas. Le premier signe dans la parenthèse est récrit d'un trait épais. Au-dessous, une petite expression lourdement biffée, où se lisent $n^{3}x^{2}$ au-dessus d'un trait et 2 au-dessous.}
+
+\note{Au milieu de la page, une figure : un cercle coupé d'un diamètre horizontal ; dans le quart supérieur gauche, une dizaine d'ordonnées verticales, de plus en plus serrées vers la gauche. À droite de la figure, l'une sous l'autre, « $\partial\,\text{Sin}\,x$ », « $\partial x\cos x$ », « $\cos nx$ ».}
+
+\[ a = m_1 + n_1 + p_1 + q_1 + r_1 + \cdots \]
+\[ b = m_1 + n_1\cot u + p_1\cot 2u + q_1\cot 3u + r_1\cot 4u \]
+\[ c = m_1 + n_1 \]
+\note{La dernière ligne s'arrête sur $n_1$.}
+
+\page{90}
+\note{Recto d'un feuillet, en hauteur ; en haut à droite, le grand chiffre posé « 64. » de la série du volume (voir l'en-tête). Calculs seulement, à l'encre noire, sans un mot. Le $d$ de la différentielle a ici la forme d'un $\partial$ bouclé ; il est rendu par $d$, comme $dm$ aux pages précédentes. La lettre $\alpha$ a la forme « ce » de cette main.}
+
+\[ \frac{a}{\alpha} \qquad \frac{b}{\beta} \qquad \frac{c}{\gamma} \qquad \frac{d}{\delta} \qquad \frac{e}{\varepsilon} \qquad \frac{f}{\omega} \]
+\note{Chaque lettre grecque porte au-dessus un petit trait, comme un accent.}
+
+\[ \begin{array}{cccccccccccc} 1-dm & \quad & 1-dm & +dm & \quad & 1-dm & +dm & \quad & 1-dm & +dm & \quad & 1-dm \;\; +dm \;\; 1+dm \\ \alpha & & \beta & \alpha & & \gamma & \beta & & \delta & \gamma & & \varepsilon \quad \delta \quad \omega \quad \varepsilon \end{array} \]
+\note{Le dernier groupe est serré contre le bord : « $1+dm$ » est écrit au-dessus de « $\omega\ \varepsilon$ », sans second coefficient ; transcrit tel quel.}
+
+\[ \alpha \;\ldots\ldots\; \beta + dm(\alpha-\beta) \;\ldots\; \gamma + dm(\beta-\gamma) \;\ldots\; \delta + dm(\gamma-\delta) \;\ldots\; \varepsilon + dm(\delta-\varepsilon) \]
+\[ \omega + (\varepsilon-\omega)\,dm \]
+
+\[ \begin{array}{llll} 1-dm & +dm \;\ldots\ldots & 1-dm & +dm \\ \alpha & \beta + dm(\alpha-\beta) \;\ldots & \beta + dm(\alpha-\beta) \;\ldots & \gamma + dm(\beta-\gamma) \end{array} \]
+\[ \begin{array}{llll} 1-dm & +dm \;\ldots & 1-dm & +dm \\ \gamma + dm(\beta-\gamma) & \delta + dm(\gamma-\delta) \;\ldots & \delta + dm(\gamma-\delta) & \varepsilon + dm(\delta-\varepsilon) \end{array} \]
+\[ \begin{array}{llll} 1-dm & +dm \;\ldots & 1 & \\ \varepsilon + dm(\delta-\varepsilon) & \omega + (\varepsilon-\omega)\,dm \;\ldots & \omega + (\varepsilon-\omega)\,dm & \end{array} \]
+\note{Les points de suite sont ceux de la page. Un long trait horizontal sépare ce qui précède de ce qui suit.}
+
+\[ \begin{array}{l} \alpha - dm(\alpha-\beta) \\ \beta + dm(\alpha-\beta) - dm(\beta-\gamma) \\ \gamma + dm(\beta-\gamma) - dm(\gamma-\delta) \\ \delta + dm(\gamma-\delta) - dm(\delta-\varepsilon) \\ \varepsilon + dm(\delta-\varepsilon) - dm(\varepsilon-\omega) \\ \omega + (\varepsilon-\omega)\,dm \end{array} \qquad \begin{array}{|l|} \hline d\alpha = -dm(\alpha-\beta) \\ d\beta = -dm\bigl((\beta-\gamma) - (\alpha-\beta)\bigr) \\ d\gamma = -dm\bigl((\gamma-\delta) - (\beta-\gamma)\bigr) \\ d\delta = -dm\bigl((\delta-\varepsilon) - (\gamma-\delta)\bigr) \\ d\varepsilon = -dm\bigl((\varepsilon-\omega) - (\delta-\varepsilon)\bigr) \\ d\omega = -dm\bigl(0 - (\varepsilon-\omega)\bigr) \\ \hline \end{array} \]
+\note{La colonne de droite est encadrée à la plume ; la colonne de gauche est soulignée d'un trait.}
+
+\[ \begin{array}{l} \alpha = c_1 e^{ht} \\ \beta = c_2 e^{ht} \\ \gamma = c_3 e^{ht} \\ \delta = c_4 e^{ht} \\ \varepsilon = c_5 e^{ht} \\ \omega = c_6 e^{ht}. \end{array} \qquad c_1 \struck{h e}^{ht} - \qquad \begin{array}{l} d\alpha = h c_1 e^{ht}\,dt \\ d\beta = h c_2 e^{ht}\,dt \\ d\gamma = h c_3 e^{ht}\,dt \\ d\delta = h c_4 e^{ht}\,dt \\ d\varepsilon = h c_5 e^{ht}\,dt \\ d\omega = h c_6 e^{ht}\,dt \\[1ex] dm = k\,dt \end{array} \]
+\note{Au milieu, « $c_1 h e^{ht} -$ » : $h e$ est barré d'un trait épais. Des traits fins et longs sont tirés à la hauteur des exposants $ht$ et de $dt$, dans les deux colonnes et sous « $dm = k\,dt$ » ; ils ne couvrent pas les signes comme des ratures et semblent des traits de guide. Dans « $d\delta$ », le $h$ et le $c$ sont récrits ; le $\varepsilon$ de « $d\varepsilon$ » est traversé d'un trait vertical.}
+
+\note{Entre les deux colonnes, en bas, une addition écrite en biais, une flèche tirée vers elle depuis la gauche : 1000, 500, 400, un trait, deux nombres dont le premier chiffre est surchargé et illisible, se terminant par 00, un trait, 4200, 3600 ; à côté, « 6 ».}
+
+\[ \begin{array}{cccc} \alpha & \beta & \gamma & \psi \qquad \begin{array}{c} dm + 1 - \struck{dm} \\ \psi \quad \omega \\ \omega \end{array} \\[1ex] \dfrac{\alpha - \alpha\,dm}{\ill{}\,dm} & \dfrac{\beta + dm(\alpha-\beta)}{1} & \dfrac{\gamma + dm(\beta-\gamma)}{1} \;\text{- - - -} & \dfrac{\omega + dm\,\psi}{1 + dm} \end{array} \]
+\note{En bas de la page, d'une écriture plus petite et d'une plume plus fine : la lettre $\alpha$ y a la forme d'un 2 bouclé, $\beta$ celle d'un 3. Le dénominateur de la première fraction commence par un chiffre récrit d'un trait épais, illisible. Au-dessus de la dernière fraction, trois lignes serrées, la fin de la première biffée.}
+
+\[ \begin{array}{l|l|l} \begin{array}{ll} 1-dm & dm \\ \dfrac{\alpha - \alpha\,dm}{1-dm} & \dfrac{\beta + dm(\alpha-\beta)}{1} \\ \alpha - (\alpha-\beta)\,dm & \end{array} & \begin{array}{ll} 1-dm & dm \\ \dfrac{\beta + dm(\alpha-\beta)}{} & \dfrac{\gamma + dm(\beta-\gamma)}{} \\ \beta + dm(\alpha-\beta) - dm(\beta-\gamma) & \end{array} & \begin{array}{ll} 1-dm & dm \\ \dfrac{\gamma + dm(\beta-\gamma)}{} & \dfrac{\delta + dm(\gamma-\delta)}{} \\ \gamma + dm(\beta-\gamma) - dm(\gamma-\delta) & \end{array} \end{array} \;\text{- - -}\; \begin{array}{c} 1 \\ \dfrac{\omega + dm\,\psi}{1 + dm} \\ \omega + dm(\gamma-\omega) \end{array} \]
+\note{Compartiments séparés par des traits verticaux. Un pâté couvre le signe entre les deux fractions du premier compartiment, et un autre le $+$ de « $\gamma + dm(\beta-\gamma)$ » dans le troisième. Les expressions soulignées des deux compartiments du milieu n'ont pas de dénominateur écrit. Dans la dernière ligne, le $\gamma$ de « $(\gamma-\omega)$ » est lu ainsi ; on attendrait une autre lettre, la page ne le dit pas.}
+
+\page{91}
+\note{Recto d'un feuillet, en hauteur ; en haut à droite, le grand chiffre posé « 65 » de la série du volume (voir l'en-tête), le 5 en forme de s long. Calculs seulement, à l'encre noire, sans un mot : des quotients de produits de nombres pairs, simplifiés en barrant les facteurs communs. Ici $\alpha$ a la forme d'un 2 bouclé, $\beta$ celle d'un 3. Les facteurs biffés d'un trait horizontal ou d'une barre oblique sont rendus par \struck{} ; quand plusieurs facteurs voisins sont barrés ensemble, ils sont rendus ensemble. Les points qui séparent les facteurs sont ceux de la page.}
+
+\[ \frac{12.14}{2.24} \quad 6.\frac{7}{12} \qquad \frac{14.16}{2.28} \quad 7.\frac{8}{14} \qquad \frac{16.18}{2.32} \quad 8.\frac{9}{16} \qquad \frac{18.20}{2.36} \quad 9.\frac{10}{18} \]
+\note{Colonne en haut à gauche, les quatre lignes l'une sous l'autre. Les derniers chiffres de 28, 32, 14, 16 et 18 aux dénominateurs sont récrits d'un trait épais sur d'autres.}
+
+\[ \struck{n}-1. \qquad 2.\struck{7} \qquad \frac{n-1}{2} \qquad \frac{\struck{2}.\struck{4}.\struck{6}.\struck{8}.8.\struck{10}.\struck{12}}{\phantom{0}} \]
+\note{Au milieu, en haut, l'une sous l'autre. Le 7 est barré de plusieurs traits. La dernière ligne est soulignée d'un trait, sans dénominateur ; au-dessous, quelques signes très pâles, peut-être « $n.1$ », non transcrits.}
+
+\[ \alpha = \frac{2.4}{4.6} \qquad \beta = \frac{2.4.6}{6.8.10} \qquad \gamma = \frac{2.4.6.8}{8.10.12.14} \qquad \delta = \frac{2.4.6.8.10}{10.12.14.16.18} \qquad \varepsilon = \frac{2.4.6.8.10.12}{12.14.16.18.20.22} \]
+\note{Colonne du milieu, les cinq égalités l'une sous l'autre.}
+
+\[ \frac{\alpha}{\beta} = \frac{\struck{2.4.6}.8.10}{\struck{2.4.6}.4.6} = \frac{8.10}{4.6} \]
+\[ \frac{\beta}{\gamma} = \frac{\struck{2.4.6.8}.10.12.14}{\struck{2.4.6.8}\ 6.8.10} \]
+\[ \frac{\gamma}{\delta} = \frac{\struck{2.4.6.8.10}.12.14.16.18}{\struck{2.4.6.8.10}\ 8.10.12.14} \]
+\[ \frac{\gamma}{\varepsilon} = \frac{2.4.6.8.10.12.14.16.18.20.22}{2.4.6.\ill{}.10\,12.10.12.14.\ill{}.12} \]
+\note{Colonne de droite. Dans les lignes de $\frac{\gamma}{\delta}$ et de $\frac{\gamma}{\varepsilon}$, de gros traits obliques, très appuyés, traversent la fraction de haut en bas, trois dans la première, quatre dans la seconde ; dans la première, le dénominateur « 8.10.12.14 » est récrit en gros chiffres. Dans la seconde, ces traits couvrent deux facteurs du dénominateur, illisibles. Le premier membre se lit $\frac{\gamma}{\varepsilon}$ ; on attendrait $\frac{\delta}{\varepsilon}$, la page ne le dit pas.}
+
+\[ \frac{\gamma}{\delta} = \frac{\struck{2.4.6.8.10.12.14}.16.8}{\struck{2.4.6.8.10}\ 8.10\ \struck{12.14}} \]
+\[ \frac{\delta}{\varepsilon} = \frac{\struck{2.4.6.8.10.12.14.16.18}.20.22}{\struck{2.4.6.8.10.12}\ 10\ 12\ \struck{14.16.18}} \]
+\[ \frac{\alpha}{\gamma} = \frac{\struck{2.4}\ 8.10.12.14}{\struck{2.4.6}6.8\ \ 4.6} \qquad \frac{\struck{2}.\struck{4}.\struck{8}.10.12.14}{4.6.\struck{2}.\struck{4}.6.\struck{8}} \]
+\note{La première ligne finit par « 16.8 », transcrit tel quel. Dans la ligne de $\frac{\alpha}{\gamma}$, « 4.6 » à la fin du dénominateur est d'une encre plus pâle. À droite, isolé dans la marge, « $\frac{1}{3}$ ».}
+
+\[ \frac{\beta}{\delta} = \frac{\struck{2.4.6}}{\struck{6.8.10.2}.4.6.8} \]
+\note{Un long trait en boucle part du 6 du numérateur, passe sous le dénominateur et revient à gauche ; les premiers chiffres du dénominateur sont récrits d'un trait épais, et un pâté couvre le trait sous « 4.6.8 ».}
+
+\[ \frac{\struck{2.4.6}.\struck{12}.\struck{14}.\struck{16}.18.20.22}{\struck{2.4.6}\ \struck{8}.\struck{10}.\struck{12}.\struck{6}.\struck{8}.\struck{10}} \]
+\note{Au-dessus du premier 12 biffé, « 12 » est récrit en petit. Les barres obliques du dénominateur sont tirées une à une.}
+
+\[ \frac{\beta}{\delta} = \frac{\struck{2.4.6}}{6.8.\struck{10}}\ \frac{\struck{10}.12.14.16.18}{\struck{2.4.6}.8.10} \qquad \frac{18.20.22}{2\ \ 4\ \ 6} \]
+\[ \frac{\alpha}{\gamma} = \frac{2.4}{4.6}\ \frac{8.10.12.14}{2.4.6.8} \]
+\[ \frac{\gamma}{\varepsilon} = \frac{\struck{2.4.6.8}}{8.10.\struck{12.14}}\ \frac{\struck{12.14}.16.18.20.22}{\struck{2.4.6.8}.10.12} \]
+\note{Devant la dernière ligne, un gros trait vertical. Le premier chiffre de 18, dans « $\frac{18.20.22}{2\ 4\ 6}$ », est d'une encre plus pâle.}
+
+\note{Colonne de gauche, sous la première colonne : une suite de petites fractions de produits de nombres pairs, presque toutes biffées d'un trait horizontal ou de barres obliques, comme brouillon des simplifications de la colonne de droite. Restent lisibles, non biffés : « $\frac{2.4}{4.6}$ » ; un « 7 » isolé ; « $\frac{14.12}{2.4}$ » et « 3.7 » ; « $\frac{10}{2}$ » ; « $\frac{16}{4}$ » et « $\frac{18}{2}$ » ; puis, sous un trait, « 6.8.8.16.10.12 » au-dessus de deux lignes « 2.12.4. … .16 » (un gros pâté au milieu) et « 2.12.4.14.6.16 », plusieurs facteurs barrés d'obliques ; à côté, « 10.12.14.16.18 » au-dessus de « 2.4.6.8.10 », barrés d'obliques. Ces brouillons ne sont pas transcrits facteur par facteur.}
+
+\page{92}
+\note{Recto d'un feuillet, photographié en largeur. Le grand chiffre posé « 66 » de la série du volume (voir l'en-tête) est en haut à gauche de la vue, écrit de biais ; les calculs propres à cette page sont tête-bêche par rapport à lui et se lisent la vue retournée d'un demi-tour : ils occupent alors le quart supérieur gauche. Tout le reste de la vue (les colonnes de fractions du milieu et de droite, les longs produits de nombres pairs) est vu en miroir : c'est l'encre d'une autre page qui transparaît ou s'est déchargée, en partie très noire ; vérifié à la loupe, non transcrit. Les gros points noirs épars sont des pâtés de même origine. La lecture qui suit suit la vue retournée.}
+
+\[ \uncertain{n}^{\,n-2} - \overline{\uncertain{n}-2}^{\,n-2}.\,n + \]
+\[ n^{\,n-2} - n.\overline{n-2}^{\,n-2} + \frac{n.n-1}{1\ \ 2}\,\overline{n-4}^{\,n-2} - \]
+\note{Dans la première ligne, la première lettre et le premier signe sous le trait sont couverts de pâtés. Dans la seconde, le 2 de $\overline{n-2}$ est récrit.}
+
+\[ 1 - 9 + \frac{9.8}{1.2} - \frac{9.8.7}{1.2.3} + \frac{9.8.7.6}{1.2.3.4} \qquad (1-1)^{9} \]
+\note{En haut, au milieu. Sous le premier 9, un trait et un pâté, peut-être un dénominateur 1. L'exposant 9 de $(1-1)$ est écrit plus haut, relié à la ligne précédente par deux points.}
+
+\[ g^{7} - \frac{9}{1}\Bigl\{g^{7} - 7.2\,g^{6} + \frac{7.6}{1.2}\,g^{5}.2^{2} \text{ - - -} \]
+\[ + \frac{9.8}{1.2}\Bigl\{g^{7} - 7.4\,g^{6} + \frac{7.6}{1.2}\,3^{2}g^{5} \text{ - - -} \]
+\[ - \frac{9.8.7}{1.2.3}\Bigl(g^{7} - 7.6\,g^{6} + \frac{7.6}{1.2}\,6^{2}g^{5} \]
+\[ + \frac{9.8.7.6}{1.2.3.4}\Bigl(g^{7} - 7.8\,g^{6} + \frac{7.6}{1.2}\,8^{2}g^{5} \]
+\note{Les accolades et les parenthèses ouvertes ne sont pas refermées. Le premier $g$ porte un pâté ; le 7 de « 7.2 », le 4 de « 7.4 » et le 6 de « 7.6 » (dans la troisième ligne) sont récrits d'un trait épais. L'exposant de $g$ au dernier terme a la forme du 5 en h de cette main ; il est lu 5.}
+
+\page{93}
+\note{Verso du feuillet « 66 », photographié en largeur ; calculs seulement, à l'encre noire, sans un mot. En haut à droite, pâle et vu en miroir, transparaît le calcul en $g^{7}$ du recto (vue 92) ; non transcrit. Comme aux deux vues précédentes, $\alpha$ a la forme d'un 2 bouclé et $\beta$ celle d'un 3.}
+
+\[ \alpha = \frac{2.8\,|\,.4.10\,|\,.6.12\,|\,.8.14\,|\,.10.16\,|\,.12.18}{4.6.6\ \ 8\ |\ 8\ \ 10\ |\ 10\ \ 12\ |\ 12\ \ 14\ |\ 14\ \ 16} \]
+\note{Compartiment encadré en haut à gauche. Des traits verticaux séparent les paires de facteurs, au numérateur et au dénominateur. Sous « 4.6 » au début du dénominateur, deux petits traits.}
+
+\[ \frac{2.\struck{4}.\struck{6}}{\struck{4}\ 6\ \struck{6}} \qquad \alpha = \frac{2}{6} \]
+\note{Sous la petite fraction, dont les facteurs sont barrés de croix, un signe récrit, peut-être un 4 ou un 3, souligné.}
+
+\[ \beta = \frac{2.12.4.14\ 6.16.8.18.10.20.\text{ - -}}{6.8.8.10.10.12.12.14.14.16\text{ - - - -}} \]
+\[ = \frac{\struck{2}.\struck{4}.\struck{6}.\struck{8}\,\struck{10}}{\struck{6}.\struck{8}.\struck{8}.10.\struck{10}} = \frac{1}{10\uncertain{0}} \qquad \beta = \frac{1}{10} \qquad = \frac{2.4}{8.10} \]
+\note{Dans « $\frac{1}{100}$ », le dernier zéro est un pâté.}
+
+\[ \gamma = \frac{2.16.4.18.6.20.8.22.10.24.12.26.14.28.16.}{\struck{8.8.10}\ \ 8\,10.10\ 12\ 12\ 14\ 14\,|\,16.16.18.18} \]
+\[ \gamma = \frac{2.4.6.\struck{8}.\struck{10}.\struck{12}.\struck{14}}{\struck{8}.10.\struck{10}.12.\struck{12}.14.\struck{14}} \qquad \gamma = \frac{2.4.6}{10.12.14} \]
+\note{Un long trait sépare les lignes de $\beta$ de celles de $\gamma$. Au dénominateur de la première ligne de $\gamma$, le début est biffé d'un trait épais, et un trait vertical coupe la suite après le second 14.}
+
+\[ \delta = \frac{2.20.4.22.6.24.8.26.10.28.12.30.14.32.16.34.18.36.20.}{10.12.12\ 14\text{ - - - - - -}} \]
+\[ = \frac{2.4.6.8.\struck{10}.\struck{12}.\struck{14}.\struck{16}.\struck{18}}{\struck{10}.12.\struck{12}.14.\struck{14}.16.\struck{16}.18.\struck{18}} = \frac{\struck{2}.4.6.\struck{8}}{12.14.\struck{16}.18} \qquad \Bigl|\qquad \frac{2.4.6.8.10}{14.16.18.20.22} \]
+\note{Un trait vertical sépare la dernière fraction, qui n'est précédée d'aucun signe.}
+
+\[ \beta = 2\,\struck{\tfrac{6}{8}}\ \ \beta = 2\,\frac{4.6}{8.10} = \frac{1}{2}\alpha.\frac{6}{10} \qquad \alpha = \frac{1}{3} \]
+\[ \gamma = \beta.\frac{8}{14}\,\frac{6}{12} \qquad \gamma = \frac{1}{2}\beta\frac{8}{14} \qquad \beta = \frac{1}{2}\,\alpha\,\frac{3}{5} \]
+\[ \delta = \gamma.\frac{10.8}{16.18} \qquad \delta = \frac{1}{2}\,\frac{10}{18} \qquad \gamma = \frac{1}{2}\,\beta\,\frac{4}{7} \]
+\[ \varepsilon = \frac{10\ .12}{20\ .22} \qquad \varepsilon = \frac{1}{2}\,\frac{12}{22} \qquad \delta = \frac{1}{2}\,\gamma.\frac{5}{9} \qquad \varepsilon = \frac{1}{2}\,\delta.\frac{6}{11} \]
+\note{Colonnes du milieu, transcrites ligne par ligne. Le premier « $\beta = 2\frac{6}{8}$ » est surchargé de chiffres récrits (des 4 et des 8) et d'un trait en zigzag ; lu ainsi avec doute. Dans « $\delta = \gamma.\frac{10.8}{16.18}$ », le 8 est récrit ; dans « $\delta = \frac{1}{2}\frac{10}{18}$ », le zéro est un pâté. Le 5 de $\frac{3}{5}$ a la forme en h de cette main ; le 5 de $\frac{5}{9}$ celle d'un 3 fermé.}
+
+\[ \begin{array}{lll} \alpha = \frac{1}{3} & \frac{1}{3} & \frac{1}{3} \\[1ex] \beta = \frac{1}{2}\,\frac{1}{3}\,\frac{3}{5} & \frac{1}{2}.\frac{1}{5} & \frac{1}{10} \\[1ex] \gamma = \frac{1}{2^{2}}.\frac{1}{3}\,\frac{3}{5}\,\frac{4}{7} & \frac{1}{2^{2}}.\frac{1}{5}\,\frac{4}{7} & \frac{1}{35} \\[1ex] \delta = \frac{1}{2^{3}}.\frac{1}{3}\,\frac{3}{5}\,\frac{4}{7}\,\frac{5}{9} & \frac{1}{2^{3}}.\frac{1}{7}\,\frac{4}{9} & \frac{1}{126} \\[1ex] \varepsilon = \frac{1}{2^{\ill{}}}.\struck{\frac{1}{3}}\,\struck{\frac{3}{5}}\,\frac{4}{7}\,\struck{\frac{5}{9}}\,\frac{6}{11} & \frac{1}{2^{\ill{}}}.\struck{\frac{4}{7}}\,\frac{1}{3}\,\frac{\uncertain{6}}{1\ill{}} & \frac{1}{462} \end{array} \]
+\note{Tableau en bas à droite, sous un long trait. Dans la ligne de $\varepsilon$, l'exposant de 2 est couvert d'un pâté dans les deux premières colonnes ; dans la deuxième, la dernière fraction est noyée dans un pâté (6 au numérateur, 1 lu au dénominateur, la suite illisible), et le 3 de $\frac{1}{3}$ est récrit. Les 5 des colonnes ont la forme en h. Les dénominateurs 35 et 126 sont récrits (le 5 sur un 3, le 2 de 126 sur un autre chiffre). Devant $\frac{1}{462}$, une petite opération : « 42 » écrit trois fois l'un sous l'autre au-dessus d'un trait, avec « 2 » à côté, le dernier chiffre biffé.}
+
+\page{94}
+\note{Recto d'un feuillet, en hauteur ; en haut à droite, le grand chiffre posé « 67 » de la série du volume (voir l'en-tête). En haut de la page, une liste de mots, à l'encre noire, de la même main que les calculs ; au-dessous, des calculs. Les lignes de la liste sont séparées par de petits traits. Le $d$ de différentielle a la forme bouclée du $\partial$, rendue ici par $\partial$ : la page porte sur des équations aux différences partielles.}
+
+\uncertain{Co}llections académiques \qquad Combien de volumes \qquad prix
+
+Sciences \qquad à completter
+
+\uncertain{descriptions} \qquad à completter
+
+berlin.
+
+petersbourg.
+
+transactions philosophiques
+
+annales de chimie
+\note{Le début du premier mot est couvert d'un pâté. « Combien de volumes » est écrit sur trois lignes (« Combien / de / volumes ») ; « prix » est souligné d'un trait qui se prolonge. « à completter » est écrit ainsi deux fois. Le mot lu « descriptions » est serré et mal formé. Les mots sont transcrits avec les minuscules et l'orthographe de la page. À droite de la liste, un grand angle tracé à la plume (un trait horizontal en haut, un trait vertical qui descend jusqu'aux carrés). Sous la liste, une grande lettre ornée, en forme de N à boucles, comme un essai de plume.}
+
+\note{Une rangée de quatre petits carrés dessinés à la plume, le deuxième et le troisième marqués d'un point au centre ; sous le deuxième, la lettre « m ».}
+
+\[ \Bigl(\frac{\Delta^{2}z}{\ill{}}\Bigr)k + (r+k)\,z\,\partial t = \partial\ill{}z \]
+\[ \Delta^{2}k + (r+k) \]
+\[ \Bigl\{\frac{\partial^{2}z}{\partial x^{2}} + (r+k)\,z\ill{}\Bigr\}\,\partial x\,\partial t = \ill{}\ \partial z.\partial x \]
+\note{Dans la première ligne, le dénominateur sous $\Delta^{2}z$ est petit et mal formé ; le second membre est couvert en partie d'un pâté. Dans la troisième, le signe qui suit $z$ dans l'accolade et le premier signe du second membre sont récrits d'un trait épais, illisibles.}
+
+\[ \int z\,\partial x \qquad \partial x \qquad \int z\,\partial x \qquad \partial z.\partial x \qquad \frac{z\,\partial x}{\partial x\,\partial z} \]
+\note{Colonne de gauche, petites notations l'une sous l'autre : un signe d'intégration suivi d'un petit trait ; $\int z\,\partial x$ ; et, dans la colonne voisine, « $\partial x$ », « $\int\! z\,\partial x$ » (le $z$ récrit), « $\partial z.\partial x$ ». Transcrites ici sur une ligne.}
+
+\[ \int z\,\partial x = u \qquad \partial u = \partial t\int\partial x\Bigl\{\frac{\partial^{2}z}{\partial x^{2}} + (r+k)\,z\Bigr\} \]
+\[ = \partial t\Bigl(\frac{\partial^{2}u}{\partial x^{2}} + (r+k)\,u\Bigr) \]
+\note{Le $u$ final est récrit d'un trait épais. Sous « $\int z\,\partial x = u$ », deux petites expressions lourdement biffées, où se lisent « $\frac{\partial u}{\partial x} = z$ » et une fraction en $\partial x^{2}$ ; au-dessous, un $\partial$ isolé.}
+
+\[ \frac{\partial u}{\partial t} = u(r+k) + \frac{\partial^{2}u}{\partial x^{2}} \]
+\[ \frac{\partial\int z\,\partial x}{\partial t} = (r+k)\int z\,\partial x + \frac{\partial z}{\partial x} \]
+\[ \struck{\ill{}}\quad \frac{\partial z}{\partial t} = (r+k)\,z\ \ill{} + \frac{\partial^{2}z}{\partial x^{2}} \]
+\note{Devant la dernière ligne, un petit signe biffé ; après « $(r+k)\,z$ », un gros pâté couvre un ou deux signes.}
+
+\[ \frac{\partial z}{\partial x} + k\frac{\partial z}{\partial y} = 0 \qquad z = \varphi(u) \]
+\[ \frac{\partial u}{\partial x}\varphi'u + k\frac{\partial u}{\partial y}\varphi'(u) = 0 \qquad \frac{\partial u}{\partial x} = k \qquad \frac{\partial u}{\partial y} = -1 \]
+\[ \frac{\partial u}{\partial x} + k\frac{\partial u}{\partial y} = 0 \qquad kx - y \qquad x + ay \qquad \struck{kx + ay} \qquad k^{kx-y} \]
+\note{Colonne de droite. Dans « $\frac{\partial u}{\partial x} = k$ », le dénominateur est écrit $\partial z$ ; lu $\partial x$ avec doute. « $kx + ay$ » est barré d'épais traits ; au-dessous, un $k$ isolé, et « $kx-y$ » écrit plus haut, comme en exposant.}
+
+\[ \frac{\partial^{2}z}{\partial x^{2}} + k\frac{\partial^{2}z}{\partial y^{2}} = 0 \qquad z = \varphi(u) \]
+\[ \frac{\partial u}{\partial x}\varphi'(u) \qquad \frac{\partial u}{\partial x}\varphi''(u) + \frac{\partial^{2}u}{\partial x^{2}}\varphi'u + k\frac{\partial\ill{}}{\partial y}\varphi''u + k\frac{\partial^{2}u}{\partial y^{2}}\varphi'u = 0 \]
+\[ \struck{\frac{\partial^{2}u}{\partial x^{2}}\varphi''u} \]
+\[ \frac{\partial u}{\partial x} + k\frac{\partial u}{\partial y} = 0 \qquad \frac{\partial^{2}u}{\partial x^{2}} + k\frac{\partial^{2}u}{\partial x\,\partial y} = 0 \]
+\[ \frac{\partial^{2}u}{\partial x^{2}} + k\frac{\partial^{2}u}{\partial y^{2}} = 0 \qquad \varphi(kx-y) \]
+\[ k^{2}\varphi''(kx-y) - k\varphi''(kx-y) = 0 \]
+\[ k\varphi''(kx-y) \]
+\note{Dans la deuxième ligne, le numérateur du troisième terme est couvert d'un pâté. Sous « $\frac{\partial u}{\partial x}\varphi'(u)$ », une petite expression barrée d'un trait en zigzag. La moitié inférieure de la page est blanche.}
+
+\page{95}
+\note{Recto d'un feuillet, en hauteur ; en haut à droite, le grand chiffre posé « 68. » de la série du volume (voir l'en-tête). En haut à droite, sous ce chiffre, trois petits carrés dessinés à la plume, marqués $a$, $b$, $c$, séparés par deux petits traits verticaux. Le $d$ de « $dm$ » a la forme bouclée du $\partial$ ; il est rendu par $d$ comme à la vue 90, dont la page reprend les notations. Dans le système encadré d'un trait vertical, l'écriture prend un $\partial$ rond, rendu tel.}
+
+\[ \frac{a}{\alpha} \qquad \frac{b}{\beta} \qquad \frac{c}{\gamma} \]
+
+\[ \begin{array}{ccccc}
+1-dm & \cdots & 1-dm+ & dm \cdots & 1+dm \\
+\alpha & & \beta & \alpha & \gamma\ \ \beta
+\end{array} \]
+
+\[ \alpha \cdots\ \beta + dm(\alpha-\beta) \cdots\ \frac{\gamma+\beta\,dm}{1+dm} = \gamma + (\beta-\gamma)\,dm \]
+
+\[ \begin{array}{ccc}
+1-dm\ \ +dm & & 1-dm\ \ +dm \\
+\alpha \quad \beta+dm(\alpha-\beta) & & \beta+dm(\alpha-\beta) \cdots \gamma+(\beta-\gamma)\,dm
+\end{array} \qquad \gamma + (\beta-\gamma)\,dm \]
+\note{Au-dessus du dernier « $\gamma + (\beta-\gamma)\,dm$ », isolé à droite, un « 1 » et un petit trait vertical qui descend sur le $dm$.}
+
+\[ \begin{array}{l|l}
+\alpha - (\alpha-\beta)\,dm & \partial\alpha = -\partial m(\alpha-\beta) \\
+\beta + (\alpha-\beta)\,dm - (\beta-\gamma)\,dm & \partial\beta = dm\bigl(\alpha-\beta-(\beta-\gamma)\bigr) \\
+\gamma + (\beta-\gamma)\,dm & \partial\gamma = dm\bigl(0 + (\beta-\gamma) - \uncertain{0}\bigr)
+\end{array} \qquad dm = k\,\partial t \]
+\note{Dans la dernière ligne, le signe final avant la parenthèse est récrit, lu « $-0$ » avec doute ; la même fin se retrouve plus bas dans « $\lbrace 0 + (m_{2}-m_{3}) - 0 \rbrace$ ». La lettre lue $k$ est une capitale $K$ dans l'écriture ; rendue $k$ ici et dans la suite.}
+
+\[ \alpha = \ill{}\,m_{1}e^{ht} + \ill{}\,e^{h't} + p\,e^{h''t} \qquad \beta = m_{2}e^{ht} + \]
+\note{Dans l'expression de $\alpha$, la lettre devant $m_{1}$ et le coefficient du deuxième terme sont noyés sous deux pâtés. La valeur de $\beta$ s'arrête sur le signe $+$. À gauche, sous ces lignes, quelques points de suspension.}
+
+\[ \begin{array}{l|l}
+ & h\,m_{1}e^{ht} = -k\bigl(m_{1}e^{ht} - m_{2}e^{ht}\bigr) \\
+d\alpha = h\,m_{1}e^{ht}\,dt & h\,m_{2}e^{ht} = k\,e^{ht}\bigl\{m_{1}-m_{2}-(m_{2}-m_{3})\bigr\} \\
+d\beta = h\,m_{2}e^{ht}\,dt & h\,m_{3}e^{ht} = k\,e^{ht}\bigl\{0 + (m_{2}-m_{3}) - 0\bigr\}
+\end{array} \]
+\note{Les exposants $ht$ sont soulignés d'un trait fin qui court à hauteur d'exposant, comme à la vue 90. Dans la deuxième ligne de droite, le $e$ qui suit $k$ est récrit d'un trait épais.}
+
+\[ h\,m_{1} + k\,m_{1} - k\,m_{2} = 0 \qquad m_{1} = 1 \]
+\[ h\,m_{2} + k(m_{2}-m_{3}) - k\,\overline{m_{1}-m_{2}} = 0 \]
+\[ h\,m_{3} + \struck{\ill{}}\ - k(m_{2}-m_{3}) = 0 \]
+\note{Dans la dernière ligne, un signe suivi d'un pâté, barré.}
+
+\[ \begin{array}{l}
+m_{1} = 1 \\
+m_{2} = 1 + \dfrac{1}{k}\,h \\
+m_{3} = 1 + \dfrac{1}{k}
+\end{array} \qquad \begin{array}{l}
+h + k(1-m_{2}) = 0 \\
+h\,m_{2} + k(m_{2}-m_{3}) - k(1-m_{2}) = 0 \\
+h\,\ill{}_{3} \qquad\qquad -k(m_{2}-m_{3}) = 0
+\end{array} \]
+\note{À gauche, les trois valeurs sont reliées par une grande accolade sinueuse tracée à la plume. Dans la dernière ligne, la lettre qui suit $h$ est couverte d'un pâté ; elle porte l'indice 3. La ligne est soulignée d'un long trait.}
+
+\[ \begin{array}{ll}
+h + k - k\,m_{2} = 0 & m_{2} = \dfrac{h+k}{k} = 1 + \dfrac{1}{k}\,h \\[2ex]
+(h+2k)\,m_{2} - k\,m_{3} - k = 0 & m_{3} = \dfrac{(h+2k)\,m_{2} + k}{k} = 1 + \dfrac{1}{k}(h+2k)\,m^{2} \\[2ex]
+(h+k)\,m_{3} - k\,m_{2} = 0 &
+\end{array} \]
+\note{La fin de la valeur de $m_{3}$, contre le bord droit, est serrée : « $(h+2k)$ » est récrit, et ce qui suit est lu « $m^{2}$ » avec doute (peut-être $m_{2}$).}
+
+\[ (h+2k)(h+k) - k^{2}m_{3} - k^{2} = 0 \]
+\[ \struck{\ill{}}\,(h+k)\,m_{3} - (h+k) = 0 \]
+\[ m_{3} = 1 \]
+\[ (h+2k)(h+k) - 2k^{2} = 0 \]
+\[ h^{2} + 3kh = 0 \]
+\note{Devant la deuxième ligne, un signe barré de plusieurs traits obliques. La dernière ligne est soulignée d'un long trait.}
+
+\[ \begin{array}{l|l}
+h + k(1-m_{2}) = 0 & \\
+h + \struck{\ill{}}\,m_{2} + k(m_{2}-m_{3}) = 0 & m_{2} = \dfrac{h+k}{k} \\
+h + \struck{k}\,m_{2} + h\,m_{3} = 0 & h + \dfrac{h^{2}+hk}{k} + h + k - k\,m_{3} = 0
+\end{array} \]
+\[ \frac{h^{2}+3kh+k^{2}}{k} = m_{3} \]
+\[ h + \frac{h^{2}+hk}{k} + \frac{h^{3}+3kh^{2}+k^{2}h}{k} = 0 \]
+\[ h^{3} + (1+3k)\,h^{2} + (2k+k^{2})\,h = 0 \]
+\note{Dans la colonne de gauche, deux groupes récrits d'un trait épais, lus « $hm$ » et « $k$ », semblent barrés. À gauche de la dernière ligne, un petit trait vertical.}
+
+\[ \begin{array}{l}
+m_{1} = 1 \\
+m_{2} = \ill{} + \dfrac{1}{k}\,h \\
+m_{3} = \uncertain{5h}
+\end{array} \qquad \begin{array}{l}
+k\,m_{1} = 1 \\
+k\,m_{2} = h + k \\
+k\,m_{3} = h^{2} + 3kh + k^{2}
+\end{array} \qquad \begin{array}{l}
+k = 1 \\
+h^{2} + 4h + 3 = 0 \\
+h = \uncertain{1} \pm \sqrt{\ill{}} \\
+h = 0 \quad h = 2
+\end{array} \]
+\note{À gauche, la même accolade sinueuse que plus haut relie les trois valeurs ; dans « $m_{2}$ » le début de la valeur est caché sous le trait de l'accolade, et la valeur de $m_{3}$ est couverte en partie d'un pâté. Dans « $k\,m_{3}$ », l'exposant de $h$ est récrit sur un pâté. Le radicande de « $h = 1 \pm \sqrt{}$ » est un pâté. « $h = 0$ » et « $h = 2$ » sont écrits l'un sous l'autre au bout de la ligne de $k\,m_{3}$.}
+
+\[ \ill{} = \struck{\ill{}} \]
+\[ 0 = \struck{h^{3} + h^{2}(1+3k) + h(2k+k^{2})} \]
+\[ 0 = h^{2} + h(+1\ill{}3k) + k^{2} + k + \ill{} \]
+\[ 1 + 6k + 9k^{2} - 4k^{2} - 4k - 4 \]
+\[ 5k^{2} + 2k - 3 = 0 \]
+\[ k = -\frac{\ill{}}{5} \pm \sqrt{\frac{\ill{}}{5} + \frac{1}{\uncertain{25}}} = -\frac{1}{5} \pm \frac{4}{5} \qquad \begin{array}{c} \tfrac{3}{5} \\ -1 \end{array} \]
+\note{La première ligne est un essai biffé d'une rature ondulée, où se lisent $h^{3}$, $h^{2}$ et « $k(3h$ » ; le premier membre est un pâté. La deuxième est barrée de traits épais. Dans la troisième, le signe devant $3k$ et le dernier terme sont couverts de pâtés. Dans la dernière, les numérateurs sous le signe moins et sous le radical sont des pâtés ; le dénominateur lu « 25 » est écrit comme « 23 ». Les deux valeurs $\tfrac{3}{5}$ et $-1$ sont écrites l'une sous l'autre au-dessus de la fin de la ligne.}
+
+\[ \begin{array}{l}
+h = 0 \\
+m_{1} = 1 \\
+m_{2} = 3 \\
+m_{3} = -4
+\end{array} \qquad \begin{array}{l}
+\alpha = c + m_{1}e^{ht} + n_{1}e^{h't} \\
+\beta = c + m_{2}e^{ht} + n_{2}e^{h't} \\
+\gamma = c + m_{3}e^{ht} + n_{3}e^{h't}
+\end{array} \]
+\note{En bas, entre ces deux groupes, une figure : une courbe en forme de parabole ouverte vers le haut, coupant un axe horizontal ; sur l'axe, trois points, le point du milieu marqué « 0 », et une petite marque au sommet de la courbe.}
+
+\page{97}
+\note{Verso du feuillet « 69 » (vue 96), en hauteur ; sans grand chiffre posé. La page porte surtout des traces qui ne sont pas de son encre : des empreintes pâles qui reproduisent la disposition de la vue 95 (les trois carrés $a$, $b$, $c$ en haut, le système en $dm$, les lignes en $m_{1}, m_{2}, m_{3}$), et une traînée de taches noires en diagonale. Elles ne sont pas transcrites. L'écriture propre de la page se réduit à ce qui suit, à l'encre noire.}
+
+\note{Au milieu de la page, une petite figure tracée à la plume en double trait, en forme de U.}
+
+\[ h^{2} + 4kh + 3k^{2} = 0 \]
+\[ h = -2k \pm \sqrt{k^{2}} \]
+\[ h = -2k \pm k \]
+\[ h = -k \]
+\[ h = -3k \]
+\note{Ces lignes, en bas à droite, reprennent l'équation $h^{2}+4h+3=0$ de la vue 95 avec $k$ quelconque. La lettre lue $k$ est une capitale $K$ dans l'écriture.}
+
+\[ \frac{h}{k} = 9 \]
+\note{En bas à gauche, isolé. Le chiffre 9 est net.}
+
+\page{98}
+\note{Recto d'un feuillet, écrit en largeur : le grand chiffre posé « 70. » se lit en bas à droite de la vue, couché, en tournant la vue d'un quart de tour (voir l'en-tête). La page est partagée par des traits en plusieurs blocs. Les nombres placés en exposant devant une lettre (« $3^{2}b$ », « $5^{4}c$ », « $7^{6}d$ », « $9^{8}e$ », « $11^{10}f$ ») sont rendus tels qu'ils sont écrits, sans interprétation ; le 5 a la forme en h relevée ailleurs dans le volume.}
+
+\note{Bloc en haut à gauche, fermé à droite par un trait vertical et coupé de traits horizontaux.}
+\[ \frac{\alpha}{\beta} = \frac{2\cdot4\cdot6\cdot8\cdot10}{2\cdot4\cdot6\cdot4\cdot6} = \frac{8\cdot10}{4\cdot6} \]
+\[ \frac{\beta}{\alpha} = \frac{4\cdot6}{8\cdot10} \qquad \frac{\gamma}{\beta} = 2\cdot4\cdot6\cdot8 \]
+\note{La dernière ligne s'arrête au numérateur. Un trait sépare ce bloc des lignes suivantes.}
+
+\[ \frac{\alpha}{\beta} = \frac{2\cdot4\cdot6\cdot8\cdot10}{2\cdot4\cdot6\cdot4\cdot6} = \frac{8\cdot10}{4\cdot6} \]
+\[ \frac{\beta}{\gamma} = \frac{2\cdot4\cdot6\cdot8\cdot10\cdot12\cdot14}{2\cdot4\cdot6\cdot8\ 6\cdot8\cdot10} = \frac{\struck{10}\cdot12\cdot14}{6\cdot8\cdot\struck{10}} \]
+\[ \frac{\gamma}{\delta} = \frac{2\cdot4\cdot6\cdot8\cdot10\cdot12\cdot14\cdot16\cdot18\cdot\struck{\ill{}}}{2\cdot4\cdot6\cdot8\cdot10\ 8\cdot10\cdot12\cdot14} = \frac{\struck{12\cdot14}\cdot16\cdot18}{8\cdot10\cdot\struck{12\cdot14}} \]
+\[ \frac{\delta}{\varepsilon} = \frac{\struck{2\cdot4\cdot6\cdot8\cdot10\cdot12\cdot14\cdot16\cdot18}\cdot20\cdot22}{\struck{2\cdot4\cdot6\cdot8\cdot10\cdot12}\cdot10\cdot12\cdot\struck{14\cdot16\cdot18}} = \frac{20\cdot22}{10\cdot12} \]
+\note{Les facteurs barrés le sont d'un trait horizontal. Sous le $\gamma$ de la deuxième ligne, un signe $=$ isolé. À la fin du numérateur de la troisième, un groupe lourdement barré, illisible. Un long trait souligne le bloc.}
+
+\[ \begin{array}{llll}
+\dfrac{\alpha}{\beta} = \dfrac{8\cdot10}{4\cdot6} & & & \\[2ex]
+\dfrac{\beta}{\gamma} = \dfrac{12\cdot14}{6\cdot8} & \dfrac{\alpha}{\gamma} = \dfrac{8\cdot10\cdot12\cdot14}{4\ 6\ 6\ 8} & & \\[2ex]
+\dfrac{\gamma}{\delta} = \dfrac{16\cdot18}{8\cdot10} & \dfrac{\beta}{\delta} = \dfrac{12\cdot14\cdot16\cdot18}{6\cdot8\cdot8\cdot10} & \dfrac{\alpha}{\delta} = \dfrac{8\cdot10\cdot12\cdot14\cdot16\cdot18}{4\cdot6\cdot6\cdot8\cdot8\cdot10} & \\[2ex]
+\dfrac{\delta}{\varepsilon} = \dfrac{20\cdot22}{10\cdot12} & \dfrac{\gamma}{\varepsilon} = \dfrac{16\cdot18\cdot20\cdot22}{8\cdot10\cdot10\cdot12} & \dfrac{\beta}{\varepsilon} = \dfrac{12\cdot14\cdot16\cdot18\cdot20\cdot22}{6\cdot8\cdot8\cdot10\cdot10\cdot12} & \dfrac{\alpha}{\varepsilon} = \dfrac{8\cdot10\cdot12\cdot14\cdot16\cdot18\cdot20\cdot22}{4\cdot6\cdot6\cdot8\cdot8\cdot10\cdot10\cdot12}
+\end{array} \]
+\note{Tableau en haut au milieu et à droite, souligné d'un long trait. Le $\beta$ de « $\beta/\delta$ » est récrit sur une autre lettre.}
+
+\note{Bloc du milieu, à droite, fermé à gauche par un trait oblique.}
+\[ a = a \]
+\[ 3^{2}b\,\ill{} = -\frac{a}{\ill{}} \]
+\[ 5^{4}c = -3^{2}\cdot3^{2}b\,\frac{8\cdot10}{2\cdot8} - a\,\frac{1}{\beta} \]
+\[ 7^{6}d = -5^{2}\cdot5^{4}c\,\frac{12\cdot14}{2\cdot12} - 3^{4}\cdot3^{2}b\cdot\frac{8\cdot10\cdot12\cdot14}{2\cdot8\cdot4\cdot10} - \frac{a}{\gamma} \]
+\[ 9^{8}e = -7^{2}\cdot7^{6}d\cdot\frac{16\cdot18}{2\cdot16} - 5^{4}\cdot5^{4}c\,\frac{12\cdot14\cdot16\cdot18}{2\cdot12\cdot4\cdot14} - 3^{6}\cdot3^{2}b\cdot\frac{8\cdot10\cdot12\cdot14\cdot16\cdot18}{2\cdot8\cdot4\cdot10\cdot6\cdot12} - \frac{a}{\delta} \]
+\[ 11^{10}f = -9^{2}\cdot9^{8}e\cdot\frac{20\cdot22}{2\cdot20} - 7^{4}\cdot7^{6}d\cdot\frac{16\cdot18\cdot20\cdot22}{2\cdot16\cdot4\cdot18} - 5^{6}\cdot5^{4}c\cdot\frac{12\cdot14\cdot16\cdot18\cdot20\cdot22}{2\cdot12\cdot4\cdot14\cdot6\cdot16} \]
+\[ - 3^{8}\cdot3^{2}b\cdot\frac{8\cdot10\cdot12\cdot14\cdot16\cdot18\cdot20\cdot22}{2\cdot8\cdot4\cdot10\cdot6\cdot12\cdot8\cdot14} - \frac{a}{\varepsilon} \]
+\note{Dans la deuxième ligne, un pâté suit $b$ ; sous le $a$ du second membre est écrite une lettre récrite, peut-être $a$ ou $\alpha$, avec un petit 2. Dans la troisième, « $a\,\frac{1}{\beta}$ » : le $a$ est précédé de deux points. Le 3 de « $3^{6}$ » (cinquième ligne) est récrit d'un trait épais. Le bloc est souligné d'un trait ; au-dessous, deux petits traits.}
+
+\[ 2\cdot3\cdot4\cdot5\cdot6\cdot7\ 8\cdot9 \]
+\note{Isolé à droite, sous le bloc précédent ; à sa gauche, un trait de plume épais et court.}
+
+\note{Petit bloc au milieu, à gauche, entre deux traits.}
+\[ a = a \qquad 3^{2}b = -\frac{a}{2} \qquad 5^{4}c = -3^{2}\cdot3^{2}b \]
+\[ \struck{a = a \qquad 3^{2}b = -a\cdot3 \qquad 1\cdot2\ 5^{4}c = -3^{2}\cdot3^{2}b} \]
+\note{La seconde ligne, écrite en colonne à droite de la première, est barrée de gros traits obliques ; un pâté devant $3^{2}b$. Dans la première, un pointillé relie le dénominateur 2 au deuxième exposant de « $3^{2}\cdot3^{2}b$ ».}
+
+\note{Bloc en bas à gauche, fermé à droite par un trait vertical.}
+\[ a = a \]
+\[ 3^{2}b = -a\cdot\frac{3}{1} \]
+\[ 5^{4}c = -3^{2}\cdot3^{2}b\cdot\frac{5}{1} - a\cdot\frac{4\cdot5}{1\cdot2} \]
+\[ 7^{6}d = -5^{2}\cdot5^{4}c\cdot\frac{7}{1} - 3^{4}\cdot3^{2}b\cdot\frac{6\cdot7}{1\cdot2} - a\cdot\frac{5\cdot6\cdot7}{1\cdot2\cdot3} \]
+\[ 9^{8}e = -7^{2}\cdot7^{6}d\cdot\frac{9}{1} - 5^{4}\cdot5^{4}c\cdot\frac{8\cdot9}{1\cdot2} - 3^{6}\cdot3^{2}b\cdot\frac{7\cdot8\cdot9}{1\cdot2\cdot3} - a\cdot\frac{6\cdot7\cdot8\cdot9}{1\cdot2\cdot3\cdot4} \]
+\[ 11^{10}f = -9^{2}\cdot9^{\uncertain{8}}e\cdot\frac{11}{1} - 7^{4}\cdot7^{6}d\,\frac{10\cdot11}{1\cdot2} - 5^{6}\cdot5^{4}c\cdot\frac{9\cdot10\cdot11}{1\cdot2\cdot3} - 3^{8}\cdot3^{2}b\cdot\frac{8\cdot9\cdot10\cdot11}{1\cdot2\cdot3\cdot4} - a\,\frac{7\cdot8\cdot9\cdot10\cdot11}{1\cdot2\cdot3\cdot4\cdot5} \]
+\note{Dans la ligne de $9^{8}e$, le premier 9 et le 5 de « $5^{4}$ » sont récrits d'un trait épais. Dans la dernière, l'exposant de « $9^{8}e$ » est récrit sur un pâté, et le $e$ est épaissi. Sous le bloc, un signe isolé, en forme de « 2 » suivi d'un trait, illisible.}
+
+\note{Bloc en bas à droite.}
+\[ \struck{a = a} \qquad a = a \]
+\[ \struck{3^{2}b = \ill{}} \qquad 0 = 3a + 3^{2}b \]
+\[ 0 = 4\cdot5a + 3^{4}b(2\cdot5) + 5^{4}c\cdot(2\cdot3) \]
+\[ 0 = 5\cdot6\cdot7a + 3^{6}b\cdot(3)\,6\cdot7 + 5^{6}c\,(2\cdot3)\,7 + 7^{6}d\,(2\cdot3\cdot4) \]
+\[ 0 = 6\cdot7\cdot8\cdot9a + 3^{8}b(4)\,7\cdot8\cdot9 + 5^{8}c(3\cdot4)\,8\cdot9 + 7^{8}d(2\cdot3\cdot4)\,9 + 9^{8}e(2\cdot3\cdot4\cdot5) \]
+\[ 0 = 7\cdot8\cdot9\cdot10\cdot11\,a + 3^{10}b(5)\,8\cdot9\cdot10\cdot11 + 5^{10}\uncertain{b}(4\cdot5)\,9\cdot10\cdot11 + 7^{10}c(3\cdot4\cdot5)\,10\cdot11 + 9^{\uncertain{10}}d(2\cdot3\cdot4\cdot5)\,11 \]
+\[ 0 = 8\cdot9\cdot10\cdot11\cdot12\cdot13\,a + 3^{12}b(6)\,9\cdot10\cdot11\cdot12\cdot13 + (5\cdot6)\,10\cdot11\cdot12\cdot13 + 7^{12}c(4\cdot5\cdot6)(11\cdot12\cdot13) + 9^{12}d(3\cdot4\cdot5\cdot6)(12\cdot13) + \]
+\[ + 11^{12}e \]
+\note{Les deux expressions barrées en tête du bloc sont récrites d'un trait épais. Dans la quatrième ligne, la lettre de « $5^{6}c$ » est récrite d'un trait épais. Dans la sixième, la lettre de « $5^{10}$ » est récrite et lue $b$ avec doute, le $c$ de « $7^{10}c$ » et le $d$ de « $9^{10}d$ » sont épaissis, et l'exposant de ce dernier se lit aussi 16. Dans la septième, au-dessus de « $(5\cdot6)$ », est ajouté « $5^{12}\cdot6$ » ; la ligne finit sur un signe $+$, et « $+\,11^{12}e$ » est écrit au-dessous, au milieu.}
+
+\note{Entre les blocs de gauche, quelques petits traits verticaux isolés, qui ne forment pas de signes.}
+
+\page{100}
+\note{Verso du feuillet « 71 » (vue 99), en hauteur ; sans grand chiffre posé. Seule une ligne de chiffres, en haut à gauche ; le reste de la page est blanc, à part deux petits traits en bas à droite.}
+
+\[ \frac{6\cdot7}{1\cdot2\cdot3} \qquad 3^{4}\cdot3\cdot5 \qquad \frac{243}{5} \qquad 238\cdot\frac{6\cdot7}{1\,2\,3} \]
+\note{« $243$ » est écrit au-dessus d'un « 5 », souligné ; « $238$ » au-dessous du trait. La disposition est lue comme une fraction $\frac{243}{5}$ avec doute : ce peut être aussi une soustraction posée, $243 - 5 = 238$. Le dernier dénominateur est écrit « $1\,2\,3$ », sans points.}
+
+\end{document}

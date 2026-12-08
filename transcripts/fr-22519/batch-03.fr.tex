@@ -1,0 +1,1005 @@
+% Français 22519 (Fourier papers, XIX « Recherches de géométrie »), batch 3: Gallica views 41-60.
+% Pass: Opus 5.5 (claude-opus-5-5), 2026-12-08 — first pass, unchecked against the views by a human.
+% Dating: the catalogue gives none, so \dating{} is left empty; this pass infers no date.
+% Contents: v41-45 « Notes sur les propriétés des lignes courbes » (angle of contingence,
+%   curvature of plane and projected curves, spherical triangle, developable surfaces), the
+%   writer's pages 1-4 (and probably 5); v46-47 the system for the coefficients of
+%   pi/4 = cos u - 1/3 cos 3u + ... (v46 photographed upside down, with a later pencil note);
+%   v49-50 recurrences m_n, P_m and trigonometric solutions; v51 cos(pi/n) series and
+%   exponentials e^{-k pi^2}; v52-53 P_m = A sin mu + B sin (m+1)u, divided circles;
+%   v54-55, v57-59 elimination of the coefficients a, b, c, ... (products 3.5, 4.6, ...,
+%   (13^2-1)(11^2-1)...); v57 also an upside-down block on dz/dt = k d2z/dx2; v58 a = 4/pi,
+%   b, c, d, e; v60 cos u and sin u as infinite products, pi/4 as a product.
+% Skipped: v48 (only the ink number « 35. »; the rest is show-through of v49) and v56 (only the
+%   ink number « 40 »; the rest is the offset, mirrored top to bottom, of v57). Each has a \page
+%   with a note so the view count is kept.
+% Numbers: no pencilled or stamped library foliation was seen, so there is no \folio. A penned
+%   ink series runs 28-35 (v41-48), 36 (v50), 37 (v52), 38? (v54), 40 (v56), 41 (v58), 42 (v59),
+%   43 (v60); it is recorded in \note only. The writer's own page numbers 1-4 (5?) on v41-45
+%   are in \note. v55 carries a different-hand mark read « M... 60 »; v60 a pale « 500 »?.
+% Many leaves are photographed sideways or upside down; heavy show-through and offset produce
+%   mirror text that is not transcribed. Notation as on the leaves: round \partial, \varpi for
+%   the half-circumference (pi on v58), overlines for groupings, « tang », « sin v ».
+\documentclass[11pt,a4paper]{article}
+\input{../preamble/germain}
+
+\folder{fr-22519}
+\shelfmark{Français 22519}
+\batch{3}
+\pages{41}{60}
+\dating{}
+\watermark{Lecture automatique\\non vérifiée}
+\foldertitle{Collection des papiers du mathématicien FOURIER. XIX Recherches de géométrie.}
+
+\begin{document}
+
+\page{41}
+\note{Feuillet plus petit, monté sur onglet. En haut à droite, à l'encre, « 1. » puis « 28. » ; le « 1. » numérote les pages de ces notes (voir « 2. » à la vue 42, « 3. » à la vue 43), le « 28. » appartient à une série à l'encre portée en haut à droite des feuillets suivants (29, 30, …). Aucun chiffre au crayon lisible sur le feuillet. Le texte commence ici avec son titre : rien n'indique qu'il continue une vue précédente.}
+
+\section*{Notes sur les propriétés des lignes courbes}
+
+on a appellé angle de contingence celui que l'on suppose etre formé par deux élémens consécutifs d'une courbe.
+
+1°. Si la courbe est plane et qu'on ait son équation entre les coordonnées rectangulaires il sera aisé d'avoir la valeur différentielle de cet angle de contingence.
+\note{Dans la marge gauche, en regard, une petite figure : un arc de courbe et, en un point, un petit triangle différentiel.}
+
+$\varphi$ désignant l'angle entre l'élément de la courbe et la ligne des abcisses on a $\operatorname{tang}\varphi = \dfrac{\partial y}{\partial x} = p$ il est évident que
+\[
+\partial y = \partial x \cdot \operatorname{tang}\varphi \qquad \partial y = \partial s \sin\varphi \qquad \partial x = \partial s \cos\varphi
+\]
+de la 1\textsuperscript{ere} équation on tirera la valeur cherchée de $\partial\varphi$. \uncertain{on a} en différentiant.
+\note{« on » est récrit, d'une encre plus lourde, sur un mot qu'on ne lit plus.}
+\[
+\frac{\partial\varphi}{\cos^2\varphi} = \partial p \quad\text{or}\quad \cos^2\varphi = \left(\frac{\partial x}{\partial s}\right)^2 \quad\text{donc}
+\]
+\[
+\partial\varphi = \partial p\,\frac{\partial x^2}{\partial s^2} = \partial p\left(\frac{\partial x^2}{\partial x^2+\partial y^2}\right) = \frac{\partial p}{1+\dfrac{\partial y^2}{\partial x^2}} = \frac{\partial p}{1+p^2}
+\]
+\marginal{angle de contingence $= \dfrac{\partial p}{1+p^2}$, $\left(p = \dfrac{\partial y}{\partial x}\right)$}
+
+$\rho$ étant le rayon de courbure et l'angle entre les deux normales étant le même que l'angle de contingence on a $\rho\,\partial\varphi = \partial s$
+\[
+\text{ou } \rho = \frac{\partial s}{\partial\varphi} = \frac{\partial s^3}{\partial p\,\partial x^2} = \frac{\partial x\,(1+p^2)^{\frac{3}{2}}}{\partial p} = \frac{(1+p^2)^{\frac{3}{2}}}{q}
+\]
+\note{Le « 1 » du dernier membre est repassé à l'encre. $q$ n'est pas défini sur la page ; le calcul le fait valoir $\partial p/\partial x$.}
+
+2°. \struck{\ill{}} une courbe quelconque étant projettée sur le plan des $x$ et $y$ on trouvera par ce qui précède l'angle de contingence de la projection. $y=fx$ étant l'équation de la projection on aura $\dfrac{f''(x)\cdot\partial x}{1+f'x^2}$ pour la valeur de cet angle de contingence.
+\note{Le premier mot du 2° est couvert d'une tache d'encre (« Si » ?).}
+
+Soit $\sigma$ l'arc de la projection sur le plan des $x$ et $y$ et supposons qu'outre l'équation $y=f(x)$ on ait pour seconde équation de la courbe \struck{\ill{}} $z=F(\sigma)$ il est évident que si l'on développait la surface cylindrique qui a pour base la projection $\sigma$ serait l'abcisse et $z$ l'ordonnée la courbe proposée qui est tracée sur cette surface cylindrique aura pour angle de contingence
+\[
+\frac{F''(\sigma)\,\partial\sigma}{1+(F'\sigma)^2}
+\]
+\note{« projection » (deuxième ligne de l'alinéa) est récrit sur un autre mot ; « la courbe » est récrit sur un autre début de mot.}
+
+on peut avoir une autre expression de cet angle de contingence savoir $\partial\left(\dfrac{\partial z}{\partial\sigma}\right)\dfrac{\partial\sigma^2}{\partial s^2}$ or $\partial\sigma^2 = \partial x^2+\partial y^2$ ainsi la valeur précédente devient
+\[
+\frac{\partial x^2+\partial y^2}{\partial x^2+\partial y^2+\partial z^2}\,\partial\left(\frac{\partial z}{\sqrt{\partial x^2+\partial y^2}}\right)
+\]
+\struck{on suppose $\partial y =$} si l'on suppose $y=fx$ pour l'équation de la courbe l'expression précédente et $z=Fx$ se réduira à
+\[
+\frac{1+f'(x)^2}{1+f'(x)+F'x^2}\,\partial\left(\frac{F'(x)}{\sqrt{1+f'x^2}}\right)
+\]
+\note{Au dénominateur, $f'(x)$ est écrit sans carré, alors que le numérateur porte $f'(x)^2$ ; laissé tel quel.}
+ou toute réduction faite à
+\[
+\frac{\{1+f'(x)^2\}F''(x) - F'(x)\,f'(x)\,f''(x)}{\{1+f'x^2+F'(x)^2\}(1+f'x^2)^{\frac{1}{2}}}
+\]
+
+\page{42}
+\note{En haut à droite, à l'encre : « 2. 29. ». Même titre courant qu'à la vue 41 ; la page continue les notes de la vue 41. Dans la marge gauche, quatre figures sans texte : (1) une ligne brisée à trois côtés numérotés 1, 2, 3, au-dessus de trois bandes verticales numérotées 1, 2, 3 (les plans verticaux), avec des prolongements en pointillé ; (2) un petit triangle sphérique dont les côtés portent $\varpi$, $\varpi-\partial\varpi$ et $\partial\psi$ ; (3) un second triangle curviligne, non lettré ; (4) plus bas, une autre ligne brisée sur des verticales, avec un arc en pointillé. Dans le coin supérieur gauche de la vue, hors du texte, une marque à l'encre non déchiffrée.}
+
+\section*{Notes sur les propriétés des lignes courbes}
+
+le calcul de l'angle $\partial\varpi$ se réduit aux équations suivantes
+\[
+\partial\sigma^2 = \partial x^2+\partial y^2 \qquad \partial s^2 = \partial\sigma^2+\partial z^2 \qquad \partial\varpi = \frac{\partial\sigma^2}{\partial s^2}\,\partial\!\left(\frac{\partial z}{\partial\sigma}\right)
+\]
+il s'agit maintenant de trouver l'angle de contingence de la courbe proposée.
+
+le premier plan vertical 1 demeurant fixe on fera tourner le second plan 2 sur la seconde verticale d'une quantité $\partial\varphi$ qui est l'angle de contingence de la projection il s'agira de connaître la position du second coté 2 de la courbe proposée. $\varpi$ étant l'angle entre le premier coté et la 1\textsuperscript{ere} verticale on voit que cet angle diminue de $\partial\varpi$.
+
+maintenant l'arc $\varpi$ formé sur le second plan vertical \uncertain{demeurera} fixe et l'arc $\varpi-\partial\varpi$ tournera sur la seconde verticale de sorte qu'il y aura un triangle sphérique \struck{a} formé de l'arc $\varpi$ de l'arc $\partial\varpi$ et de l'arc qui mesure l'angle de contingence cherché que nous désignerons par $\partial\psi$; l'angle plan entre l'arc $\varpi$ et l'arc $\varpi-\partial\varpi$ est $\partial\varphi$ ainsi il est aisé de trouver le coté opposé $\partial\psi$.
+\note{« demeurera » : la fin du mot, en bout de ligne, est surchargée. « de l'arc $\partial\varpi$ » : la ligne commence par $\partial\varpi$ ; le sens et la phrase suivante appellent l'arc $\varpi-\partial\varpi$.}
+
+\struck{avec} la formule connue donne l'équation suivante
+\[
+\sin^2\!\left(\tfrac{1}{2}\partial\psi\right) = \sin^2\tfrac{1}{2}\{\varpi-(\varpi-\partial\varpi)\} + \sin\varpi\cdot\sin(\varpi-\partial\varpi)\,\sin^2\tfrac{1}{2}\partial\varphi
+\]
+en négligeant les termes différentiels on aura
+\note{Le début de la ligne est surchargé : « en » repassé à l'encre lourde, puis un mot commencé (« Neg » ?) récrit en « négligeant ».}
+\[
+\partial\psi^2 = \partial\varpi^2+\partial\varphi^2\sin^2\varpi
+\]
+quant à l'angle $\varpi$ il est tel que $\partial\sigma = \partial s\sin\varpi$ et $\partial z = \partial s\cos\varpi$ donc
+\[
+\partial\psi^2 = \partial\varpi^2+\partial\varphi^2\cdot\left(\frac{\partial\sigma}{\partial s}\right)^2
+\]
+et l'on a aussi $\partial\varphi = \left(\dfrac{\partial x}{\partial\sigma}\right)^2\partial\!\left(\dfrac{\partial y}{\partial x}\right)$
+
+on aura donc pour déterminer $\sigma$, $\varphi$, $s$, $\varpi$ et $\psi$ les équations suivantes
+\[ \begin{gathered}
+\partial\sigma^2 = \partial x^2+\partial y^2\\
+\partial\varphi = \frac{\partial x^2}{\partial\sigma^2}\,\partial\!\left(\frac{\partial y}{\partial x}\right)\\
+\partial s^2 = \partial\sigma^2+\partial z^2\\
+\partial\varpi = \frac{\partial\sigma^2}{\partial s^2}\,\partial\!\left(\frac{\partial z}{\partial\sigma}\right)\\
+\partial\psi^2\,\partial s^2 = \partial\varpi^2\,\partial s^2+\partial\varphi^2\,\partial\sigma^2
+\end{gathered} \]
+Si $\rho$ est le rayon de courbure de la ligne proposée on aura $\partial s = \rho\,\partial\psi$ ainsi
+\[
+\rho^2 = \frac{\partial s^4}{\partial\varpi^2\,\partial s^2+\partial\varphi^2\,\partial\sigma^2}
+\]
+dans le triangle sphérique dont on a parlé plus haut l'angle entre $\varpi$ et $\partial\psi$ est l'angle\textsuperscript{m} que fait le plan osculateur avec le p\textsuperscript{er} plan vertical le coté qui lui est opposé est $\varpi-\partial\varpi$ et l'angle $n$ opposé au coté $\varpi$ est celui du plan osculateur avec le second plan vertical. on trouve en calculant le triangle sphérique que
+\[
+\sin m = \frac{\partial\varphi}{\partial\psi}\sin(\varpi-\partial\varpi) \quad\text{et}\quad \sin n = \frac{\partial\varphi}{\partial\psi}\sin\varpi
+\]
+les deux angles ne doivent différer en effet que d'une quantité différentielle.
+\note{La lettre $m$ est écrite au-dessus de « angle » ; « coté » (« au coté $\varpi$ ») est récrit sur un autre mot.}
+
+\page{43}
+\note{En haut à droite, à l'encre : « 3. 30. ». Même titre courant ; suite des vues 41–42.}
+
+\section*{Notes sur les propriétés des lignes courbes}
+
+\marginal{D. il reste à examiner de nouveau le calcul des angles $m$, $n$, $m'$. où il paraît s'être glissé quelque erreur}
+\marginal{R.}
+\note{Les deux notes marginales sont écrites en long dans la marge gauche, la première soulignée et séparée du texte par un trait vertical ; « de » est récrit sur un autre mot. Le « R. » n'est suivi de rien.}
+
+en représentant par $\partial\varpi$ l'accroissement de $\varpi$ lequel accroissement est ici négatif on aura
+\[
+\sin m = \frac{\partial\varphi}{\partial\psi}\sin(\varpi+\partial\varpi) \qquad \sin n = \frac{\partial\varphi}{\partial\psi}\sin\varpi
+\]
+d'un autre coté
+\note{« d'un » est récrit sur un autre mot.}
+\[
+\cos^2 n = 1-\left(\frac{\partial\varphi}{\partial\psi}\right)^2\sin^2\varpi = \frac{\partial\psi^2-\partial\varphi^2\sin^2\varpi}{\partial\psi^2} = \frac{\partial\varpi^2}{\partial\psi^2}
+\]
+ainsi $\cos n = \dfrac{\partial\varpi}{\partial\psi}$ si la valeur de $\partial\varpi$ est négative \struck{et} que l'angle $n$ soit aigu on aura $\cos n = -\dfrac{\partial\varpi}{\partial\psi}$
+\note{Le signe $=$ de « $\cos n =$ » est repassé sur un autre trait.}
+
+maintenant la différence $\sin m - \sin n = \dfrac{\partial\varphi}{\partial\psi}\cos\varpi\,\partial\varpi$
+
+or généralement $\partial(\sin u) = \partial u\cos u$ de sorte que la différence des arcs $m$ et $n$ pourra etre déduite de la différence des sinus et l'on aura
+\[
+m-n = \frac{\partial\varphi}{\partial\psi}\,\frac{\cos\varpi\,\partial\varpi}{\cos m} \quad\text{ou}\quad \frac{\partial\varphi}{\partial\psi}\,\frac{\cos\varpi\,\partial\varpi}{\cos n} \quad\text{ou}\quad \frac{\partial\varphi}{\partial\varpi}\cos\varpi\,\partial\varpi
+\]
+ainsi $n = m-\dfrac{\partial\varphi}{\partial\varpi}\cos\varpi\,\partial\varpi$ ou $n = m\pm\partial\varphi\cos\varpi$
+
+d'un autre coté si l'on veut calculer l'angle que le second plan osculateur avec le second plan vertical il faut différentier la valeur de $\sin m$ ou ou ce qui revient au même à \ill{} réduction différentielle la valeur de $\sin n$ de sorte que l'on a $\partial n\cos n = \dfrac{\partial\varphi}{\partial\psi}\cos\varpi\,\partial\varpi + \sin\varpi\,\partial\!\left(\dfrac{\partial\varphi}{\partial\psi}\right)$ ou
+\[
+\partial n = \frac{\partial\varphi}{\partial\psi}\,\frac{\cos\varpi}{\cos n}\,\partial\varpi + \frac{\sin\varpi}{\cos n}\,\partial\!\left(\frac{\partial\varphi}{\partial\psi}\right)
+\]
+appellant donc $m'$ l'angle $m$ varié on aura $\partial m = \dfrac{\partial\varphi}{\partial\psi}\,\dfrac{\cos\varpi}{\cos n}\,\partial\varpi + \dfrac{\sin\varpi}{\cos n}\,\partial\!\left(\dfrac{\partial\varphi}{\partial\psi}\right)$ comme on suppose ici que l'angle $n$ est aigu et que cet angle est évidemment plus grand que $m$ il suit que l'on
+\[
+n = m+\partial\varphi\cos\varpi \quad\text{et}\quad m' = m-\partial\varphi\cos\varpi+\frac{\sin\varpi}{\sin n}\,\partial\!\left(\frac{\partial\varphi}{\partial\psi}\right)
+\]
+\note{Dans $m'$, le signe devant $\partial\varphi\cos\varpi$ est récrit (un $-$ sur un $+$, semble-t-il) ; le $m'$ lui-même est surchargé. Au dénominateur on lit ici $\sin n$, là où la ligne précédente porte $\cos n$.}
+
+\struck{or $m'-n$ sera l'angle entre \add{les} deux plans osculateurs consécutifs}
+
+\struck{donc cet angle est égal à $\dfrac{\sin\varpi}{\sin n}\,\partial\!\left(\dfrac{\partial\varphi}{\partial\psi}\right)$ \ill{}} ou $\dfrac{\partial\psi}{\partial\varphi}\,\partial\!\left(\dfrac{\partial\varphi}{\partial\psi}\right)$
+\note{Ces deux lignes sont barrées, avec une suite de termes rayés de traits serrés (illisible) ; le dernier membre, « ou … », ne semble pas barré. « les » est écrit au-dessus de la ligne.}
+
+or $m'-n$ sera l'angle entre les deux plans osculateurs consécutifs donc cet angle est égal à \struck{$\dfrac{\sin\varpi}{\sin n}\,\partial\!\left(\dfrac{\partial\varphi}{\partial\psi}\right) - 2\partial\varphi\cos\varpi$}
+\[
+\begin{aligned}
+2\partial\varphi\cos\varpi-\frac{\sin\varpi}{\sin n}\,\partial\!\left(\frac{\partial\varphi}{\partial\psi}\right) &= 2\partial\varphi\cos\varpi-\frac{\partial\psi}{\partial\varphi}\,\partial\!\left(\frac{\partial\varphi}{\partial\psi}\right) = 2\partial\varphi\cos\varpi-\partial\!\left(\frac{\partial\varphi}{\partial\psi}\right)\\
+&= 2\partial\varphi\cos\varpi-\partial l\!\left(\frac{\partial\varphi}{\partial\psi}\right) = 2\partial\varphi\left(\frac{\partial z}{\partial s}\right)-\frac{\partial\psi}{\partial\varphi}\,\partial\!\left(\frac{\partial\varphi}{\partial\psi}\right)
+\end{aligned}
+\]
+\note{Le dernier membre de la première ligne est serré contre le bord : on y lit $\partial(\partial\varphi/\partial\psi)$, sans le $l$ de la ligne suivante. $l$ note le logarithme.}
+appellant donc $\partial u$ l'angle entre deux plans osculateurs on aura
+\[
+\partial u = 2\left(\frac{\partial z}{\partial s}\right)\partial\varphi-\partial l\!\left(\frac{\partial\varphi}{\partial\psi}\right)
+\]
+
+\page{44}
+\note{En haut à droite, à l'encre : « 4 » et, au-dessous, « 31. ». Même titre courant ; suite des vues 41–43. Dans la marge gauche, deux figures : des droites issues d'un même point, numérotées 1, 2, 3, avec des arcs en pointillé et la lettre $\partial\beta$ ; plus bas, un petit triangle curviligne marqué $\partial\beta$ (?). Sous elles, une ligne de marge biffée, illisible.}
+
+\section*{Notes sur les propriétés des lignes courbes}
+
+on peut se proposer un problème plus général. une courbe étant tracée sur le plan développé d'une surface développable il s'agit de trouver la courbe formée par cette trace sur la surface développable elle même
+
+il faudra faire tourner le plan 2 d'une quantité $\partial\beta$ sur la seconde tangente commune au plan 1 on calculera l'angle que fera le coté 2 avec le coté 1 ce sera l'angle de contingence de la courbe
+
+si les deux premières tangentes de la courbe qui engendre la surface développable forment un angle $\partial\alpha$ et si les deux tangentes de la trace forment un angle $\partial\gamma$ il est évident que l'angle $\varpi$ augmentera de $\partial\alpha+\partial\gamma$ \struck{ainsi} on aura un triangle sphérique formé de l'arc \struck{\ill{}} $\varpi+\partial\alpha$ placé dans le prolongement du plan fixe 1, de l'arc $\varpi+\partial\varpi$ ou $\varpi+\partial\alpha+\partial\gamma$ et de l'arc $\partial\psi$ qui mesure l'angle de contingence de la courbe.
+\note{$\varpi+\partial\alpha$ est écrit au-dessus du mot biffé.}
+
+on trouvera comme ci-dessus \struck{$\partial\psi^2 = \partial\varpi^2+\partial\varphi^2\sin^2\varpi$}
+\struck{l'angle aigu formé par le plan des cotés 1 et 2 avec}
+\[
+\sin^2\!\left(\tfrac{1}{2}\partial\psi\right) = \sin^2\tfrac{1}{2}\partial\gamma+\sin^2\!\left(\tfrac{1}{2}\partial\beta\right)\cdot\sin^2\varpi \quad\text{ou}\quad \partial\psi^2 = \partial\gamma^2+\partial\beta^2\sin^2\varpi
+\]
+l'angle aigu $p$ formé par le plan des cotés 1 et 2 avec le plan 1 sera
+\[
+\frac{\partial\beta}{\partial\psi}\sin(\varpi+\partial\alpha+\partial\gamma) = \sin p
+\]
+l'angle aigu $q$ formé par le plan des cotés 1 et 2 avec le plan 2 sera
+\[
+\frac{\partial\beta}{\partial\psi}\sin(\varpi+\partial\alpha) = \sin q
+\]
+\note{Les lettres $p$ et $q$ sont ajoutées au-dessus de « aigu ».}
+on a aussi
+\[
+\cos^2 p = \frac{\partial\psi^2-\partial\beta^2\sin^2(\varpi+\partial\alpha+\partial\gamma)}{\partial\psi^2} = \frac{\partial\gamma^2}{\partial\psi^2} + \text{une quantité différentielle}
+\]
+ainsi en rapportant la position du plan osculateur \struck{au} à celle du plan 1 on trouvera en expression finie $\cos p = \dfrac{\partial\gamma}{\partial\psi}$ et $\sin p = \dfrac{\partial\beta}{\partial\psi}\sin\varpi$. le signe du cosinus est positif \struck{pour} pour désigner l'angle aigu
+\note{« à celle du » est écrit au-dessus de « au » biffé ; le second « pour » est récrit sur le premier.}
+
+la différence $\sin p-\sin q$ étant une quantité différentielle on aura \struck{$\partial p-\partial q$} $p-q = \dfrac{\sin p-\sin q}{\cos p}$ donc
+\[
+p-q = \frac{\dfrac{\partial\beta}{\partial\psi}\{\sin(\varpi+\partial\alpha+\partial\gamma)-\sin(\varpi+\partial\alpha)\}}{\cos p}
+\]
+\note{Dans la première fraction, « $\cos p$ » est serré au-dessus de la ligne suivante, au lieu d'être sous la barre. Un signe est écrit sous le premier $+$ de $\varpi+\partial\alpha+\partial\gamma$ (pour $\pm$ ?).}
+la différence des sinus qui est ici facteur étant une quantité différentielle aura pour l'expression de cette différence le produit de $\partial\gamma$ différence des arcs par le cosinus de l'un des arcs ainsi $p-q = \dfrac{\partial\beta}{\partial\psi}\,\dfrac{\cos\varpi}{\cos p}\,\partial\gamma$ ou mettant pour $\partial\psi\cos p$ sa valeur $\partial\gamma$, $p-q = \cos\varpi\,\partial\beta$
+
+on pourra trouver maintenant l'angle que fait le plan des cotés 2 et 3 avec le plan 2. cet angle n'est autre chose que l'angle $p$ varié. il s'agit donc dans la valeur de $\sin p$ de faire varier les \uncertain{élémens} et l'on voit que l'on pourra se servir de la valeur finie de $\sin p$ puisque la différence \struck{dans} entre les deux résultats ne pourrait etre que différentielle de \uncertain{2\textsuperscript{nd}} ordre.
+\note{« élémens » est coupé au bord du feuillet ; « entre » est écrit au-dessus de « dans » biffé.}
+
+\page{45}
+\note{En haut à droite, à l'encre : « 32. » ; au-dessus de la fin du titre, un chiffre à l'encre, « 5 » (?). En haut à gauche, un signe à l'encre repassé (un « 4 » ?) et un mot court, non déchiffrés. Même titre courant ; suite des vues 41–44.}
+
+\section*{Notes sur les propriétés des lignes courbes}
+
+Soit $p'$ l'angle $p$ varié \add{on} aura
+\[
+p'-p = \frac{\sin p'-\sin p}{\cos p} = \frac{\partial(\sin p)}{\cos p} = \frac{-\partial(\cos p)}{\sin p} = -\partial\!\left(\frac{\partial\gamma}{\partial\psi}\right)\frac{\partial\psi}{\partial\beta}\,\frac{1}{\sin\varpi} \quad\text{donc}
+\]
+\[
+p' = p-\partial\!\left(\frac{\partial\gamma}{\partial\psi}\right)\frac{\quad}{\sin p} \quad\text{et}\quad q = p-\cos\varpi\,\partial\beta
+\]
+\note{Le numérateur de la dernière fraction de $p'$ est surchargé et barré, illisible ; laissé vide ici.}
+\struck{donc} la différence $p'-q$ est l'angle entre le premier plan osculateur et le second. appellant $\partial u$ cet angle on aura $\partial u = \cos\varpi\,\partial\beta-\dfrac{1}{\sin p}\,\partial\!\left(\dfrac{\partial\gamma}{\partial\psi}\right)$ c'est la valeur de l'angle compris entre deux plans osculateurs dans la courbe formée sur la surface développable. on a donc les équations suivantes pour déterminer la nature de la courbe cherchée.
+\note{« entre » est écrit au-dessus de la ligne.}
+
+$\partial\alpha$ étant l'angle de contingence de l'arrete de rebroussement
+
+$\partial\beta$ étant l'angle entre deux plans osculateurs consécutifs sur cette arrete
+
+$\varpi$ l'angle formé par la trace de la courbe demandée et une tangente à l'arrete développée sur le plan
+
+$\partial\gamma$ l'angle de contingence de cette trace de la courbe sur le plan
+
+$\partial\psi$ l'angle de contingence de la courbe à double courbure qui résulte de la trace \struck{on aura $\cos p =$}
+
+$\partial u$ l'angle \struck{entre} entre deux plans osculateurs sur cette même courbe
+
+$p$ l'angle formé par le plan osculateur de la courbe et le plan osculateur de l'arrete \struck{on aura $\operatorname{tang} p$}
+\note{Les deux débuts de phrase biffés (« on aura … ») sont écrits sous la ligne qu'ils précèdent, de la même encre.}
+
+on aura les équations suivantes.
+\[ \begin{gathered}
+\partial\varpi = \partial\alpha+\partial\gamma\\
+\partial\psi^2 = \partial\gamma^2+\partial\beta^2\sin^2\varpi\\
+\cos p = \frac{\partial\gamma}{\partial\psi},\quad \sin p = \frac{\partial\beta}{\partial\psi}\sin\varpi,\quad \operatorname{tang} p = \frac{\partial\beta}{\partial\gamma}\sin\varpi\\
+\partial u = \cos\varpi\,\partial\beta-\frac{1}{\sin p}\cdot\partial\!\left(\frac{\partial\gamma}{\partial\psi}\right) = \partial p+\cos\varpi\,\partial\beta
+\end{gathered} \]
+\note{$\partial\varpi = \partial\alpha+\partial\gamma$ est ajouté en petit entre la ligne d'annonce et la suivante.}
+elles serviront à trouver dans tous les cas la nature de la courbe cherchée
+
+supposons que la surface développable soit cylindrique. on aura $\partial\alpha = 0$ $\partial\varpi = \partial\gamma$ et si la courbe tracée sur le cylindre développé est la \struck{projection sur le plan des $x$ et $y$} trace d'une courbe à double courbure sur le plan du cylindre parallèle au $z$ on aura $\partial\sigma = \partial s\sin\varpi$ $\partial z = \partial s\cos\varpi$ l'angle $p$ sera l'angle du plan osculateur avec le plan vertical. $\partial\psi$ sera l'angle de contingence de la courbe $\partial\beta$ sera l'angle de contingence de la projection et égal à la quantité que l'on a appellée plus haut $\partial\varphi$. $\partial u$ sera l'angle entre deux plans osculateurs de la courbe et l'on aura les équations suivantes
+\note{La partie biffée est lue sous la rature, avec doute.}
+
+\struck{$\partial\sigma^2 = \partial x^2+\partial y^2$}
+
+\struck{$\partial\varphi = \dfrac{\partial x^2}{\partial\sigma^2}\,\partial\!\left(\dfrac{\partial y}{\partial x}\right)$}
+
+\struck{$\partial s$}
+
+\[
+\begin{array}{l|l|l}
+\partial y = \partial s\sin\varphi & \partial\sigma^2 = \partial x^2+\partial y^2 & \partial\varpi = \dfrac{\partial\sigma^2}{\partial s^2}\,\partial\!\left(\dfrac{\partial z}{\partial\sigma}\right)\\[2ex]
+\partial x = \partial s\cos\varphi & \partial s^2 = \partial\sigma^2+\partial z^2 & \partial\psi^2 = \partial\varpi^2+\partial\varphi^2\sin^2\varpi\\[2ex]
+\partial\sigma = \partial s\sin\varpi & \dfrac{\partial y}{\partial x} = \operatorname{tang}\varphi & \cos p = \dfrac{\partial\varpi}{\partial\psi},\ \sin p = \dfrac{\partial\varphi}{\partial\psi}\sin\varpi\\[2ex]
+\partial z = \partial s\cos\varpi & \partial\varphi = \dfrac{\partial x^2}{\partial\sigma^2}\,\partial\!\left(\dfrac{\partial y}{\partial x}\right) & \partial u = \partial p+\cos\varpi\,\partial\varphi\\[2ex]
+ & \dfrac{\partial\sigma}{\partial z} = \operatorname{tang}\varpi &
+\end{array}
+\]
+\note{Les trois colonnes sont séparées par des traits verticaux ; la première est sous un trait horizontal. Dans la première colonne, $\partial y = \partial s\sin\varphi$ et $\partial x = \partial s\cos\varphi$ portent $\partial s$ là où la seconde colonne appelle $\partial\sigma$ ; laissé tel quel. Dans $\cos p$, le numérateur est récrit ($\partial\varpi$ sur un autre signe) ; le $\sigma$ de $\partial\sigma/\partial z$ est repassé. Après $\partial u = \ldots$, une lettre isolée, « e » (?).}
+
+\page{46}
+\note{La vue est photographiée tête-bêche : le feuillet se lit retourné de 180°. Une page de calculs sans titre, d’une main qui paraît la même que celle des vues 41–45. En bas à droite du feuillet ainsi retourné (en haut à gauche de la vue), à l'encre : « 33 », qui continue la série 28–32 des vues 41–45. En haut à droite, au crayon, d'une autre main, plus tardive : « Calculs relatifs à la recherche des séries trigonométriques. » Sous cette note, à l'encre, un début de ligne souligné : « $b(13^2-3^2b$ ».}
+
+\[
+\begin{array}{l}
+a+b+c+d+e+f+g = 1\\a+3^{2}b+5^{2}c+7^{2}d+9^{2}e+11^{2}f+13^{2}g = 0\\a+3^{4}b+5^{4}c+7^{4}d+9^{4}e+11^{4}f+13^{4}g = 0\\a+3^{6}b+5^{6}c+7^{6}d+9^{6}e+11^{6}f+13^{6}g = 0\\a+3^{8}b+5^{8}c+7^{8}d+9^{8}e+11^{8}f+13^{8}g = 0\\a+3^{10}b+5^{10}c+7^{10}d+9^{10}e+11^{10}f+13^{10}g = 0\\a+3^{12}b+5^{12}c+7^{12}d+9^{12}e+11^{12}f+13^{12}g = 0
+\end{array}
+\]
+\note{Dans la deuxième ligne, l'exposant de $5^{2}c$ est récrit.}
+
+\[
+\begin{array}{l}
+a(13^2-1)+b(13^2-3^2)+c(13^2-5^2)+d(13^2-7^2)+e(13^2-9^2+f(13^2-11^2) = 13^2.\\a(13^2-1)+3^{2}b(13^2-3^2)+5^{2}c(13^2-5^2)+7^{2}d(13^2-7^2)+9^{2}e(13^2-9^2)+11^{2}f(13^2-11^2) = 0\\a(13^2-1)+3^{4}b(13^2-3^2)+5^{4}c(13^2-5^2)+7^{4}d(13^2-7^2)+9^{4}e(13^2-9^2)+11^{4}f(13^2-11^2) = 0\\a(13^2-1)+3^{6}b(13^2-3^2)+5^{6}c(13^2-5^2)+7^{6}d(13^2-7^2)+9^{6}e(13^2-9^2)+11^{6}f(13^2-11^2) = 0\\a(13^2-1)+3^{8}b(13^2-3^2)+5^{8}c(13^2-5^2)+7^{8}d(13^2-7^2)+9^{8}e(13^2-9^2)+11^{8}f(13^2-11^2) = 0\\a(13^2-1)+3^{10}b(13^2-3^2)+5^{10}c(13^2-5^2)+7^{10}d(13^2-7^2)+9^{10}e(13^2-9^2)+11^{10}f(13^2-11^2) = 0
+\end{array}
+\]
+\note{Ce second groupe est séparé du premier par un trait. Dans la première ligne, la parenthèse de $e(13^2-9^2$ n'est pas fermée. Dans la troisième, les exposants de $3^{4}b$ et de $5^{4}c$ sont récrits, et celui de $11^{4}f$ est repassé ; dans la quatrième, celui de $5^{6}c$ et celui de $11^{6}f$ le sont aussi. Le $5$ est souvent tracé comme un $9$ (« $9^{8}c(13^2-9^2)$ » pour $5^{8}c(13^2-5^2)$ dans la cinquième ligne) ; on le rend par $5$ là où la suite des lignes l'exige.}
+
+\[
+\begin{array}{l}
+a(13^2-1)(11^2-1)+b(13^2-3^2)(11^2-3^2)+c(13^2-5^2)(11^2-5^2+d(13^2-7^2)(11^2-7^2)+e(13^2-9^2(11^2-9^2) = 13^2.\,11^2\\a(13^2-1)(11^2-1)+3^{2}b(13^2-3^2)(11^2-3^2)+5^{2}c(13^2-5^2)(11^2-5^2)+7^{2}d(13^2-7^2)(11^2-7^2)+9^{2}e(13^2-9^2)(11^2-9^2) = 0\\a(13^2-1)(11^2-1)+3^{4}b(13^2-3^2)(11^2-3^2)+5^{4}c(13^2-5^2)(11^2-5^2)+7^{4}d(13^2-7^2)(11^2-7^2)+9^{4}e(13^2-9^2)(11^2-9^2) = 0\\a(13^2-1)(11^2-1)+3^{6}b(13^2-3^2)(11^2-3^2)+5^{6}c(13^2-5^2)(11^2-5^2)+7^{6}d(13^2-7^2)(11^2-7^2)+9^{6}e(13^2-9^2)(11^2-9^2) = 0\\a(13^2-1)(11^2-1)+3^{8}b(13^2-3^2)(11^2-3^2)+5^{8}c(13^2-5^2)(11^2-5^2)+7^{8}d(13^2-7^2)(11^2-7^2)+9^{8}e(13^2-9^2)(11^2-9^2) = 0
+\end{array}
+\]
+\note{Troisième groupe, séparé du second par un trait. Dans la première ligne, deux parenthèses ne sont pas fermées ($(11^2-5^2$ et $(13^2-9^2$), comme on les transcrit.}
+
+\marginal{en décomposant chacun des facteurs qui se trouvent au dénom. les valeurs deviendront $a =$ \&c.}
+\note{Écrit en long dans la marge gauche du feuillet retourné.}
+
+\[
+\frac{\varpi'}{4\sqrt{\frac{1}{2}}} \qquad \frac{\varpi'\sqrt{2}}{4} \qquad \frac{\varpi'}{2\sqrt{2}}
+\]
+\note{Ces trois expressions sont isolées dans le coin inférieur droit du feuillet retourné ; la lettre est un $\varpi$ (ou un $\omega$) accentué.}
+
+\page{47}
+\note{En haut à droite, à l'encre : « 34. ». Page de calculs, sans titre. En haut, à côté du nombre, un cercle traversé d'un diamètre et un long paraphe (essai de plume ?). À droite de la page, quatre cercles : le premier, traversé de deux diamètres perpendiculaires, porte sur sa circonférence des marques numérotées 1, 3, 5, 7, 9, 11, 13, 15 ; le deuxième, coupé d'un diamètre et de cordes verticales, des marques numérotées 1, 3, 5, 7, 9, 11 (et 15 ?) ; le troisième, des marques non numérotées, deux d'entre elles marquées $u$ ; plus bas, un arc avec une marque. La moitié inférieure gauche de la page est écrite en travers (tournée d'un quart de tour) ; on la donne après le reste.}
+
+\struck{$\dfrac{\varpi}{4} = \cos$ \ill{}}
+\[
+\frac{\varpi}{4} = \cos u-\frac{1}{3}\cos 3u+\frac{1}{5}\cos 5u-\frac{1}{7}\cos 7u+\frac{1}{9}\cos 9u-\frac{1}{11}\cos 11u+\frac{1}{13}\cos 13u-\frac{1}{13}\cos 15u+\cdots
+\]
+\note{Les signes devant $\frac{1}{7}$ et $\frac{1}{11}$ sont des pâtés d'encre, lus $-$ par la suite des signes ; devant $\frac{1}{13}\cos 13u$, un signe biffé, puis $+$. Le dernier terme porte $\frac{1}{13}$ devant $\cos 15u$, comme écrit. Le $5$ est tracé comme un $3$ dans « $\frac{1}{5}\cos 5u$ » ici et plus bas.}
+\[
+0 = \sin u-\sin 3u+\sin 5u-\sin 7u+\sin 9u
+\]
+\[
+0 = \text{const}-\left(\cos u-\frac{1}{3}\cos 3u+\frac{1}{5}\cos 5u-\frac{1}{7}\cos 7u+\cdots\right)
+\]
+\struck{\ill{}} $= u = 0$
+\[
+0 = \text{const}-\left(1-\frac{1}{3}+\frac{1}{5}-\frac{1}{7}+\cdots\right)
+\]
+\[
+\text{const} = \frac{\varpi}{4}
+\]
+\[
+\frac{\varpi}{4} = \cos u-\frac{1}{3}\cos 3u+\frac{1}{5}\cos 5u-\frac{1}{7}\cos 7u+\cdots
+\]
+\[
+\sin u-\frac{1}{3^2}\sin 3u+\frac{1}{5^2}\,s
+\]
+\note{Ligne laissée inachevée.}
+\[
+0 = \sin u-\sin 3u+\sin 5u-\sin 7u+\sin 9u-\cdots
+\]
+
+\note{Au milieu de la page, en petit :}
+
+\struck{$u+2u\cdot n = \varpi$}
+\[
+\frac{1}{2}\varpi = u\cdot n+\frac{1}{2}u \qquad u+2u\cdot n = \varpi
+\]
+\note{Sous ces lignes, deux autres égalités en $\varpi$ sont biffées (« $nu = \varpi$ » pour la seconde ?) ; la première ligne biffée l'est d'un trait ondulé.}
+
+\note{Partie écrite en travers, en bas à gauche de la page :}
+\[
+a = a = \frac{4}{\varpi}
+\]
+\[
+\begin{array}{l}
+a\dfrac{3}{1}+b = 0\\[1.5ex]
+a\cdot\dfrac{4\cdot5}{1\cdot2}+b\cdot3^2\cdot\dfrac{5}{1}+c = 0\\[1.5ex]
+a\cdot\dfrac{5\cdot6\cdot7}{1\cdot2\cdot3}+b\,3^4\cdot\dfrac{6\cdot7}{1\cdot2}+c\,5^2\cdot\dfrac{7}{1}+d = 0\\[1.5ex]
+a\dfrac{6\cdot7\cdot8\cdot9}{1\cdot2\cdot3\cdot4}+b\,3^6\cdot\dfrac{7\cdot8\cdot9}{1\cdot2\cdot3}+c\,5^4\cdot\dfrac{8\cdot9}{1\cdot2}+d\,7^2\cdot\dfrac{9}{1}+e = 0\\[1.5ex]
+a\dfrac{7\cdot8\cdot9\cdot10\cdot11}{1\cdot2\cdot3\cdot4\cdot5}+b\,3^8\cdot\dfrac{8\cdot9\cdot10\cdot11}{1\cdot2\cdot3\cdot4}+c\,5^6\,\dfrac{9\cdot10\cdot11}{1\cdot2\cdot3}+d\,7^4\cdot\dfrac{10\cdot11}{1\cdot2}+e\,9^2\cdot\dfrac{11}{1}+f = 0
+\end{array}
+\]
+\note{Trait de séparation sous ces lignes.}
+\[
+\frac{b}{3^2}\cdot\ \frac{c}{5^4}\quad\frac{d}{7^6}\quad\frac{e}{9^8}\quad\frac{f}{11^{10}}
+\]
+\[
+\begin{array}{rclllll}
+-35 & & a = a & & :1 & = & a\\
+-1701 & & b = -3a & & :3^2 & = & \dfrac{a}{3}\\
+-175 & & c = 125a & & :5^4 & = & \dfrac{a}{5}\\
+ & & d = -16807a & & :7^6 & = & \dfrac{a}{7}
+\end{array}
+\]
+\note{Dans la colonne de gauche, après $-35$ et $-1701$, deux signes surchargés, illisibles. Sous $d = -16807a$, trois points en colonne. Les quotients de la dernière colonne sont écrits sans signe.}
+\[
+\begin{array}{l}
+3a+b = 0\\
+10a+45b+c = 0\\
+35a+1701b+175c+d = 0\\
+126a+61236b+22500c+441d+e = 0
+\end{array}
+\]
+
+\page{49}
+\note{Feuillet photographié en largeur, lu tel quel. Aucun nombre lisible sur cette page. En haut de la vue, hors du feuillet, le bord d'un autre feuillet laisse voir quelques signes (« $b = 9$ » ?). Page de calculs sans titre ; elle suit les calculs de coefficients de la vue 47 (les mêmes facteurs $3^2\cdot\frac{5}{1}$, $5^2\cdot\frac{7}{1}$, …). Tableau à colonnes séparées par des traits verticaux.}
+
+\[
+\begin{array}{ll|l|l|l|l}
+m_1 & 1\cdot\dfrac{3}{1} & & & & \\[2ex]
+m_2 & 3^2\cdot\dfrac{5}{1} & n_2\ 1^4\cdot\dfrac{4\cdot5}{1\cdot2} & & & \\[2ex]
+m_3 & 5^2\cdot\dfrac{7}{1} & n_3\ 3^4\,\dfrac{6\cdot7}{1\cdot2} & p_3\ \cdot^6\,\dfrac{5\cdot6\cdot7}{1\cdot2\cdot3} & & \\[2ex]
+m_4 & 7^2\cdot\dfrac{9}{1} & n_4\ 5^4\cdot\dfrac{8\cdot9}{1\cdot2} & p_4\ 3^6\cdot\dfrac{7\cdot8\cdot9}{1\cdot2\cdot3} & {}^8\cdot\dfrac{6\cdot7\cdot8\cdot9}{1\cdot2\cdot3\cdot4} & \\[2ex]
+m_5 & 9^2\cdot\dfrac{11}{1} & n_5\ 7^4\cdot\dfrac{10\cdot11}{1\cdot2} & p_5\ 5^6\cdot\dfrac{9\cdot10\cdot11}{1\cdot2\cdot3} & q_5\ 3^8\,\dfrac{8\cdot9\cdot10\cdot11}{1\cdot2\cdot3\cdot4} & r_5\ 1^{10}\cdot\dfrac{7\cdot8\cdot9\cdot10\cdot11}{1\cdot2\cdot3\cdot4\cdot5}\\
+\vdots & & & & 9 & 3^{10}\cdot\dfrac{9\cdot10\cdot11\cdot12\cdot13}{1\cdot2\cdot3\cdot4\cdot5}
+\end{array}
+\]
+\note{Le haut de la ligne $m_1$ est rogné par le bord du feuillet. En $p_3$, la base de la puissance est surchargée (on attend $1^6$) ; en $q_4$, la lettre et la base sont couvertes d'un pâté (on attend $q_4\ 1^8$). En $n_5$, le 7 est récrit sur un autre chiffre. L'indice de $r_5$ ressemble à un 7. Le « 9 » isolé de la dernière ligne et le terme $3^{10}\cdots$ sont sous un trait qui ferme les deux dernières colonnes ; dans le numérateur, le 13 est repassé.}
+
+\[
+\begin{array}{l}
+a = a\\
+b = m_1a\\
+c = m_2b+n_2a\\
+d = m_3c+n_3b+p_3a\\
+e = m_4d+n_4c+p_4b+q_4c\\
+e = m_5e+n_5d+p_5c+q_5d+r_5e\\
+-\ -\ -\ -\ -\ -\ -\ -\ -\ -\ -
+\end{array}
+\qquad
+\begin{array}{l}
+\dfrac{3}{1}\cdot\dfrac{4\cdot5}{2\cdot3}\cdot\dfrac{6\cdot7}{3\cdot4}\cdot\dfrac{8\cdot9}{4\cdot5}\ \dfrac{10\cdot11}{5\cdot6}\\[2ex]
+\hline\\[-1ex]
+\dfrac{3^2\,5}{1}\cdot\dfrac{3^2\cdot6\cdot7}{2\cdot3}\cdot\dfrac{3^2\cdot8\cdot9}{3\cdot5}\cdot\dfrac{3^2\cdot10\cdot11}{4\cdot7}
+\end{array}
+\]
+\note{Dans la colonne de gauche, $m_1$ et $m_5$ sont récrits ; les deux dernières lignes portent $q_4c$ et $q_5d$, $r_5e$ là où la suite appelle $a$, $b$, $a$, et la dernière commence par $e$ là où l'on attend $f$ : transcrit tel quel. À droite, une petite fraction $\frac{3}{1}$ est écrite au-dessus de $\frac{4\cdot5}{2\cdot3}$, dont le numérateur est surchargé. Les dénominateurs de la seconde ligne de droite sont lus avec doute.}
+
+\note{Sous un trait, deux colonnes :}
+\[
+\begin{array}{l}
+a = \ill{}\\
+b = m_1\,\ill{}\\
+c = m_2\cdot m_1\,\ill{}+n_2\,\ill{}\\
+d = m_3m_2m_1\,\ill{}+m_3n_2
+\end{array}
+\qquad
+\begin{array}{l}
+a = 1\\
+b = m_1\\
+c = m_2m_1+1\\
+d = m_3m_2m_1+n_3m_1+m_3+p_3\\
+e = m_4m_3m_2m_1+m_4n_3m_1+n_4m_2m_1+m_4m_3+m_4p_3+p_4m_1+n_4+q_4
+\end{array}
+\]
+\note{Dans la colonne de gauche, la lettre $a$ a partout été couverte d'un pâté d'encre (« $a = 4$ » ? à la première ligne). Dans $e$, le dernier facteur de $m_4n_3m_1$ est surchargé.}
+
+\[
+1\ 2\ 3\ 4\ 5\ 6\ 7\ 8\ 9\ 10\ 11\ 12\ 13\ 14\ 15\ 17\ 17\ 18\ 19\ 20\ 21\ 22\ 23\ 24\ 25\ 26\ 27\ 28\ 29\ 30\ 31\ 32\ 33
+\]
+\note{Ligne de nombres de 1 à 33 au bas du calcul ; le seizième est écrit comme le dix-septième (« 17 17 »). Un pâté au-dessus du 6.}
+
+\page{50}
+\note{Feuillet photographié en largeur. Dans le coin inférieur droit, écrit en travers, à l'encre : « 36 » (même série que « 35 » à la vue 48) ; le feuillet est donc lu ici tourné d'un quart de tour par rapport à la numérotation. Page de calculs sans titre, en plusieurs zones séparées par des traits ; on les donne de haut en bas, la colonne de gauche d'abord. Des traces pâles de l'écriture du verso transparaissent au milieu du bas de la page (fractions en $\sqrt{3}$, $\beta$) ; elles ne sont pas transcrites.}
+
+\[
+\begin{array}{l}
+-\dfrac{h}{k} = q\\[1.5ex]
+m_1-m_2 = qm_1\\
+m_2 = m_1(1-q)\\
+m_2-m_3 = qm_2+m_1-m_2\\
+m_3 = -m_1+\overline{2-q}\,m_2\\
+m_3-m_4 = qm_3+m_2-m_3\\
+m_4 = \overline{2-q}\,m_3-m_2\\
+m_4-m_5 = qm_4+m_3-m_4\\
+m_5 = \overline{2-q}\,m_4-m_3
+\end{array}
+\]
+\note{Le premier $m_1$ est récrit ; un pâté après le dernier $m_3$. En haut, au milieu de la page, isolés : « $m_1$ \quad $m_2$ » et « $q+2$ \quad $-1$ ».}
+
+\note{Au milieu, dans un cadre, une suite de multiplications, après une première ligne biffée (« $q^2+$ \ill{} ») et un « 2 » isolé :}
+\[
+\begin{array}{r}
+q^2+3q+1\\
+q+2\\
+\hline
+q^3+3q^2+q\\
++2q^2+6q+2\\
+\hline
+q^3+5q^2+7q+2\\
+q+1\\
+\hline
+q^3+5q^2+6q+1\\
+q+2\\
+\hline
+q^4+7q^3+16q^2+13q+2\\
+q^2+3q+1\\
+\hline
+q^4+7q^3+15q^2+10q+1
+\end{array}
+\]
+\note{Dans l'avant-dernier produit, le 7, le 16 et le 13 sont récrits sur d'autres chiffres ; le 15 de la dernière ligne est repassé. Les opérations (soustraction de $q+1$, de $q^2+3q+1$) ne sont pas écrites, seulement les termes.}
+
+\note{Sous un trait, à gauche :}
+\[
+\begin{array}{l}
+m_n = a\cos nk+b\sin nk\\
+m_{n+1} = \qquad \struck{\cos}\qquad m\\
+\phantom{m_{n+1}} = a\cos(nk+k)+b\sin(nk+k)\\
+m_{n+2} = a\cos(nk+2k)+b\sin(nk+2k)\\
+\cos(nk+2k) = \overline{q+2}\,\cos(nk+k)-\cos nk\\
+\sin(nk+2k) = \overline{q+2}\,\sin(nk+k)-\sin nk\\
+\sin(nk)\cos 2k+\cos nk\sin 2k = q\sin nk\cos k+q\cos nk\sin k-\sin nk
+\end{array}
+\]
+\note{La ligne $m_{n+1} =$ est laissée vide, avec un mot biffé (« cos » ?) et un « m » isolé plus loin. Dans la dernière ligne, le signe après $\cos 2k$ est récrit ; un petit $2$ est écrit au-dessus de $\sin k$, et un signe au-dessus du second $+$.}
+
+\struck{$\sin nk\cos k\sin k$}
+\[
+\begin{array}{l}
+\cos k^2-\sin k^2 \qquad \sin nk\\
+1-2\sin k^2\\
+\sin nk
+\end{array}
+\]
+\note{Devant $\cos k^2$, un signe surchargé (« 2 » ?).}
+
+\note{Colonne de droite, séparée par un trait vertical :}
+\[
+\begin{array}{l}
+m_1\quad m_2\quad m_3\cdots m_n\quad m_{n+1}\quad m_{n+2}\\[1ex]
+m_{n+2} = (m_{n+1})\,\overline{q+2}-m_n\\
+m_n = ae^{kn}+be^{hn}\\
+m_{n+1} = ae^{kn}\cdot e^{k}+be^{hn}\cdot e^{h}\\
+m_{n+2} = ae^{kn}e^{2k}+be^{hn}e^{2h}\\
+e^{2k} = \overline{q+2}\,e^{k}-1\\
+e^{k} = u\\
+u^2 = \overline{q+2}\cdot u-1\\
+u^2-\overline{q+2}\cdot u = -1\\
+u = 1+\tfrac{1}{2}q\pm\sqrt{q+\tfrac{1}{4}q^2}\\
+2u = \overline{q+2}\pm\sqrt{q^2+4q}
+\end{array}
+\]
+\note{L'exposant de $e^{kn}$ (première ligne) est récrit ; un gros pâté après $be^{hn}$. Le $a$ de $ae^{2k}$ est surchargé.}
+
+\struck{$m_n = a\left(\overline{q+2+\sqrt{q^2+4q}}\right)^{2n}+b\left(\overline{q+2-\sqrt{q^2+4q}}\right)^{2n}$}
+\note{Ligne barrée de traits obliques, lue sous la rature avec doute ; suivie d'une ligne de points.}
+
+\[
+\begin{array}{l}
+m_n = au^n+bs^n\\
+\left\{\begin{array}{l} u^2-\overline{q+2}\,u+1 = 0\\ s^2-\overline{q+2}\,s+1 = 0\end{array}\right.
+\end{array}
+\]
+\[
+\begin{array}{l}
+au+bs = m_1\\
+au^2+bs^2 = m_2\\
+au^2+bus = m_1u\\
+b(us-s^2) = m_1u-m_2\\
+aus+bs^2 = m_1s\\
+a(us-u^2) = m_1s-m_2
+\end{array}
+\qquad
+\begin{array}{l}
+a = \dfrac{m_1s-m_2}{us-s^2}\\[3ex]
+b = \dfrac{m_1u-m_2}{us-s^2}
+\end{array}
+\]
+\note{Le dénominateur de $a$ porte $us-s^2$, comme celui de $b$, alors que la ligne $a(us-u^2)$ appelle $us-u^2$ ; laissé tel quel.}
+
+\struck{\ill{}} \struck{\ill{}}
+\[
+\begin{array}{l}
+u = h(\cos k+\sin k\sqrt{-1})\\
+s = h(\cos k-\sin k\sqrt{-1})
+\end{array}
+\]
+\[
+\begin{array}{l}
+m_n = ah^n(\cos nk+\sin nk\sqrt{-1})+bh^n(\cos nk-\sin nk\sqrt{-1})\\
+m_1 = ah(\cos k+\sin k\sqrt{-1})+bh(\cos k-\sin k\sqrt{-1})\\
+m_2 = ah^2(\cos 2k+\sin 2k\sqrt{-1})+bh^2(\cos 2k-\sin 2k\sqrt{-1})
+\end{array}
+\]
+\[
+\begin{array}{l}
+us = h^2\\
+s^2 = h^2(\cos 2k-\sin 2k\sqrt{-1})\\
+\struck{m_1s\ \ill{}\ h^2}\\
+m_1s = m_1h(\cos k-\sin k\sqrt{-1})\\
+m_n = \dfrac{(m_1s-m_2)u^n+(m_1u-m_2)s^n}{us-s^2}
+\end{array}
+\qquad
+a = \frac{m_1h(\cos k-\sin k\sqrt{-1})-m_2}{h^2-h^2(\cos 2k-\sin 2k\sqrt{-1})}
+\]
+\note{Dans la dernière expression de $m_n$, l'indice est écrit $h$ au lieu de $n$, et le $s^2$ du dénominateur est surchargé. Dans la marge de ces lignes, un pâté et des signes $+$ isolés.}
+
+\struck{$m_n = h^n\ \ill{}\ (\cos z+\sin z\sqrt{-1})+\cos z-\sin\ \ill{}\ (\cos u+\sin u\sqrt{-1})$}
+\note{Deux lignes biffées d'un grand trait en boucle ; le début est couvert d'un pâté.}
+\[
+\begin{array}{l}
+\cos nu\,(\cos z\pm\sin z\sqrt{-1})+\sin nu\sqrt{-1}\,(\cos z-\sin z\sqrt{-1})\\
+\cos nu\sin z\sqrt{-1}+\cos z\sin nu\sqrt{-1}
+\end{array}
+\]
+\note{Dans la première ligne, $\cos z$ est surchargé et le signe devant $\sin z$ est récrit ($\pm$ ?) ; dans la parenthèse de droite, les deux $z$ sont couverts de pâtés.}
+
+\[
+\begin{array}{l}
+m_n = h^n(a+b)\cos nk+h^n(a-b)\sin nk\sqrt{-1}\\
+m_n = h^n\{A\cos nk+B\sin nk\sqrt{-1}\}\\
+m_{n+1} = h^nh\,(A\cos(nk+k)+B\sin(nk+k)\sqrt{-1})\\
+m_{n+2} = h^nh^2\,(A\cos nk+2k)+B\sin nk+2k\sqrt{-1})
+\end{array}
+\]
+\note{Une accolade verticale réunit les lignes de $m_n$. Au-dessous, isolés : « $h^2A\cos$ » et « $a+b$ ».}
+
+\page{51}
+\note{Verso de la feuille numérotée « 36 » (vue 50). La plus grande partie de l'écriture visible est le transfert en miroir des calculs de la vue 50 ; elle n'est pas transcrite. L'encre propre à cette page est écrite en travers : lue après rotation d'un quart de tour. Aucun numéro sur cette page.}
+
+\[ \cos.\frac{\varpi}{n} = 1 - \frac{\varpi^2}{2.n^2} + \frac{\varpi^4}{1.2.3.4\,n^4} - \&c \]
+
+\[ \sin \text{v}\,\frac{\varpi}{n} = 1 - \cos \frac{\varpi}{n} = \frac{\varpi^2}{2n^2} - \frac{\varpi^4}{1.2.3.4\,n^4} + \&c \]
+\note{« sin v » : sinus verse. Une tache d'encre couvre le signe entre les deux fractions.}
+
+\[ 2n^2 k\theta \]
+
+\[ k\varpi^2 \struck{- \frac{k\varpi^4}{3.4\,n^2}} \quad \&c \]
+
+\[ e^{-k\varpi^2} \qquad e^{-k\theta\varpi^2} \qquad e^{-kt\varpi^2} \]
+
+\[ \uncertain{\alpha} + \alpha^{\ill{}} + \alpha^{9} + \alpha^{4^2} \]
+\[ \alpha + \alpha^{4} + \alpha^{9} \ill{} \alpha^{16} + \alpha^{25} \]
+\note{La lettre répétée de ces deux lignes est lue \(\alpha\) sous réserve ; deux exposants et un signe sont cachés par des taches.}
+
+\note{Au bas de la page (dans le sens de la lecture), une figure : sur une ordonnée graduée, un faisceau de courbes exponentielles issues d'un même point, avec les légendes « $y =$ », « $\frac{\partial y}{\partial x}$ » ; au-dessous, « $\frac{\partial^2 y}{\partial x^2}\,\varphi x =$ » \ill{}. Au bord, quelques lignes isolées « $c = $ », « $a - $ », « $b - $ », en partie tachées, et un bloc encadré de sommes en $p$ écrit dans l'autre sens, non lu.}
+
+\page{52}
+\note{Feuille photographiée de travers : l'encre propre se lit après rotation d'un quart de tour. Dans l'angle (bas à gauche dans le sens de la lecture), le numéro à l'encre « 37. », qui continue la série de la vue 50 (« 36 »). La plupart des lignes visibles, pâles et inversées, sont le transfert en miroir des calculs de la vue 53 ; elles ne sont pas transcrites.}
+
+\[ \sin 4u - \sin 3u = \sin 3u - \sin 2u \]
+\[ u = 0 \]
+
+\note{Figures : plusieurs cercles divisés, aux points marqués $u$, $2u$, $3u$, $4u$ (sur l'un d'eux les chiffres 1, 2, 3, 4), avec diamètres et cordes ; deux autres cercles plus bas sur la page, sans légende lisible.}
+
+\[ 2\cos u = 1 \qquad 2\cos u = -1 \]
+\[ u = 0. \qquad u = 60^{\circ}. \qquad u = 120^{\circ}. \]
+
+\[ \struck{\ill{}} \]
+\[ \sin nu = 0 \]
+\[ \frac{1}{3} \qquad \frac{1}{6} \]
+\[ nu = 0 \qquad nu = 2\varpi \qquad nu = 4\varpi \]
+
+\[ \sin 7u - \sin 6u = \sin 6u - \sin \uncertain{5}u \]
+\note{Le dernier chiffre est surchargé.}
+
+\page{53}
+\note{Feuille en largeur, sans numéro. Les cercles divisés et les lignes pâles écrites en travers sont le transfert en miroir de l'encre de la vue 52 (feuille « 37 ») ; ils ne sont pas transcrits. Au-dessus de la page, une bande d'une autre feuille montée sur onglet porte quelques lignes renversées (« $D = A$ », « $C = 3B$ »\,…), qui appartiennent à une autre vue. La page est partagée en colonnes par des traits ; on suit les colonnes de gauche à droite.}
+
+\[ \begin{array}{ccccccc} \ill{} & 2 & 3 & 4 & 5 & 6 & \\ a & b & c & d & e & f & g \end{array} \]
+\note{Le premier chiffre, au-dessus de $a$, est sous une tache.}
+
+\[ c = \ill{}\,b - a \qquad c = 2b\cos u - a \]
+\[ d = \ill{}\,c - b \]
+\[ \&c \]
+\note{Le facteur de $b$ et de $c$ est couvert d'encre dans les deux lignes ; d'après la ligne voisine, peut-être $r$.}
+
+\[ P_m = p\varpi^m + q\varpi'^m \qquad P_m = h^m\left(p\,e^{mk\sqrt{-1}} + q\,e^{-mk\sqrt{-1}}\right) \]
+\[ P_{m+1} = p\varpi\varpi^m + q\varpi'\varpi'^m \qquad p = f e^{g\sqrt{-1}} \]
+\[ P_{m+2} = p\varpi^2\varpi^m + q\varpi'^2\varpi'^m \qquad q = f e^{-g\sqrt{-1}} \]
+\[ P_m = h^m f\left(e^{(mk+g)\sqrt{-1}} + e^{-(mk+g)\sqrt{-1}}\right) \]
+\[ \varpi^2 = r\varpi - 1 \qquad e^{z\sqrt{-1}} + e^{-z\sqrt{-1}} = 2\cos z \]
+\[ \varpi^2 \ill{}\, r\varpi + 1 = 0 \]
+\[ \varpi = h e^{k\sqrt{-1}} \qquad P_m = 2h^m f \cos(mk+g) \]
+\note{La lettre accentuée $\varpi'$ est lue d'après le sens ; sur la feuille, les deux racines ne se distinguent pas nettement.}
+
+\[ P_m = d h^m \cos(mk+e) \]
+\[ r = 2\cos u \qquad \varpi^2 - 2\cos u + 1 = 0 \]
+\[ \varpi = \cos u + \sin u\sqrt{-1} = e^{u\sqrt{-1}} \]
+
+\[ P_m = d\cos(mu+e) \quad\Big|\quad \struck{\ill{}} \]
+\[ P_1 = a = d\cos(u+e) \qquad a = d\cos e \]
+\[ P_2 = b = d\cos(2u+e) \qquad b = d\cos(u+e) \]
+
+\[ \frac{b}{a} = \struck{\frac{\cos(u+e)}{\cos e} = \frac{\sin u\cos e + \sin e\cos u}{\cos e}} \]
+\[ \struck{\frac{b}{a} = \sin u + \text{tang}\,e\cos u.} \]
+
+\[ \frac{A\cos mu\sin B + A\cos e\sin mu}{\quad} \]
+\[ P = A\cos mu + B\sin mu \]
+\[ A = a \]
+\[ A\cos 2u + B\sin 2u = b \qquad \struck{\ill{}} \quad A = a \]
+\[ \struck{b = a\cos 2u \ill{}} \]
+\[ B = \frac{b - a\cos 2u}{\sin u} = \frac{b - 2a\cos u\sin u}{\sin u} = \frac{b}{\sin u} - 2a\cos u \]
+\[ P = a\cos mu + \frac{b}{\sin u}\sin mu - 2a\cos u\sin mu \]
+\note{L'argument $\sin u$ du dénominateur est écrit tel quel, là où le calcul demanderait $\sin 2u$.}
+
+\[ P = a\cos mu + \left(\frac{b - ar}{\sin u}\right)\sin mu \]
+\[ P = a\cos \overline{m+1}\,u + \frac{b - 2a\cos u}{\sin u}\sin \overline{m+1}\,u \]
+
+\[ P = A\sin mu + B\sin \overline{m+1}.u \]
+\[ = A\sin mu + B\sin mu\cos u + B\sin u\cos mu \]
+\[ = \overline{A + B\cos u}\,\sin mu + B\sin u\cos mu \]
+
+\[ P = A\sin mu + B\sin \overline{m+1}\,u \]
+\[ a = B\sin u \]
+\[ b = A\sin u + B\sin 2u \]
+\[ \struck{B = \frac{a}{\sin u}} \qquad A = \frac{b - 2a\cos u}{\sin u} \]
+\[ \struck{B = b - 1} \qquad B = \frac{a}{\sin u} \]
+\[ P = \frac{b - 2a\cos u}{\sin u}\sin mu + a\sin \overline{m+1}\,u \]
+\[ P\sin u = \overline{b - 2a\cos u}\,\sin mu + a\sin \overline{m+1}.u \]
+\[ b\sin u \qquad b\sin u - 2a\cos u\sin u + a\sin 2u \]
+
+\[ \begin{array}{ccccccc} a & b & c & d & e & f & g \end{array} \]
+\[ c = 2b\cos u - a \qquad 2\cos u \qquad -1 \]
+\[ P\sin u = \overline{b - 2a\cos u}\,\sin mu + a\sin \overline{m+1}\,u \]
+\[ A\sin mu + B\sin \overline{m+1}\,u = A\sin \overline{m+1}\,u + B\sin \overline{m+2}\,u \]
+\[ \struck{(A+B)\sin mu + B} \]
+\[ A\sin mu + (B - A)\sin \overline{m+1}\,u - B\sin \overline{m+2}.u \]
+
+\[ A\sin mu + B\sin mu\cos u + B\sin u\cos mu \]
+\[ = A\sin mu + \ill{}\,\sin u\cos mu + B\sin mu + B\cos mu\sin 2u \]
+\note{Au-dessus et au-dessous de la lettre tachée, « $\cos u$ » et « $\cos 2u$ » sont ajoutés en interligne.}
+
+\page{54}
+\note{Feuille en largeur, écrite droite. Dans l'angle inférieur droit, un numéro à l'encre écrit de biais, lu « \uncertain{38} » : il continuerait la série « 36 » (vue 50), « 37 » (vue 52). Au-dessus de la page, une bande d'une autre feuille montée sur onglet laisse voir quelques chiffres, non transcrits. La page est partagée en deux colonnes par un trait vertical.}
+
+\[ \begin{array}{rcl} -3^2 b & = & B \\ 5^4 c & = & C \\ -7^6 d & = & D \\ 9^8 e & = & E \\ -11^{10} f & = & F \end{array}
+\qquad
+\begin{array}{l} B = A \\[4pt] C = 3^2 B.\dfrac{5}{1} \\[6pt] D = 5^2 C.\dfrac{7}{1} \ill{}\,3^4 B\,\dfrac{6.7}{1.2} + A\,\dfrac{5.6.7}{1.2.3} \end{array} \]
+
+\[ \begin{array}{l|l}
+a = a & a = a \\
+3^2 b \ldots b & b = -a.\dfrac{3}{1} \\[6pt]
+5^4 c \ldots c & c = -3^2.b.\dfrac{5}{1} - a.\dfrac{4.5}{1.2} \qquad \text{est vérifié} \\[6pt]
+7^6 d \ldots d & d = -5^2 c.\dfrac{7}{1} - 3^4.b.\dfrac{6.7}{1.2} - a\,\dfrac{5.6.7}{1.2.3} \\[6pt]
+9^8 e \ldots e & e = -7^2 d\,\dfrac{9}{1} - 5^4 c.\dfrac{8.9}{1.2} - 3^6.b\,\dfrac{7.8.9}{1.2.3} - a\,\dfrac{6.7.8.9}{1.2.3.4} \\[6pt]
+11^{10} f \ldots f & f = -9^2 e.\dfrac{11}{1} - 7^4 d.\dfrac{10.11}{1.2} - 5^6 c\,\dfrac{9.10.11}{1.2.3} - 3^8.b.\dfrac{8.9.10.11}{1.2.3.4} - a.\dfrac{7.8.9.10.11}{1.2.3.4.5}
+\end{array} \]
+\note{« est vérifié » est écrit à droite de la ligne de $c$. Le signe de $b$ dans la première ligne de $c$ est surchargé.}
+
+\[ \begin{array}{l}
+a = a \\
+b = -a \\
+c = \ill{}\left\{ 3^2.\dfrac{5}{1} - \dfrac{4.5}{1.2} \right\} \\[6pt]
+d = -5^2 c\,\dfrac{7}{1} + a\left\{ 3^4.\dfrac{6.7}{1.2} - \dfrac{5.6.7}{1.2.3} \right\} \\[6pt]
+e = -7^2 d\,\dfrac{9}{1} - 5^4 c\,\dfrac{8.9}{1.2} + a\left\{ 3^6.\dfrac{7.8.9}{1.2.3} - \dfrac{6.7.8.9}{1.2.3.4} \right\} \\[6pt]
+f = -9^2 e\,\dfrac{11}{1} - 7^4 d\,\dfrac{10.11}{1.2} - 5^6.c.\dfrac{9.10.11}{1.2.3} + a\left\{ 3^8.\dfrac{8.9.10.11}{1.2.3.4} - \dfrac{7.8.9.10.11}{1.2.3.4.5} \right\}
+\end{array} \]
+\note{Dans la ligne de $c$, la lettre devant l'accolade est repassée ($a$ surchargé) ; dans celle de $f$, un petit exposant illisible est écrit au-dessus de $a$.}
+
+\[ \begin{array}{l}
+a = a \\
+b = -a \\
+c = a\left\{ 3^2.\dfrac{5}{1} - \dfrac{4.5}{1.2} \right\} \\[6pt]
+d = -5^2\dfrac{7}{1}\,a\left\{ 3^2.\dfrac{5}{1} - \dfrac{4.5}{1.2} \right\} + a\left( 3^4.\dfrac{6.7}{1.2} - \dfrac{5.6.7}{1.2.3} \right) \\[6pt]
+e = -7^2 d\,\dfrac{9}{1} - 5^4\,\dfrac{8.9}{1.2}\,a\left\{ 3^2.\dfrac{5}{1} - \dfrac{4.5}{1.2} \right\} + a\left\{ 3^6.\dfrac{7.8.9}{1.2.3} - \dfrac{6.7.8.9}{1.2.3.4} \right\} \\[6pt]
+\struck{e = -7^2.\dfrac{9}{1}\left\{ -5^2\dfrac{7}{1} \right.}
+\end{array} \]
+
+\[ \begin{array}{l}
+a = a \\
+b = -a \\
+c = a.\dfrac{5}{2}\left( 3^2.2 - 4 \right) \\[6pt]
+d = -5^2 c\,\dfrac{7}{1} + a.\dfrac{6.7}{1.2}\left( 3^4.3 - 5 \right) \\[6pt]
+e = -7^2 d.\dfrac{9}{1} - 5^4 c.\dfrac{8.9}{1.2} + a\,\dfrac{7.8.9}{1.2.3}\left( 3^6.4 - 6 \right) \\[6pt]
+f = -9^2 e\,\dfrac{11}{1} - 7^4 d\,\dfrac{10.11}{1.2} - 5^6 c.\dfrac{9.10.11}{1.2.3} + a\,\dfrac{8.9.10.11}{1.2.3.4}\left( 3^8.5 - 7 \right)
+\end{array} \]
+
+\[ \begin{array}{l}
+a = a \\
+b = -a \\
+c = a\,\dfrac{5}{2}\left( 3^2.2 - 4 \right) \\[6pt]
+d = -\dfrac{5^3}{2}.\dfrac{7}{1}\left( 3^2.2 - 4 \right)a + a\,\dfrac{6.7}{1.2}\left( 3^4.3 - 5 \right) \\[6pt]
+e = -7^2 d\,\dfrac{9}{1} - \dfrac{5^5}{2}\,\dfrac{8.9}{1.2}\left( 3^2.2 - 4 \right)a + a\left( \dfrac{7.8.9}{1.2.3} \right)\left( 3^6.4 - 6 \right) \\[6pt]
+f = -9^2.e\,\dfrac{11}{1} - 7^4 d\,\dfrac{10.11}{1.2} - \dfrac{5^7}{2}\,\dfrac{9.10.11}{1.2.3}\left( 3^2.2 - 4 \right) + a\,\dfrac{8.9.10.11}{1.2.3.4}\left( 3^8.5 - 7 \right)
+\end{array} \]
+
+\[ e = \left( 7^2.\frac{9}{1}.5^3.\frac{7}{1} - \frac{5^5}{2}.\frac{8.9}{1.2} \right)\left( 3^2.2 - 4 \right)a \struck{\,+ a.\frac{6.7}{1.2}\left( 3^4.3 - 5 \right) + a} \]
+\[ \qquad - 7^2.\frac{9}{1}.\frac{6.7}{1.2}\left( 3^4.3 - 5 \right)a + a.\frac{7.8.9}{1.2.3}\left( 3^6.4 - 6 \right) \]
+
+\[ f = -9^2.\frac{11}{1}\left( 7^2.\frac{9}{1}\,5^3.\frac{7}{1} - \frac{5^5}{2}.\frac{8.9}{1.2} \right) \]
+
+\[ \begin{array}{l|l}
+(3) = 3^2\,\dfrac{5}{1} & B \\[6pt]
+(5) = 5^2\,\dfrac{7}{1} & \\[6pt]
+(7) = 7^2.\dfrac{9}{1} & \\[6pt]
+(9) = 9^2.\dfrac{11}{1} &
+\end{array} \]
+\note{Dans ce dernier tableau, des traits obliques barrent en partie les fractions des trois premières lignes ; on a transcrit le texte sous les traits.}
+
+\page{55}
+\note{Feuille en largeur, écrite droite. Dans l'angle inférieur droit, d'une autre main et d'une autre encre, une cote à grand paraphe lue « M\ill{} 60 » ; elle n'appartient pas à la série des numéros à l'encre des vues 41 à 54. Au-dessus de la page, une bande d'une autre feuille montée sur onglet porte quelques signes renversés, non transcrits. La page est partagée en trois colonnes ; on les suit de gauche à droite et de haut en bas.}
+
+\[ \alpha = \frac{2}{6} \qquad \beta = \frac{2.4}{8.10} \qquad \gamma = \frac{2.4.6}{10.12.14} \qquad \delta = \frac{2.4.6.8}{12.14.16.18} \qquad \vdots \]
+
+\[ a = \frac{4}{\varpi} \qquad a + 3^2 b\alpha = 0 \qquad \vdots \]
+
+\[ \struck{-\ill{} = \ill{}\,\frac{6}{2}} \]
+\[ -3^2 b = a.\frac{6}{2} \]
+\[ 5^4 c = a\frac{6}{2}\,3^2.\frac{4.6}{2.8} - a \]
+\[ 7^6 d = -5^2\left\{ a\frac{6}{2}.3^2.\frac{4.6}{2.8} - a \right\}\frac{6.8}{2.12}. \]
+
+\[ a = a \qquad 3^2 b = -a\,\frac{6}{2} \qquad 5^4 c = 3^2 a\,\frac{6}{2}.\frac{8.10}{2.4} - a \]
+
+\[ \begin{array}{l}
+a = a \\
+3^2 b\alpha = -a \\
+5^4 c\beta = +3^2 a\,\dfrac{4.6}{2.8} - a \\[6pt]
+7^6 d\gamma = -5^2.3^2.a\,\dfrac{4.6}{2.8}\,\dfrac{6.8}{2.12} + 3^4 a\,\dfrac{4.6.6.8}{2.8.4.10} - a \\[6pt]
+9^8 e\delta =
+\end{array} \]
+
+\[ \begin{array}{l}
+m = a = a \\
+n = 3^2 b\alpha = -a \\
+p = 5^4 c\beta = +3^2.\dfrac{4.6}{2.8}\,a - a \\[6pt]
+q = 7^6 d\gamma = -5^2.\dfrac{6.8}{2.12}\left\{ 3^2.\dfrac{4.6}{2.8}a - a \right\} + 3^4.\dfrac{4.6.6.8}{2.8.4.10}\,a - a \\[6pt]
+r = 9^8 e\delta = +7^2.\dfrac{8.10}{2.16}\left\{ 5^2.\dfrac{6.8}{2.12}\left\{ 3^2.\dfrac{4.6}{2.8}a - a \right\} + 3^4.\dfrac{4.6.6.8}{2.8.4.10}\,a - a \right\} \\[6pt]
+\qquad - 5^4\,\dfrac{6.8.8.10}{2.12.4.14}\left\{ 3^2.\dfrac{4.6}{2.8}\,a - a \right\} + 3^6.\dfrac{4.6.6.8.8.10}{2.8.4.10.6.12}\,a - a
+\end{array} \]
+\note{Dans la ligne de $r$, le premier facteur du deuxième terme est surchargé (6 repassé). Les accolades de cette ligne ne se ferment pas toutes sur la feuille ; on les a fermées pour la lecture.}
+
+\[ \struck{q\,\ill{}} \qquad \struck{q = \ill{}} \]
+
+\[ \begin{array}{r|l}
+1 & a = a \\
+2 & 3^2 b\alpha = -a \\
+3 & 5^4 c\beta = -3^2.\dfrac{4.6}{2.8}\,3^2 b\alpha - a \\[6pt]
+4 & 7^6 d\gamma = -5^2.\dfrac{6.8}{2.12}\,5^4 c\beta - 3^4.\dfrac{4.6.6.8}{2.8.4.10}\,3^2 b\alpha - a \\[6pt]
+5 & 9^8 e\delta = -7^2.\dfrac{8.10}{2.16}\,7^6 d\gamma - 5^4.\dfrac{6.8.8.10}{2.12.4.14}\,5^4 c\beta - 3^6.\dfrac{4.6.6.8.8.10}{2.8.4.10.6.12}\,3^2 b\alpha - a \\[6pt]
+6 & 11^{10} f\varepsilon = -9^2.\dfrac{10.12}{2.20}\,9^8 e\delta - 7^4\,\dfrac{8.10.10.12}{2.16.4.18}\,7^6 d\gamma - 5^6.\dfrac{6.8.8.10.10.12}{2.12.4.14.6.16}\,5^4 c\beta \\
+& \qquad - 3^8.\dfrac{4.6.6.8.8.10.10.12}{2.8.4.10.6.12.8.14}\,3^2 b\alpha - a \\[6pt]
+n & (2n-1)^{2(n-1)}\,a_n\alpha_n = -\overline{2n-3}^{\,2}.\dfrac{n-1}{2}.\overline{2n-3}^{\,2n-4}\,a_{n-1}\alpha_{n-1} - \overline{2n-3}^{\,4}
+\end{array} \]
+\note{Ligne 6 : après le numérateur de la troisième fraction, quelques chiffres sont barrés et repris (\struck{\ill{}}). Dans la ligne $n$, la fin, \(-\overline{2n-3}^{\,4}\), est écrite plus bas à gauche et la ligne reste inachevée. Lettres grecques lues $\alpha$, $\beta$, $\gamma$, $\delta$, $\varepsilon$ d'après la colonne de gauche.}
+
+\page{57}
+\note{Feuille en hauteur, sans numéro ; probablement le verso de la feuille « 40 » (vue 56), dont le recto ne porte, à part ce numéro, que le transfert de cette page. Deux séries d'écriture tête-bêche : la plus grande partie se lit droite ; un bloc à droite, sur l'équation de la chaleur, est écrit à l'envers et se lit après rotation d'un demi-tour. On donne d'abord la partie droite, puis le bloc renversé.}
+
+\[ \begin{array}{ccccc}
+\struck{\dfrac{8.10}{2.8}} & & & & \\[8pt]
+\dfrac{10}{2} & \dfrac{8.10}{2.4} & & & \\[8pt]
+\dfrac{14}{2} & \dfrac{12.14}{2.4} & \dfrac{10.12.14}{2.4.6} & & \\[8pt]
+\dfrac{18}{2} & \dfrac{16.18}{2.4} & \dfrac{14.16.18}{2.4.6} & \dfrac{12.14.16.18}{2.4.6.8} & \\[8pt]
+\dfrac{22}{2} & \dfrac{20.22}{2.4} & \dfrac{18.20.22}{2.4.6} & \dfrac{16.18.20.22}{2.4.6.8} & \dfrac{9.8}{1.2}\,\dfrac{14.16.18.20.22}{2.4.6.8.10} \\[8pt]
+\struck{\ill{}} & \struck{\ill{}} & \struck{\ill{}} & \struck{\ill{}} &
+\end{array} \]
+
+\[ 5^2 - 3^2.3 + \frac{4}{2} \]
+\[ -5 + 5^2.5^3\,\frac{\ill{}}{1} - 3^4.3\,\frac{6.\ill{}}{1.2} + \frac{5.6.\ill{}}{1.2.3} \]
+\[ -7^5 + 5^5\,\frac{7}{1} - 3^5\,\frac{6.7}{1.2} + 1^5\,\frac{5.6.7}{1.2.3} \]
+\[ -7^4 + 5^5 - 3^{\ill{}} + 5 \]
+\note{Dans les deux premières de ces lignes, plusieurs chiffres sont sous des taches ; dans la dernière, l'exposant de 3 est surchargé d'un 6.}
+
+\[ \begin{array}{lllllll}
+a & \dfrac{3}{1} & & & & & \\[8pt]
+\uncertain{b} & \dfrac{5}{1} & \dfrac{4.5}{1.2} & & & & \\[8pt]
+\uncertain{d} & \dfrac{7}{1} & \dfrac{6.7}{1.2} & \dfrac{5.6.7}{1.2.3} & & & \\[8pt]
+e & \dfrac{9}{1} & \dfrac{8.9}{1.2} & \dfrac{7.8.9}{1.2.3} & \dfrac{6.7.8.9}{1.2.3.4} & & \\[8pt]
+f & \dfrac{11}{1} & \dfrac{10.11}{1.2} & \dfrac{9.10.11}{1.2.3} & \dfrac{8.9.10.11}{1.2.3.4} & \dfrac{7.8.9.10.11}{1.2.3.4.5} & \\[8pt]
+\struck{\ill{}} & \struck{\dfrac{\ill{}}{1}} & \struck{\dfrac{12.12}{1.2}} & \struck{\dfrac{\ill{}}{1.2.3}} & \struck{\dfrac{9.10.11.12}{1.2.3.4}} & \struck{\dfrac{8.9.10.11.12}{1.2.3}} & \struck{\dfrac{7.8.9.10.11.12}{\ill{}}} \\[8pt]
+g & \dfrac{13}{1} & \dfrac{12.13}{1.2} & \dfrac{11.12.13}{1.2.3} & \dfrac{10.11.12.13}{1.2.3.4} & \dfrac{9.10.11.12.13}{1.2.3.4.5} & \dfrac{8.9.10.11.12.13}{1.2.3.4.5.6}
+\end{array} \]
+\note{Les lettres de la colonne de gauche sont grandes et en partie repassées ; celles de la deuxième et de la troisième ligne sont lues sous réserve. La ligne barrée l'est par de grands traits obliques sur chaque fraction.}
+
+\[ 0 = 9^7 \ill{}\,7^7\frac{9}{1} + 5^7\frac{9.8}{1.2} - 3^7\frac{9.8.7}{1.2.3} + 1^7\frac{9.8.7.6}{1.2.3.4} \]
+\[ \frac{9.8.7}{1.2.3}\left( \frac{16}{4} - 3^7 \right) \]
+\[ 1.2.3.4.9^7 - 2.3.4.7^7.9 + 3.4.5^7.9.8 - 4.3^7.9.8.7 + 9.8.7.6 \]
+\note{Le signe entre $9^7$ et $7^7$ est sous une tache.}
+
+\note{Le bas de la page est couvert de multiplications posées en colonnes, sans texte : on y lit notamment $81.21 = 1701$, $3^6 = 729$, $27.27 = 729$ et $729.84$, $1701.3 = 5103$, $125.175$, $36.625$ et $22500$, $49.9 = 441$, $49.49 = 2401$, $2401.7 = 16807$, $21875$, $21910$, ainsi que $\frac{125}{2325}$, $\frac{5}{25}$, $\frac{1}{5}$. Au-dessous, une rangée de sept petits carrés dessinés à la plume.}
+
+\note{Bloc écrit à l'envers (lu après rotation d'un demi-tour) :}
+\[ k\,\frac{\partial^2 z}{\partial x^2}\,\partial t = \partial z \]
+\[ \frac{\partial z}{\partial t} = k\,\frac{\partial^2 z}{\partial x^2} \]
+\[ z = a e^{mt}\cos nx \]
+\[ \frac{\partial z}{\partial t} = a m e^{mt}\cos nx \qquad \frac{\partial^2 z}{\partial x^2} = -a n^2 e^{mt}\cos nx \]
+\[ m = -kn^2 \]
+\[ z = a e^{-kn^2}\cos nx \]
+\[ z = a e^{-kn^2 t}\cos nx + b e^{-kn'^2 t}\cos n'x + \ldots \]
+\[ \struck{\int z\,\partial x = a e^{-kn^2 t}\ill{}} \]
+\[ \int z\,\partial x = \text{const} + \frac{a}{n}e^{-kn^2 t}\sin nx + \struck{\frac{b}{n'}e^{-kn'^2 t}\sin n'x \ill{}} \]
+\[ \struck{\frac{\partial z}{\partial x}\,\ill{}} \]
+\[ \frac{a}{n}e^{-kn^2 t}\sin nx + \frac{b}{n'}e^{-kn'^2 t}\sin n'x \struck{\,+ \ldots} \]
+\[ \frac{a}{n}e^{-kn^2 t}\sin n + \frac{b}{n'}e^{-kn'^2 t}\sin n' + \ldots \]
+\[ x = 1 \]
+\[ n = 0 = 2\varpi = 4\varpi = 6\varpi = 8\varpi \]
+\[ z = \struck{a e^{-kt\varpi}} \qquad z = a + b e^{-kt\varpi^2}\cos \varpi x + c e^{-4kt\varpi^2}\cos \ill{} \]
+\note{La dernière ligne sort du bord de la page photographiée. Dans la ligne de $\int z\,\partial x$, la partie barrée couvre aussi une fraction à dénominateur $8.6.10.11.12.1$, lue à l'envers et sans certitude.}
+
+\page{58}
+\note{Feuille en hauteur, écrite droite. En haut à droite, le numéro à l'encre « 41. », de la même série que « 40 » (vue 56). Dans l'angle supérieur gauche, une petite marque illisible. Sur cette page, le rapport de la circonférence au diamètre est écrit $\pi$ dans la partie droite et dans le bas, $\varpi$ dans la première ligne ; l'écriture est plus posée que sur les pages précédentes.}
+
+\[ a = \frac{4}{\varpi} \]
+\[ a + 3^2 b\alpha = 0 \]
+\[ a + 3^4 b\,\frac{4.6}{2.8}\,\alpha + 5^4 c\beta = 0 \]
+\[ a + 3^6 b\,\frac{4.6.6.8}{2.8.4.10}\,\alpha + 5^6 c\,\frac{6.8}{2.12}\,\beta + 7^6 d\gamma = 0 \]
+\[ a + 3^8 b.\frac{4.6.6.8.8.10}{2.8.4.10.6.12}\,\alpha + 5^8 c\,\frac{6.8.8.10}{2.12.4.14}\,\beta + 7^8 d\,\frac{8.10}{2.16}\,\gamma + 9^8 e\delta = 0 \]
+
+\[ \alpha = \frac{1}{2}\,\frac{2}{3} \qquad\qquad \alpha = \frac{1}{3} \qquad a = \frac{4}{\pi} \]
+\[ \beta = \frac{1}{2^2}.\frac{2}{3}.\frac{3}{5} \qquad m \qquad \beta = \frac{1}{2.5} \qquad b = -\frac{2.3.4}{\pi.1.2.3^2} = -\frac{4}{3\pi} \]
+\[ \gamma = \frac{1}{2^3}.\frac{2}{3}.\frac{3}{5}.\frac{4}{7} \qquad \gamma = \frac{1}{5.7} \qquad c = \frac{4}{\pi}\left( \frac{3^3 - 2}{5^3} \right) \]
+\[ \delta = \frac{1}{2^4}\,\frac{2}{3}\,\frac{3}{5}\,\frac{4}{7}\,\frac{5}{9} \qquad d = -\frac{4}{7^5\pi}\left( 5 - 3^6 + 5^3(3^3 - 2) \right) \]
+\[ \varepsilon = \frac{1}{2^5}.\frac{2}{3}.\frac{3}{5}.\frac{4}{7}.\frac{5}{9}.\frac{6}{11} \]
+\note{Une tache couvre le $\pi$ de la valeur de $d$ et le numérateur de celle de $c$ ; on les lit d'après la répétition plus bas. Au milieu de la page, sans liaison avec le reste, les chiffres 1, 1, 1, 3, 3, 5, 5, 7 disposés en quinconce.}
+
+\[ a = +\frac{4}{\pi} \]
+\[ b = -\frac{4}{\pi\,3'} \]
+\[ c = +\frac{4}{\pi\,5^3}\left( 3^3 - 2 \right) \]
+\[ d = -\frac{4}{\pi\,7^5}\left( 5 - 3^6 + 5^3(3^3 - 2) \right) \]
+\[ e = \frac{4}{\pi\,9^7}\left( 2^2 3^6 7 - 2.7 - 2^2 5^5 (3^3 - 2) + 7^3\left( 5 - 3^6 + 5^3(3^3 - 2) \right) \right) \]
+\note{Dans la valeur de $b$, le 3 du dénominateur porte un petit signe en exposant, transcrit comme une apostrophe ; plus haut la même valeur est écrite $-\frac{4}{3\pi}$.}
+
+\[ \frac{\alpha m^2 + m\beta\,\partial m}{m(m + \partial m)} \qquad \frac{\alpha m + \beta\,\partial m}{m + \partial m} \]
+\[ \alpha m + \beta\,\partial m \;\Big|\; \frac{m + \partial m}{\alpha + (\alpha - \beta)\dfrac{\partial m}{m}} \qquad + (\alpha - \beta)\,\partial m \]
+\note{Ces dernières lignes, au bas de la page, sont une division posée de $\alpha m + \beta\,\partial m$ par $m + \partial m$ ; elles sont écrites petit, et les lettres $\alpha$, $\beta$ sont lues sous réserve.}
+
+\page{59}
+\note{Feuille en largeur, écrite droite, d'une écriture soignée ; les groupes d'équations sont séparés par de longs traits ondulés à paraphe. Dans l'angle inférieur droit, écrit de biais, le numéro à l'encre « 42 », de la même série que « 40 » et « 41 » (vues 56 et 58). Au bas de la page, deux chiffres isolés, « 5 » et « 4 » (?), sans liaison avec le texte. Au-dessus de la page, le bord d'une autre feuille montée sur onglet, sans texte lisible.}
+
+\[ \begin{aligned}
+&a(13^2-1)(11^2-1)(9^2-1) + b(13^2-3^2)(11^2-3^2)(9^2-3^2) + c(13^2-5^2)(11^2-5^2)(9^2-5^2) + d(13^2-7^2)(11^2-7^2)(9^2-7^2) = 13^2.11^2.9^2 \\
+&a(13^2-1)(11^2-1)(9^2-1) + 3^2 b(13^2-3^2)(11^2-3^2)(9^2-3^2) + 5^2 c(13^2-5^2)(11^2-5^2)(9^2-5^2) + 7^2 d(13^2-7^2)(11^2-7^2)(9^2-7^2) = 0 \\
+&a(13^2-1)(11^2-1)(9^2-1) + 3^4 b(13^2-3^2)(11^2-3^2)(9^2-3^2) + 5^4 c(13^2-5^2)(11^2-5^2)(9^2-5^2) + 7^4 d(13^2-7^2)(11^2-7^2)(9^2-7^2) = 0 \\
+&a(13^2-1)(11^2-1)(9^2-1) + 3^6 b(13^2-3^2)(11^2-3^2)(9^2-3^2) + 5^6 c(13^2-5^2)(11^2-5^2)(9^2-5^2) + 7^6 d(13^2-7^2)(11^2-7^2)(9^2-7^2) = 0
+\end{aligned} \]
+
+\[ \begin{aligned}
+&a(13^2-1)(11^2-1)(9^2-1)(7^2-1) + b(13^2-3^2)(11^2-3^2)(9^2-3^2)(7^2-3^2) + c(13^2-5^2)(11^2-5^2)(9^2-5^2)(7^2-5^2) = 13^2.11^2.9^2.7^2 \\
+&a(13^2-1)(11^2-1)(9^2-1)(7^2-1) + 3^2 b(13^2-3^2)(11^2-3^2)(9^2-3^2)(7^2-3^2) + 5^2 c(13^2-5^2)(11^2-5^2)(9^2-5^2)(7^2-5^2) = 0 \\
+&a(13^2-1)(11^2-1)(9^2-1)(7^2-1) + 3^4 b(13^2-3^2)(11^2-3^2)(9^2-3^2)(7^2-3^2) + 5^4 c(13^2-5^2)(11^2-5^2)(9^2-5^2)(7^2-5^2)
+\end{aligned} \]
+\note{La troisième ligne de ce groupe s'arrête sans second membre. Dans la deuxième, le coefficient $5^2$ de $c$ est surchargé.}
+
+\[ \begin{aligned}
+&a(13^2-1)(11^2-1)(9^2-1)(7^2-1)(5^2-1) + b(13^2-3^2)(11^2-3^2)(9^2-3^2)(7^2-3^2)(5^2-3^2) = 13^2.11^2.9^2.7^2.5^2 \\
+&a(13^2-1)(11^2-1)(9^2-1)(7^2-1)(5^2-1) + 3^2 b(13^2-3^2)(11^2-3^2)(9^2-3^2)(7^2-3^2)(5^2-3^2) = 0
+\end{aligned} \]
+\note{Dans ce groupe, les exposants 2 des facteurs en $3^2$ sont repassés.}
+
+\[ a(13^2-1)(11^2-1)(9^2-1)(7^2-1)(5^2-1)(3^2-1) = 13^2.11^2.9^2.7^2.5^2.3^2 \]
+
+\[ \struck{a = 3^2.5^2.7^2} \]
+\[ a = \frac{3^2.5^2.7^2.9^2.11^2.13^2 \ldots}{\overline{3^2-1}.\overline{5^2-1}.\overline{7^2-1}.\overline{9^2-1}.\overline{11^2-1}.\overline{13^2-1}\ldots} \]
+\[ -3^2 b = a\,\frac{\overline{5^2-1}.\overline{7^2-1}.\overline{9^2-1}.\overline{11^2-1}.\overline{13^2-1}\ldots}{\overline{5^2-3^2}.\overline{7^2-3^2}.\overline{9^2-3^2}.\overline{11^2-3^2}.\overline{13^2-3^2}\ldots} \]
+\[ -5^4 c = a\,\frac{\overline{7^2-1}.\overline{9^2-1}.\overline{11^2-1}.\overline{13^2-1}}{\overline{7^2-5^2}.\overline{9^2-5^2}.\overline{11^2-5^2}.\overline{13^2-5^2}} + 3^4 b.\frac{\overline{7^2-3^2}.\overline{9^2-3^2}.\overline{11^2-3^2}.\overline{13^2-3^2}}{\overline{7^2-5^2}.\overline{9^2-5^2}.\overline{11^2-5^2}.\overline{13^2-5^2}} \]
+\[ -7^6 d = \frac{a\,\overline{9^2-1}.\overline{11^2-1}.\overline{13^2-1} + 3^6 b.\overline{9^2-3^2}.\overline{11^2-3^2}.\overline{13^2-3^2} + 5^6 c\,\overline{9^2-5^2}.\overline{11^2-5^2}.\overline{13^2-5^2}}{\overline{9^2-7^2}.\overline{11^2-7^2}.\overline{13^2-7^2}} \]
+\[ -9^8 e = \frac{a.\overline{11^2-1}.\overline{13^2-1} + 3^8 b\,\overline{11^2-3^2}.\overline{13^3-3^2} + 5^8 c\,\overline{11^2-5^2}.\overline{13^2-5^2} + 7^8 d\,\overline{11^2-7^2}.\overline{13^2-7^2}}{\overline{11^2-9^2}.\overline{13^2-9^2}} \]
+\[ -11^{10} f = \frac{a.\overline{13^2-1} + 3^{10} b(13^2-3^2) + 5^{10} c.\overline{13^2-c^2} + 7^{10} d(13^2-7^2) + 9^{10} e(13^2-9^2)}{13^2-11^2} \]
+\[ -13^{12} g = a + 3^{12} b + 5^{12} c + 7^{12} d + 9^{12} e + 11^{12} f \]
+\note{Les produits de facteurs sont écrits sur la feuille sans parenthèses, séparés par des points (« $7^2-1.9^2-1.11^2-1.13^2-1$ ») ; on a ajouté les barres pour la lecture. Dans la ligne de $-5^4c$, l'exposant 4 de 5 et celui de 3 sont surchargés ; dans celle de $-9^8e$, un exposant de 13 est écrit 3 dans le terme en $b$ (« $13^3 - 3^2$ », transcrit tel quel) ; dans celle de $-11^{10}f$, le terme en $c$ porte « $13^2 - c^2$ », transcrit tel quel, là où la suite demande $13^2 - 5^2$.}
+
+\page{60}
+\note{Feuille en largeur, photographiée à l'envers : lue après rotation d'un demi-tour. Au bord droit (dans le sens de la lecture), écrit de biais, le numéro à l'encre « 43 », de la même série que « 40 », « 41 », « 42 ». Plus haut, à droite, un nombre pâle « \uncertain{500} », d'une encre ou d'un crayon plus clair, sans liaison avec les calculs. La page a deux colonnes ; on suit d'abord la gauche, puis la droite.}
+
+\[ \frac{1}{a_1} = \frac{3^2-1}{3^2}.\frac{5^2-1}{5^2}.\frac{7^2-1}{7^2}\,\frac{9^2-1}{9^2}\ldots \]
+\[ = \left( 1 - \left(\tfrac{1}{3}\right)^2 \right)\left( 1 - \left(\tfrac{1}{5}\right)^2 \right)\left( 1 - \left(\tfrac{1}{7}\right)^2 \right)\ldots \]
+\[ = \left( 1 - \tfrac{1}{3} \right)\left( 1 + \tfrac{1}{3} \right).\left( 1 - \tfrac{1}{5} \right)\left( 1 + \tfrac{1}{5} \right).\left( 1 - \tfrac{1}{7} \right)\left( 1 + \tfrac{1}{7} \right)\ldots \]
+
+\[ \varphi(u) = \left( 1 - \frac{2u}{3\varpi} \right)\left( 1 + \frac{2u}{3\varpi} \right)\left( 1 - \frac{2u}{5\varpi} \right)\left( 1 + \frac{2u}{5\varpi} \right) \]
+\[ \begin{array}{l|l} 2u = 3\varpi & 2u = \varpi \\ 2u = -3\varpi & \\ 2u = 5\varpi & \\ 2u = -5\varpi & \\ \vdots & \end{array} \]
+\note{Dans la deuxième et la quatrième ligne du tableau, le signe moins est lu d'après le sens ; sur la feuille il se confond avec le signe d'égalité.}
+
+\[ \cos u = \left( 1 - \frac{2u}{\varpi} \right)\left( 1 + \frac{2u}{\varpi} \right)\left( 1 - \frac{2u}{3\varpi} \right)\left( 1 + \frac{2u}{3\varpi} \right)\left( 1 - \frac{2u}{5\varpi} \right)\left( 1 + \frac{2u}{5\varpi} \right)\ldots \]
+\[ \frac{\cos u}{\left( 1 - \frac{2u}{\varpi} \right)\left( 1 + \frac{2u}{\varpi} \right)} = \left( 1 - \frac{2^2 u^2}{3^2\varpi^2} \right)\left( 1 - \frac{2^2 u^2}{5^2.\varpi^2} \right)\left( 1 - \frac{2^2 u^2}{7^2.\varpi^2} \right) \]
+\[ u = \tfrac{1}{2}\varpi \]
+\[ \struck{\cos \tfrac{1}{2}\varpi \ill{}} \qquad \struck{\ill{}} \]
+
+\[ \struck{\cos\left(\tfrac{3u}{2}\right)} = 1 - \ill{} \]
+\[ \cos\left( \frac{u\sqrt{3}}{2} \right) = \left( 1 - \frac{\sqrt{3}}{1}\frac{u}{\varpi} \right)\left( 1 + \frac{\sqrt{3}}{1}\frac{u}{\varpi} \right)\left( 1 - \frac{u\sqrt{3}}{3\varpi} \right)\left( 1 + \frac{u\sqrt{3}}{3\varpi} \right)\left( 1 - \frac{u\sqrt{3}}{5\varpi} \right)\left( 1 + \frac{u\sqrt{3}}{5\varpi} \right)\left( 1 - \frac{u\sqrt{3}}{7\varpi} \right)\left( 1 + \frac{u\sqrt{3}}{7\varpi} \right)\ldots \]
+\[ \cos\left( \frac{u\sqrt{3}}{2} \right) = \left( 1 - \frac{3}{1}\frac{u^2}{\varpi^2} \right)\left( 1 - \frac{3}{3}\frac{u^2}{\varpi^2} \right)\left( 1 - \frac{3}{5^2}\frac{u^2}{\varpi^2} \right)\left( 1 - \frac{3}{7^2}\frac{u^2}{\varpi^2} \right)\left( 1 - \frac{3}{9^2}\frac{u^2}{\varpi^2} \right)\ldots \]
+\note{La première ligne, raturée, est lue « $\cos(\frac{3u}{2}) = 1 - $ » sous toute réserve. Dans les deux lignes suivantes, le dénominateur du premier facteur est surchargé, et le deuxième facteur de la dernière porte « $\frac{3}{3}$ » où la suite demanderait $\frac{3}{3^2}$ ; transcrit tel quel. Le $\varpi$ des lignes en $\sqrt{3}$ est écrit sans le facteur 2 qu'on attendrait au dénominateur.}
+
+\[ \cos\left( \frac{3u}{2} \right) = \left( 1 - \frac{3^2}{1^2}\frac{u^2}{\varpi^2} \right)\left( 1 - \frac{3^2}{3^2}\frac{u^2}{\varpi^2} \right)\left( 1 - \frac{3^2}{5^2} \right)\frac{u^2}{\varpi^2}\left( 1 - \frac{3^2}{7^2}\frac{u^2}{\varpi^2} \right)\ldots \]
+\[ \left( 1 - \frac{3^2}{5^2}\frac{u^2}{\varpi^2} \right)\left( 1 - \frac{3^2}{7^2} \right)\frac{u^2}{\varpi^2}\left( 1 - \frac{3^2}{9^2}\frac{u^2}{\varpi^2} \right)\ldots = \frac{\cos\frac{3u}{2}}{\left( 1 - \frac{3^2 u^2}{\varpi^2} \right)\left( 1 - \frac{u^2}{\varpi^2} \right)} = \frac{\struck{\ill{}}}{\quad} \]
+\[ \frac{3\varpi}{32} = \left( 1 - \left(\tfrac{3}{5}\right)^2 \right)\left( 1 - \frac{3^2}{7^2} \right)\left( 1 - \frac{3^2}{9^2} \right)\left( 1 - \frac{3^2}{11^2} \right)\ldots \]
+\[ \ill{}\;\frac{5^2.7^2.9^2.11^2\ldots}{(5^2-3^2)(7^2-3^2)(9^2-3^2)(11^2-3^2)} = 1.\frac{5^2.7^2.9^2.11^2\ldots}{16.40.72.112} \]
+\note{Le premier signe de la dernière ligne est couvert d'une tache.}
+
+\[ \frac{\left(5^2-3^2\right)\left(7^2-3^2\right)\left(9^2-3^2\right)\ldots}{5^2\quad 7^2\quad 9^2} \]
+\[ 1 - \left(\tfrac{3}{5}\right)^2 \]
+\[ \sin u = \left( 1 - \frac{u^2}{\varpi^2} \right)\left( 1 - \frac{u^2}{5^2\varpi^2} \right)\left( 1 - \frac{u^2}{7^2\varpi^2} \right)\left( 1 - \frac{u^2}{9\varpi^2} \right)\left( 1 - \frac{u^2}{11\varpi^2} \right)\ldots \]
+\[ \frac{\sin u}{1 - \frac{u^2}{\varpi^2}} = \left( 1 - \frac{1}{5^2}\frac{u^2}{\varpi^2} \right)\left( 1 - \frac{1}{7^2}\frac{u^2}{\varpi^2} \right)\left( 1 - \frac{1}{9^2}\frac{u^2}{\varpi^2} \right)\ldots \]
+\note{Ces deux lignes sont transcrites comme elles sont écrites : le facteur $u$ manque devant le produit, et les deux derniers dénominateurs perdent leur carré ($9\varpi^2$, $11\varpi^2$).}
+
+\[ \cos u \;\ill{}\; \left( 1 - \frac{2u}{\varpi} \right)\left( 1 + \frac{2u}{\varpi} \right)\left( 1 - \frac{2u}{3\varpi} \right)\left( 1 + \frac{2u}{3\varpi} \right)\left( 1 - \frac{2u}{5\varpi} \right)\left( 1 + \frac{2u}{5\varpi} \right) \]
+\[ \cos u = \left( 1 - \frac{4u^2}{\varpi^2} \right)\left( 1 - \frac{4u^2}{3^2\varpi^2} \right)\left( 1 - \frac{4u^2}{5^2\varpi^2} \right)\left( 1 - \frac{4u^2}{7^2\varpi^2} \right)\ldots \]
+\[ \frac{\cos u}{\left( 1 - \frac{2u}{\varpi} \right)\left( 1 + \frac{2u}{\varpi} \right)} = \left( 1 - \frac{4u^2}{3^2\varpi^2} \right)\left( 1 - \frac{4u^2}{5^2\varpi^2} \right)\left( 1 - \frac{4u^2}{7^2\varpi^2} \right)\ldots \]
+\[ \frac{1}{1 + \frac{2u}{\varpi}}\left( \frac{\cos u}{1 - \frac{2u}{\varpi}} \right) \quad \text{ou} \quad \frac{1}{1 + \frac{2u}{\varpi}}.\frac{\varpi\sin u}{2} \qquad \frac{\varpi}{4} \]
+\[ \frac{\cos u}{1 - 4\frac{u^2}{\varpi^2}} \qquad \frac{\varpi^2\sin u}{8u} \qquad \frac{\varpi^2}{4\varpi} \qquad \frac{\varpi}{4} \]
+\note{Dans la première de ces lignes, le signe d'égalité est sous une tache. Dans la quatrième, le dénominateur de $\frac{\varpi\sin u}{2}$ est suivi d'un petit signe (« $2^{\circ}$ » ?).}
+
+\[ \frac{\varpi}{4} = \left( 1 - \frac{1}{3^2} \right)\left( 1 - \frac{1}{5^2} \right)\left( 1 - \frac{1}{7^2} \right)\left( 1 - \frac{1}{9^2} \right) \]
+\[ = \frac{(3^2-1)(5^2-1)(7^2-1)(9^2-1)}{3^2.5^2.7^2\quad 9^2} \]
+
+\[ \frac{1}{\left( 1 - \frac{3^2 u^2}{\varpi^2} \right)\left( 1 + \frac{u}{\varpi} \right)} \qquad \frac{\cos\frac{3u}{2}}{1 - \frac{u}{\varpi}} \qquad \frac{3\varpi}{4(8)} \qquad \frac{3\varpi}{32} \]
+\[ \frac{-\frac{3}{2}\sin\frac{3u}{2}}{-\frac{1}{\varpi}} \qquad \frac{3\varpi}{2}\sin\frac{3\varpi}{2} \qquad -\frac{3\varpi}{2} \]
+\[ \frac{3^2\varpi}{4(3^2-1)} = \frac{5^2-1.7^2-1.9^2-1\ldots}{5^2.7^2.9^2\ldots} \]
+\[ \frac{3\,\ill{}}{\quad} = \frac{5^2-1.7^2-1.9^2-1\ldots}{5^2-3^2.7^2-3^2.9^2-3^2\ldots} \]
+\note{Dans l'avant-dernière ligne, le dénominateur du second membre commence par un 5 surchargé ; dans la dernière, le numérateur du premier membre est en partie sous une tache. Les produits sont écrits sans parenthèses, comme sur la vue 59.}
+
+\end{document}
