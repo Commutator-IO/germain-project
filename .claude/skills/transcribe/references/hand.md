@@ -1264,3 +1264,82 @@ attributed.
 - Ink pagination 1–18 of the loci treatise (struck in pencil on the
   rectos); foot numbers 43–45 on the Appendix: the copies' own.
 - « Libri 1848 », « R.c. 8070 (88) », « ACQ. 8070 (LIBRI) » (v. 9, 27).
+
+## Jean Le Rond d'Alembert's notes (NAF 13504)
+
+### The views
+
+- Colour, about 2200–2700 × 3700. Small old leaves, either inlaid in a window
+  cut in a modern mounting sheet or hinged on a guard (v. 11, 19, 23, 31, 35,
+  39, 43). Text in a narrow column on the right half; the left half is margin,
+  used for additions called by a cross, an asterisk or a double cross
+  (« ## », « ### », which can look like « Ha » or an H with bars). v. 51–59
+  are on greyish-green paper.
+- Written on rectos only; versos are blank with show-through, except v. 34
+  (a small cancelled calculation). Always look at a verso at stretched
+  contrast before skipping it.
+- v. 1–8: board, label « FR. NOUV. ACQ. 13504 », marbled endpaper, guards
+  with « Naf 13504 » and « Acq 18725 » (v. 5). v. 96–100: last written verso
+  (« 236 », « end ») and empty mounts. v. 101–108: guard, endpapers, back
+  board, spine « D'ALEMBERT – APPENDICES – MANUSCRIT AUTOGRAPHE », edges;
+  batch 6 skipped. No leaf-count certificate.
+
+| Views | Piece |
+|---|---|
+| 9 | title « Appendice contenant quelques remarques relatives à differens endroits de ce VIIe. volume », with printer's instructions (« à la fin du Tome VII », « En titre courant appendice ») |
+| 11–13 | « Remarque sur la page 16, art. 40, lig. 8 » (a spring, a sign) |
+| 15–25 | « sur le LIIe. Mem. §. 11. p. 45. » (probability; cites « le To. IV de nos opuscules ») |
+| 27–29 | « sur la p. 171 art. 134 » (attraction of a spheroid) |
+| 31–37 | « sur le LIII memoire art. 134 p. 172 » (sign corrections) |
+| 39–47 | « Remarque Pour la page 34 » (springs) |
+| 49–51 | « Remarque pour la p. 96 » (mem. de Berlin 1746) |
+| 53–61 | « Remarque Pour l'art. 112 du LIIIe. memoire », arts 1–6 (a mountain's attraction); v. 61 ends « fin du Septieme Volume » |
+| 63–95 | « Sur l'integration de quelques équations differentielles », « §. XIII » struck → « IV », arts 1–15; cites mem. acad. 1769, mem. de Petersbourg 1777 (Lexell), mem. de Berlin 1747 |
+
+The leaves cite « nos opuscules »; which collection the « Tome VII » and the
+« LIIe Mem. » belong to is for the modernised reading, not the transcription.
+
+### The hand
+
+- One quick 18th-century cursive, long s. Spelling as written: « differens »,
+  « coefficiens constans », « horisontale », « ensorte », « parceque »,
+  « completter », « faudroit », « Geometres », « problême », « quelquechose »,
+  « Petersbourg », « M\textsuperscript{r} ».
+- « & » is the « &c »-like sign: set \& alone and \&c. with c; « Et » at the
+  head of a sentence is the same sign with a t (v. 85). Never expand to « et ».
+- Catchwords repeat the first word of the next leaf (« On peut », v. 49/51).
+- A large « C », open bracket or L-shaped bracket before an article number is
+  an alinéa mark (v. 17, 49, 57, 61).
+
+| The stroke looks like | A pass settled on | Where |
+|---|---|---|
+| a round « w » in formulas | ω; Ω is a horizontal stroke with a loop | v. 11–25 |
+| Ω with an accent | Ω' | v. 23, 25 |
+| « Kc. » | « &c. » | v. 15, 17, 83 |
+| a z with a flat top and a long hooked tail (ʒ), also among multipliers | z throughout the volume (convention; ζ possible on v. 83) | v. 11, 13, 53, 61, 83 |
+| an S open to the left with a hooked top | ς (\varsigma), a convention | v. 23, 25 |
+| a slanted capital V before x or u, no bar | the radical √ (the letter V of « V du » is larger and upright) | v. 31–37 |
+| a capital I with serifs used as a number | 1 | v. 21–25, 39 |
+| a round black blot on a sign with a short bar above | a sign blotted and rewritten as a minus | v. 31, 33 |
+| an open g with a looped tail | ρ (from the list « λ, ν, ρ, σ, δ, μ ») | v. 53–79 |
+| an o with a flat top stroke | σ | v. 63–79 |
+| ω with a bar over it | ϖ | v. 69–79 |
+| an n with a long right leg below the line | η | v. 71–77 |
+| a j with its head curled left | a separate letter, set γ by convention | v. 69–77 |
+| a zigzag with a curled top and a long tail | ξ | v. 83, 85 |
+| a circle crossed by a vertical stroke | φ | v. 89 |
+| an L-shaped angle before « que A » | « < », from the sense, noted | v. 45 |
+| a small blackened rectangle in a formula | a cancelled sign, \struck{\ill{}} | v. 89 |
+| a word boxed in the text, a boxed « number + letters » in the margin | a paired mark of unknown kind (« 385 Ccc. » doubtful, v. 15; « 393 Ddd. », v. 61): transcribe, infer nothing | v. 15, 61 |
+
+### Numbers on the leaves
+
+- **Black printed figures from a numbering stamp, top right of every written
+  recto** — on the mount for inlaid leaves, on the leaf for hinged ones:
+  1–44 on v. 9–95, without a gap. The library's foliation, stamped rather than
+  penned: \folio{1r}–\folio{44r} are written (decided 2026-12-08 on v. 11).
+- Black ink, top left: « 1. »–« 10. » over v. 39–61, skipping leaves that
+  continue a remark; then « 181 »–« 197 » on v. 63–95, large, a later hand.
+  Kind unknown; notes only.
+- Pale brown ink sheet numbers « 1a », 2–9 (v. 11–35); small pencil figures
+  10–36 (v. 39–95), duplicating them and running on. Notes only.
