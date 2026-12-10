@@ -40,7 +40,7 @@ As for the NAF 4073 note. The facsimile (Figure 1) is a Gallica reproduction (ga
 
 ## Before depositing
 
-1. **Mail to A. Fiocca:** sent (it announces this article). No reply yet on whether she knows the leaf.
+1. **Mail to A. Fiocca:** answered on 10 Dec 2026. Neither she nor A. Del Centina (whom she consulted) recalls the composition on f. 86 (view 92). She points to the appendix of Del Centina–Fiocca 2012 on ternary forms of zero determinant, and to their introduction on Germain's method: related to Germain's work on forms, not to this leaf.
 2. **GermainArchivesProofs:** done. `Fr9118Composition.lean`, README and formalization.yaml pushed on 7 Dec 2026 (commit f768503).
 3. **Checked by Michel on 7 Dec 2026:** the whole text of the leaf and every Gauss quotation. Cox now cited in the 2nd edition (Wiley 2013, doi:10.1002/9781118400722), checked by Claude on the PDF supplied by Michel: Theorem 7.7 (ii) gives the isomorphism C(D) ≅ C(O), and Dirichlet composition is §3 (Prop. 3.8). Buchstaber's coset construction checked through Buchstaber–Gaifullin–Veselov 2022 (Construction 1.3, citing Buchstaber 2006 §6), now cited too.
 4. **ORCID:** done, in the author footnote.

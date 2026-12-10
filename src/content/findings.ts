@@ -1111,10 +1111,11 @@ export const FINDINGS: Finding[] = [
       "Stupuy 1896, Henry 1879, Laubenbacher and Pengelley 2010 and Grun 2022 — full texts searched for the four forms, « 272 », « 372 » and « composition »: nothing. Dickson III, on composition — searched for Germain: no mention.",
       "Bucciarelli and Dworsky 1980, Sophie Germain: An Essay in the History of the Theory of Elasticity (doi:10.1007/978-94-009-9051-7) — full text searched on 29 November 2026 (PDF supplied by the user): they quote Gauss’s letter of 30 April 1807 and its counterexample 15¹¹ + 8¹¹ (pp. 22, 25–26) and cite many Fr. 9118 letters, but « composition », the four forms and f. 86 do not occur.",
       "Del Centina 2008, AHES 62, 349–392 (doi:10.1007/s00407-007-0016-4) — full text searched on 29 November 2026 (PDF supplied by the user): « 9118 », « composition », « quadratic form » and the four forms do not occur.",
+      "A. Fiocca (University of Ferrara, co-editor of the Germain–Gauss correspondence), email to Michel Hua, 10 December 2026, after consulting A. Del Centina: neither recalls meeting the composition on f. 86 (view 92). She adds that an appendix to the Germain letters in Del Centina and Fiocca 2012 treats ternary forms of zero determinant, and that their introduction explains Germain's method there — a different subject from this leaf.",
     ],
-    status: 'candidate',
+    status: 'confirmed',
     settle:
-      "Page (372, Latin edition of 1801) and the twelve numbers checked on the image on 29 November 2026; the whole text of the leaf re-read by Michel on the image on 7 December 2026; every Gauss quotation in the article (1801 pp. 365, 372; 1807 pp. 248, 256, 261, 266, 274) re-read by Michel on the scans the same day. Every study listed is silent on the leaf; the page does not date the note.",
+      "Page (372, Latin edition of 1801) and the twelve numbers checked on the image on 29 November 2026; the whole text of the leaf re-read by Michel on the image on 7 December 2026; every Gauss quotation in the article (1801 pp. 365, 372; 1807 pp. 248, 256, 261, 266, 274) re-read by Michel on the scans the same day. Every study listed is silent on the leaf; the page does not date the note. Set to confirmed by Michel on 10 December 2026, after A. Fiocca's reply (she and Del Centina do not know the composition).",
   },
   {
     id: 'fr-9118-prize-1822-receipt',
