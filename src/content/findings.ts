@@ -1559,4 +1559,188 @@ export const FINDINGS: Finding[] = [
     settle:
       "Look at views 19 and 69 to settle the « (7 » and the doubled « 31/32 »; the \\folio{} marks can then be written. The entry becomes matched if any printed source cites Fr 12358 by folio consistently with this series.",
   },
+  // NAF 10556 — /find-novelty, 10 December 2026, on claude-opus-5-5 (Opus 5.5), the
+  // model that wrote transcripts/naf-10556/naf-10556.modern.tex. The reading and the
+  // thirteen batches were read; the batches were searched for every note on
+  // foliation, pencil references and dates rather than reread line by line. Search
+  // conditions: the WebSearch tool is denied in this session, the Google Books API
+  // answered 429 (quota), HathiTrust full-text search answered 403, OpenAlex gave
+  // nothing relevant. Read in full-text OCR on archive.org: Tannery and Henry,
+  // Œuvres de Fermat t. I (oeuvresdefermat01ferm), II (oeuvresdefermat02ferm), III
+  // (oeuvresdefermat03ferm), IV (oeuvresdefermatp04ferm); Adam–Tannery I, II, III, IV,
+  // V and XII (oeuvresdedescart01desc, …02desc, …03desc, oeuvresdedesca04desc,
+  // oeuvresdedescart05desc, uvresdedescartes12desc); Galileo, Opere, Edizione
+  // nazionale t. IV, 1894 (agh6462.0004.001.umich.edu); Carli and Favaro, Bibliografia
+  // Galileiana, 1896 (bibliografiagal00boffgoog). Read on the BnF site: the Archives
+  // et manuscrits notice cc5001v. NOT read: de Waard's Correspondance du P. Marin
+  // Mersenne for 1637–1644 (only t. V, 1635, is on archive.org); Narducci's Catalogo
+  // di manoscritti ora posseduti da D. Baldassarre Boncompagni (2nd ed., Rome 1892),
+  // n° 587, which is this volume; Drake's work on the Discorso. No Gallica image was
+  // looked at.
+  {
+    id: 'naf-10556-fermat-manuscript-b',
+    cote: 'naf-10556',
+    pages: 'views 5–67 (ff. 2r–30r)',
+    kind: 'codicological',
+    claim:
+      "NAF 10556 is the « manuscrit Vicq-d'Azyr-Boncompagni », source B of the Tannery–Henry Œuvres de Fermat, which describe its Fermat part piece by piece with folios (t. I, 1891, pp. xxvii–xxx); their folios agree with the ink foliation the transcriptions read, so every piece they cite can now be found at a Gallica view.",
+    basis:
+      "The volume's title (« Manuscrit Vicq d'Azyr ») and the BnF notice (provenance Vicq d'Azyr, Libri, Manzoni, Boncompagni, n° 587 of the 1892 Boncompagni catalogue; bibliography: Œuvres de Fermat t. I). Tannery–Henry's list of thirty-two pieces runs from « F° 2r° Extraict d'une lettre … à M. de Roberval pour la quadrature de la parabole » to « F° 29v° Lettre de Mons. Pujos au père Mersenne »; on the leaves these are view 5 (f. 2r, the Roberval extract) and views 66–67 (ff. 29v–30r, Pujos). Intermediate checks: Tannery–Henry's pieces 21–22 are at « F° 22 » with suffixes the OCR mangles, matching the inserted ff. 22 bis and 22 ter (views 49, 51); F° 26v° « Lettre de Mr Fermat » is view 60; F° 28r° « Frenicle respond » and the Mersenne–Saint-Martin copy are view 63. Tannery–Henry say the first page carries a quire number « 2 » at its foot, proof of a lost earlier quire; batch 1 records « au pied, à gauche, un petit « 2 » » on view 5. They describe the hand as « serrée et peu lisible », which the transcriptions' many \\ill{} on views 5–6 bear out.",
+    ours:
+      "The folio-to-view concordance (folio 2r = view 5, 3r = 7, 3 bis = 9, … 19r = 41, 22 bis = 49, 22 ter = 51, 23r = 53, … 28r = 63, 30r = 67), from the \\folio{} marks of batches 1–4. Nothing of the texts is claimed as new: Tannery–Henry printed from B every piece not otherwise known, and say so. Two small differences with their description are left open: they speak of foliation « au crayon », the transcriptions of an ink foliation doubled in blue pencil; and the pencilled « inéd. » / « Med » marks on views 22–60 sit beside pieces Tannery–Henry printed as unpublished, which suggests, without proving it, that the marks are theirs.",
+    literature: [
+      "Tannery and Henry, Œuvres de Fermat t. I (1891), Avertissement § VII « Le manuscrit Vicq-d'Azyr-Boncompagni », pp. xxvii–xxx — read (archive.org OCR): binding, spine title, Arbogast's note, three quires of 8, 12 and 12 leaves, the lost first quire, the list of pieces 1–32 with folios and their numbers in the Correspondance.",
+      "Tannery and Henry, Œuvres de Fermat t. II (1894), p. 187 n. 2 (a fragment printed « d'après l'extrait de la Lettre du 1er avril 1640, que contient le manuscrit Vicq-d'Azyr-Boncompagni ») and p. 218 n. 2 (« MS. B, f° 29 v° … lettre inédite de Pujos ») — read; t. III, list of sigla for the sources, « B Manuscrit Vicq d'Azyr, appartenant au prince Boncompagni » — read.",
+      "BnF Archives et manuscrits, notice cc5001v (NAF 10556) — read: three parts (F. 1 Fermat, F. 34 Descartes, F. 56 Galileo), 115 f., provenance and the single bibliographical reference to Œuvres de Fermat t. I.",
+    ],
+    status: 'matched',
+    settle:
+      "Nothing to settle on the identification. For the concordance, a person checking views 5, 49, 51, 60 and 66 against Tannery–Henry's folio list confirms it; the reading's footnotes can then cite Tannery–Henry's piece numbers and Correspondance numbers.",
+  },
+  {
+    id: 'naf-10556-descartes-copie-boncompagni',
+    cote: 'naf-10556',
+    pages: 'views 75–108 (ff. 34r–50v)',
+    kind: 'codicological',
+    claim:
+      "The copies « de Mr descartes au pere Mersenne » of NAF 10556 are the « Copie Boncompagni » of Adam–Tannery, who list them (fifteen letters, ff. 34–50) and print several from it; the reading's dating of the sixth copy to « 163[4?] » should give way to Adam–Tannery's 30 April 1639.",
+    basis:
+      "Adam–Tannery II, Avertissement, pp. xi–xiv, table of the letters « qui se trouvent dans la Copie Boncompagni et y occupent les feuillets 34 à 50 », in the order of the copy, with their Clerselier, La Hire and Poirier numbers; Adam–Tannery II and III print texts « de la Copie Boncompagni » at f° 34v, 40, 41v, 47r, 48v, 49v and 50r, which are views 76, 87, 90, 101, 104, 106 and 107 in the ink foliation. The table's fifth letter is dated 30 April 1639 (Clerselier III, 84; La Hire 23); the copy's heading reads « du xxx Auril 163\\uncertain{4} » (batch 5) and its content — the « perspectiue curieuse », Morin's and Hardy's books, Bourdin's theses — fits 1639.",
+    ours:
+      "The view concordance; the matching of the reading's sixteen copies to Adam–Tannery's fifteen, which holds if their third entry (undated, « [Avril ou juin 1638] », Clerselier III, LIX and LX, as far as the OCR can be read) covers the copy's third and fourth letters, the copyist having numbered the « Responce aux questions numeriques … de Ste Croix » separately (« 4e Lettre »). The 1639 date is Adam–Tannery's; the reading's doubtful last digit is the edition's error. The copy's « 16e may 1634 » against the autograph's « 15 May 1634 » (Adam–Tannery I, letter LIV) is a copyist's or reader's slip and is not claimed as anything.",
+    literature: [
+      "Adam and Tannery, Œuvres de Descartes t. II (1898), Avertissement §§ I–II (the Boncompagni copy at pp. xi–xiv) — read (archive.org OCR): Vicq d'Azyr and Poirier's inventory of 1794, Arbogast's note on the cover, the « Au Citoyen Mauduyt » inscription, the table of the Boncompagni letters; Tannery's remark that the choice and order of the letters seem random.",
+      "Adam and Tannery t. I (1897), table of the La Hire collection (entries marked « Rome, Boncompagni, copie ») and letter LIV — read; t. III (1899), letter CCXXVIII, « Texte de la Copie Boncompagni, f° 34 v° », with the remark that the Institut's copy, collated on the original, lets one trust the Boncompagni copy « sauf à en résoudre les très fréquentes abréviations » — read.",
+      "Tannery and Henry, Œuvres de Fermat t. I, p. xxix — read: Libri annotated the margins of the Descartes letters in this volume. The pencilled « Cousin VI, 387 », « Cousin VIII, 448 » etc. on views 75–108 refer to Cousin's Œuvres de Descartes (1824–1826) and may be those annotations; the hand was not compared.",
+    ],
+    status: 'matched',
+    settle:
+      "Correct the heading of the sixth copy in the reading to « du xxx Auril 163[9?] » with a footnote to Adam–Tannery II, and check on view 87 whether the last digit can be read as 9. Compare one marginal « Cousin » note with Libri's hand (Libri's notes in NAF 3280, Tannery–Henry's A₁) to settle whose they are.",
+  },
+  {
+    id: 'naf-10556-pujos-letter-not-printed-whole',
+    cote: 'naf-10556',
+    pages: 'views 66–67 (ff. 29v–30r)',
+    kind: 'codicological',
+    claim:
+      "The letter of « Pujos » to Mersenne, Lyon, 9 May 1641 — with its lemma on the ratio CA·CN : CB·CE for chords through two points inside a circle and the construction by a tangent from the point dividing AB externally — is not printed in full in the Œuvres de Fermat or in Adam–Tannery, which quote only its opening and its close; Tannery–Henry announced it for their supplementary volume, and t. IV (1912) does not contain it.",
+    basis:
+      "Heading « Lettre de Monsr Pujos au pere Mersenne », signature « Pujos » and date « A Lyon ce ixe May 1641 » on the leaves (views 66–67); the lemma, the problem, the construction and six figures follow, then the close on M. Blanc's book and « les papiers de Mr fermat ».",
+    ours:
+      "The modern statement of the lemma and the remarks that the construction gives two solutions in general and misses the ratio 1, which are the reading's. The name is read « Pujos » with a doubtful initial, as Tannery–Henry and Adam–Tannery also read it.",
+    literature: [
+      "Tannery and Henry, Œuvres de Fermat t. I, p. xxx — read: pieces 31 (Mersenne–Saint-Martin) and 32 (Pujos) « seront publiées dans le Volume de Complément ».",
+      "Œuvres de Fermat t. IV (1912), Compléments — read in OCR: contents list and full text searched for « Pujos »; the name occurs only in the index (« Pujos, I, xxx; II, 218 »). The Mersenne–Saint-Martin exchange is printed there, from Vienna, but not the Pujos letter.",
+      "Œuvres de Fermat t. II, p. 218 n. 2 — read: cites « MS. B, f° 29 v° et suiv., lettre inédite de Pujos à Mersenne du 9 mai 1641 » for the treatises then circulating (on circles made in water, on the earth's daily motion).",
+      "Adam and Tannery t. III, an addition keyed to « Page 207, l. 8 » — read: quotes the opening (f° 29v) and the close (f° 30r) from the Copie Boncompagni, not the mathematics.",
+      "NOT read: de Waard et al., Correspondance du P. Marin Mersenne t. X (letters of 1641), the place where the letter would be printed whole if anywhere; not on archive.org. Nothing else was found on a correspondent of Mersenne named Pujos.",
+    ],
+    status: 'candidate',
+    settle:
+      "Open de Waard's Correspondance t. X at 9 May 1641. If the letter is there in full, the entry becomes matched and the reading should cite it; if it is there only by mention, or absent, the lemma and its construction are unpublished as far as the editions go.",
+  },
+  {
+    id: 'naf-10556-saint-martin-weekday',
+    cote: 'naf-10556',
+    pages: 'views 63–64 (f. 28r–v)',
+    kind: 'historical',
+    claim:
+      "The Œuvres de Fermat print Mersenne's note to Saint-Martin as « Lundi 13 juin <1640> » from the Vienna autograph, but 13 June 1640 was a Wednesday; the copy in NAF 10556, which Tannery–Henry listed but did not use for this piece, is dated « ce lundy 15e Juing » with « du xiije Juing » in the margin, and neither date is a Monday in 1640.",
+    basis:
+      "The dates on the leaves: signature « Mersenne. ce lundy 15e Juing » and marginal « du xiije Juing », both in the copyist's hand, no year (view 63). The printed dateline: Œuvres de Fermat t. IV, Compléments III, pp. 69–70, « Lundi 13 juin < 1640 > » and « Ce lundy, 13 juin », « Autographe. Vienne, Hofbibl. MS. 7049 ». Weekdays in the Gregorian calendar, in force in France: 13 June is a Monday in 1639 and 1644; 15 June in 1637, 1643 and 1648.",
+    ours:
+      "The weekday computation, and only that; no year is proposed here. The comparison also shows that the copy agrees with the printed autograph on Saint-Martin's figures — 35 aliquot parts, sum 3255, 3360, 1296, the 360th power and two 18th powers — except that the answer's number reads « 40000 » (doubtful) where the print has 49000. That the figures are wrong (49000 has 47 aliquot parts; 1296 has 25 divisors) is the reading's arithmetic, not a claim about the literature.",
+    literature: [
+      "Tannery and Henry, Œuvres de Fermat t. IV (1912), « Extraits de la correspondance de Mersenne et de Saint-Martin », pp. 69–71 — read (archive.org OCR). The note says Despeyrous's copy (NAF 3282, f. 116v) took the hand for Fermat's; NAF 10556 is not cited for this piece.",
+      "Tannery and Henry t. I, p. xxx, piece 31 — read: the copy is listed (« Copie d'une lettre du père Mersenne et de la responce de Mr de St Martin conser du Grand Conseil »).",
+      "Tannery and Henry t. II, p. 260 and its notes on Pierre Bruslart de Saint-Martin — seen in OCR; nothing on this date.",
+      "NOT read: de Waard's Correspondance du P. Marin Mersenne for 1639–1644, which may date the note otherwise; the Vienna autograph.",
+    ],
+    status: 'candidate',
+    settle:
+      "Look up the note in de Waard's Correspondance (index under Saint-Martin) and see which year it is given and why. If de Waard already dates it to a year in which the weekday fits, or discusses the conflict, the entry becomes matched. If not, the autograph's « 13 » and the copy's « 15 » should be read on the originals before anything is said about the year.",
+  },
+  {
+    id: 'naf-10556-galileo-second-edition',
+    cote: 'naf-10556',
+    pages: 'views 119–246 (ff. 56r–114v)',
+    kind: 'codicological',
+    claim:
+      "The French « Discours au serenissime Dom Cosme 2 » of NAF 10556 is a translation of the second edition of Galileo's Discorso intorno alle cose che stanno in su l'acqua (Florence, Giunti, 1612) or of a later reprint of it, not of the first: it contains the passage on sunspots as material contiguous to the solar surface which the second edition added in distinct type. No edition or catalogue searched describes this translation beyond its title.",
+    basis:
+      "Views 120–121 (ff. 56v–57r): after the hypotheses on the spots (rotation of the sun, or invisible bodies circling it), the copy goes on « … matieres contigues a la superficie du Corps solaire et que continuellemt. il s'en produict … portees en ronde par la … conuersion du soleil en soy », which renders « Ànnomi finalmente le continuate osservazioni accertato, tali macchie esser materie contigue alla superficie del corpo solare … » of the Edizione nazionale, t. IV, p. 64. Cosimo Giunti's preface to the second edition, printed in the same volume, says the additions were set « di diverso carattere ».",
+    ours:
+      "The comparison with the Edizione nazionale, made on its OCR, where the typeface that marks the additions cannot be seen: that this passage is one of the additions is inferred from the OCR's italic-type misreadings on these lines and from the sense (it settles what the preceding sentence leaves as hypotheses). Only this one addition was checked. The translator, the date of the translation and the hands are not identified.",
+    literature: [
+      "Galileo, Opere, Edizione nazionale t. IV (Favaro, 1894), Avvertimento pp. 5–9 and the Discorso pp. 63 ff. — read in OCR: the text is reproduced from the second edition with additions distinguished by type; the Avvertimento names no French or Latin translation and no manuscript copy of the Discorso; « francese » and « traduzione » do not occur in it.",
+      "Carli and Favaro, Bibliografia Galileiana 1568–1895 (1896) — searched in OCR: the entries for the Discorso (nos. 47–48 and later editions) record no translation into French or Latin; entry 2009 bis points to Narducci's catalogue of Boncompagni's manuscripts (1892) for Galileo items including n° 587, which the BnF notice identifies with this volume.",
+      "Tannery and Henry, Œuvres de Fermat t. I, p. xxviii — read: gives the spine title « … et Traduction d'un Discours de Galilée » and describes only the Fermat part. Adam–Tannery II, pp. xi–xiv — read: describes only the Descartes letters.",
+      "BnF notice cc5001v — read: gives the French title of the Discours, nothing on its source or translator.",
+      "NOT read: Narducci 1892, n° 587; Drake's translation and commentary of the Discorso (1960, 1981); any study of the French reception of the Discorso. Web search was unavailable.",
+    ],
+    status: 'candidate',
+    settle:
+      "Check on page images of the 1612 second edition (or the Edizione nazionale) that the sunspot sentence is set in the distinct type, and check two more additions against the copy. Then read Narducci 1892, n° 587, and the Galileo literature on French translations: if a study of this manuscript translation exists, the entry becomes matched.",
+  },
+  {
+    id: 'naf-10556-galileo-latin-phrases',
+    cote: 'naf-10556',
+    pages: 'views 120, 164, 191, 198',
+    kind: 'codicological',
+    claim:
+      "The French translation of the Discorso in NAF 10556 leaves several phrases in Latin where Galileo's printed text has Italian prose — « Etiam paucissimorum secundorum », « vsque ad occultatum seu absconsum Iouem », « quæ quidem si attentius consideremus … quod spectat ad resistantiam Crassiej », « mediante figura impotente seu insuffisiente (ob suam latitudinem) ad penetrandam aquæ Crassitiam » — a feature no source searched mentions.",
+    basis:
+      "The Latin phrases as the transcriptions read them, views 120, 164 and 191 (the seam of the misbound quires), 198; the Italian at the same places in the Edizione nazionale t. IV: « anche di pochissimi secondi », « sino all'occultazion di Giove » (p. 64), « … attentamente considereremo, troverremo come tutti i corpi solidi … », « mediante la figura impotente, per la sua larghezza, a fender la crassizie dell'acqua ».",
+    ours:
+      "The comparison with the OCR of the Edizione nazionale. Why the translator kept Latin is not known: a Latin intermediary, a translator thinking in school Latin, or a draft left unfinished are all possible, and none is asserted. The transcriptions spell « Crassiej » for crassitiei as written.",
+    literature: [
+      "Galileo, Opere t. IV (1894) — read in OCR at the places cited; the Italian there is Italian. The Avvertimento says Latin was the dress in which the Accademico Incognito's Considerazioni first circulated, not the Discorso.",
+      "Carli and Favaro, Bibliografia Galileiana (1896) — searched in OCR: no Latin translation of the Discorso listed among the entries that carry its title.",
+      "NOT read: Narducci 1892, n° 587; Drake 1981; studies of Galileo in French in the seventeenth century.",
+    ],
+    status: 'candidate',
+    settle:
+      "List every Latin phrase of views 119–246 against the Italian, and look for a Latin version of the Discorso (manuscript or printed) whose wording matches them. If one exists, the translation was made from it, or with it, and the entry changes to that claim.",
+  },
+  {
+    id: 'naf-10556-galileo-misbound-quires',
+    cote: 'naf-10556',
+    pages: 'views 164–216 (ff. 75v–100r)',
+    kind: 'codicological',
+    claim:
+      "In NAF 10556 the two twelve-leaf runs ff. 76–87 and ff. 88–99 of the Galileo translation are bound in reverse order, so that the text reads ff. 56–75, 88–99, 76–87, 100–114 (views 119–164, 191–215, 165–190, 216–246); nothing is missing. No description searched records it.",
+    basis:
+      "Sense and the copyist's marginal paragraph numbers agree at the three seams: view 164 ends « …consideremus periò » (30) and view 191 begins « quod spectat ad resistantiam Crassiej » (31); view 215 ends « …mais, mesmes sans » (44) and view 165 begins « le pouuoir d'estre plus diuisées » (45); view 190 ends « …formé vn vaisseau » (59) and view 216 begins « auec le fondz de plomb » (60). The library's ink foliation runs straight through the misbound order, so the error predates it.",
+    ours:
+      "The identification of the misbinding, from the transcriptions; the order of the Edizione nazionale (« considereremo, troverremo come tutti i corpi solidi » following on « le quali, se più attentamente ») agrees with it at the first seam. That the two runs are quires is inferred from their size; the sewing was not seen.",
+    literature: [
+      "BnF notice cc5001v — read: no mention of the order of the leaves.",
+      "Tannery and Henry, Œuvres de Fermat t. I, pp. xxvii–xxx; Adam–Tannery II, pp. xi–xiv — read: they describe only the Fermat and Descartes parts.",
+      "NOT read: Narducci 1892, n° 587.",
+    ],
+    status: 'candidate',
+    settle:
+      "Read Narducci's description of n° 587. If it notes the inversion, the entry becomes matched; otherwise a person collating views 164/191, 215/165 and 190/216 on the images confirms it and the BnF can be told.",
+  },
+  {
+    id: 'naf-10556-spine-and-end-leaves',
+    cote: 'naf-10556',
+    pages: 'views 247–256 (ff. 115r–116r, binding)',
+    kind: 'codicological',
+    claim:
+      "Tannery–Henry (1891) give the spine title the transcriptions could not read — « Copie de lettres de Fermat de Descartes et Traduction d'un Discours de Galilée », not « Opera Varia? … » — and count 118 numbered leaves, where the volume now ends at f. 116 and the BnF records that « le fragment de Torricelli ne se trouve plus à la fin ».",
+    basis:
+      "Batch 13: the spine was read only at thumbnail size (« Opera Varia? … Fermat, Descartes et traduction d'un discours de Galilée ») and flagged as unsure; f. 115r carries an ink « 115 » struck through with a blue « 115 », and f. 116r an ink « 116 » struck through with a pencil figure read « 116 » or « 118 ». Tannery–Henry t. I, p. xxviii: the spine inscription, the covering « en peau de porc », the figures 1 and 4 on the board and the effaced « Au Citoyen Mauduyt » they revived with tannin; p. xxix: « 118 feuillets numérotés (au crayon) ».",
+    ours:
+      "The bringing together of the three. That the two leaves missing from Tannery–Henry's count are the Torricelli fragment is a possibility, not a finding: the struck-through numbers on ff. 115–116 show a renumbering whose date is unknown.",
+    literature: [
+      "Tannery and Henry, Œuvres de Fermat t. I, pp. xxviii–xxix — read (archive.org OCR).",
+      "Adam–Tannery II, Avertissement § II — read: Tannery's identification of « Mauduyt » with the Mauduit whose papers were inventoried after his execution (April 1794), which explains how the volume reached Vicq d'Azyr.",
+      "BnF notice cc5001v — read: « 115 f. », « reliure parchemin », « Le fragment de Torricelli ne se trouve plus à la fin ».",
+      "NOT read: Narducci 1892, n° 587, which should say what the Torricelli fragment was and how many leaves it had.",
+    ],
+    status: 'matched',
+    settle:
+      "The spine title is matched: correct the reading's footnote and batch 13's header to Tannery–Henry's reading. For the end of the volume, Narducci 1892 n° 587 and the BnF acquisition record should say when the Torricelli leaves left it and where they are now.",
+  },
 ];
