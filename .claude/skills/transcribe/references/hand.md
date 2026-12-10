@@ -1480,3 +1480,78 @@ record both.
   certificate puts them — a strong case for the library's count — but it is
   penned: no \folio{} until a human has looked.
 - « 328 » top centre of v. 9: another numbering, note only.
+
+## Copies of Fermat, Descartes, Galileo (NAF 10556, the Vicq d'Azyr manuscript)
+
+### The views
+
+- The views come from Gallica's PDF of the whole document (IIIF was refused
+  from this machine on 2026-12-09), about 1024 × 1420 px, one page per view;
+  PDF pages 1–2 (Gallica's notice) were dropped, so fNNNN = view NNNN.
+  1024 px reads the clean pages of every hand; single digits, initials,
+  exponents and the « esse » contraction need the full-size images.
+- v. 1–4 binding, flyleaf, f. 1r; blank: v. 4, 10, 14, 52, 65, 68–74,
+  109–118, 247–256 (endleaves, vellum cover, spine « FR. NOUV. ACQ. 10556 »).
+
+| Views | Piece and hand |
+|---|---|
+| 5–60 | Extracts and copies of letters headed to Roberual, « R. P. M. », « M^r F. », « Mon Reuerend pere », signed « fermat », 1636–1643; Latin « Epistola D^ni de Fermat ad R. P. Mersennum »; hand A |
+| 61–67 | end of a treatise on right triangles; « Frenicle respond. »; Mersenne to and answer of « M^r de S^t Martin »; « Lettre de Mons^r Pujos au pere Mersenne », Lyon, 9 May 1641; hand A |
+| 75–108 | « de M^r descartes au pere Mersenne », copies numbered in the margin « premiere Lettre » … « 16^e Lettre », 1630–1643; hand B for v. 75–80, then hand A |
+| 119–246 | « Discours au serenissime Dom Cosme 2: grand Duc de Toscane touchan les choses qui demeurēt. et s'arrestēt sur l'eau … de galilée Galilej … », French with Latin, ends « Fin. » at v. 246; hand C |
+
+The headings are the only places the leaves name anyone; nothing is
+attributed from the catalogue title. « R. P. M. » and « M^r F. » stay
+unexpanded.
+
+### The hands
+
+- **A**, the rapid brown copyist of the letters (v. 5 to about 108): cramped,
+  letters run together, heavy abbreviation, « & » looking like « dr » or
+  « or ».
+- **B**, black ink, lines rising to the right by about a line height across
+  the page (v. 75–80): band crops mix lines; read along the slope or with
+  half-crops. Dense Latin contractions.
+- **C**, the « Discours » hand (v. 119–246): regular, spaced, letters kept
+  apart, « et » written in full, a looped capital « & » now and then; the
+  display heading at v. 119 is probably the same scribe. From v. 165 the
+  pen or ink changes (browner, more upright); it is still C.
+
+### Notation and strokes that mislead
+
+- Abbreviations stay: « ē » for the « est » sign (written-out « est » stays),
+  tildes over vowels set as macrons (quorū, nō, oēs, dēstraon), -ur sign
+  \textsuperscript{r}, -us sign \textsuperscript{9}, « q. » for -que,
+  p^r, co^e, f^e, so^e, fa^re, -aon / -aõn for -ation, « & cat. ».
+  Expansions only in \note.
+- « & » only where the sign stands; hands that write « et » keep « et ».
+  Apostrophes are supplied throughout (the copies write « leaue »).
+- The copyist writes the v of Roman numerals like a b: « xxbj » = xxvj,
+  « xb^e » = xv^e. Marginal dates at letter heads in \marginal. « vz » in
+  the letter of October 1638 has a plain v and stays unresolved.
+- Equality is a recumbent x, set \propto; cossic N, Q, C kept. Magic squares
+  and power tables: row sums confirm digits, never correct them.
+- Margin « n^a » (nota) flags a doubtful reading; « Cousin VI/VIII … »,
+  « lisez … », « inéd. », grey-pencil dates and addressees are later
+  readers' notes: \note, never followed. « 5e » … « 16e Lettre » number the
+  copies, not the leaves.
+- Figures of the Discours (« 1re » … « 10me figur. ») are drawn on pasted
+  slips folded over the text. Gallica photographed each such page twice
+  (v. 129/130, 131/132, 133/134, 137/138, 139/140, 141/142, 169/170,
+  178/179, 200/201, 243/244): transcribe the page once, read the hidden
+  words from the second shot, which gets \page{} and a \note{}.
+- C's paragraph numbers (1–28) and the margin series of the exemplar's pages
+  (28 … 77) are set \marginal{}. Line-end words lost in the gutter that no
+  shot shows: \add{} plus a note.
+
+### Numbers on the leaves
+
+- Fine ink foliation top right of the rectos, repeated in blue pencil,
+  counting blanks; inserted smaller leaves « 3 bis », « 22 bis »,
+  « 22 ter » (the last two interrupt the letter of [6?] April 1643, v. 48 →
+  53). f. 50r (v. 107) has the blue figure only. From f. 115 the ink
+  figures are struck and replaced in blue or pencil.
+- **Binding order.** By the margin series and by the sense, ff. 76–87
+  (v. 165–190, series 45–59) and ff. 88–99 (v. 191–215, series 31–44) are
+  bound in swapped order. The Discours reads v. 164 → 191–215 → 165–190 →
+  216. The transcription keeps view order and says so at each seam.

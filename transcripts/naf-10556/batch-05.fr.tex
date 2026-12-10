@@ -1,0 +1,568 @@
+% NAF 10556, batch 5 — Gallica views 81–100.
+% Pass: Opus 5.5 (claude-opus-5-5), 2026-12-09 — first pass, unchecked against the views by a human.
+%
+% Source of the images. NOT the IIIF canvases. The views were extracted
+% (pdfimages -j) from Gallica's PDF of the whole document, about 1024 × 1412
+% px a view; archives/naf-10556/fNNNN.jpg = view NNNN. Crops were cut from
+% those files and enlarged; nothing was fetched. Where a reading fails or is
+% doubtful and the cause is the size of the image, the note says
+% « résolution »; where the cause is the leaf (ink blots, a tear, the edge of
+% the page), the note says so.
+%
+% Dating. The catalogue's date field is empty; \dating{} is left empty. The
+% letters carry dates (14 mars, 4e Auril, 15me Auril 1630, Auril 163[4?],
+% xe xbre, Noel 1639, 16e may 1634, 18me mars 1641, xixe Januier 1642): they
+% are transcribed where they stand. The copies are not in date order.
+%
+% The views. Every view carries text; none is skipped. One copyist's hand
+% throughout, the same as in batch 1, brown ink, copies of letters headed
+% « M.r descartes au pere Mersenne » and the like.
+%   v. 81–83  The end of a letter begun before v. 81 (batch 4): the rule for
+%             « trigones tetragones », margin « Regle », examples 21 and 45
+%             (v. 81); questions « 2me » to « 5me »: the triarectangle 330 ·
+%             440 · 550, a marginal note « $\times$ cela est adiousté de moy… » with
+%             rows of whole numbers, the « barlong » and its « pleure »,
+%             3 · 11 · 14 and 27 · 51 · 78, 1476304896 (v. 82); « Au reste
+%             mon R. pere… », signed « Descartes » (v. 83). Then the heading
+%             « M.r descartes au pere Mersenne » (margin « 5e », « Cousin VI.
+%             99 »): « vostre lettre dattée du 14 mars … 4e Auril ».
+%   v. 84–86  The same letter: Ferrier and the glasses; three problems in
+%             Latin (diameter of a sphere, axis of a parabola, the style of a
+%             sundial); subtle matter, sound, air, intervals, bisections, the
+%             string ab; eternal truths and the infinite. Signed
+%             « Descartes », « d'Amsterdam ce 15me Auril 1630 » (v. 86).
+%   v. 87–90  « M.r descartes au pere Mersenne » (margin « 6e Lettre »,
+%             « Cousin VIII, 123 », « (lisez) 112 »): numbered articles 1–10
+%             (freezing, sea salt, tangents with a figure, the roulette with
+%             a figure, chords ABC/EFG, triangles KLM/KNO/KNP); ellipses for
+%             « m.r de betty » (DC = 2bb/a, 629, 25, 289). Signed, « du xxx
+%             Auril 163[4?] » (v. 90).
+%   v. 90–94  « Monsieur descartes au Pere Mersenne » (margin « 7e Lettre »,
+%             « Cousin VIII. p. 77 »): numbered articles, percussion (the
+%             hammer figure), the screw of Archimedes (figure), « Je viens a
+%             vre derniere lettre du xe xbre », the tube figure A B C D,
+%             Longomontanus, the corrections to pages 93, 94, 104, 105 of
+%             « ma geometrie », m.r de beaune's notes (v. 94). Signed « Du
+%             jour de Noel 1639 ».
+%   v. 94–97  « Monsieur descartes au pere Mersenne » (margin « 8e ? »,
+%             pencil « Cousin VI. 387 »): lost letters, Amsterdam, the
+%             cannon experiment (figure A I B, F, G, K, L, C, D E, v. 95), the
+%             bow that springs back and subtle matter, the semitones and the
+%             monochord (figure), the strings AB and EF (figures), a ball
+%             thrown up (figure A B C D), the lines ABC and ADE (figure),
+%             m.r morin, Galileo's book. Signed, « d'Amsterdam ce 16e may
+%             1634 », with an address at « m.r Thomas sergent ».
+%   v. 97–99  « Mons.r descartes au P. re Mersenne » (margin « 9e Lettre »,
+%             « Cousin VIII 495 », pencil « lisez 498 »): the reply to
+%             m.r Arnaut's objections, corrections 1–6 to the Synopsis, the
+%             sixth meditation and the replies, quoted in Latin; Arnault's
+%             citations; « langlois » and reflection; contingent angles; the
+%             syllogism « omnis equus est rationalis »; m.r picot; titles
+%             « Responsio ad obiectiones ». Signed « de Leyde ce 18me mars
+%             1641 » (v. 99).
+%   v. 99–100 « Mons.r Descartes au pere Mersenne » (margin « 10e »,
+%             « Cousin VIII. 566 »): the reply to the R. pere Gibieuf, the
+%             Jesuits and pere bourdin, m.r de Zuylichem, the stroke of a
+%             mallet (1/3, 1/9, 1/27, 1/81), Roberual's roulette, m.r vitus
+%             and d'Igby, Vitellion's problem, the weather, the weighing of
+%             air in a glass phial (figure A, B; 78½, 78, 72½ grains, 1 to
+%             145), « Soli » and the privilege. Signed, « xixe Januier
+%             1642 »; a last line cut by the edge of the page.
+%
+% Attribution. Only as the headings give it: the letters are headed as
+% Descartes's to Mersenne and signed « Descartes » on the copy. Nothing is
+% taken from the catalogue title. The « Cousin » references (Victor Cousin's
+% edition) are later readers' notes in ink or pencil, transcribed in \note{}
+% and not followed or checked.
+%
+% Numbers on the leaves. Fine ink, top right of the rectos: 37 (v. 81),
+% 38 (v. 83), 39 (v. 85), 40 (v. 87), 41 (v. 89), 42 (v. 91), 43 (v. 93),
+% 44 (v. 95), 45 (v. 97), 46 (v. 99), each repeated in blue pencil. \folio{}
+% is written from them (37r–46r). Versos carry no number. The ordinal
+% numbers in the margins (« 5e » … « 10e Lettre ») number the copies.
+%
+% Notation and spelling. The copy's spelling, u/v, i/j and accents kept.
+% Abbreviations kept as written: superscript endings (p.r, com.e, au.e,
+% f.re, -em.t, l.res, v.re, nec.res), tildes (explicaõn, obseruaõn,
+% Latin -ũ), « \& cat. ». « est » written with the abbreviation sign
+% (e with a superscript mark) is set « ē », as in batches 2–3; « est »
+% written in full stays « est ». « & » is set \&. Long s set s. Fractions set
+% $\frac{}{}$. Latin quotations, underlined in the copy, are set in italics.
+% Figures are described in \note{}, with their lettering. Arithmetic is left
+% as written and noted where it disagrees.
+%
+% The hand. The line ends rise, so that the last words of a line can stand
+% level with the line above, or crowd into the right margin (v. 99). The
+% order kept is the order of the sentence along its own baseline.
+%
+% Resolution. The hand reads almost entirely at 1024 px. Doubts due to the
+% size of the image are proper names (Lalou, betty, bonsdetto, Morier, viate,
+% Soli), small numerals (days of the month, 163[4?]), and short words at line
+% ends. The \ill{} are mostly ink blots and the worn foot of v. 100.
+
+\documentclass[11pt,a4paper]{article}
+\input{../preamble/germain}
+
+\folder{naf-10556}
+\shelfmark{NAF 10556}
+\batch{5}
+\pages{81}{100}
+\dating{}
+\watermark{Lecture automatique\\non vérifiée}
+\foldertitle{Copies de lettres et opuscules de Fermat, Descartes, Galilée, etc. (Manuscrit Vicq d'Azyr.)XVIIe siècle.}
+
+\begin{document}
+
+\page{81}\folio{37r}
+\note{Foliation « 37 » à l'encre fine en haut à droite, répétée au crayon bleu. La vue commence au milieu d'une phrase : le début de la lettre est à la vue 80 ou avant, hors de ce lot.}
+
+pourront estre les premiers qu'on rencontrera. J'ayme mieux mettre icy vne regle par laquelle on les peut trouuer tous, \& qui \uncertain{ē} ce croy la plus simple \& la plus aisée qu'on puisse donner pour cest effect, que de m'arrester moymesme a faire le calcul qui est nec\textsuperscript{re} pour les chercher. voicy donc la regle. Il faut examiner par ordre tous les trigones Impairs en ostant par ordre tous les quarrez Impairs moindres qu'iceux \& plus grands que l'vnité, jusques à ce qu'on trouue en diuisant le reste du trigone dont on a osté vn quarré par le double de la racine de ce quarré que le quotient soit vn trigone, \& qu'ostant le double de ce quotient plus le double de ceste racine de la plus grande moitié du p\textsuperscript{r} trigone, puis multipliant le residu par ce p\textsuperscript{r} trigone \& luy adioustant le quarré du second il vienne vn trigone tetragone. Ou du moins qu'il en vienne vn apres qu'on aura encore adiousté le p\textsuperscript{r} trigone à la somme trouuée. Et lors que cela se rencontrera le trigone qu'on aura examiné sera le p\textsuperscript{r} des deux qui sont requis pour la solution de la question, puis en le multipliant par sa moitie on aura le second ; à scauoir en le multipliant par sa plus grande moitie si on a trouué le trigone tetragone de la derniere sorte sans y adiouster le p\textsuperscript{r} trigone, \& en le multipliant par sa plus petite moitie s'il a fallu l'y adiouster.
+\marginal{Regle}
+\note{« ē » rend « est » écrit en abrégé, un « e » surmonté d'un signe suscrit ; « est » écrit en toutes lettres est gardé « est ». Le copiste emploie les deux formes, souvent dans la même phrase.}
+\note{« Regle » en marge gauche, de la main du copiste, en face de « tous les trigones Impairs ». Le mot après « \& qui » est un trait court suivi d'un point ; lecture douteuse.}
+
+Par exemple examinant le trigone 21 duquel ostant 9. reste 12 qui estant diuisé par 6. le quotient ē 2 qui n'est pas trigone, c'est pourquoy il faut passer a vn autre, au moins si on veut absolument que le p\textsuperscript{r} \struck{tetra} trigone soit adiousté a vn trigone tetragone en nombres entiers. mais si on se contente qu'il soit adiousté à vn simple tetragone on doibt poursuiure \& oster le double de 2 qui est 4 plus le double de 3 qui est 6 de la plus grande moitie qui est 11 \& il reste 1 qu'il faut multiplier par 21 \& luy adiouster le quarré de 2, il vient 25 qui n'est pas trigone tetragone, mais a cause qu'il est tetragone j'apprens par la que si au lieu de trigones tetragones on auoit seulem\textsuperscript{t}. demandé des tetragones, les trigones 21 \& 231 satisferoient a la question. de plus au nombre trouué 25 j'adiouste 21 \& il vient 46. qui n'est pas trigone tetragone non plus que 25. mais si au lieu du p\textsuperscript{r} trigone tetragone on auoit demandé vn simple tetragone \& qu'au lieu du second on eust demandé vn nombre composé d'vn trigone tetragone qui auec cela fust trigone \& des trois differences qui seroient entre ces trois racines, voyant que le nombre 46 a ceste proprieté on cognoistroit de la que les trigones 21 \& 210 seroient les cherchez car 46. ē composé de 36 + 5 + 3 + 2, \& 5 est la difference qui est entre 3 \& 8 qui sont l'vn la racine trigonale tetragonale de 36 \& l'autre sa racine trigonale, 3 ē la difference qui est entre 3 \& sa racine tetragonale 6, \& 2 est la difference entre 6 \& 8.
+\note{« car 46. est composé de » est écrit plus petit, au-dessus de la fin de la ligne, comme ajouté après coup par le copiste. Le texte est transcrit tel qu'il est écrit, sans vérification des rapports entre racines qu'il énonce.}
+
+Tout de mesme p\textsuperscript{r} examiner le trigone 45. j'en oste le quarré 9 reste 36 que je diuise par le double de la racine de 9 qui est 6, \& il vient 6 qui ē vn trigone, c'est pourquoy je poursuis \& de 23 j'oste 6 + 12 reste 5 que je multiplie par 45 il vient 225 auquel adioustant 36 il vient 261 qui n'est pas trigone tetragone mais qui est composé du precedent trigone tetragone qui ē 36, \& d'vn autre trigone tetragone qui ē 225, de facon qu'il satisfait à la question en cas que ce soit cela qui ē demandé, \& peutestre qu'on pourroit examiner tous les nombres jusques à plus de 100 chiffres de suite auant que de rencontrer vn exemple qui fust pareil à cestuicy ou au precedent. ce qui fait voir que chasque nombre qu'on examine par ceste regle lors qu'il ne donne pas la solution de la question proposée, donne celle d'vne autre de mesme nature, \& qui est autant ou plus difficile
+\note{Le bas de la page est blanc ; la phrase se poursuit à la vue 82.}
+
+\page{82}
+\note{Verso, sans numéro. Dans la gouttière, à gauche, une colonne de lettres et de chiffres isolés (« 15: », « 1 », « 16 », « 4 »…) : bords de lignes d'un autre feuillet, sans rapport avec le texte de la page ; non transcrits.}
+
+\marginal{2\textsuperscript{me}}
+la seconde question ē telle. trouuer vn triarectangle dont chascun des costez soit l'aire d'vn triarectangle. J'ay donné 210. 720. 750 \uncertain{J'attens} \& cat. ou pource qu'il n'y a aucune ambiguité je me contenteray de donner d'autres nombres p\textsuperscript{r} la resoudre a scauoir 330. 440. 550 p\textsuperscript{r} les costez du triangle rectangle. car 330 ē aussy l'aire d'vn au\textsuperscript{e} triangle rectangle dont les costez sont 11, 60, 61 / 440 ē l'aire d'vn au\textsuperscript{e} dont les costez sont $\frac{40}{3}$, 66, $\frac{202}{3}$ \& 550, ē l'aire d'vn triangle rectangle dont les costez sont $\frac{33}{7}$, $\frac{700}{3}$, $\frac{4901}{21}$, que si on trouue à redire en ces nombres à cause qu'il y a des fractions, il ne faut que multiplier les trois premiers par 441 \& les autres par 21 p\textsuperscript{r} les reduire a des entiers \& on a. 145530, 194040, 242550. \& cat. $\times$ 231. 1260. 1281 / 840. 1386. 4242 / 693. 14700. 102921 /
+\marginal{$\times$ cela est adiousté de moy \& ie croys qu'il doibt estre \uncertain{ainsy}}
+\note{Le mot lu « J'attens » (ici et plus bas, après « J'ay donné 6. » et « J'ay donné 3. 11. 14. ») est douteux ; « \& cat. » est écrit ainsi. Dans « 145530 » le troisième chiffre est un 5 récrit sur un 4. Les trois dernières séries, de « 231 » à « 102921 », sont soulignées et précédées d'un renvoi en croix qui répond à la note marginale : c'est le copiste qui dit les avoir ajoutées. Ces nombres sont les numérateurs multipliés par 21 (40 × 21 = 840, 202 × 21 = 4242, 33 × 21 = 693, 700 × 21 = 14700, 4901 × 21 = 102921), non les côtés multipliés par 21 ; on les laisse tels qu'ils sont écrits.}
+
+\marginal{3\textsuperscript{me}}
+la 3\textsuperscript{me} est. Trouuer vn barlong ou tetragone + sa pleure \& tel que l'aggregat du d\textsuperscript{t}. tetragone, \& de son double tetragone face vn tetragone, dont la pleure soit le barlong ou tetragone plus sa pleure. J'ay donné 6. \uncertain{J'attens} \& cat. si par vn barlong on entend vn vray nombre pronic qui ne soit composé que d'vn quarré plus sa racine il ne faut qu'vn trait de plume p\textsuperscript{r} monstrer qu'il est impossible d'y satisfaire par aucun autre nombre que par 6. car posant $x$ p\textsuperscript{r} la pleure on a $xx + x$ p\textsuperscript{r} le barlong, \& il y a equation entre $x^4 + 2x^3 + xx$ qui ē son quarré \& $2x^4 + xx$ qui est le tetragone plus son double tetragone, ce qui monstre que $x$ est egal à 2 \& ainsy que 2 est necessairem\textsuperscript{t} la pleure de ce barlong. mais si par vn barlong \struck{on} \add{on} entend vn quarré plus quelque nombre de ses racines il est aisé d'en trouuer vne Infinité en cherchant seulem\textsuperscript{t}. vn quarré qui soit moindre d'vne vnité que le double d'vn autre, car l'aggregat des racines de ces deux quarrez est la racine du quarré qui compose le barlong, \& multipliant cest aggregat par la racine du quarré dont le double surpasse l'autre d'vne vnité on a sa pleure. com\textsuperscript{e} a cause que 49 est moindre d'vne vnité que 50 qui ē le double de 25, 7 + 5 c'est a dire 12 est la racine du quarré 144 \& multipliant 12 par 5 on a 60 p\textsuperscript{r} la pleure en sorte que 204 est le barlong requis car 144 plus deux fois 20736 fait vn quarré dont la racine est 204
+\marginal{\uncertain{x\textsuperscript{a}}}
+\marginal{Regle}
+\note{« pleure » (le côté) : lecture du mot écrit « plevre » ou « pleure », toujours de la même façon. « on », barré devant « entend », est récrit au-dessus de la ligne. Deux notes marginales de la main du copiste : un mot bref en face de « il y a equation » (lu « x\textsuperscript{a} », douteux, résolution) et « Regle » en face de « vn quarré plus quelque nombre de ses racines ».}
+
+\marginal{4\textsuperscript{me}}
+la quatriesme ē. Trouuer deux nombres, chascun desquels com\textsuperscript{e} aussy \uncertain{la som\textsuperscript{e}} de leur aggregat ne consiste que de trois tetragones. J'ay donné 3. 11. 14. \uncertain{J'attens} \& cat. p\textsuperscript{r} resoudre cela generalem\textsuperscript{t}. Il ne faut que prendre deux quarrez Impairs telz qu'on voudra \& a chascun adiouster le nombre 2, puis les joindre ensemble, car on peut demonstrer qu'aucun de ces trois nombres ne scauroit estre quarré ny composé de deux quarrez, ny manquer de l'estre de trois. Com\textsuperscript{e} si, puis que vn \& 9 sont desja occupez par l'exemple donné, je prens les deux quarrez impairs 25 \& 49, j'ay 27, 51 \& 78. p\textsuperscript{r} les nombres qui satisfont à la question
+
+\marginal{5\textsuperscript{me}}
+on demande aussy vn nombre dont les parties aliquotes facent le double \& parce qu'on en a desja trois qui sont 120, 672, \& 523776, il ē question de trouuer le quatriesme lequel est 1476304896. \& il se compose de 3, 11, 43, 127 \& 8192 multipliez l'vn par l'autre.
+
+Au reste mon R. pere, je vous crie mercy \& j'ay les mains si lasses d'escrire ceste lettre que je suis contraint de vous supplier \& vous conjurer de ne me plus enuoyer aucunes questions, de quelque qualité qu'elles puissent estre, car lors que je les ay, il est malaisé que je m'abstienne de les chercher, principalem\textsuperscript{t}. si je scay qu'elles viennent com\textsuperscript{e} celles cy, de quelque personne de merite. \& m'estant proposé vne estude pour laquelle le temps de ma vie, quelque longue qu'elle puisse estre, ne scauroit suffire je ferois tres mal d'en employer aucune partie a des choses qui n'y seruent point. mais outre cela pource qui ē des nombres je n'ay jamais pretendu d'y rien scauoir, \& je m'y suis si peu exercé, que je puis dire auec verité, que bien j'aye autrefois
+
+\page{83}\folio{38r}
+\note{« 38 » à l'encre fine en haut à droite, répété au crayon bleu.}
+
+appris la diuision \& l'extraction de la racine quarrée il y a toutesfois plus de 18 ans que je ne les scay plus, \& si j'auois besoing de m'en seruir il faudroit que je les estudiasse dans quelque liure d'arithmetique, ou que je tachasse à les inuenter, tout de mesme que si je ne les auois jamais sceües, je suis
+
+Mon Reuerend pere
+
+Vostre treshumble \& tresaffectionné seruiteur Descartes
+\note{Un trait horizontal sépare cette fin de lettre de la suivante.}
+
+\section*{M\textsuperscript{r}. descartes au pere Mersenne}
+\note{En marge gauche, d'une main moderne : « 5\textsuperscript{e} Cousin VI. 99 » ; à droite du titre, de la même main : « Cousin VI, 99 ». Ce sont des renvois de lecteur, non de la foliation.}
+
+Mon Reuerend pere.
+
+vostre lettre dattée du 14 \struck{may} mars qui ē celle je croy dont vous estiez en peyne me fut rendue dix ou douze jours apres mais pource que vous m'en faisiez esperer d'autres au voyage suiuant, \& qu'il n'y auoit que 8 jours que je vous auois escrit, je differay a vous f\textsuperscript{re} responce jusques à maintenant que j'ay receu vos dernieres dattées du 4\textsuperscript{e} Auril. Je vous supplie de croire que je me ressens infinim\textsuperscript{t}. obligé de tous les bons offices que vous me faites lesquelz sont en trop grand nombre pour que je vous puisse remercier de chascun en particulier, mais je vous asseure que je satisferay en reuanche à tout ce que vous desirerez de moy autant qu'il sera en mon pouuoir, \& je ne manqueray de vous f\textsuperscript{re} tousj\textsuperscript{rs}. scauoir les lieux ou je seray pourueu s'il vous plaist que vous n'en parliez point \& mesme je vous prie d'oster plustost l'opinion a ceux qui la pourroient auoir que j'aye dessein d'escrire, que de l'augmenter, car je vous jure que si je n'auois par cy deuant tesmoigné auoir ce dessein, \& qu'on pourroit dire que je n'en ay sceu venir a bout, je ne m'y resoudrois jamais. Je ne suis pas si sauuage que je ne sois bien aise si on pense en moy qu'on en ayt bonne opinion mais j'aymerois bien mieux qu'on n'y pensast point du tout, je crains plus la reputation que je ne la desire, estimant qu'elle diminue tousjours en quelque facon la liberté \& le loisir de ceux qui l'acquierent, lesquelles deux choses je possede si parfaitem\textsuperscript{t}. \& les estime de telle sorte qu'il n'y a point de monarque au monde qui fust assez riche p\textsuperscript{r} les achepter de moy, cela ne m'empeschera pas d'acheuer le petit traicté que j'ay commencé mais je ne desire pas qu'on le scache afin d'auoir tousjours la liberté de le desauouer, \& j'y trauaille fort lentem\textsuperscript{t}. pource que je prens beaucoup plus de plaisir a m'instruire moymesme que non pas a mettre par escrit le peu que je scay, j'estudie maintenant en chymie \& en anatomie tout ensemble \& apprens tous les jours quelque chose que je ne trouue pas dedans les liures, je voudrois bien estre desja paruenu jusques a la recherche des maladies \& des remedes, afin d'en trouuer quelqu'vn p\textsuperscript{r} v\textsuperscript{re} erisipele duquel je suis marry que vous estes si long temps aflige, au reste je passe si doucem\textsuperscript{t}. le temps en m'instruisant moymesme, que je ne me mets jamais à escrire en mon traicté que par contraincte \& p\textsuperscript{r} m'acquitter de la resolution que j'ay prise qui ē si je ne meurs de le mettre en estat de vous l'enuoyer au commencem\textsuperscript{t}. de l'année 1633. Je vous en determine le temps p\textsuperscript{r} m'y obliger dauantage \& afin que vous m'en puissiez f\textsuperscript{re} reproche si j'y manque, au reste vous vous estonnerez que je prenne vn si long terme p\textsuperscript{r} escrire vn discours qui sera si court que je m'imagine qu'on le pourra lire en vne apresdisnee, mais c'est que j'ay plus de soing \& croy qu'il est plus important que j'apprenne ce qui m'est nec\textsuperscript{re} p\textsuperscript{r} la conduite de ma vie, que non pas que je m'amuse a publier le peu que j'ay appris. Que si vous trouuez estrange de ce que j'auois commencé quelques autres traictez estant a paris lesquelz je n'ay pas continuez, je vous en diray la raison c'est que pendant que j'y trauaillois j'acquerois vn peu plus de cognoissance que je n'en auois eu en commencant, selon laquelle me voulant accommoder, j'estois contraint de f\textsuperscript{re} vn nouueau proiect vn peu plus grand que le premier, ainsy que si quelqu'vn ayant commencé vn bastim\textsuperscript{t}. pour sa demeure, acqueroit cependant des richesses qu'il n'auroit pas esperees \& changeoit de condition en sorte que son bastim\textsuperscript{t}. commencé fust trop petit p\textsuperscript{r} luy on ne le blasmeroit pas si on luy en voyoit recommencer vn au\textsuperscript{e} plus conuenable à sa fortune, mais ce qui m'asseure que je ne changeray plus de dessein, c'est que celuy
+
+\page{84}
+\note{Verso, sans numéro. Dans la gouttière à gauche, la même colonne de chiffres isolés qu'à la vue 82, d'un autre feuillet ; non transcrite.}
+
+que j'ay maintent. ē tel que quoy que j'apprenne de nouueau il m'y pourra seruir \& encore que je n'apprenne rien plus je ne laisseray pas d'en venir about. Je m'estonne de ce que vous me mandez du ferrier qu'il fonde ses esperances sur l'inuention des verres veu qu'il neglige de m'escrire, car je ne pense pas encore que je luy aye escrit fort particulierem\textsuperscript{t} les machines nec\textsuperscript{res} p\textsuperscript{r} la construction d'iceux, qu'il se puisse encore passer de moy, \& qu'il n'y trouue quelque dificulté qui l'arrestera ou le trompera, mais il y a des gens qui pensent scauoir parfaitem\textsuperscript{t}. vne chose si tost, qu'ilz y voyent la moindre lumiere. Je vous supplie, \& p\textsuperscript{r} cause, de me mander s'il ne vous a point dit ce que contenoient les dernieres lettres que je luy ay escrites \& s'il ne vous en a point parlé je vous prie de luy demander expressem\textsuperscript{t}. vous \struck{luy} en pouuez prendre occasion en luy disant que je vous ay mandé que je trouuois estrange qu'il ne m'auoit point fait responce à mes dernieres l\textsuperscript{res}, veu que je pensois qu'elles en valussent bien la peyne, \& luy demander la dessus de quoy parloyent donc ces lettres la.
+\note{« cause » est souligné dans le texte.}
+
+Pour des problemes je vous en enuoyerois vn million p\textsuperscript{r} proposer aux autres, si vous le desirez, mais je suis si las des mathematiques, \& en fais maintenant si peu d'estat que je ne scaurois plus prendre la peyne de les souldre moymesme. j'en mettray icy trois que j'ay autresfois trouuez sans ayde que de la geometrie simple c'est à dire auec la regle \& le compas.
+
+Inuenire diametrũ sphæræ tangentis alias quatuor positione \& magnitudine datas
+
+Inuenire axem parabolæ tangentis tres lineas rectas positione datas \& indefinitas, cuius etiam \uncertain{axis secet} ad angulos rectos, aliam rectã etiam positione datam \& indefinitam.
+
+Inuenire stylũ horologij in data mundi p\textsuperscript{te} describ\uncertain{endi} ita vt vmbræ extremitas data die anni transeat per tria data puncta. saltem quando istud fieri potest.
+\note{« axis secet » : lecture douteuse de deux mots abrégés (« apes / apis secet »). « describ » est suivi d'une virgule et de « ndi », d'où la lecture « describendi », douteuse.}
+
+J'en trouuerois bien de plus difficiles si j'y voulois penser mais je ne crois pas qu'il en soit de besoing. p\textsuperscript{r} vos questions, ces petitz corps qui entrent lors qu'vne chose se rarifie, \& qui sortent lors qu'elle se condense, \& qui passent au trauers des choses les plus dures, sont de mesme substance que ceux qui se voyent \& qui se touchent, mais il ne les faut pas imaginer com\textsuperscript{e} des atomes ny com\textsuperscript{e} s'ilz auoyent quelque dureté, mais com\textsuperscript{e} vne substance extremem\textsuperscript{t}. fluide \& subtile qui remplit les pores des autres corps, car vous ne me nierez pas que dans l'or \& dans les diamans il n'y ayt certains pores encore qu'ilz soyent extremem\textsuperscript{t}. petitz, que si vous m'auouez auec cela qu'il n'y a point de vuyde com\textsuperscript{e} je croy pouuoir demonstrer, vous serez contraint d'auouer que ces pores sont pleins de quelque matiere qui penetre facilem\textsuperscript{t}. par tout. or la chaleur \& la rarefaction ne sont au\textsuperscript{e} chose que le meslange de ceste matiere. mais p\textsuperscript{r} persuader \struck{cela} cecy il faudroit f\textsuperscript{re} vn plus long discours que ne permet l'estendue d'vne lettre, je vous ay desja dit le semblable de beaucoup d'au\textsuperscript{es} choses que vous m'auez proposées, mais je vous supplie de croire que ce n'a jamais esté p\textsuperscript{r} me seruir d'excuse \& ne pas descouurir ce que je propose d'escrire en ma physique car je vous asseure que je ne scay rien que je tienne secret p\textsuperscript{r} qui que ce soit a plus forte raison p\textsuperscript{r} vous que j'honore \& estime \& à qui j'ay vne infinité d'obligations, mais toutes les dificultez de physique touchant lesquelles je vous ay mandé que j'auois pris party, sont tellem\textsuperscript{t}. enchaisnees \& dependent si fort les vnes des au\textsuperscript{es} qu'il me seroit impossible d'en demonstrer vne sans les demonstrer toutes ensemble, ce que je ne scaurois f\textsuperscript{re} plustot ny plus succinctem\textsuperscript{t}. que dans le traicté que je prepare 2°. p\textsuperscript{r} les metaux j'en ay fait moymesme des experiences assez exactes \& vous en remercie. 3° pour determiner de combien vn son doit estre entendu plus loing que l'au\textsuperscript{e}, cela ne suit pas a proportion de ce qu'il est graue ou aigu simplem\textsuperscript{t}. mais il faut scauoir quelle est la densité de l'air, quel est le moindre mouuem\textsuperscript{t}. qui peut suffire p\textsuperscript{r} estre nommé son,
+
+\page{85}\folio{39r}
+\note{« 39 » à l'encre fine en haut à droite, répété au crayon bleu.}
+
+Comment l'air estant meu en vn endroit com\textsuperscript{e} en a ce mouuem\textsuperscript{t}. se communique aux lieux proches com\textsuperscript{e} en b, c, d, \& a quelle proportion il diminüe en s'esloignant, or ceste proportion varie selon que le corps qui fait ce mouuem\textsuperscript{t}. ē grand ou petit, selon la figure qu'il a, selon qu'il ē dur ou mol, \& qu'il se remüe viste ou lentem\textsuperscript{t}., toutes ces choses doibuent estre determinees auant qu'on puisse resoudre v\textsuperscript{re} question. le sifflement d'vn boulet de canon n'est pas \add{au moins} a mon aduis plus graue ou aigu simplem\textsuperscript{t}. à cause de la grosseur ou vistesse du boulet, mais il faut scauoir de plus quel rapport a ceste vistesse auec certaine qualité qui ē en l'air qui peut estre nommee, viscositas ou glutinositas. \& c'est ce que je ne scaurois determiner.
+\marginal{a. b. c. d.}
+\note{« a. b. c. d. » en marge gauche, en face de la première ligne, de la main du copiste : les lettres du texte, sans figure. « au moins » est ajouté au-dessus de la ligne, avec un signe d'insertion.}
+
+pour expliquer pourquoy l'oreille ne se plaist pas a toutes sortes d'interualles. il faut que je me serue d'vne comparaison. je croy que vous m'auouerez bien qu'il y a vn peu plus de peyne à cognoistre la proportion qui fait la 5\textsuperscript{e}. qu'a cognoistre celle qui fait l'vnisson \& vn peu plus à cognoistre celle qui fait la tierce que la 5\textsuperscript{e}. de mesme qu'il y a vn peu plus de peyne à leuer vn poids de 2 liures qu'a en leuer vn d'vne liure, \& plus à vn de 3 \& cat. or si vous me demandiez combien de liures pesant vn hom\textsuperscript{e} seul peut esleuer de terre je vous dirois que cela ne se peut determiner \& qu'il varie selon que les hom\textsuperscript{es} sont plus ou moins forts, mais si vous me proposiez seulem\textsuperscript{t}. trois corps l'vn d'vne liure pesant l'au\textsuperscript{e} de 50 liures l'au\textsuperscript{e} de 1000 \& que vous me demandassiez combien vn hom\textsuperscript{e} peut leuer de ces trois corps, je vous dirois absolum\textsuperscript{t}. qu'il n'en scauroit leuer que les deux qui font 51 liures pesant, que si vous me demandiez si c'est que la nature ayt borné les forces de l'hom\textsuperscript{e} a 51 liures, je vous dirois que non, mais que c'est à cause qu'il ne scauroit leuer plus de 51 liures, s'il ne leuoit encore le poids de 1000 liures tout entier, ce qui passe la force ord\textsuperscript{re}. des hom\textsuperscript{es}: de mesme si vous demandiez simplem\textsuperscript{t}. combien il y a d'interualles en la musique desquelz \struck{pa} l'oreille puisse juger, je vous dirois que cela varie selon que l'vn a l'ouye plus subtile que l'au\textsuperscript{e}, com\textsuperscript{e} de fait je ne scaurois distinguer la 5\textsuperscript{e} de l'8\textsuperscript{e}, \& il y en a qui distinguent le demiton majeur du mineur, \& y en pourroient auoir qui seroient capables de cognoistre les interualles de 6 à 7 \& 10 à 11 \& cat. mais quand vous me demandez combien il y a d'interualles qui puissent estre jugez de l'oreille lors qu'ilz sont mis dedans vn concert de musique, vous me proposez alors tous les interualles qui naissent de la p\textsuperscript{re}, seconde \& 3\textsuperscript{me} bissection \uncertain{liés} en trois corps seulem\textsuperscript{t}. com\textsuperscript{e} les poids de 1 liure 50 liures \& 1000. liures, \& je responds absolum\textsuperscript{t}. qu'il n'y a que ceux qui naissent de la p\textsuperscript{re} \& seconde bissection qui puissent estre admis en vn concert pource que si vous y en admettez quelqu'vn de plus il faudroit admettre tous ceux qui naissent de la 3\textsuperscript{me} bissection lesquelz tous ensemble excedent la capacité des meilleures oreilles.
+\note{Devant « l'oreille », deux lettres barrées (« pa »). Le mot lu « liés » est un mot bref, douteux (résolution).}
+
+la chorde ab. in quiete ē egalem\textsuperscript{t}. tendüe par tout mais in momento quo extremitates chordæ trahantur vt fieri solet extensio nõ fit in instanti, siquidem tunc ille impetus prius sentitur in ipsis extremis quam in medio \& idcirco ibi frangitur. que si l'extension se faisoit sans mouuem\textsuperscript{t}. local de quelqu'vne des extremitez com\textsuperscript{e} lors que les chordes d'vn luth s'enflent par l'humidité de l'air \& se cassent d'elles mesmes, je m'asseure qu'elles se romproient plustot au milieu qu'ailleurs, vous en pourriez f\textsuperscript{re} experience, \& me le mander car je ne l'ay jamais faite.
+\note{Après « la chorde ab. », un trait horizontal tracé dans la ligne, lettré a à gauche et b à droite : la figure de la corde. L'ordre des mots latins « extremitates chordæ trahantur vt fieri solet », écrits au-dessus de la fin de la ligne, puis « extensio nõ fit in instanti, siquidem », est celui que la phrase demande ; la disposition sur la page est serrée et l'ordre de lecture n'est pas certain.}
+
+p\textsuperscript{r} v\textsuperscript{re} question de theologie encore qu'elle passe la capacité de mõ esprit, elle ne me semble pas toutesfois hors de ma profession pource qu'elle ne touche point a ce qui depend de la reuelaõn, ce que je nomme proprem\textsuperscript{t}. theologie, mais elle ē plustot metaphysique et se doibt examiner par la raison humaine, or j'estime que tous ceux à qui dieu a donné l'vsage de ceste raison sont obligés de l'employer principalem\textsuperscript{t}. p\textsuperscript{r} tascher à le cognoistre \& à se cognoistre eux mesmes. c'est par la que j'ay tasché de commencer mes estudes, \& je vous diray que je n'eusse sceu trouuer les fondemens de la physique si je ne les eusse cherchés par ceste voye, mais c'est la matiere que j'ay le plus estudiée de toutes, \& en laquelle graces a dieu je me suis aucunem\textsuperscript{t}. satisfait, au moins pense je auoir
+
+\page{86}
+\note{Verso, sans numéro.}
+
+trouué comment on peut demonstrer les veritez metaphysiques d'vne facon qui ē plus euidente que les demonstrations de geometrie, je dis \uncertain{croy} selon mõ jugem\textsuperscript{t}. car je ne scay pas si je le pourray persuader aux au\textsuperscript{es}. les 9 p\textsuperscript{ers} mois que j'ay esté en ce pays je n'ay trauaillé à au\textsuperscript{e} chose, \& je crois que vous m'auiez desja ouy parler auparauant que j'auois fait dessein d'en mettre quelque chose par escrit, mais je ne juge pas à propos de le faire, que je n'aye veu premierem\textsuperscript{t}. comment la physique sera receüe. si toutesfois le liure dont vous parlez estoit quelque chose de fort bien fait \& qu'il tombast entre mes mains, il traite des matieres si dangereuses \& que j'estime si fausses, si le raport qu'on vous \struck{en} a fait ē veritable, que je me sentirois peutestre obligé d'y respondre sur le champ. mais je ne laisseray pas de toucher en ma physique plus\textsuperscript{rs}. questions metaphysiques \& particulierem\textsuperscript{t} celle cy, que les veritez mathematiques, lesquelles vous nommez eternelles ont esté establyes de dieu \& en dependent entierem\textsuperscript{t}. aussy bien que tout le reste des creatures. c'est en effect parler de dieu com\textsuperscript{e} d'vn Jupiter ou saturne \& l'assujettir au stix \& aux destinees, que de dire que ces veritez sont independantes de luy, ne craignez point je vous prie d'asseurer \& de publier par tout que c'est dieu qui a estably ces loix en la nature ainsy qu'vn Roy establist des loix en son royaulme. or il n'y en a aucune en particulier que nous ne puissions comprendre si n\textsuperscript{re} esprit se porte à la considerer \& elles sont toutes mentibus nostris ingenitæ, ainsy qu'vn Roy imprimeroit ses loix dans le coeur de tous ses subietz s'il en auoit aussy bien le pouuoir. Au contraire nous ne pouuons comprendre la grandeur de dieu encore que nous la cognoissions, mais cela mesme que nous la jugeons incomprehensible nous la fait estimer dauantage, ainsy qu'vn Roy a plus de maiesté lors qu'il est moins familierem\textsuperscript{t}. cogneu de ses subietz, pourueu toutesfois qu'ilz ne pensent pas p\textsuperscript{r} cela estre sans Roy, \& qu'ilz le cognoissent assez p\textsuperscript{r} n'en point doubter. On vous dira que si dieu auoit estably ces veritez il les pourroit changer com\textsuperscript{e} vn Roy fait ses loix, a quoy il faut respondre qu'ouy si sa volonté peut changer. mais je les comprens com\textsuperscript{e} eternelles \& immuables, \& moy je juge de mesme de dieu. mais sa volonté ē libre : ouy, mais sa puissance est incomprehensible, \& generalem\textsuperscript{t}. nous pouuons bien asseurer que dieu peut f\textsuperscript{re} tout ce que nous pouuons comprendre, mais nõ pas qu'il ne peut f\textsuperscript{re} ce que nous ne pouuons pas comprendre, car ce seroit temerité de penser que n\textsuperscript{re} imaginaõn a autant d'estendüe que sa puissance. J'espere escrire cecy mesme auant qu'il soit 15 jours dans ma physique, mais je \add{vous} ne prie point pour cela de le tenir secret, au contraire je vous conuie de le dire aussy souuent que l'occaõn s'en presentera, pourueu que ce soit sans me nommer, car je seray bien aise de scauoir les obiections qu'on pourra f\textsuperscript{re} contre, \& aussy que le monde s'accoustume à entendre parler de dieu plus dignement ce me semble que n'en parle le vulgaire qui l'imagine presque tousj\textsuperscript{rs}. ainsy qu'vne chose finye. mais à propos de l'infiny vous m'en proposiez vne question en v\textsuperscript{re} lettre du 14\textsuperscript{me} mars qui ē tout ce que j'y trouue de plus qu'en la derniere. vous disiez que s'il y auoit vne ligne infinie elle auroit vn nombre infiny de pieds \& de toises \& par consequent que le nombre infiny des pieds seroit six fois plus grand que le nombre des toises. Concedo totũ. donques ce dernier n'est pas infiny. nego consequentiam. Mais vn infiny ne peut estre plus grand que l'au\textsuperscript{e}. pourquoy non ? quid absurdi ? principalem\textsuperscript{t}. s'il ē seulem\textsuperscript{t}. plus grand in r\textsuperscript{oe} finita vt hic, vbi multiplicaõ per 6 ē raõ finita quæ nihil attinet ad infinitũ, \& de plus quelle raison auons nous de juger si vn infiny peut estre plus grand que l'au\textsuperscript{e} ou non, veu qu'il cesseroit d'estre infiny si nous le pouuions comprendre. conseruez moy l'honneur de vos bonnes graces. je suis
+\note{« vous », au-dessus de la ligne entre « je » et « ne », est une insertion du copiste. « je dis croy selon » : le mot entre « dis » et « selon » est bref, lecture douteuse. « in r\textsuperscript{oe} finita », « raõ » : abréviations de « ratione », « ratio », laissées telles.}
+
+Vostre treshumble \& tres aff\textsuperscript{né} seruiteur Descartes
+
+d'Amsterdam ce 15\textsuperscript{me} Auril 1630 je ne partiray pas encore d'icy de plus d'vn mois.
+\note{Au bord droit de la vue paraît la marge de la page suivante (« Co… », « 6 », « E ») ; non transcrite ici.}
+
+\page{87}\folio{40r}
+\note{« 40 » à l'encre fine en haut à droite, répété au crayon bleu. En marge gauche, d'une main moderne : « Cousin VIII, 123 », et au crayon « (lisez) 112 » ; plus bas « 6\textsuperscript{e} Lettre », d'une main qui n'est pas sûrement celle du copiste. Renvois de lecteur, non transcrits comme texte.}
+
+\section*{M\textsuperscript{r} descartes au pere Mersenne}
+
+Mon Reuerend pere
+
+J'ay receu 4 paquetz de v\textsuperscript{re} part depuis 8 ou 10 jours sans auoir toutesfois receu qu'vne de vos lettres, car le p\textsuperscript{r} ne contenoit que les liures de m\textsuperscript{r}. morin, de m\textsuperscript{r}. hardy \& les theses du pere bourdin, le 2\textsuperscript{me} que la perspectiue curieuse, \& le liure de m\textsuperscript{r} de \uncertain{Lalou}, le 3\textsuperscript{e} que des lettres de bretaigne, mais en fin dans le 4\textsuperscript{me} j'ay trouué v\textsuperscript{re} l\textsuperscript{re} auec vne de m\textsuperscript{r} de beaune \& vne que m\textsuperscript{r}. de \uncertain{betty}, vous escriuit, je respondray icy par ordre aux articles de la v\textsuperscript{re}.
+\marginal{\uncertain{n\textsuperscript{a}}}
+\note{« les theses du pere bourdin » est souligné. Les noms lus « Lalou » et « betty » sont douteux. En marge, en face de la ligne de « des lettres de bretaigne », un signe bref (« n\textsuperscript{a} » ?), douteux.}
+
+\marginal{1.}
+ce que j'ay dit aux pages 175 \& 179 de la pesanteur \& de l'origine des fontaines ē fort peu de chose au regard de ce qui s'en peut dire. \& vous verrez quelque chose de la pesanteur en ma responce a m\textsuperscript{r} de beaune
+
+\marginal{2.}
+J'admire que vous n'ayez peu f\textsuperscript{re} geler de l'eau auec du sel \& de la glace car l'experience en ē si aisee qu'il est presque impossible de la mal f\textsuperscript{re} \& je l'ay faite plus de 100 fois, il ē vray qu'il faut assez bonne quantité de neige ou de glace pilee, mais la neige y ē meilleure a cause qu'elle se mesle mieux auec le sel qui doibt estre aussy en assez bonne quantité enuiron le tiers ou le quart de la neige, \& il faut enseuelir le vase ou ē l'eau dedans ceste mixtion \& l'y laisser jusques a ce qu'elle soit quasi toute fondüe. car a mesure que la neige se fond l'eau se glace, \& cela se peut f\textsuperscript{re} en toute saison, mais l'esté il faut que ce soit en vne caue afin que la chaleur de l'air ne face point trop tost fondre la neige
+
+\marginal{3}
+Ce qui empesche la lumiere de penetrer jusques au fonds de la mer ou au trauers d'vn verre fort espais n'est pas l'eau ou le verre en tant que diaphanes, mais ce sont des impuretez qui y sont meslees \& qui ne sont point diaphanes.
+
+\marginal{4}
+Si vous ne mettez pas plus de sel dans de l'eau douce qu'il s'en peut tirer de pareille quantité d'eau de mer je m'asseure qu'elle ne deuiendra point plus pesante que celle de mer, mais toute la mer n'est pas egalem\textsuperscript{t}. salee, car aux embouchures des riuieres, aux riuages \& vers les poles elle l'est beaucoup moins qu'ailleurs.
+
+\marginal{5}
+les tangentes de deux lignes courbes de diuerse espece ne peuuent auoir les mesmes proprietez specifiques telles que sont celles que vous marquez de la parabole \& de l'ellypse, mais il y a des proprietez generiques qui peuuent conuenir a plus\textsuperscript{rs}, \& mesmes a plus\textsuperscript{rs} de diuers genre, com\textsuperscript{e} si AD ē la tangente de la courbe ED, \& DC perpendiculaire sur AC \& qu'il faille seulem\textsuperscript{t} que AE soit à EC comme nombre a nombre on peut trouuer des courbes d'vne Infinité de diuers genres qui auront ceste mesme proprieté. pour celuy de vos geometres qui fait le fin sur ce subiet il a monstré touchant les lignes de m\textsuperscript{r}. de beaulne qu'il estoit du nombre de ceux qui scauent le moins ce qui en est car il maintenoit que les proprietez des tangentes données ne sufisoient pas p\textsuperscript{r} les determiner \& cela mesme qu'il dit en auoir demonstration mais qu'il ne la dira qu'a bonnes enseignes est vn tesmoignage qu'il l'ignore, car c'est chose si claire \& si aysee p\textsuperscript{r} ceux qui la scauent que cela ne merite rien moins que d'estre caché com\textsuperscript{e} vn mystere.
+\note{Figure en marge gauche : un triangle rectangle, A en haut, C et D en bas, E sur le côté AC ; une courbe (ou un trait) va de E à D, un point à droite de E.}
+
+\marginal{6.}
+Il faut que je rie de ce que vous m'auez desja enuoyé 5 ou 6 fois la facon p\textsuperscript{r} trouuer la tangente de la roulette tousj\textsuperscript{rs}. differem\textsuperscript{t}. \& tousj\textsuperscript{rs} auec faute, ce qui ne scauroit venir de v\textsuperscript{re} plume car vous auez pris la peyne de m'enuoyer copie de plus\textsuperscript{rs} autres choses de geometrie qui estoyent bien \& vous auez en particulier pris garde a ceste \struck{derniere} ou la faute ē qu'ayant tiré GI perpendiculaire sur l'axe CD \& EF qui touche le cercle au point E, il dit que si le cercle ē egal a la ligne AB, EF doibt estre prise egale a GI \& que GF sera la tangente cherchee ce qui est tres faux car il faut prendre EF egale a GE, \& lors ceste construction ne differe point de la mienne, \& je crois qu'il pensoit traiter auec des gens de vouloir par la persuader qu'il a trouué ceste tangente, je dis mesme en supposant qu'il n'y ayt point de faute en sa construction, \& qu'il ayt fait EF egale à GE,
+\note{Figure dans la marge gauche, sur six lignes que le texte contourne : une demi-roulette posée sur la base AB, l'axe vertical CD prolongé jusqu'à H, un demi-cercle (le cercle générateur) tracé sur CD, I sur l'axe, G sur la courbe à gauche, F au-dessus de C, les droites GF et GA. « derniere » paraît barré d'un trait, lecture du trait douteuse. La fin de « perpendiculaire » (« laire ») est écrite au-dessus de la ligne ; après « construction », un petit « 1 » en marge droite, sans renvoi visible.}
+
+\page{88}
+\note{Verso, sans numéro.}
+
+car il debuoit monstrer outre cela le medium qui la conduit a ceste construction ainsy que je vous ay desja mandé il y a long temps \& qu'il fut different de ceux qui luy ont esté enuoyez, ou plustost se taire, car en fin cela mesme qu'il \struck{vous} vous a donné 5 ou 6 fois sa pretendüe construction p\textsuperscript{r} m'enuoyer sans que je l'aye jamais demandée me fait juger qu'il affecte de f\textsuperscript{re} croire vne chose qui n'est pas vraye
+
+\marginal{7.}
+Je croy que vous faites trop d'honneur au s\textsuperscript{r}. petit de luy contredire, il faut laisser abbayer les petitz chiens sans prendre la peyne de leur resister, \& je m'asseure qu'il est plus fasché de ce que je n'ay pas daigné luy respondre que si je luy auois dit tout le mal que j'eusse peu bien qu'il m'en ayt donné ample matiere. vous auez fort bien auisé de vouloir enuoyer son traité contre ma dioptrique à m\textsuperscript{r}. de beaune plustot qu'a moy, car je m'asseure que par ce moyen il ne sera point de besoing que je le voye, \& je recognois tant de capacité \& de franchise en m\textsuperscript{r}. de beaune que je suis prest de souscrire des a p\textsuperscript{nt} a tout ce qu'il en jugera.
+
+\marginal{8}
+Il est vraysemblable que l'arbaleste du padre \uncertain{bonsdetto} est aussy excellente que la lunette de naples, car l'vn \& l'autre vient d'Italie.
+\note{Le nom du « padre » est en partie couvert d'une tache d'encre ; lecture douteuse.}
+
+\marginal{9}
+vous verrez en ma responce a m\textsuperscript{r} de beaune pourquoy je ne croy plus que les corps pesans augmentent egalem\textsuperscript{t}. leur vitesse en descendant
+
+\marginal{10}
+Sa raison pourquoy, il faut vne force quadruple p\textsuperscript{r} f\textsuperscript{re} monter vne chorde à l'octaue est tres excellente \& voicy com\textsuperscript{e} elle s'entend. Que les chordes ABC \& EFG soyent en tout egales sinon que ABC soit plus tendüe que EFG en sorte qu'elle ayt vn son plus aigu d'vne octaue \& qu'elles soyent egalement esloignees de leur direction c'est a dire que BD \& FH soyent egales il est certain qu'il ne faut ny plus ny moins de force \& de temps, en contant l'vn auec l'autre p\textsuperscript{r} f\textsuperscript{re} que ABC reuienne jusques a D que p\textsuperscript{r} f\textsuperscript{re} que EFG reuienne jusques à H c'est a dire que si ABC a plus de force il luy faudra moins de temps à proportion, car toutes les autres choses estant egales ceste inegalité de la force ne peut estre recompensée que par celle du temps, il est certain aussy que puisque ABC fait l'octaue au dessus de EFG, elle n'employe que la moitye d'autant de temps a passer de B à D, que EFG à passer de F à H, si bien que il ne reste plus qu'a scauoir sinon combien la force qui la meut doibt estre plus grande que celle qui meut l'autre afin que ceste force \& ce temps contez ensemble facent en toutes deux la mesme somme. Or pource que la force agit tousjours egalement (au moins a peu pres \& on ne considere point icy ce qui s'en faut) \& que l'impression qu'elle fait a chasque moment demeure jusques a la fin du mouuem\textsuperscript{t}. on peut representer le temps par vne ligne com\textsuperscript{e} KL ou KN \& la force par vne autre com\textsuperscript{e} NO ou LM ou NP en sorte que l'vn \& l'autre ensemble sont representez par le triangle KNO ou KLM, ou KNP, a scauoir puisque ABC n'employe que la moitye d'autant de temps à aller de B a D que fait EFG a aller de F à H il represente le temps de ABC \struck{pour} par KL prise a discretion, \& celuy de EFG par KN qu'il fait double de KL, puis il represente la force de EFG par NO prise derechef a discretion, \& celle de ABC par NP en vn temps egal, \& par LM en vn temps de la moitye moindre, \& ceste LM doibt estre telle (suiuant ce qui a esté posé) que le triangle KLM soit egal au triangle KNO mais a cest effect elle doibt estre double de NO, \& en \uncertain{suitte} NP doibt estre quadruple de NO donc la force qui meut ABC doibt aussy estre quadruple de celle qui meut EFG, car lors qu'elles sont considerees en elles mesmes \& sans auoir esgard a aucun temps elles \uncertain{ont} mesme raport l'vne à l'autre que lors qu'elles sont considerees au regard d'vn temps egal.
+\note{Deux figures. Après « Que les chordes ABC », à gauche du texte : deux cordes tendues, EG avec la flèche FH, AC avec la flèche BD, D et H aux pieds des flèches. Dans la marge gauche, plus bas : un triangle rectangle K, N, P, avec L sur KN, M sur KP, O sur NP, et les droites LM et KO. « suitte » est récrit sur un mot effacé ; « ont » : le mot est peut-être « sont », lu ainsi d'après la phrase, douteux.}
+
+\page{89}\folio{41r}
+\note{« 41 » à l'encre fine en haut à droite (un mot ou un chiffre barré à côté), répété au crayon bleu. Au bord gauche de la vue paraissent des fins de lignes de la page en regard ; non transcrites.}
+
+Je ne scache point auoir receu cy deuant aucune l\textsuperscript{re} de m\textsuperscript{r}. de \uncertain{betty} a laquelle je n'aye fait responce, \& pour ce qu'il mande en celle qu'il vous a escrite je n'ay autre chose a dire sinon qu'il est vray que je me suis mespris faute d'attention, car ayant trouué d'abord tout ce qui me sembloit contenir de la dificulté en la question qui estoit de donner autant d'ellypses \add{rationelles} qu'on voudroit qui eussent vne mesme ligne p\textsuperscript{r} plus grand diametre, \& ayant d'autres pensees en l'esprit, je ne me suis pas arresté à considerer toutes les exceptions qu'il falloit f\textsuperscript{re} afin que ceste ligne ne seruit point qu'à plus grand nombre d'ellypses qu'a celuy qui seroit demandé \& pensant prendre vn biais qui m'en exempteroit je me suis trompé. voicy mon procedé. prenant a pour le nombre qui exprime la ligne IK, \& b p\textsuperscript{r} celuy qui exprime la ligne IC j'ay trouué que DC deuoit estre necessairement $\frac{2bb}{a}$ \& FL estre $2b\sqrt{\frac{2b}{a}} - 1$ en suitte de quoy il m'a esté aysé de voir quels nombres je debuois prendre p\textsuperscript{r} a \& p\textsuperscript{r} b afin que $2b\sqrt{\frac{2b}{a}} - 1$ fust vn nombre rationel \& que DC peust estre expliqué en autant de diuerses facons par $\frac{2bb}{a}$ qu'on auroit demandé d'ellypses, mais pource que je voyois que prenant vn nombre quarré ou double d'vn quarré p\textsuperscript{r} DC ou $\frac{2bb}{a}$, $\sqrt{\frac{2b}{a}} - 1$ pouuoit estre vne fraction \& que neantmoins FL ou $2b\sqrt{\frac{2b}{a}} - 1$ seroit \add{estre} nombre entier, j'ay pensé que multipliant DC par 3 ou par quelqu'au\textsuperscript{e} \add{tel} nombre qui empeschast qu'il ne fust \struck{entier} quarré ou double de quarré j'exclurois toutes les ellypses qui peuuent naistre de ces fractions, \& c'est en quoy j'ay failly. car com\textsuperscript{e} m\textsuperscript{r}. de \uncertain{betty} remarque fort bien ceste multiplicaõn est superflüe a cause que toutes les au\textsuperscript{es} lignes sont aussy multipliées par 3. mais c'est vne faute si grossiere que je m'asseure qu'il ne la prendra que p\textsuperscript{r} vne breuuë qui monstre que j'ay eu l'esprit diuerty d'ailleurs.
+\marginal{rationelles}
+\note{« rationelles » est écrit au-dessus de la ligne, avec un signe d'insertion, et répété dans la marge gauche, en partie pris dans la reliure. Dans les trois expressions avec racine, le trait du radical couvre $\frac{2b}{a}$ seulement, et « $-$ 1 » est écrit après ; on les donne ainsi. « estre », au-dessus de « seroit », et « tel », au-dessus de « nombre », sont des ajouts interlinéaires du copiste. Figure en marge gauche, en haut : une ellipse de grand axe DK prolongé (un point noir à droite), E, N, I sur l'axe, le petit axe FL passant par N, une corde AB passant par I ; un arc relie A et B.}
+
+\& afin qu'il ayt d'autant plus de raison de m'excuser je vous diray qu'il me semble n'auoir pas pris garde à tout non plus que moy. car il dit que si DC ē vn quarré impair il ne pourra seruir a aucune ellypse dont les lignes requises s'expriment par nombres entiers 2 \& qu'il n'y a aucun nombre qui puisse seruir de grand diametre a vne ellypse qui ayt les lignes telles qu'on demande qui ne serue aussy a 2 telles ellypses l'vne desquelles aura son petit diametre plus grand que la distance des points brulans \& l'autre l'aura plus petit, 3 \& que c'est pour cela qu'il a demandé que l'ellypse eut vne de ces conditions 4 \& que je n'ay point deu pour cela exclure \ill{} le nombre de 5. Or 1° si par exemple DC est 25 / IK sera 2 / IC 5, \& FL 20. Item si DC est 289 IK sera 2 / IC 17, \& FL 136 \& ainsy des autres ou il ne se trouue que des nombres entiers. 2° \& ny 25, ny 289 ne seruent que chascun a vne ellypse, mais 25 a vne qui a son plus petit diametre plus grand que la distance de ses points brulans, \& 289 a vne qui l'a moindre, 3° si bien qu'il n'estoit pas besoing p\textsuperscript{r} ce subiet d'exclure l'vne de ces conditions, 4° \& moy j'ay deu exclure le nombre 5 p\textsuperscript{r} resoudre la question aux termes qu'elle estoit proposee \& il me semble que la meilleure solution ē de f\textsuperscript{re} que DC soit vn nombre quarré Impair dont la racine ou ses partyes se puisse diuiser en 2 quarrez autant de fois qu'on demande d'ellypses. ainsy DC estant le quarré \add{de} 629 il seruira à 4 ellypses \& non plus a cause que 629 ne se diuise qu'en 4 \& 625 item en 100 \& 529, item 37 se diuise en 1 \& 36, \& 17 en vn \& 16 qui font quatre ellypses \& non plus. \& il est aisé a determiner la plus grande \& la moindre proportion entre lesquelles doibt estre celle de ces quarrez afin que EI soit plus grande que FL \& que neantmoins l'aire de l'ellypse soit plus grande que celle du cercle, qui aura EI p\textsuperscript{r} diametre. Mais je ne vois pas qu'il soit aisé de donner regle p\textsuperscript{r} trouuer vn nombre qui se diuise ainsy luy ou ses partyes en autant de quarrez qu'on voudra \& non plus, si ce n'est qu'apres en auoir trouué autant
+\note{Avant « le nombre de 5 », un mot court effacé par une tache d'encre. « de », au-dessus de « 629 », est un ajout interlinéaire.}
+
+\page{90}
+\note{Verso, sans numéro.}
+
+qu'il faut, \& en oster ceux qui s'y trouueront de plus en tastonnant, il m'enseignera s'il luy plaist si je me trompe \& cependant je demeure son treshumble seruiteur
+
+Je reuiens aux liures que vous m'auez enuoyez desquelz je vous remercie \& vous prie de remercier de ma part ceux qui vous les ont donnez p\textsuperscript{r} moy, je n'ay encore eu aucun temps p\textsuperscript{r} les lyre ce qui ē cause que je ne vous en puis dire au\textsuperscript{e} chose a ceste fois sinon que je suis
+
+Mon reuerend pere
+
+Vostre treshumble \& tresaff\textsuperscript{né} seruiteur Descartes
+
+du xxx Auril 163\uncertain{4}
+\note{Le dernier chiffre de l'année est fait comme un « y » ; on le lit 4, avec doute.}
+
+\section*{Monsieur descartes au Pere Mersenne}
+\note{En marge gauche : « 7\textsuperscript{e} Lettre » et, d'une main moderne, « Cousin VIII. p. 77. ».}
+
+Mon Reuerend pere.
+
+Je doy responce a 3 de vos lettres l'vne du xvj no\textsuperscript{bre} les au\textsuperscript{es} du iij \& x\textsuperscript{e} x\textsuperscript{bre}. \& j'ay receu ces deux dernieres en mesme jo\textsuperscript{r}, en la p\textsuperscript{re} vous demandez pourquoy vn arc ou ressort perd sa force lors qu'il est fort long temps tendu, dont la raison ē facile par mes principes, car les pores que j'ay cy deuant dit auoir la figure d'ouales deuiennent ronds peu a peu a cause des petites partyes de la matiere subtile qui coule sans cesse par dedans.
+\marginal{1.}
+\note{« deuiennent » est récrit sur un mot taché ou effacé.}
+
+\marginal{2}
+Ceste matiere subtile nous empesche bien de jetter vne pierre en haut ou de sauter, car sans elle qui repousse en bas les corps pesans lors qu'on jette vne pierre en haut elle monteroit jusqu'au ciel, \& lors qu'on s'esleue vn peu en sautant on continueroit tousj\textsuperscript{rs} à monter sans redescendre.
+\note{« qui » est souligné.}
+
+\marginal{3}
+p\textsuperscript{r} l'inertie je pense auoir desja escrit qu'en vn espace qui n'est point du tout empeschant si vn corps de certaine grandeur qui se meut de certaine vitesse en rencontre vn au\textsuperscript{e} qui luy soit egal en grandeur \& qui n'ayt point de mouuem\textsuperscript{t} il luy communiquera la moitye du sien, en sorte qu'ilz yront tous deux ensemble de la moitié aussy viste que faisoit le p\textsuperscript{r}, mais s'il en rencontre vn qui luy soit double en grandeur il luy communiquera les deux tiers de son mouuem\textsuperscript{t}, \& ainsy ilz ne feront tous deux ensemble pas plus de chemin en trois momentz que le p\textsuperscript{r} faisoit en vn moment. \& generalem\textsuperscript{t}. plus les corps sont grands plus ilz doibuent aller lentem\textsuperscript{t} lors qu'ilz sont poussez par vne mesme force.
+\marginal{n\textsuperscript{a} cela contraire a ses principes}
+\note{En marge, devant le « 3 », « n\textsuperscript{a} » (nota), puis, réunis par une accolade, « cela contraire a ses principes », d'une encre plus brune : remarque d'un lecteur ou du copiste, non de la lettre. Un trait souligne la fin de la ligne de « p\textsuperscript{r} l'inertie ».}
+
+\marginal{4}
+Je ne trouue pas estrange qu'il y en aye qui demonstrent les coniques plus aysement qu'Apollonius car il est extremem\textsuperscript{t}. long \& embarrassé \& tout ce qu'il a demonstré ē de soy assez facile, mais on peut bien proposer d'autres choses touchant les coniques qu'vn enfant de \uncertain{16} ans auroit de la peyne a demesler.
+
+\marginal{5, 6, 7.}
+le desir que chascun a d'auoir toutes les perfections qu'il peut conceuoir \& par consequent toutes celles que nous croyons estre en Dieu, vient de ce que dieu nous a donné vne volonté qui n'a point de bornes, \& c'est principalem\textsuperscript{t} a cause de ceste volonté infinie qui ē en nous qu'on peut dire qu'il nous a creés a son Image.
+\note{Une tache d'encre entre « a » et « donné ».}
+
+\marginal{8}
+C'est vne tres mauuaise raison p\textsuperscript{r} prouuer qu'vn hom\textsuperscript{e} qui est soubs l'eau ne sent point la pesanteur de ceste eau que de dire. tout pressement qui blesse, le corps pousse quelque partie de ce corps hors de son lieu naturel, or l'eau pressant egalem\textsuperscript{t}. de tous costez vn corps qui ē sous elle ne pousse aucune de ses partyes hors de son lieu naturel. ergo \& cat. Car la mineure se doibt nier, \& il seroit tres faux si toutes les partyes du corps d'vn homme qui est soubs l'eau estoyent pressees assez fort par ceste eau, qu'elles ne pourroient estre poussees par elle hors de leur lieu naturel \struck{que}, encores que toutes celles de la peau de
+\note{Le syllogisme, de « tout pressement » à « ergo \& cat. », est souligné. Grande tache brune dans la marge gauche, sans perte de texte.}
+
+\page{91}\folio{42r}
+\note{« 42 » à l'encre fine en haut à droite, répété au crayon bleu.}
+
+cest homme fussent poussees egalem\textsuperscript{t}, car ce seroit estre assez poussees hors de leur lieu naturel que d'estre toutes egalem\textsuperscript{t} poussees au dedans en sorte que cest hom\textsuperscript{e} deust occuper moins de place qu'il n'a de coustume. mais il ē faux aussy que toute l'eau qui ē au dessus du corps d'vn hom\textsuperscript{e} le presse, \& il est plus vray de dire qu'elle le souleue, de quoy je pense vous auoir cy deuant mandé la vraye raison.
+
+\marginal{9}
+Ce qui fait qu'on s'esleue en haut lors qu'on saute n'est qu'vne reflexion de la force dont on pousse la terre des pieds auant que sauter, laquelle force cessant il faut qu'on retombe sans qu'il soit possible de se soustenir en l'air si ce n'est qu'on le peust fraper des bras ou des pieds auec telle vistesse qu'il ne peust ceder si promptem\textsuperscript{t} ce qui seruiroit à s'esleuer derechef \& c'est ainsy que volent les oyseaux
+
+\marginal{10.}
+J'ay bien remarqué que m\textsuperscript{r}. herbert prend y beaucoup de choses p\textsuperscript{r} notions communes qui ne le sont point, \& il est certain qu'on ne doibt receuoir p\textsuperscript{r} notion que ce qui ne peut estre nié de personne.
+\note{« nié » est surmonté d'un trait.}
+
+Je passe a v\textsuperscript{re} lettre du iiij x\textsuperscript{bre} \& vous remercie des \struck{\uncertain{aduis}} \add{\uncertain{auis}} que vous me donnez touchant mon essay de metaphysique, mais p\textsuperscript{r} les raisons de Raymond Lulle ce ne sont que sophismes dont je fais peu d'estat p\textsuperscript{r} les obiections de vos analystes je tascheray de les souldre toutes sans les exposer c'est a dire je mettray les fondem\textsuperscript{ts} dont ceux qui les scauront en pourront tirer la solution, \& ne les apprendray point a ceux qui les ignorent car il me semble que c'est en ceste facon qu'on doibt traiter ceste matiere. au reste je ne suis point si despourueu de liures que vous pensez \& j'ay encore icy vne somme de s\textsuperscript{t}. Thomas \& vne bible que j'ay apportée de france.
+\note{Un mot barré après « des », un autre écrit au-dessus ; lectures douteuses (résolution). Taches d'encre sur « de les souldre » et dans la marge gauche, sans perte de texte.}
+
+\marginal{1.}
+la force de la percussion ne depend que de la vistesse du mouuem\textsuperscript{t}, \& ce suiuant le calcul dont j'ay parlé cy dessus nombre 3, car il faut scauoir quoyque galilée \& quelques au\textsuperscript{es} dient au contraire, que les corps qui commencent a descendre ou a se mouuoir en quelque facon que ce soit ne passent point par tous les degrez de tardiueté, mais que des le p\textsuperscript{er} mom\textsuperscript{t} ilz ont certaine vistesse qui s'augmente apres de beaucoup \& c'est de ceste augmentaõn que vient la force de la percussion par exemple si le marteau A pese 100 liures \& qu'il ayt seulem\textsuperscript{t} vn degré de vitesse lors qu'il commence a descendre de soymesme, il ne pressera l'enclume B que de la force que donne ce degré de vitesse a 100 liures \& si vn au\textsuperscript{e} marteau qui ne pesera qu'vne liure acquiert 100 degrez de vitesse en tumbant en tombant sur ceste enclume de 5 ou 6 pieds de haut, il la pressera aussy fort que le marteau A. or il est certain que la main en conduisant ce marteau n'en peut pas seulem\textsuperscript{t} augmenter la vitesse de 100 ou 200 degrez mais de plus\textsuperscript{rs} milles : car premierem\textsuperscript{t} elle se peut mouuoir plus viste qu'vn corps pesant qui descend naturellem\textsuperscript{t}. com\textsuperscript{e} on void par experience en poursuyuant de la main vne bale qui descend de haut en bas, car on la peut aysem\textsuperscript{t} attraper en l'air : \& de plus a cause de la longueur du manche du marteau la main n'a besoing de se mouuoir que fort peu com\textsuperscript{e} de D à C p\textsuperscript{r} f\textsuperscript{re} que le marteau se meuue beaucoup dauantage a scauoir de E a A. \& il est certain que si le marteau A estant elancé de la main sur l'enclume B a dix mille fois plus de force que lors qu'il y est posé tout
+\note{Figure à gauche du texte, sur six lignes : un marteau dont le manche part de D et C, à gauche ; la tête, rectangle lettré A, est au bout droit du manche horizontal ; une ligne pointillée monte de D vers un petit rectangle lettré E, la position haute de la tête ; en dessous, un rectangle lettré B, l'enclume. « en tumbant en tombant » : le mot est écrit deux fois.}
+
+\page{92}
+\note{Verso, sans numéro. Au bord droit de la vue paraît la marge de la page en regard (chiffres 3 à 13) ; non transcrite ici.}
+
+doucem\textsuperscript{t} cela ne vient que de ce qu'au moment qu'il rencontre ceste enclume il est en train p\textsuperscript{r} se mouuoir 10000 fois plus viste. voyla donc la solution de ceste dificulté dont les au\textsuperscript{es} font tant de bruit, mais il y a outre cela diuerses choses a considerer en la percussion com\textsuperscript{e} la duree du coup qui fait qu'on rendra vne bale de plomb plus plate en la frapant d'vn marteau sur vn coissin que sur vne enclume, \& choses semblables que je n'ay pas icy le loisir d'escrire. Je n'ay receu aucunes de vos lettres ausquelles je n'aye fait response
+
+\marginal{2}
+la facon que je dis estre la meilleure p\textsuperscript{r} esleuer l'eau fort haut est qu'au bout d'vne toise ou deux il doibt y auoir vn receptacle p\textsuperscript{r} l'eau duquel derechef elle sera esleuée par le moyen d'vne pompe ou autre artifice a vn au\textsuperscript{e} receptacle, \& ainsy de suitte. a quoy je trouue la vis d'Archimede plus propre qu'aucun au\textsuperscript{e} instrument, car p\textsuperscript{r} la pompe il y a trop de force perdüe. par exemple l'eau qui ē vers A sera esleuée jusques a B par la vis AB \& de B jusques à C par vne au\textsuperscript{e} vis \& de C jusques à D par vne au\textsuperscript{e} \& toutes ces vis seront meües par le moyen de la \struck{roue} roüe F qui fera tourner l'essieu FE ce qui coust\ill{} veritablem\textsuperscript{t} plus que des pompes mais aussy seront il incomparablem\textsuperscript{t} de plus de duree.
+\note{Figure dans la marge gauche, sur une douzaine de lignes : un essieu vertical FE, une roue horizontale en F (une flèche en marque le sens), trois vis inclinées AB, BC, CD montant par degrés le long de l'essieu, chacune finissant à un réceptacle (arcs en B, C, D) ; un sol hachuré en bas, lettré E et A. Une tache d'encre couvre la fin de « coust… » (« coustera » ?).}
+
+\marginal{3}
+si vous considerez pourquoy le mouuem\textsuperscript{t}. d'vne bale s'amortist plustot contre certains corps que contre d'autres vous verrez par mesme moyen ce que je concoy par les cors noirs car c'est entierem\textsuperscript{t} le semblable \ill{} il ne faut point pour cela que la matiere subtile perde tous ses mouuements (car elle en a plus\textsuperscript{rs}) contre ces cors noirs, mais seulem\textsuperscript{t} celuy qui sert a f\textsuperscript{re} sentir la lumiere.
+\note{Une tache d'encre couvre un mot court après « semblable » (« mais » ?).}
+
+\marginal{4}
+lors qu'vne pierre descend en l'air s'il n'y auoit que cest air qui l'empeschast de descendre d'infinie vistesse elle deburoit aller plus viste ou du moins aussy viste au commencem\textsuperscript{t} qu'a la fin, \& c'est ce que j'auois voulu dire en ma precedente.
+
+\marginal{5}
+Je vous remercie de la graine que vous m'offrez \& je vous enuoye icy vn catalogue de plantes dont on voudroit bien scauoir si les graines se trouuent a paris \& si on en pourroit auoir, mais ce n'est pas pourtant chose dont je vous prie qu'autant qu'il se pourra sans peyne.
+
+\marginal{6, 7.}
+Il y aura eu sans doubte de la faute dans vos robinetz p\textsuperscript{r} vos experiences de l'eau.
+
+\marginal{8}
+Je me seruiray de l'adresse du frere valentin p\textsuperscript{r} les l\textsuperscript{res} que je vous escriray, puis qu'il vous plaist ainsy, mais si je doy escrire à quelques autres j'enuoiray mes lettres a m\textsuperscript{r} de martigny quand je scauray ou il demeure, \& je luy escris à ce voyage afin de le scauoir.
+
+\marginal{n\textsuperscript{a}}
+Je suis bien aise que m\textsuperscript{r} du \uncertain{Morier} ayt bonne esperance de son trauail des lunettes mais p\textsuperscript{r} moy je ne m'attends qu'à m\textsuperscript{r} de beaune, ou s'il ne reussit j'y donneray peutestre moy mesme vne atteinte cest esté. Je vous remercie de l'affection que vous me tesmoignez en ce que vous voulez porter auec vous en Italie quelque chose de ce que je vous ay escrit, mais je ne croy pas qu'il y ayt rien qui merite d'estre veu de personne, car je vous mande souuent mon opinion de beaucoup de choses ausquelles je n'ay jamais pensé auant que de vous escrire, \& ayant quelquesfois a vous respondre a 20 ou 30 choses differentes en vne apres \uncertain{soupé} il est impossible que je pense bien a toutes.
+\note{« Morier » : nom douteux. « soupé » est en partie effacé, au début de la ligne.}
+
+\marginal{1, 2}
+Je viens a v\textsuperscript{re} derniere lettre du x\textsuperscript{e} x\textsuperscript{bre}. vous la commencez par la descente de l'eau dans vn tuyau, a quoy je respons que si ce tuyau ē partout egalem\textsuperscript{t} large toute l'eau qui est dedans coule egalem\textsuperscript{t} viste, mais s'il est deux fois plus large en vn lieu qu'en l'autre elle
+
+\page{93}\folio{43r}
+\note{« 43 » à l'encre fine en haut à droite, répété au crayon bleu.}
+
+yra deux fois plus lentem\textsuperscript{t} \& cat. Or la vistesse de toute ceste eau depend de sa pente \& de sa longueur com\textsuperscript{e} par le tuyau AB elle ira de mesme vistesse que par le tuyau AC \& p\textsuperscript{r} scauoir de quelle vistesse elle ira en cestuycy, il faut penser que la goutte d'eau qui ē vers C a inclination a descendre aussy viste que si elle auoit desja descendu en l'air libre depuis A jusques en C \& que la goutte qui ē vers D n'a inclination a descendre que de la mesme vistesse qu'elle auroit acquise en descendant en l'air libre depuis A jusques à D. \& ainsy des au\textsuperscript{es}, \& que d'autant que toutes ces gouttes se meuuent ensemble \& ne peuuent aller plus viste l'vne que l'au\textsuperscript{e} dans le tuyau leur vistesse ē composée de toutes ces diuerses inclinations \& com\textsuperscript{e} moyenne proportionelle entre toutes celles qu'elles auroyent estant separees.
+\note{Figure en marge gauche : un triangle rectangle, A en haut, C en bas à gauche, B en bas à droite, D sur le côté vertical AC ; les côtés AC et AB sont les deux tuyaux.}
+
+\marginal{3.}
+Mais cecy ne se peut rapporter au cours des riuieres a cause qu'il est fort retardé par la rencontre de la mer en leur embouchures, \& qu'en beaucoup de lieux leur pente ē insensible, \& en fin qu'elles recoyuent des eaux de diuers endroitz \& ne sont point par tout egalem\textsuperscript{t}. larges.
+
+\marginal{4.}
+Il est certain (au moins suiuant mes principes) que si la matiere subtile qui tourne autour de la terre n'y tournoit point aucun cors ne seroit pesant, \& que si elle tournoit autour de la lune ilz deuroient tous estre portez vers la lune \& cat.
+
+\marginal{5.}
+Je croy aussy qu'il y a continuellem\textsuperscript{t}. quelques partyes des cors terrestres qui se conuertissent en matiere subtile \& vice versa \& cat.
+
+\marginal{6.}
+Ceste matiere subtile qui est dans nos cors ne s'y arreste pas vn seul moment, mais elle en sort \& il y en rentre continuellem\textsuperscript{t}. de nouuelle, il est vray que ce n'est pas immediatem\textsuperscript{t} elle seule qui donne la force à nos mouuem\textsuperscript{ts} mais ce sont nos esprits animaux enfermez dans nos nerfs \& muscles com\textsuperscript{e} dans des tuyaux agitez par ceste matiere subtile.
+
+\marginal{7.}
+Il s'en faut beaucoup qu'vn morceau de liege qui flote sur l'eau n'en monstre la vistesse car l'air ou le vent qui l'enuironne peut augmenter ou retarder son mouuem\textsuperscript{t}., mais balancez tellem\textsuperscript{t}. vne boule de cire ou chose semblable qu'elle soit quasi toute cachée sous l'eau \& lors elle en monstrera a peu pres la vistesse, mais ce ne sera encores qu'a peu pres.
+
+\marginal{8.}
+Je ne scay point de meilleure facon p\textsuperscript{r} scauoir la hauteur des montaignes que de les mesurer de deux stations suiuant les regles de la geometrie pratique ainsy vous pourrez mesurer le mont cenis estant au dela de suse dans le pied mont, car la plaine en ē fort egale.
+
+\marginal{9.}
+Je ne m'estonne pas de ce qu'il s'est trouué des boulets de canon dans des pierres, mais je m'estonne de ce qu'ilz ne se sont pas aussy petrifiez.
+
+\marginal{10.}
+si le reste de ce que vous me mandez de dannemarc n'est pas plus vray, qu'il est vray que longomontanus a trouué la quadrature du cercle, il n'en faut pas beaucoup croire.
+
+\marginal{11.}
+Je vous remercie de vos obseruations de l'aymant, s'il est vray qu'il decline maintenant moins en Angleterre qu'il n'a fait cy deuant cela merite bien d'estre remarqué \& si ce changem\textsuperscript{t}. s'y arriue peu a peu ou en peu de temps
+
+\marginal{12.}
+l'histoire de m\textsuperscript{r}. \uncertain{viate} n'est qu'vne sottise \& elle n'est pas encores terminée quand elle le sera je vous l'escriray, il n'a gueres de quoy vous en entretenir ou plustot il a bien enuye de me mesler dans vos lettres.
+\note{Le nom lu « viate » est douteux (résolution).}
+
+\marginal{13.}
+vos geometres n'ont gueres non plus a reprendre dans mes escritz, s'ilz s'attachent à la demonstraõn touchant la proprieté de l'ellypse \& de l'hyperbole que j'ay mise en ma dioptrique, car ceste proprieté n'ayant jamais esté trouuée par aucun au\textsuperscript{e} que par moy \& estant la plus importante qui se scache touchant les figures il me semble qu'ilz n'ont pas grande grace a dire qu'il y a quelque chose
+
+\page{94}
+\note{Verso, sans numéro.}
+
+en cela qui ressente son apprentif, car ilz ne scauroient nier que cet apprentif ne leur ayt donné lecon en cela mesme. Il est vray pourtant que l'explication s'en pouuoit f\textsuperscript{re} beaucoup plus briefuem\textsuperscript{t} que je ne l'ay faite, ce que je pourrois dire auoir fait a dessein p\textsuperscript{r} monstrer le chemin de l'analyse que je ne croy pas qu'aucun de vos geometres scache \& a laquelle les lignes BF, NM des figures aux pages 94 \& 105 sont nec\textsuperscript{res} car c'est le seul employ de ces lignes qui rend mon explicaõn trop longue, mais la verité ē que j'ay manqué par vne negligence qui m'est fatale en toutes les choses faciles ausquelles ne pouuant arrester mon attention je suis le premier chemin que je rencontre, com\textsuperscript{e} icy la verité estant trouuée par l'analyse l'explicaõn en estoit bien facile, \& le chemin le plus à ma main estoit celuy de ceste mesme analyse. Toutesfois je me suis apperceu de ma faute des auant que le liure fust publié \& l'ay corrigée des lors en mon exemplaire en effacant tout depuis la p\textsuperscript{re} jusques à la 25\textsuperscript{me} ligne inclus en la page 93 \& depuis la 9\textsuperscript{me} jusques à la 28\textsuperscript{me} inclus en la page 104 j'ay remis en l'vne \& en l'au\textsuperscript{e} ces mesmes motz en la place des effacez.
+
+Premierem\textsuperscript{t}. a cause que tant les lignes AB \& NI que AL \& GI sont paralleles, les triangles ALB \& IGN sont semblables. D'ou il suit que AL est à IG com\textsuperscript{e} AB est à NI, ou bien, pource que AB \& BI sont egales, com\textsuperscript{e} BI est à NI. puis si on tire \& cat. \& en la page 94 ligne 6 \& 7, j'ay effacé ces motz BF à NM \& BF à NM com\textsuperscript{e}. mais ca esté pour vne seconde Impression, car cela ne me sembla pas valoir la peyne d'estre mis dans les errata, \& il n'y a jamais eu personne qui ayt jamais escrit de geometrie en qui on ne puisse trouuer de telles fautes. Je n'attens plus apres cela sinon qu'on reprenne aussy les fautes de l'orthographe \& de l'impression que le libraire \& moy auons commises en tres grand nombre.
+\note{Le passage cité, de « Premierem\textsuperscript{t}. » à « puis si on tire \& cat. », est souligné ligne par ligne ; « BF à NM \& BF à NM » l'est aussi.}
+
+\marginal{14. n\textsuperscript{a}}
+Je n'ay point dessein ny occasion de f\textsuperscript{re} imprimer les notes que m\textsuperscript{r} de beaune a pris la peyne de f\textsuperscript{re} sur ma geometrie, mais s'il les veut f\textsuperscript{re} imprimer luymesme il a tout pouuoir, seulem\textsuperscript{t}. j'aymerois mieux qu'elles fussent en latin \& ma geometrie aussy en laquelle j'ay dessein de changer quasi tout le second liure en y metant l'analyse des lieux \& y esclaircissant la facon de trouuer les tangentes, ou plustot (a cause que je me degouste tous les jours de plus en plus de f\textsuperscript{re} imprimer aucune chose) s'il luy plaist d'adiouster cela en ses notes je m'offre de luy ayder en tout ce qui sera de mon pouuoir. je suis
+
+Mon Reuerend pere
+
+Vostre treshumble \& tresaff\textsuperscript{né} seruiteur Descartes
+
+Du jour de Noel 1639
+
+\section*{Monsieur descartes au pere Mersenne}
+\note{En marge gauche : « 8\textsuperscript{e} » et un « ? » à l'encre ; au crayon, d'une main moderne, « Cousin VI. 387 ».}
+
+Mon Reuerend pere
+
+la perte des l\textsuperscript{res} que je vous auois escrites vers la fin du mois de no\textsuperscript{bre} me fait croire qu'elles ont esté retenues expres par quelque curieux qui a trouué moyen de les tirer du messager, \& qui scauoit peutestre que j'auois eu dessein de vous enuoyer mon traité enuiron ce temps la, en sorte que si je l'eusse enuoyé il auroit esté en grand hazard d'estre perdu il me souuient aussy que j'auois manqué auparauant de receuoir 4 ou 5 de vos l\textsuperscript{res}, ce qui nous doibt aduertir de ne rien escrire que nous ne veuillions bien que tout le monde scache, \& en cas que nos l\textsuperscript{res}
+
+\page{95}\folio{44r}
+\note{« 44 » à l'encre fine en haut à droite, répété au crayon bleu.}
+
+fussent de quelque Importance il faudroit les enuoyer dans le paquet d'vn marchant, car ceux qui les retiennent connoissent sans doubte nos escritures je demeure maintenant icy a Amsterdam, d'ou j'auray moyen de receuoir plus souuent \& peutestre plus seurem\textsuperscript{t}. de vos nouuelles que lors que j'estois a deuenter, \& je vous prie si tost que vous aurez receu cellescy, de vouloir prendre la peyne de me f\textsuperscript{re} responce, afin que je sache si elles n'auront point esté perdües. Je vous remercie de l'experience que vous auez fait f\textsuperscript{re} auec vne harquebuse, mais je ne la juge point sufisante p\textsuperscript{r} en tirer quelque chose de certain, si ce n'estoit qu'on la fit auec vne grande piece de batterie qui portast vne bale de fer de 30 ou 40 liures, car le fer ne se fond pas si aysem\textsuperscript{t}. com\textsuperscript{e} le plomb, \& vne bale de ceste grosseur seroit aisée à trouuer en cas qu'elle tombast. or afin de f\textsuperscript{re} ceste experience bien exacte il faudroit tellem\textsuperscript{t}. planter la piece qu'elle ne peut reculer que perpendiculairem\textsuperscript{t} de haut en bas \& a cest effect il faudroit f\textsuperscript{re} vne fosse au dessous d'elle \& la tenir suspendüe en l'air entre deux anneaux ou cercles de fer, par le moyen de quelques contrepoids assez pesans. com\textsuperscript{e} si la piece ē AIB, les anneaux F \& G, le plan de la terre sur laquelle ilz sont appuyez DE, la fosse C, les contrepoids LL, qui soubstiennent la piece par le moyen des cordes IKL, passees autour des poulyes KK, en sorte que reculant de B vers C les contrepoids soyent contrains de se hausser. a quoy, il y a bien plus de facon qu'a tirer simplem\textsuperscript{t} des coups d'harquebuse.
+\note{« Amsterdam » : l'initiale est récrite sur une autre lettre. Figure dans la marge gauche, sur une quinzaine de lignes : la pièce dressée verticalement, la bouche A en haut, B en bas dans la fosse rectangulaire C creusée sous le plan DE (terre figurée par des traits ondulés) ; l'anneau F en haut d'un arc qui retombe en D et E, l'anneau G au niveau du sol ; I sous F ; deux poulies K, K de part et d'autre de F, les cordes en pointillé descendant aux contrepoids L, L.}
+
+pour vos questions je veux bien tascher d'y respondre autant que j'en pourray estre capable, afin de vous conuier d'autant plus à m'excuser de ce que je ne vous ay peu tenir promesse en au\textsuperscript{e} chose.
+
+Premierem\textsuperscript{t}. donc p\textsuperscript{r} la cause de l'arc qui retourne, il faut considerer qu'il y a plus\textsuperscript{rs} pores en tous les cors que nous voyons, \& que ces pores ne sont pas vuydes mais remplis d'vne certaine matiere tres subtile qui ne peut estre veüe \& qui se meut tousjours grandem\textsuperscript{t}. viste, en sorte qu'elle passe facilem\textsuperscript{t}. au trauers de ces pores, en mesme facon que l'eau d'vne riuiere au trauers des trous d'vne nasse ou d'vn panier. \& cela posé il est aysé a entendre que les corps qui retournent estans pliés, sont ceux dont les pores se changent en telle facon lors qu'on les plie que ceste matiere subtile ne peut plus \add{si} facilem\textsuperscript{t}. passer au trauers qu'auparauant d'ou vient qu'elle fait effort p\textsuperscript{r} les remettre en leur premier estat, \& cecy peut arriuer en plus\textsuperscript{rs} facons, com\textsuperscript{e} si on imagine que les pores d'vn arc qui n'est point bandé sont aussy larges à l'entree qu'a la sortye, \& qu'en le bandant on les rend plus estroits a la sortye, il est certain que la matiere subtile qui entre dedans par le costé le plus large fait effort p\textsuperscript{r} en ressortir par l'au\textsuperscript{e} costé qui ē plus estroit. Et tout de mesme si on imagine que les pores de cest arc estoyent ronds auant qu'il fut plyé mais qu'apres ilz sont en ouale, \& que les partyes de la matiere subtile qui doibuent passer au trauers sont rondes aussy, il est euident que lors qu'elles se presentent p\textsuperscript{r} entrer en ces trous ouales, elles font effort p\textsuperscript{r} les rendre ronds \& par consequent p\textsuperscript{r} redresser l'arc d'autant que l'vn depend de l'autre. Mais \add{si} je voulois prouuer exactem\textsuperscript{t}, que ceste matiere subtile se trouue ainsy parmy les au\textsuperscript{es} corps, \& qu'elle se meut auec assez de force pour causer vn effect
+
+\page{96}
+\note{Verso, sans numéro. Au bord droit de la vue paraît la marge de la page en regard (« 5\textsuperscript{e} », « Co… », « VI… », chiffres) ; non transcrite ici.}
+
+si violent il faudroit que j'expliquasse toute ma physique. p\textsuperscript{r} vos Musiciens qui nient qu'il y ayt de la difference entre les demitons, c'est ou par desir de contredire, ou parce qu'ilz ignorent le moyen d'en examiner la verité, mais si j'estois aupres d'eux j'oserois bien entreprendre de leur f\textsuperscript{re} auouer s'ilz n'auoyent l'oreille extremem\textsuperscript{t}. dure qu'ilz marquent seulem\textsuperscript{t}. vne sexte mineure AC, BC sur vn monochorde la plus juste qu'ilz pourront, \& par apres qu'ilz y mettent \add{\uncertain{vrayement}} aussy, deux tierces maieures consequutiues AC, DC, \& DC, EC. \& je m'asseure qu'encores que les deux tierces contiennent huit demytons aussy, bien que la sexte, toutesfois le point E ne sera pas du tout si auancé vers C que le point B \& l'interualle EB est la difference des demytons.
+\note{Le mot écrit au-dessus de « mettent » est douteux (résolution). Figure à gauche, entre les lignes : un monocorde, une droite lettrée A, D, E, B et C, de gauche à droite, E et B très proches.}
+
+Quand a la difficulté que vous proposez pour prouuer que les consonnances ne dependent point des tremblem\textsuperscript{ts} de l'air qui battent l'oreille selon certaines proportions, elle vient de ce que vous considerez ces tremblem\textsuperscript{ts} com\textsuperscript{e} si la chorde AB par exemple, alloit en ligne droite depuis C jusques à D. puis de la qu'elle retournast aussy en ligne droite depuis D jusques à C, au lieu qu'il faut penser qu'elle va circulairem\textsuperscript{t} autour du point I, \& ainsy qu'elle n'est point dauantage au commencem\textsuperscript{t} de ces tours \& retours estant en vn lieu qu'estant en vn au\textsuperscript{e}, \& que la chorde EF qui luy est à l'vnisson ne laisse pas de mouuoir l'air de mesme vitesse qu'elle, encore qu'elle soit tirée de G vers H au mesme instant que AB est au point D pour aller vers C. \& c'est la vitesse dont tout le corps de l'air est ainsy esbranlé qui fait que les petites secousses dont il frape l'oreille sont plus ou moins frequentes, \& par consequent rendent vn son plus ou moins aigu, \& non point le temps auquel on a commencé a mouuoir les chordes AB, \& EF.
+\note{Deux figures côte à côte : la corde AB, I au milieu, avec une ellipse en pointillé qui passe par C en haut et D en bas, et sous elle une ligne ondulée ; la corde EF, avec une ellipse en pointillé passant par G en haut et H en bas.}
+
+pour les differens tons qui viennent d'vne mesme chorde en mesme temps je n'en scache au\textsuperscript{e} chose sinon ce que je pense vous en auoir desja escrit par cy deuant à scauoir que pendant que la chorde AB se meut toute entiere de C vers D, ses partyes peuuent auoir quelques au\textsuperscript{es} mouuem\textsuperscript{ts} moins sensibles qui rencontrans desja tout le corps de l'air esbranlé selon certaine vitesse, par le mouuement principal de ceste chorde ne peuuent que doubler ou tripler ou quadrupler ou quintupler les battem\textsuperscript{ts} qu'il cause dans l'oreille ; \& ainsy font entendre l'octaue la 12, la 15, ou la 17. ce qui peut aussy s'attribuer au cors de l'air a scauoir qu'estant meu tout entier de certaine facon par ceste chorde, ses parties redoublant ou triplant \& cat. leurs mouuem\textsuperscript{ts}. \& si cela ē ces diuerses resonnances se doibuent beaucoup mieux apperceuoir en temps sec qu'en temps de pluye. mais je ne juge point qu'il y ayt rien en cecy qui vaille la peyne que vous vous en seruiez en quelque traité, toutesfois vous auez pouuoir d'en f\textsuperscript{re} ce qu'il vous plaira, je vous prie seulem\textsuperscript{t} que ce soit sans f\textsuperscript{re} mention de mon nom.
+
+Il est certain que la mesme bale estant poussee de mesme vitesse doit aussy continuer son mouuement en mesme sorte encore qu'vne fois elle soit poussée auec vn pistolet \& l'autre fois auec vne arbaleste ou vne fonde, si ce n'est en tant que le vent de la poudre a canon y cause de la difference. si on iette vne bale perpendiculairem\textsuperscript{t} de bas en haut, le mouuem\textsuperscript{t}. imprimé en elle par ceste action finira au moment qu'elle commencera de redescendre mais si on la iette vn peu a costé du zenith com\textsuperscript{e} de A vers B \& qu'elle redescende suiuant la ligne BCD en sorte que BC soit ligne courbe et CD ligne droite il ne finira qu'au point C, \& si toute la ligne
+\note{Figure en marge gauche : une courbe qui monte de A, en bas à gauche, jusqu'à B en haut, et redescend par C jusqu'à D, en bas à droite, la partie CD droite.}
+
+\page{97}\folio{45r}
+\note{« 45 » à l'encre fine en haut à droite, répété au crayon bleu.}
+
+BCD est courbe il ne finira point jusques a terre. \& si vous poussez vne bale du haut en bas son mouuem\textsuperscript{t}. imprimé par v\textsuperscript{re} action ne finira point qu'elle ne soit du tout arrestée par la terre ou qu'elle n'ayt passé bien loin au dela de son centre. vne bale jettée de A en C \& de A en E, descrit bien deux lignes ABC \& ADE, qui sont de mesme genre mais non pas pour cela toutes semblables ny de mesme espece, \& je n'ay encore jamais examiné quelles lignes ce peuuent estre.
+\note{Figure à gauche, sur trois lignes : une horizontale AB D, dont partent deux arcs qui retombent, l'un de B en C, l'autre de D en E.}
+
+Je seray bien aise d'entendre l'histoyre de m\textsuperscript{r}. morin, \& puis que vous auez veu le liure de galilee je vous prie aussy de me mander ce qu'il contient \& quelz vous jugés auoir esté les motifs de sa condemnation. Je vous prie aussy de me mander le nom de ce traité que vous dites auoir esté fait depuis par vn Ecclesiastique p\textsuperscript{r} prouuer le mouuement de la terre au moins s'il est imprimé, \& s'il ne l'est pas je pourrois peutestre bien donner quelque aduis à l'autheur qui ne luy seroit pas inutile. Je suis
+\marginal{n\textsuperscript{a}}
+
+Mon Reuerend pere
+
+v\textsuperscript{re} treshumble \& tresaff\textsuperscript{né} seruiteur Descartes
+
+d'Amsterdam ce 16\textsuperscript{e} \uncertain{may} 1634 logé ches m\textsuperscript{r} Thomas sergent in den \struck{\ill{}}\uncertain{Westerkerckstraet} ou vous adresserés s'il vous plaist vos lettres.
+\note{Le chiffre du jour et le mois sont peu nets (« 16\textsuperscript{e} » ou « 26\textsuperscript{e} », « may ») ; le nom de la rue commence par une lettre biffée et récrite, peu lisible à cette résolution.}
+
+\section*{Mons\textsuperscript{r}. descartes au P. re Mersenne}
+\note{En marge gauche : « 9\textsuperscript{e} Lettre », et, d'une main moderne, « Cousin VIII 495 », puis au crayon « lisez 498 ».}
+
+Mon Reuerend pere
+
+Je vous enuoye enfin ma responce aux obiections de m\textsuperscript{r} Arnaut, \& je vous prie de changer les choses suyuantes en ma metaphy\ill{}sique, affin \struck{que je} \add{qu'on} puisse connoistre par la que j'ay deferé a son jugem\textsuperscript{t}, \& ainsy que les au\textsuperscript{es}, voyant combien je suis prest à suyure conseil, me disent plus franchem\textsuperscript{t} les raisons qu'ilz auront contre moy, s'ilz en ont, \& s'opiniastrent moins à me vouloir contredire sans raison
+\note{Une tache d'encre couvre une partie de « metaphysique ». « qu'on » est écrit au-dessus de « que je », biffé.}
+
+\marginal{1.}
+la p\textsuperscript{re} correction ē in Synopsi ad 4\textsuperscript{am} med. apres ces motz. \emph{quam ad reliqua intelligenda} ou je vous prie d'adiouster cecy [\emph{sed ibi interim ē aduertendũ nullo modo agi de peccato vel errore qui committitur in prosequutione boni \& mali, sed de eo tantũ qui contingit in diiudicatione veri \& falsi ; nec ea spectari quæ ad fidē pertinent vel ad vitam agendam, sed speculatiuas tantũ \& solius luminis nãlis ope cognitas veritates.}] \& de les enfermer entre ces signes [ ] affin qu'on voye qu'ilz ont esté adioustez.
+
+\marginal{2.}
+En la 6. med. page 96. apres ces motz. \emph{cum authorem meæ originis adhuc ignorarem} je vous prie de mettre [\emph{vel saltem ignorare me fingerem}] aussy entre ces signes [ ].
+
+\marginal{3.}
+Puis en ma responce aux 1\textsuperscript{res} obiections ou il est question an Deus dici possit esse a se vt a causa en l'endroit ou sont ces motz. \emph{adeo vt si putarem nullam rem idem quodammodo esse posse erga se ipsam} \& cat. Je vous prie de mettre a la marge. \emph{Notandũ ē per hæc verba nihil aliud intelligi quam quod alicuius rei essentia talis ē possit vt nullã causã efficiente indigeat ad existendũ.}
+
+\marginal{4.}
+Et vn peu plus bas ou sont ces motz. \emph{Ita etiamsi Deus nunquam non fuerit, quia tñ ille ipse est qui se reuera conseruat} \& cat. de mettre aussy a la marge. \emph{Notandũ etiam hic nõ intelligi conseruationem quæ fiat per positiuũ vllũ causæ efficientis influxũ ; sed tantũ quod Dei essentia sit talis vt non possit nõ semper existere.}
+
+\marginal{5.}
+Et trois lignes plus bas ou sont ces motz. \emph{Et si enim ij qui putant impossibile ē vt aliquid sit cã efficiens sui ipsius, non soleant} \& cat. Je vous prie de corriger ainsy le texte \emph{Et si enim ij qui non nisi ad propriam \& strictam efficientis}
+\note{Les citations latines sont soulignées dans le manuscrit ; on les rend en italique. Les tildes des abréviations latines sont gardés tels que lus ; lectures de « fingerem », « soleant » et « propriam » faites à faible résolution.}
+
+\page{98}
+\note{Verso, sans numéro. Au bord droit paraît la marge de la page en regard (« 10 », « Co… ») ; non transcrite ici.}
+
+\emph{\struck{et} significationem attendentes cogitant impossibile esse vt aliquid sit cã efficiens sui ipsius, nullumque hic aliud causæ genus efficienti analogum locum habere animaduertunt, non soleant} \& cat. car mon intention n'a pas esté de dire que aliquid possit esse causa efficiens sui ipsius en parlant de efficiente proprie dictâ, mais seulem\textsuperscript{t} que lors qu'on demande \emph{an aliquid possit esse a se}, cela ne se doibt pas entendre de efficiente proprie dictâ \emph{quia nugatoria esset quæstio} com\textsuperscript{e} j'ay dit, \& que l'axiome ord\textsuperscript{re}. de l'eschole \emph{nihil potest esse causa efficiens sui ipsius} ē cause qu'on n'a pas entendu le mot \emph{à se} au sens qu'on le doibt entendre, en quoy je n'ay pas voulu toutesfois apertem\textsuperscript{t}. blasmer l'eschole.
+\note{Le premier mot, biffé, est peu lisible (« et » ?). Le texte latin est souligné.}
+
+\marginal{6.}
+Je vous prie aussy de n'oublier pas la correction dont je vous ay escrit en mes precedentes p\textsuperscript{r} la fin des mesmes responces ou sont les motz. \emph{Deinde quia cogitare non possumus} \& cat. car pendant que mon escrit n'est pas imprimé je pense auoir droit d'y changer ce que je jugeray a propos.
+
+Je pense aussy auoir quelque droit de desirer que dans les obseruaõns de m\textsuperscript{r}. Arnault vers la \struck{fin} de celle ou il examine an Deus sit a se vt a causa \& il cite de moy ces parolles \emph{adeo vt si putarem nullam rem idem esse posse erga seipsum} \& cat. \struck{car ce mot} qu'on mist idem quodammodo esse \& cat. car ce mot quodammodo qu'il a oublié change le sens, \& il est ce me semble mieux que je vous prie de l'adiouster dans son texte, que si je l'accusois en ma responce de n'auoir pas cité le mien fidellem\textsuperscript{t}, outre qu'il semble ne l'auoir obmis que par oubliance, car il conclud. \emph{Cum euidentissimum sit nihil vllo modo erga se ipsum} \& cat. ou son \emph{vllo modo} se raporte a mon quodammodo.
+\note{« fin », biffé, est couvert d'une tache. « \& il » est surmonté d'une lettre ajoutée, peu nette.}
+
+Je pourrois en mesme facon vous prier au commencem\textsuperscript{t}. de la mesme obiection ou il cite de moy. \emph{Ita vt deus quodammodo idem præstet respectu sui ipsius} \& cat. de mettre \emph{ita vt liceat nobis cogitare deum quodammodo idem præstare} \& cat. com\textsuperscript{e} il y a dans mon texte. \& vn peu plus bas ou il me cite que \emph{efficientis significaõ non videtur ita esse restringenda} il obmet la principale raison que j'en ay donnee, qui est que \emph{nugatoria quæstio esset} \& cat. \& raporte seulem\textsuperscript{t}. la moins principale. mais j'ay remedié à cela tout doucem\textsuperscript{t}. par ma responce, c'est pourquoy il importe moins de le changer, \& il ne le faudroit pas f\textsuperscript{re} sans sa permission.
+
+Je viens a v\textsuperscript{re} derniere du \uncertain{ij}\textsuperscript{me} mars que j'ay receüe il y a huit jours, car je n'ay point eu de vos lettres à ce voyage. vous parlez de l'opinion de langlois qui veut que la reflexion des cors ne se face qu'a cause qu'ilz sont repoussés com\textsuperscript{e} par vn ressort par les autres cors qu'ilz rencontrent, mais cela se peut refuter bien aysem\textsuperscript{t}. par l'experience car s'il estoit vray, il faudroit qu'en pressant vne bale contre vne pierre dure aussy fort qu'elle frape ceste mesme pierre quand elle ē iettée de contre, ceste seule pression la peut f\textsuperscript{re} bondir aussy haut que lors qu'elle est iettée. \& ceste experience est aisée à f\textsuperscript{re} en tenant la bale du bout des doigts \& la tirant en bas contre vne pierre qui soit si petite qu'elle puisse estre entre la main \& la bale, ainsy que la chorde d'vn arc de bois est entre la main \& la flesche quand on la tire du bout des doigts p\textsuperscript{r} la decocher, mais on verra que ceste bale ne reiallira aucunem\textsuperscript{t}. si ce n'est peutestre fort peu en cas que la pierre se plie fort sensiblem\textsuperscript{t}. com\textsuperscript{e} vn arc. \& p\textsuperscript{r} leur f\textsuperscript{re} auouer que la bale ne s'arreste en aucune facon au point de la reflexion, il leur faut f\textsuperscript{re} considerer que si elle s'arrestoit quand la reflexion se fait justem\textsuperscript{t}. a angles droits elle deburoit aussy s'arrester quand ilz sont tant soit peu moindres, \& ainsy par degrés encores qu'ilz soyent les plus aigus qui puissent estre, car il n'y a pas plus de raison
+\note{Le quantième du mois (« ij\textsuperscript{me} » ?) est peu net à cette résolution. Une tache d'encre près de « s'arrestoit ».}
+
+\page{99}\folio{46r}
+\note{« 46 » à l'encre fine en haut à droite, répété au crayon bleu.}
+
+pas plus de raison p\textsuperscript{r} l'vn que p\textsuperscript{r} l'au\textsuperscript{e}, mais ces angles plus aigus sont les angles de contingence qui se trouuent en tous les points imaginables qui sont en la circonference d'vn cercle, en sorte qu'il faudroit imaginer que lors qu'vne bale se meut en rond, elle s'arreste en tous les points de la ligne qu'elle descrit, ce qui ne se peut soustenir que par vne opiniastreté ridicule, si ce n'est qu'on auoüe aussy qu'elle s'arreste en tous les pointz de son mouuem\textsuperscript{t}. quand elle va en ligne droite, car on ne voit point qu'elle aille notablem\textsuperscript{t}. plus viste en droite ligne qu'en rond. \& si on veut qu'elle s'arreste en tous les pointz de son mouuem\textsuperscript{t}., ce n'est rien de particulier de dire qu'elle s'arreste aussy, au point de reflexion. \& il leur faut expliquer la cause qui luy fait reprendre son mouuem\textsuperscript{t} apres qu'elle l'a perdu en chacun des poins ou elle s'arreste, ainsy qu'ilz pretendent la donner par leur ressort de ce qui luy fait reprendre au point de la reflexion. mais je ne me souuiens point d'auoir dit que ses conclusions touchant la refraction suyuissent mal de ses suppositions, car en effect je croy qu'elles suyuent bien, \& il n'est pas mal aysé de bastir des principes absurds dont on puisse conclurre des verités qu'on a apprises d'ailleurs. com\textsuperscript{e} si je disois omnis equus ē rationalis, omnis homo ē equus ergo omnis homo ē rationalis, la conclusion ē bonne \& l'argum\textsuperscript{t}. ē en forme mais les principes ne valent rien.
+\note{« omnis » est abrégé « oĩs » dans le manuscrit et « rationalis » « r\textsuperscript{oa}tis » ; développés ici. « ē » rend le signe abréviatif de « est ».}
+
+Je suis bien aise que m\textsuperscript{r}. picot ayt pris quelque goust en ma Met. car vous scaués qu'il y a plus de joye dans le ciel p\textsuperscript{r} vn pecheur qui se conuertist que p\textsuperscript{r} mille justes qui perseuerent.
+
+Je vous laisse le soin de tous les titres de ma Metaphysique car vous en serés s'il vous plaist le parrain. \& p\textsuperscript{r} les obiections il ē fort bon de les nommer 1\textsuperscript{æ} obiectiones, 2\textsuperscript{æ} obiectiones \& cat. \& apres de mettre \emph{Responsio ad obiectiones} plustot que \emph{solutiones obiectionũ} afin de laisser juger au lecteur si mes responses en contiennent les solutions ou non. car il faut laisser mettre solutiones à ceux qui n'en donnent que de fausses, ainsy que ce sont ordinairem\textsuperscript{t}. ceux qui ne sont pas nobles qui se vantent le plus de l'estre.
+
+Je ne vous enuoye pas encores le dernier feuillet de ma responce a m\textsuperscript{r}. Arnaut ou j'explique la transsubstantiation suyuant m\textsuperscript{es} principes, car je desire auparauant lire les conciles sur ce suiet \& je ne les ay encore peu voir. Je suis
+
+Mon Reuerend pere
+
+V\textsuperscript{re} tresobligé \& tresobeyssant seruiteur Descartes
+
+de Leyde ce 18\textsuperscript{me} mars \ill{}1641.
+\note{Deux taches d'encre : l'une sur « m\textsuperscript{es} principes », l'autre devant « 1641 », où elle couvre peut-être un chiffre ou un mot.}
+
+\section*{Mons\textsuperscript{r}. Descartes au pere Mersenne}
+\note{En marge gauche : « 10\textsuperscript{e} », et, d'une main moderne, « Cousin VIII. 566 ».}
+
+Mon Reuerend pere
+
+Je vous enuoye ma responce au R. pere Gibieuf, je l'ay fermee seulem\textsuperscript{t} par bienseance car il n'y a rien que tout le monde ne puisse voir, \& si vous tesmoignez auoir enuye de scauoir ce que je responds au R. p. de la barde je ne doubte point qu'il ne vous la monstre. p\textsuperscript{r} les Jesuites je ne voy point encore de franchise en leur fait, j'ay receu les billetz du pere bourdin qui monstrent qu'ilz ne cherchent que des voyes indirectes, \& pendant qu'ilz n'agiront auec moy que par luy je ne croiray pas qu'ilz veuillent la paix, \& pendant qu'ilz \struck{n'y} \uncertain{seront} pas resolus de taire au publiq ce qui se passera entre eux \& moy. aussy ne leur donne parole que je n'ay aucun dessein de rien escrire contre eux, c'est a dire d'vser d'iniures \& de calomnies p\textsuperscript{r} tascher a les decrediter ainsy que le pere bourdin a cy deuant fait contre moy, mais je vous prie de ne leur pas donner parole que je ne reprendray point vn de leur cours de philosophie p\textsuperscript{r} en monstrer les erreurs, car au contraire, je veux bien qu'ilz scachent que je le feray, si je le juge vtile a f\textsuperscript{re} cognoistre la verité \& qu'ilz ne le doibuent aucunem\textsuperscript{t}. trouuer mauuais s'ilz preferent la verité, a la vanité de vouloir estre estimez plus scauans qu'ilz ne sont, mais j'attends leurs obiections p\textsuperscript{r} determiner ce que j'en feray. M\textsuperscript{r} de Zuylichem ne m'a encore rien enuoyé de luy \uncertain{hors} des Jesuites. pour le calcul touchant le mouuem\textsuperscript{t}. d'vne boule de mail \& cela
+\marginal{n\textsuperscript{a}}
+\note{Les fins de ligne de ce paragraphe montent et se serrent contre la marge droite, où quelques syllabes (« veu », « on », « m », « ie ») se lisent mal à cette résolution ; l'ordre retenu suit le sens. « seront » est écrit après le mot biffé, et « taire » est récrit sur un autre mot.}
+
+\page{100}
+\note{Verso, sans numéro.}
+
+plus\textsuperscript{rs} fois de mesme force vous l'auez fort bien pris car au p\textsuperscript{r} coup elle \uncertain{perdoit} \struck{vn tiers} $\frac{1}{3}$ de la force du mail, au 2\textsuperscript{me} $\frac{1}{9}$ au 3\textsuperscript{me} $\frac{1}{27}$ au 4\textsuperscript{me} $\frac{1}{81}$ \& ainsy a l'infiny, vous auez seulem\textsuperscript{t}. laissé couler vne erreur de plume a scauoir que le tiers de 13 ē $4\frac{1}{4}$ au lieu que c'est $4\frac{1}{3}$ ce qui vous auoit empesché de trouuer le conte juste. Je n'ay point d'heures de reste pour penser a la roulete de m\textsuperscript{r}. de Roberual \& apres luy en auoir cy deuant donné les tangentes qu'il auoit confessé ne pouuoir trouuer il auroit ce me semble mauuaise grace a se vanter d'auoir trouué quelque chose de plus \& dire que je ne scaurois le trouuer. \& c'est a scauoir s'il a rien trouué, il s'en vante peutestre afin de m'inciter a le chercher \& luy aprendre, mais ce n'en est pas le moyen, bien que je ne voy pas que ce qu'il propose soit fort dificile.
+\note{Le verbe avant « $\frac{1}{3}$ » est peu lisible à cette résolution ; « vn tiers », biffé, est remplacé par la fraction.}
+
+\marginal{\uncertain{jmpri mery}}
+p\textsuperscript{r} ce que m\textsuperscript{r}. vitus m'obiecte touchant la rarefaction de l'eau quand elle se change en vapeur disant, \emph{sed ij primo declarandũ ē vnde talis ille motus comportat \& quæ necessitas tantam violentiam iis \uncertain{exprimens} : deinde in vacuo vel in pleno fit hæc volutatio} \& cat. Je respons que ceste force ou violence de mouuem\textsuperscript{t}. est communiquée aux partyes de l'eau par la matiere subtile, \& qu'elle remplist aussy tout l'espace qu'elles n'occupent pas \& ainsy que leur mouuem\textsuperscript{t} se fait \emph{in pleno}. mais je ne trouue pas estrange que cela luy semble difficile, car je n'ay pas encores assez expliqué la nature de ceste matiere subtile, je tascheray de le f\textsuperscript{re} cy apres en son lieu, \& j'ay ouy f\textsuperscript{re} telle estime de m\textsuperscript{r}. vitus par m\textsuperscript{r}. d'Igby que je me promets de l'auoir de mon costé.
+\note{La note marginale, en deux lignes, est d'une autre encre et se lit mal à cette résolution. Le latin est souligné.}
+
+l'Inuention du point de reflexion \emph{datis speculo oculo \& obiecto} est vn probleme solide que vitellion a resolu auec vne hyperbole touchant les miroirs conuexes, \& il n'y a point plus de dificulté p\textsuperscript{r} les concaues, de facon que cela ne vaut pas la peyne d'estre cherché ; \& il y a plus de 20 ans que je l'ay trouué mais je ne m'en souuiens plus.
+
+Il a neigé icy quelque peu \& apres gelé 4 ou 5 jours de la semaine passée, \& le plus froid fut le dimanche 12\textsuperscript{e} de Januier depuis il a fait vn air de printemps com\textsuperscript{e} il auoit fait aussy auparauant. voyla la responce de tout ce que j'ay receu de vous en ces trois voyages.
+\note{Une tache d'encre entre « auparauant. » et « voyla ».}
+
+Au reste j'ay esprouué ces jours vn moyen de peser l'air qui m'a reüssy, car ayant vne petite fiole de verre fort legere \& soufflée a la lampe, de la figure que vous la voyez icy peinte, de la grosseur d'vne petite bale de jeu de paume, \& n'ayant qu'vne petite ouuerture à passer vn cheueu en l'extremité de son bec B. je l'ay pezée dans vne balance tres exacte, \& estant froide elle pesoit $78\frac{1}{2}$ grains, apres cela je l'ay chauffée sur des charbons puis la remettant dans la balance en la situation qu'elle ē icy peinte c'est a dire le bec en bas j'ay trouué qu'elle pesoit a peyne 78 grains, puis plongeant le bec B dans de l'eau je l'ay laissée ainsy refroidir, \& l'air se condensant a mesure \struck{\ill{}} qu'elle se refroidissoit il est entré dedans autant d'eau que la chaleur en auoit chassé d'air auparauant, enfin la pesant auec toute ceste eau j'ay trouué qu'elle pesoit $72\frac{1}{2}$ grains plus que deuant, d'ou je conclus que l'air qui en auoit esté chassé par le feu est a l'eau qui estoit rentrée en sa place com\textsuperscript{e} $\frac{1}{2}$ a $72\frac{1}{2}$ ou bien com\textsuperscript{e} 1 a 145 mais je me puis estre trompé en cecy car il est malaisé d'y estre juste, seulem\textsuperscript{t}. suis-je asseuré que le poids de l'air est sensible en ceste facon, \& j'ay mis icy mon procedé tout au long afin que si vous auez la curiosité d'en f\textsuperscript{re} l'espreuue vous la puissiés f\textsuperscript{re} toute semblable.
+\note{Figure en marge gauche : la fiole, panse ronde marquée A, le col recourbé vers le bas et terminé en B. Une tache d'encre sur « de jeu de paume ». Le mot biffé avant « qu'elle se refroidissoit » est illisible.}
+
+Je n'ay receu aucuns exemplaires de \uncertain{Soli}, \& si vous luy parlez ou faitez parler je croy qu'on le pourroit auertir que je l'empescheray de jouir de mon priuilege puis qu'il n'a pas satisfait aux conditions p\textsuperscript{r} lesquelles je luy ay donné \& que j'ay par escrit signé de sa main je suis
+
+\ill{} Reuerend pere
+
+V\textsuperscript{re} tresobeyssant \& tresobligé seruiteur Descartes
+
+\uncertain{xix}\textsuperscript{e} Januier 1642
+
+\ill{} de l'oratoire
+\note{Le bas de la page est usé et déchiré à gauche : le premier mot de la formule (« Mon » attendu) manque. Le quantième se lit « xix\textsuperscript{e} » avec doute. Une dernière ligne, coupée par le bord de la page, se termine par « de l'oratoire » ; le début est illisible.}
+
+\end{document}

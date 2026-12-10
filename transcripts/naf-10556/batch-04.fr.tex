@@ -1,0 +1,391 @@
+% NAF 10556, batch 4 — Gallica views 61–80.
+% Pass: Opus 5.5 (claude-opus-5-5), 2026-12-09 — first pass, unchecked against the views by a human.
+%
+% Source of the images. NOT the IIIF canvases. The views were extracted
+% (pdfimages -j) from Gallica's PDF of the whole document, about 1024 × 1393
+% px a view; archives/naf-10556/fNNNN.jpg = view NNNN. Crops were cut locally
+% from those files and enlarged; nothing was fetched. Where a reading fails or
+% is doubtful because of the size of the image, the note says « résolution ».
+%
+% Dating. The catalogue's date field is empty; \dating{} is left empty. Dates
+% on the leaves are transcribed where they stand: « du xiije Juing » and « ce
+% lundy 15e Juing » (v. 63, no year), « A Lyon ce ixe May 1641 » (v. 67).
+%
+% The views.
+%   v. 61–62  f. 27r–v. The end of a treatise in numbered propositions on
+%             right triangles in numbers, in French, continued from v. 60
+%             (batch 3 ends « celuy de 13 est »; v. 61 opens « la base douze
+%             par la base 4, vient 48 »): triangles from 13·12·5 and 5·4·3, primitive triangles and
+%             primes 4n+1 as sums of two squares, odd sides and the ratio
+%             2414213 : 1000000 (1 to 1 + Rq. de 2), propositions 2–6 in the
+%             margin (sides differing by one: 20·21·29, 119·120·169; sides
+%             differing by squares: 985·697·696; pairs from squares in
+%             arithmetic progression; triangles with areas in a given ratio).
+%             A marginal « Na il y a erreur » against proposition 4.
+%   v. 63     f. 28r. The rule for areas in a given ratio (5 : 3 → 173·165·52,
+%             125·117·44); proposition 7; a rule on primes dividing powers ± 1;
+%             then « Frenicle respond. » (triangles with square differences;
+%             sums of the two smaller sides ≡ 1 mod 8). Then « Copie d'vne
+%             lettre du pere Mersenne et de la response de Mr. de St Martin
+%             coner du grand conseil »: Mersenne's letter (numerical pyramid,
+%             aliquot parts of 49000, numbers with 49 and 360 aliquot parts),
+%             signed « Mersenne. ce lundy 15e Juing », and the head of the
+%             « Response de Mr. de St Martin » (pyramidal numbers).
+%   v. 64     f. 28v. End of the response (tetrahedral numbers by the third of a
+%             triangle; « vre nombre 40000 », 39 and 49 aliquot parts, 3360,
+%             1296; 360 parts). The lower half blank.
+%   v. 65     f. 29r. Blank (show-through only). Skipped.
+%   v. 66–67  f. 29v–30r. « Lettre de Monsr Pujos au pere Mersenne »: the
+%             traités of « Mr de fermat » sent by coach; a lemma on rectangles
+%             ACN, BCE in a circle and the problem (given circle and points A,
+%             B, find C with ACN : BCE in a given ratio), with a figure in the
+%             margin of v. 66 and a page of eight or so figures on v. 67; the
+%             letter ends on v. 67 « A Lyon ce ixe May 1641 », signed « Pujos ».
+%   v. 68–74  f. 30v–33v. Blank (v. 69 bears only the library stamp). Skipped.
+%   v. 75–80  f. 34r–36v. Another hand, black ink, a more regular cursive.
+%             Four pieces headed « de Mr descartes au pere Mersenne », numbered
+%             in the margin « premiere Lettre », « 2e Lettre », « 3e »,
+%             « 4e Lettre »:
+%               v. 75–76  1: Latin, « Reuerendissime pater », on a letter sent
+%                         « ex Angliâ » (materia subtilis, the composition of
+%                         velocities, reflection, refraction), signed « V.ae
+%                         R.ae addictissimus famulus Descartes ».
+%               v. 76–78  2: French, parts of the blood carried by the arteries
+%                         to the stomach and intestines, the chyle, the sieve;
+%                         unsigned.
+%               v. 78–79  3: French, « Mon Reuerend pere », the « escrit de Mr.
+%                         de Roberual », Fermat's rule for the greatest, the
+%                         pages 347, 338, 403–412 of the Géométrie; unsigned.
+%               v. 79–80  4: « Responce aux questions numeriques proposees par
+%                         Monsr. de Ste Croix » — trigones and tetragones, 15
+%                         and 120, 45 and 1035, 21 and 231, with calculations in
+%                         the margin of v. 80. It runs on to v. 81.
+%
+% Attribution. The headings name « Mons.r Pujos » (signature « Pujos », the
+% initial uncertain: P or D), « Mr de St Martin », « Frenicle », « Mersenne »
+% and « Mr descartes »; they are transcribed and nothing is attributed beyond
+% what the headings and signatures say. The treatise of v. 61–62 is anonymous
+% on these leaves. The pencilled « Voir Cousin VIII, 448 », « Cousin VIII,
+% 914 », « Cousin VII, 35 », « Cousin VII, 40 » in the margins of v. 75–79
+% are a later reader's, recorded in \note{} and not followed.
+%
+% Hands. v. 61–67: the brown cursive of batch 1 (one copyist), corrections
+% his own. v. 75–80: a different, more regular hand in black ink, whose lines
+% rise towards the right by about one line height across the page — reading
+% band crops line by line is unsafe; the words were paired along the slope.
+%
+% Numbers on the leaves.
+%   – Ink foliation, fine hand, top right of the rectos, with a blue or grey
+%     pencil duplicate: 27 (v. 61), 28 (v. 63), 29 (v. 65), 30 (v. 67), 31
+%     (v. 69), 32 (v. 71), 33 (v. 73), 34 (v. 75), 35 (v. 77), 36 (v. 79).
+%     \folio{} is written on the transcribed rectos only: 27r, 28r, 30r, 34r,
+%     35r, 36r. Folios 29r, 31r–33r are blank and not transcribed.
+%   – Proposition numbers in the margin of v. 62–63 (2–7, then 1–2 under
+%     « Frenicle respond »); letter numbers in the margin of v. 75–79.
+%   – Blue-pencil crosses on most pages; « fermat » underlined in blue pencil
+%     on v. 78.
+%
+% Notation (kept). Fractions as written ($\frac{3}{8}$). In v. 80, « 1q » and
+% « n » (a square and its root) as written, in fractions $\frac{3 - 1q}{2n}$.
+% « Rq. de 2 » (v. 61) kept. A bar over a point letter (ā in the Latin of v.
+% 75) set \bar{}. Margin calculations of v. 80 set as arrays, as disposed.
+%
+% « est » with the abbreviation sign (no letters) is set « ē », in both hands,
+% French and Latin; « est » written out stays « est » (note at the first ē).
+% Ampersand. The sign & of both hands (in the brown hand a looped « or »-like
+% sign, in the black hand the same) is set \& everywhere, French and Latin,
+% including « \& cat. » (et caetera); « et » appears only in notes.
+% Spelling. The copies' spelling, u/v, i/j and accents are kept. Long s set
+% s. French abbreviations kept as written: « co.e » (comme), « p.r » (pour),
+% « p.er », « som.e », « fa.re » (faire), « p.ties », « aut.res », « -em.t »,
+% « separaon », « demonstraon » (the -tion suspended), « et cat. » (et
+% caetera). In the Latin of v. 75–76, a tilde or bar of suspension over a
+% vowel is set as a macron (ū, ā, ē, ō: « possū », « mām », « eē »), other
+% contractions kept; the expansion is given in a note where it helps.
+%
+% Resolution. The French of v. 61–67 and v. 77–80 reads almost entirely at
+% this size. The doubts due to resolution are proper names (Pujos, vaquieux,
+% Zuylichem), small abbreviations (necre, io.), single letters in the
+% geometry (HB, GIH: C and G look alike) and a few digits (40000, 225/9). The
+% Latin of v. 75 is the hardest: dense abbreviations at 8–9 px x-height; most
+% of its \ill and \uncertain are due to resolution and abbreviation together.
+
+\documentclass[11pt,a4paper]{article}
+\input{../preamble/germain}
+
+\folder{naf-10556}
+\shelfmark{NAF 10556}
+\batch{4}
+\pages{61}{80}
+\dating{}
+\watermark{Lecture automatique\\non vérifiée}
+\foldertitle{Copies de lettres et opuscules de Fermat, Descartes, Galilée, etc. (Manuscrit Vicq d'Azyr.)XVIIe siècle.}
+
+\begin{document}
+
+\page{61}\folio{27r}
+\note{En haut à droite, « 27 » à l'encre, de la main fine de la foliation, et « 27 » répété au crayon. La transparence du verso double les lignes sans les couvrir. La page continue la phrase de la vue 60 (lot 3), qui finit sur « celuy de 13 est ».}
+
+la base \struck{\ill{}} douze par la base 4, vient 48, puis le petit \struck{costé} costé 5 par l'autre 3, vient 15, \& derechef 12 par 3 en crois vient 36, puis 4 par 5 vient 20
+\note{« douze » est écrit au-dessus du mot barré.}
+
+La som\textsuperscript{e} des deux premiers produits \& la difference des deux seconds font les 2 petits costez d'vn des triangles cherchez, qui sont par \uncertain{cons\textsuperscript{t}} ensemble 65: 63: 16.
+
+\& derechef la som\textsuperscript{e} des 2 derniers produits \& la difference des deux premiers sont les 2 petits costez d'vn autre des triangles cherchez qui seront partant tous les 3 costez 65. 56: 33.
+
+Que si au lieu de 13. 12. 5 vous aviez pris le mesme 3. 4. 5. en faisant la mesme operation, vous n'eussiez trouué qu'vn seul triangle, qui se \uncertain{void au} precedent exemple 25. 24. 7.
+\note{« void au » : les deux mots en fin de ligne se lisent mal à cette résolution.}
+
+Les deux autres triangles sont semblables aux deux premiers, \& se font l'vn en multipliant les costez du p\textsuperscript{er} par l'hypothenuse du second, \& l'autre en multipliant les costez du second par l'hypothenuse du premier \& sont donc
+\[ 65:\ 52:\ 39 \qquad 65:\ 60:\ 25 \]
+
+Ceste methode est generale. de sorte que toute la dificulté consiste à trouuer les triangles primitifs, lors que le nombre p\textsuperscript{er} qui leur sert d'hypothenuse est donné, \& ceste question se refere à la suyuante desia proposée.
+
+Estant donné vn nombre p\textsuperscript{er} qui surpasse de l'vnité vn multiple de 4, trouuer les deux quarrez qui composent led. nombre, car sy l'on n'a ces deux quarrez, on ne scauroit trouuer le triangle primitif. mais ce probleme de trouuer ces 2 quarrez ē aussy malaisé \uncertain{que de le tastonner}, \& l'ordre de la proposition precedente ē grandem\textsuperscript{t} difficile.
+\note{« que de le tastonner » : lecture douteuse ; les lettres sont nettes, le mot reste mal assuré à cette résolution.}
+\note{« ē » rend le signe d'abréviation de « est » (un trait ou une boucle suscrite, sans les lettres) ; « est » écrit en toutes lettres est gardé « est ». Les deux formes alternent dans les deux mains de ce lot.}
+
+Soit vn nombre impair donné co\textsuperscript{e} 15, les couples des nombres soubs lesquelz il est produit sont, 1. 15, \& 3. 5, chascun de ces couples le fait estre vn des petits costez d'vn triangle rectangle car le p\textsuperscript{er} couple produit le triangle 113: 112: 15 \& le second couple produit le triangle 17. 15. 8, (Entendez des triangles \uncertain{non} composez.)
+\note{Dans « 17. 15. 8 », le « 15 » est récrit sur un autre chiffre. « non » : un petit « no » interlinéaire au-dessus de « composez », lecture douteuse.}
+
+Au 1\textsuperscript{er} de ces triangles 15 est le plus petit costé, au second le moyen. On demande quelle est la proportion des deux costez qui produisent vn nombre impair au dessus de laquelle led. nombre impair soit le petit costé, \& au dessous le moyen. Je responds qu'il est impossible de le determiner exactement en nombres entiers, parce que l'equation d'algebre produit des nombres irrationaux, quoy qu'on en puisse aprocher à l'infiny de plus en plus par nombres entiers. par exemple
+
+Sy les 2 costez qui produisent l'impair sont entre eux en proportion moindre que de 2414213 à 1000000, ou esgale, le nombre impair sera le moyen costé. Que si les 2 costez qui produisent l'impair sont en proportion plus grande que de 2414214 à 1000000, ou esgale le nombre impair sera le petit costé, on peut aprocher ces 2 proportions à l'infiny mais non en \struck{\ill{}} \uncertain{precis}, elle sera en termes irrationaux scauoir de 1 à 1 + Rq. de 2.
+\note{Le mot barré en début de ligne (« nombre » ?) et « precis » se lisent mal : rature et résolution.}
+
+Il y a des triangles qui se peuuent diuiser en 2 \& subdiuiser en 4, 16 \& ainsy \struck{aussy} tant que l'on veut, tous les segmens des diuisions \struck{\ill{}} \uncertain{demeurans} commensurables en nombres entiers. sy l'on entend que l'aire du triangle est double
+\note{« demeurans » est écrit au-dessus du mot barré ; lecture douteuse.}
+
+\page{62}
+\note{Verso, sans numéro. Une croix au crayon bleu dans la marge de gauche. Les chiffres 2 à 6 en marge numérotent les propositions.}
+
+co\textsuperscript{e} celle de 17. 15. 8. qui est double de l'aire de 13. 12. 5. cela \uncertain{se aise \& se peut aussy en encor}.
+\note{Dans « 17 », le 7 est récrit. La seconde ligne, courte, se lit mal : lecture douteuse, due surtout à la résolution.}
+
+Estant donnez 2 nombres trouuer 2 triangles, desquels les aires soyent en proportion de deux nombres donnez. Il y a 4 regles p\textsuperscript{r} soudre ceste question en ce sens.
+
+\marginal{2}
+Il y a des triangles dont les moindres costez, ne different iamais que de l'vnité co\textsuperscript{e} 3. 4. 5. / 20. 21. 29. lesquelz se forment sur vn des trouuez, par regle infallible à l'infiny, car il ne faut qu'adiouster le double de l'hypothenuse à la som\textsuperscript{e} des 2 aut\textsuperscript{res} costez, \& le tout adiouster au moindre costé, \struck{faut} faict le costé moindre du triangle requis, adioustez y l'vnité, vous aurez le moyen. Exemple, le double \struck{de} \struck{\ill{}} 29, est 58 adioustez y la som\textsuperscript{e} des deux petits costez scauoir 41. vient 99. auquel adioustez 20 qui ē le petit costé, vient 119. auquel adioustez l'vnité vous aurez 119 \& 120 p\textsuperscript{r} les 2 moindres costez du triangle requis qui sera 119. 120. 169.
+
+L'hypothenuse se fait du triple de l'hypothenuse, \struck{\&} du double de la som\textsuperscript{e} des deux aut\textsuperscript{res} costez. le triple de l'hypothenuse ē 87, le double de la som\textsuperscript{e} des deux aut\textsuperscript{res} costez 82, lequel auec 87 fait 169, qui ē l'hypothenuse requise, Nous auons donc tiré du triangle 20. 21. 29. celuicy 119. 120. 169 \& de celuicy nous en tirerons vn aut\textsuperscript{re} à l'infini
+
+Mesme methode p\textsuperscript{r} trouuer vn triangle, la difference des moindres costez duquel soit vn nombre donné. \uncertain{Je mettray} les regles \& les limitations p\textsuperscript{r} trouuer tous les possibles de la qualité requise, car la regle ē aisée en supposant les precedents.
+
+\marginal{3}
+Il y a des triangles auxquelz \uncertain{tant le moindre costé} \ill{} different d'vn quarré de chascun des deux autres. co\textsuperscript{e} 20. 21. 29. trouuez par la precedente vn triangle no\textsuperscript{n} composé, les costez moindres duquel different par vn quarré, co\textsuperscript{e} 20. 21. 29. ou tel autre. s'il a \struck{\ill{}} les qualitez requises, il en faut tirer 2 de celuicy, par la methode precedente, \& le second qui viendra satisffera à la proposition. s'il n'a pas les conditions \struck{\ill{}} requises, par la precedente, le 1\textsuperscript{er} qui \struck{\ill{}} \uncertain{en tirera} satisffera à la proposition co\textsuperscript{e} 3. 4. 5. ne satisfait qu'à la precedente, \& non à celle cy, le 1\textsuperscript{er} qui s'en tirera y satisffira, à scauoir 29. 21. 20 \& sy de cestuicy vous en tirez vn, viendra 119. 120. 169 qui ne satisffait pas à ceste question, mais celuy qui s'en tirera, à scauoir 985. 697. 696. \& ainsy à l'infiny alternatiuement, y satisffira.
+\note{La première ligne de la proposition 3 est chargée de ratures et de la transparence du recto : « tant le moindre costé » et le mot suivant (« que l'aut\textsuperscript{re} » ?) se lisent mal ; résolution et ratures.}
+
+\marginal{4}
+\marginal{N\textsuperscript{a} il y a erreur}
+Il y en a d'autres qui sont par couples en leurs differences relatiues comme 11. 60. 61. \& 119. 120. 169. \struck{il faut} p\textsuperscript{r} les former, il faut trouuer trois quarrez en proportion arithmetique, qui sont par exemple, 1. 25. 49. former l'vn des triangles de la som\textsuperscript{e} des costez du 1\textsuperscript{er} \& 2\textsuperscript{e} quarré, \& du costé du second, \& former l'aut\textsuperscript{re} triangle de la som\textsuperscript{e} des deux costez du 2\textsuperscript{e} \& du 3\textsuperscript{e}, \& du costé du 3\textsuperscript{me} vous aurez les deux triangles requis.
+\note{Dans la marge de gauche, sous le chiffre 4, « N\textsuperscript{a} il y a erreur », d'une encre semblable ; la main n'est pas distinguée de celle du copiste à cette résolution. Au-dessus de la dernière ligne, des chiffres pâles (« 1 5 1 4 1 » ?), peut-être la transparence du recto.}
+
+Autre exemple. soyent posez les 3 quarrez en proport. arithmetique 49. 169. 289. les deux triangles se formeront de 20 \& 7. \uncertain{\& de} 30 \& 7. \& seront
+\[ 449.\ 351.\ 280 \qquad 949.\ 851.\ 420. \]
+\note{« 449. 351. 280 » est écrit au-dessus de la fin de la ligne, « 949. 851. 420 » au bout de la ligne ; les chiffres de la seconde série sont tachés et lus avec doute à cette résolution.}
+
+\marginal{5}
+Trouuer vn nombre qui soit autant de fois qu'on voudra polygone \& non plus.
+
+\marginal{6}
+Trouuer 2 triangles dont les aires soyent en proportion donnée. voicy la regle la plus elegante.
+
+\page{63}\folio{28r}
+\note{En haut à droite, « 28 » à l'encre, avec une croix et « 28 » au crayon bleu.}
+
+Soyent les 2 nombres qui expriment la proportion donnée A. B / 5. 3. A \& b. les 2 triangles se forment le p\textsuperscript{er} de a bis + b \& de a $-$ b. le second de b bis + a, \& de a $-$ b vous aurez donc deux triangles qui seront par leurs aires en proportion donnée, co\textsuperscript{e} sy vous les demandez de 5 à 3 les deux triangles se formeront le 1\textsuperscript{er} de 13 \& 2, le 2\textsuperscript{d}. de 11 \& 2, \& les 2 triangles seront.
+\[ \begin{array}{l} 173.\ 165.\ 52 \\ 125.\ 117.\ 44. \end{array} \]
+\note{« 5. 3. » est écrit sous « A. B ».}
+
+\marginal{7}
+Estant donné vn nombre trouuer combien de fois il peut estre la somme des 2 petits costez d'vn triangle rectangle.
+
+Regle p\textsuperscript{r} determiner les nombres premiers qui en toute progression, mesurent les puissances $-$ 1 seulem\textsuperscript{t}, ou + 1 aussy
+\note{La phrase est encadrée de deux traits horizontaux.}
+
+\subsection*{Frenicle respond.}
+
+Donner tous les triangles qui ont vn quarré p\textsuperscript{r} difference de leur petit costé à chascun des 2 autres costez, en sorte que l'vne des differences ne puisse pas mesurer l'autre.
+
+\marginal{1}
+choisir vn nombre qui soit la som\textsuperscript{e} des 2 petits costez de tant de triangles qu'on voudra \& non plus
+
+\marginal{2}
+determiner à combien de triangles vn nombre donné est la som\textsuperscript{e} des 2 petits costez.
+
+p\textsuperscript{r} soudre cecy, notez que tout nombre p\textsuperscript{er} different de l'vnité d'vn nombre diuisible par 8 ē la som\textsuperscript{e} des 2 petits costez d'vn triangle, \& tout nombre qui ē la som\textsuperscript{e} des 2 petits costez d'vn triangle, auquel les costez sont p\textsuperscript{rs} entre eux differe de l'vnité d'vn nombre diuisible par 8.
+\note{Un trait horizontal sur toute la largeur suit.}
+
+\section*{Copie d'vne lettre du pere Mersenne \& de la response de M\textsuperscript{r}. de S\textsuperscript{t} Martin con\textsuperscript{er} du grand conseil}
+\marginal{du xiij\textsuperscript{e} Juing}
+\note{Dans la marge de gauche, à la hauteur de « Monsieur », « du xiij\textsuperscript{e} Juing », de la main du copiste ; la lettre elle-même est datée « ce lundy 15\textsuperscript{e} Juing ». À droite du titre, une croix au crayon bleu et un mot au crayon gris, entouré (« inéd. » ?), d'une main moderne. Aucune année n'est écrite.}
+
+Monsieur. J'ay esté renuoyé à vous par M\textsuperscript{r}. Frenicle, à qui la teste faisoit trop mal à son depart p\textsuperscript{r} scauoir de vo\textsuperscript{us} la regle p\textsuperscript{r} trouuer la pyramide numerique proposée. Je vous prie donc d'y penser, voicy \uncertain{co\textsuperscript{e}} je l'auois conceüe. pyramis \ill{}, si duplo pyramidis triangularis \& ca\textsuperscript{e}. Je ne scay pas le reste.
+\note{Le mot après « pyramis », en début de ligne, ne se lit pas à cette résolution (« numeris » ?).}
+
+Je vous prie aussy que nous nous \uncertain{remettions} vn peu p\textsuperscript{r} trouuer combien vn nombre proposé a de parties aliquotes. par exemple combien en a 49000, \& aussy quelle est la som\textsuperscript{e} desd\textsuperscript{es}. parties aliquotes sans qu'il soit besoing de les conter, \& finalem\textsuperscript{t}. co\textsuperscript{e} il faut fa\textsuperscript{re} p\textsuperscript{r} trouuer vn nombre qui ayt 49 partyes aliquotes, de sorte qu'il soit le plus petit, \& vn aut\textsuperscript{re} qui en ayt 360. or puisq. vous estes deuenu si grand \uncertain{horlogeur} Je desire que vous m'enseigniez vne methode certaine. Je suis v\textsuperscript{re} tres aff. ser\textsuperscript{r}. Mersenne. ce lundy 15\textsuperscript{e} Juing
+\note{« or puisq. vous estes deuenu si grand horlogeur » est écrit sous « Je desire que vous m'enseigniez vne », au début de la ligne suivante ; l'ordre retenu ici est celui du sens. « horlogeur » : lecture douteuse à cette résolution.}
+
+\subsection*{Response de M\textsuperscript{r}. de S\textsuperscript{t} Martin}
+
+Les pyramides se font ioignant à leur base toutes les figures semblables à la base \& moindres qu'icelle, ainsy la pyramide triangulaire se fait, ioignant ensemble tous les triangles. sy donc l'on veut auoir le tetraedre qui ayt 5 de costé, il faut prendre la som\textsuperscript{e} du triangle de 5 \& de tous les moindres scauoir de 15, 10, 6. 3. 1 qui feront 35.
+
+La pyramide quarrée ē la som\textsuperscript{e} de tous les quarrez depuis l'vnité iusques à sa baze, \& la pyramide pentagonale est la som\textsuperscript{e} de tous les pentagones
+
+\page{64}
+\note{Verso, sans numéro ; une croix au crayon bleu dans la marge de gauche. La suite de la réponse occupe le haut de la page ; un trait horizontal la ferme, et le reste de la page est blanc (transparence du recto).}
+
+Il y a des regles p\textsuperscript{r} les trouuer sans adiouster toutes les figures semblables. co\textsuperscript{e} p\textsuperscript{r} le tetraedre qui a 5 de costé, je multiplie par 5 le tiers du triangle de 6. scauoir celuy qui a vn plus de costé, ce tiers est 7 multiplié par 5 costé du tetraedre, donne 35 p\textsuperscript{r} le tetraedre requis.
+
+Je trouue que v\textsuperscript{re} nombre \uncertain{40000} a 35 partyes aliquotes \& la som\textsuperscript{e} desd\textsuperscript{es}. partyes est 3255. J'ay trouué vn nombre qui a 39 partyes aliquotes 3360 \& le moindre de tous. J'ay pris 39 au lieu de 49. dans vos nombres il n'y a pas plus de science en l'vng qu'en l'autre. le nombre qui a 49 p\textsuperscript{ties} aliquotes \& le plus petit ē 1296.
+\note{« 40000 » : le deuxième chiffre est lu 0 ; la lettre de la vue 63 demandait « 49000 ». La résolution ne permet pas d'exclure un 9 mal formé. Les nombres de ce paragraphe sont transcrits tels qu'ils sont écrits, sans vérification.}
+
+le nombre qui a 360 p\textsuperscript{ties} est vne 360\textsuperscript{e} puissance p\textsuperscript{r} le plus grand \& deux 18\textsuperscript{mes} puissances multipliees l'vne par l'aut\textsuperscript{re} p\textsuperscript{r} le plus petit.
+\note{Pas de signature. Un trait horizontal suit ; le reste de la page est blanc.}
+
+\page{66}
+\note{Verso de f.~29 (vue 65, blanc, non transcrit), sans numéro. Une croix au crayon bleu dans la marge de gauche. Une figure dans la marge de gauche, sous la note marginale.}
+
+\section*{Lettre de Mons\textsuperscript{r} \uncertain{Pujos} au pere Mersenne}
+\note{Le nom, lu « Pujos » ou « Dujos », est celui de la signature (vue 67) ; l'initiale reste douteuse à cette résolution.}
+
+Monsieur
+
+il y a plus de six sepmaines que je vous ay enuoyé par le coche soubs l'adresse de M\textsuperscript{r} \uncertain{vaquieux}, les traités de M\textsuperscript{r} de fermat, excepté celuy des cercles qui se descriuent dans l'eau, je croy qu'à p\textsuperscript{nt} vous les auez receus, au moins sy led. S\textsuperscript{r} \uncertain{vaquieux} a pris la peyne de les retirer. J'ay demeuré iusques à p\textsuperscript{nt} à vous enuoyer la resolution du probleme que vous m'auiez enuoyé, esperant de vous l'apporter moymesme. mais voyant le voyage rompu au moins en apparence, je vous l'enuoye, mais afin que ma dēstraon soit \uncertain{vtile} il est besoin de demonstrer le lemme suiuant.
+\note{« dēstraon » : « demonstration » abrégé, la syllabe « mon » remplacée par un trait (de même vues 78 et 79). « vaquieux » : nom propre lu avec doute, deux fois ; la résolution ne départage pas « vaquieux » et « vaquieur ».}
+
+\marginal{Ce lemme se peut appliquer à diuerses figures}
+Sy en vn cercle DKCL, est menée vne droite KL, en laquelle ayant pris les deux points A, \& B; à quelque point C, de la circonference: par iceux points sont menées les droites CAN, CBE; la raison du rectangle ACN, au rectangle BCE; sera moindre que la raison de LA, à LB; mais elle sera plus grande que la raison de KA, à KB.
+\note{Figure dans la marge de gauche : un cercle de centre D ; la droite FLBAK le coupe en L et K et se prolonge jusqu'à F ; de C partent CA prolongée jusqu'à N, CB prolongée jusqu'à E, la touchante CF, et en pointillé le diamètre CDI ; les perpendiculaires AH, BG, et IN, IE en pointillé.}
+
+Car ayant du point C par le centre D, mené le diametre CI, sur lequel des points A, \& B; soyent abbaissées les perpendiculaires AH, \& BG; si les droites IN, IE sont menées, il est euident à cause que les angles AHI, BGI, sont droits, \& que les angles INA, IEB sont aussy droits par la 30 du 3: que les quatre points N, A, H, I; co\textsuperscript{e} aussy les 4 points I, G, B, E; sont en la circonference d'vn cercle, donc par la 35, ou 36. du 3. les rectangles ACN, ICH, seront egaux, co\textsuperscript{e} aussy les rectangles BCE, ICG; donc puis que les rectangles ICH, ICG, sont l'vn à l'autre (par la 1. du 6.) co\textsuperscript{e} CH à CG; il s'ensuit que le rectangle ACN, est au rectangle BCE; co\textsuperscript{e} CH, est à CG. mais si du point C, ē menée la touchante CF, il ē euident de la 18 du 3. qu'elle sera perpendiculaire au diametre CI, \& partant parallele aux droites AH, BG, qui ont esté menées perpend\textsuperscript{res}. au mesme diametre: Or si ceste touchante CF, se rencontre parallele à KL, il s'ensuit manifestem\textsuperscript{t}. que le diametre CI, sera perpendiculaire à KL; \& consequem\textsuperscript{t}. que les points H \& G s'vniront, \& partant que les rectangles ACN, BCE, seront egaux en ce cas. Que si ceste touchante CF, n'est pas parallele à la droite KL, elle la rencontrera en quelque part hors le cercle, co\textsuperscript{e} au point F, \& alors à cause que AH, BG, CF, sont paralleles, il s'ensuyura que CH, sera à CG, co\textsuperscript{e} FA, à FB. mais il ē manifeste que FA a moindre raison à FB, que LA, à LB, partant CH a moindre raison à CG, c'est à dire le rectangle ACN, au rectangle BCE; que LA, à LB.
+
+De plus. puis qu'il ē demonstré que le rectangle ACN ē au rectangle BCE, co\textsuperscript{e} FA, à FB; \& que FA ē euidem\textsuperscript{t}. plus grande que FB; il s'ensuit que le rectangle ACN sera plus grand que le rectangle BCE: \& partant, puis que KA ē moindre que \uncertain{HB}, il s'ensuit que le rectangle ACN a plus grande raison au rectangle BCE, que KA à KB.
+\note{« HB » : la première lettre ressemble à un H ; le sens attendrait KB. Transcrit comme lu, avec doute (résolution).}
+
+De ce lemme no\textsuperscript{us} tirons ceste consequence, Que sy dans vn cercle CNE, estoient donnez les points A, \& B: par lesquelz il fallut mener les deux droites NAC, EBC, se rencontrans en la circonference, de sorte que le rectangle ACN fut au rectangle BCE, en raison donnée. Qu'il faut necessairem\textsuperscript{t}. que la raison donnée n'excede pas la raison de LA, à LB, \& qu'elle ne soit pas moindre que celle de KA, à KB. D'où s'ensuit qu'ayant pris le point F, en la droite AB, hors d'entre les points A, \& B: de sorte que FA, soit à FB, en raison donnée, que le point F sera hors le cercle CNEKL; ou tout au moins en la circonference. Venons maintenant à n\textsuperscript{re} probleme qui ē tel
+
+\marginal{probleme}
+Estant donné le cercle NCE, \& les deux points A \& B; trouuer vn point en la circonference co\textsuperscript{e} C, duquel tirant les lignes CA, CB, qui coupent le cercle aux points N \& E; le rectangle ACN, soit en raison donnée au rectangle BCE.
+
+Par les points A, \& B, soit menée la droite AB, en laquelle soit trouué le point F, de sorte que FA, soit à FB, en la raison donnée, puis ayant du point F, mené la touchante FC, au cercle CEN, soit par le point C, d'attouchem\textsuperscript{t}. menées les droites ANC, BEC, qui rencontrent la circonference aux points N, \& E,. Je dis que le rectangle ACN, ē au rectangle BCE, co\textsuperscript{e} AF est à FB, qui ē la raison donnée.
+
+Soit du point C par le centre D, menée la droite \uncertain{GIH}, rencontrant la circonference au point I; puis ayant mené IN, \& IE; soit des points A \& B menées AH, \& BG, paralleles à la touchante FC, c'est à dire perpendic\textsuperscript{res} à la droite \uncertain{GIH}. \& ainsy, à cause des paralleles, il ē euident que co\textsuperscript{e} AF, ē à FB, ainsy CH, est à CG; \& partant CH ē à CG, en raison donnée. Mais à cause que l'angle AHC a esté fait droit, \& que par la 30 du 3. l'angle INC, ē aussy droit, il s'ensuit que les 4 points A, H, I, N, sont en la circonference d'vn cercle, \& ainsy par la 35 ou 36 du 3. le rectangle ACN ē egal au rectangle HCI. De plus pource que l'angle BGC a esté fait droit, \& que l'angle IEC, l'est aussy par la 30 du 3. il s'ensuit que les deux triangles IEC, BGC, qui ont les angles au point C, egaux, sont equiangles, \& partant CB, est à CG, co\textsuperscript{e} CI, ē à CE; donc par la 16. du 6. le rectangle BCE, ē egal au rectangle GCI. puis donc que les rectangles HCI, ACN, sont egaux, \& que les rectangles GCI, BCE, sont aussy egaux. Il s'ensuit (de ce qu'il a esté monstré que le rectangle HCI, ē au rectangle GCI, en la raison donnee) que le rectangle ACN, ē aussy au rectangle BCE, en la raison donnee.
+\note{« GIH » : la première lettre peut être un C ou un G, que cette main distingue mal à cette résolution.}
+
+Ceste demonstration conuient à tous les cas imaginables
+
+\page{67}\folio{30r}
+\note{En haut à droite, « 30 » à l'encre et « 30 » au crayon. La page porte les figures de la démonstration, sans texte : en haut, deux figures (un cercle de centre D avec les points I, E, N, C, G, et la droite ABF ; un cercle avec C, G, D, I, N, E et le triangle HAB…F) ; au milieu, une grande figure (cercle de centre D, points E, C, G, I, H, N, et la droite AFB) ; en bas, trois cercles (lettres I, N, E, D, A, H, G, B, C, F ; I, D, N, G, E, C ; C, G, D, H, A, B, I, N, E, F), une figure coupée au bas du milieu, et une petite figure à droite (H, D, G, N, E, A, B, F). Le texte de la lettre reprend sous les figures, à gauche.}
+
+Je ne vous enuoye point le liure de M\textsuperscript{r}. Blanc medecin parce qu'il a dit à vn de nos amis qu'il en auoit donné 4 à vn pere minime de ceste ville p\textsuperscript{r} vous donner. lequel pere doit aller à Paris. Je vous supplie de pardonner ma negligence touchant les papiers de M\textsuperscript{r}. fermat. Je vous renuoiray au p\textsuperscript{er} \uncertain{io.} le traité qui me reste des cercles qui se descriuent dans l'eau. Je suis cependant
+\note{Dans la marge de gauche, à la hauteur de la quatrième ligne, « x a », d'une autre encre, peut-être une main moderne. « io. » (jour ? ordinaire ?) : abréviation lue avec doute à cette résolution.}
+
+Monsieur
+
+V\textsuperscript{re} treshumble tresobligé \& obeyssant seruiteur
+
+Pujos
+
+A Lyon ce ix\textsuperscript{e} May 1641.
+\note{La date est écrite à gauche, sous « Monsieur », la souscription et la signature à droite. La signature se lit « Pujos » (ou « Dujos »).}
+
+\page{75}\folio{34r}
+\note{En haut à droite, « 34 » à l'encre et « 34 » au crayon ; dans la marge de droite, au crayon gris, d'une main moderne, « Voir Cousin VIII, 448 » (lecture douteuse). Cachet de la Bibliothèque nationale dans la marge de gauche. Les vues 68 à 74 sont blanches (f.~30v à 33v ; la vue 69, f.~31r, ne porte que le cachet) ; elles ne sont pas transcrites. Une autre main que celle des pièces précédentes, plus régulière, à l'encre noire. Les lignes montent vers la droite d'environ une hauteur de ligne. Latin abrégé : le tilde ou le trait de suspension sur une voyelle est rendu par le macron (ū, ā, ē, ō), le reste des abréviations est gardé tel qu'il est écrit.}
+
+\section*{de M\textsuperscript{r} descartes au pere Mersenne}
+\marginal{premiere Lettre.}
+
+Reuerendissime pater
+
+\marginal{1}
+Legi postremam epistolam ad V. R\textsuperscript{am} ex Angliâ missam, hicq. à D. de \uncertain{Zuylichem} mihi concessam, \& valde miratus sum quod cū ex modo scribendi eius author ingeniosus \& doctus appareat, in nulla tamen re quam vt suam proponat à veritate nō aberrare videatur. Omittam initiū de aīa \& deo corporeis, de spiritu interno \& reliquis quae me nō tangunt, etsi enim dicat mām meā subtilem eandē eē cū suo spiritu interno nō possū tamen id agnoscere, primo quia illū facit cāam duritiei, cū mea potius è contrà mollitiei sit causa; deinde quia nō video quâ rōe iste spiritus valdè mobilis, corporibus duris ita includi possit, vt numquā ex iis egrediatur, nec quomodò ingrediatur mollia cū durescunt.
+\note{« postremam » : premier mot de la ligne, abrégé, lu avec doute. « Zuylichem » : nom propre lu avec doute (« Zuylichem » ou « Zuylichom »). « mām » = materiam ; « aīa » = anima ; « eē » = esse ; « cāam » = causam ; « rōe » = ratione. La conjonction de « è » en fin de ligne et « contrà » au début de la suivante est une lecture.}
+
+Sed venio ad ea quae scribit contra dioptricā. Inprimis ait me clarius loquuturū fuisse si pro determinatione motū determinatū dixissem, quâ in re ipsi nō assentior; etsi enim dici possit velocitatē pilae ab $\bar{a}$ ad b componi ex duabus aliis, ab a ad h \& ab $\bar{a}$ ad c, abstinendū tamen esse putaui ab isto modo loquendi, ne forte ita intelligeretur vt istarū velocitatū in motu sit composito q\textsuperscript{titas} \& vnius ad alterū proportio remaneret, quod nullo modo ē verū: nam si exempli cā ponamus pilam ab $\bar{a}$ ferri dextrorsū vno gradu celeritatis, \& deorsū vno etiam gradu, perueniet ad b cū duobus gradibus celeritatis, eodē tempore quo alia, quae ferretur ab $\bar{a}$ dextrorsū vno gradu celeritatis, \& deorsū duobus, perueniet ad g cū tribus gradibus celeritatis: vnde sequeretur lineā ab. esse ad ag vt 2 ad 3 quae tamē ē vt 2 ad \uncertain{V.} 10 \& cat.
+\note{Figure dans la marge de gauche : un rectangle a h / c b / d g, partagé par l'horizontale cb, avec les diagonales ab et ag. « V. 10 » : le signe devant 10 est peut-être un signe de racine ; transcrit tel qu'il se voit. « cā » = causa ; « q\textsuperscript{titas} » = quantitas.}
+
+Quod aūt postea terrā tollere celeritatē deorsū, ē contra hypothesim, supposui enim nihil planè de celeritate detrahi, \& contra oēm experientiam, alioqui enim pila perpendiculariter in terrā incidens numquam resiliret. nullâ igitur in re laborat mea distinctio, sed ille seipsū valde fefellit quia motū à determinatione non distinxit, motus enim ipse nullo modo minui debet vt reflexio fiat ad angulos accuratè aequales. praeterea id quod assumpsit, \uncertain{nulla vi} \ill{} quod non cedit leuissimae nullam habet speciem veritatis, quis enim credat exempli gratiâ in bilance pondus centū librarū aliquantulū cedere ponderi vnius librae in aliâ lancis parte positae, quoniam cedit ponderi 200 librarū: concedo tamen libenter ptem terrae in quam pila impingit aliquantulū ei cedere, vt \& etiam pilam in terrā impingentem nonnihil introrsū recuruari, ac deinde quia terra \& pila restituunt se post ictū ex hoc iuuari resultū pilae: sed affirmo hunc resultū magis semper impediri ab ista mollitie pilae \& terrae, quam ab eius restitutione iuuetur; atq. ideo posse demonstrari reflexionem pilae aliorumq. eiusmodi corporū non extremè durorū numquā fieri ad angulos accuratè aequales, sed absq. \ill{} facile ē experiri pilas molliores nō tam altè resilire nec ad tam magnos angulos quam duriores. Vnde patet quā perperam adducat istā terrae mollitiem ad aequalitatem angulorū demonstrandam, praesertim cū ex ea sequatur si terra \& pila tam durae essent vt nullo modo cederent nullam fore reflexionem quod ē incredibile; patet etiam quam meritò \ill{} terrā \& pilam perfectè duras assumpserim vt res sub examen mathematicū cadere posset.
+\note{« nulla vi … quod non cedit leuissimae » est souligné ; le mot illisible (« aniouij » ?) ne se lit pas à cette résolution. « pilam … impingentem » : les finales se lisent mal. Après « absq. », un mot abrégé illisible. Après « meritò », un mot abrégé illisible (« ego » ?). Les autres doutes de ce paragraphe tiennent aux abréviations plus qu'à l'image.}
+
+Non felicior ē circa reflexionē cū distinguit eam quae fit q\textsuperscript{do} corp\textsuperscript{s} mobile \uncertain{premit} medium ipsum \uncertain{mouet}, ab eā quae fit quando nō \uncertain{premit}, vtraq. enim fit versus \uncertain{eandem} \ill{} à corpore eiusdem g\textsuperscript{ris}, nec satis intellexit id quod scripsi \uncertain{con}
+\note{Fin de page difficile : des lettres suscrites (« ou » au-dessus de la fin de la ligne) et des abréviations que la résolution ne résout pas. Dans la marge de gauche, « 1 » plus haut et « 5 » au pied, d'une encre pâle. Au pied à droite, une réclame (« de » ?).}
+
+\page{76}
+\note{Verso, sans numéro. Le coin inférieur gauche du feuillet est déchiré ; les premiers mots des deux dernières lignes sont en partie perdus.}
+
+de re, nō enim dico lumen facilius propagari in denso quam in raro, sed in duro (in quo scilicet mā subtilis nō communicat motū suū parietibus meatuū quibus inest) quam in molli, siue hoc sit rarius siue densius, habeoq. eius rei \& experientiam \& demonstrationem, tam de ipso lumine quam de corporibus quae tactu sentiuntur, nec valet exceptio ex tapetis asperitate desumpta, in tapeto enim ex serico vel corio nullo modo aspero idem contingit. Quod ait ab amico suo esse demonstratū non vidi, nec ideo possū de eo iudicare. Miror vero quod subiungat meam demonstrationem nō esse legitimā cū tamen nihil planè afferat ad eam impugnandā, nisi quod dicat quaedā repugnare experientiae, quae cum experientia consentiunt \& sunt verissima. Sed nō videtur aduertisse differentiā quae ē inter refractionē pilae, aliorumue corporū in aquā incidentiū ac refractionē luminis, cū tamen sit duplex \& maxima, primo quia vna refractio fit versus perpendicularē, alia modo contrario, \& cū radij luminis tertiâ sui impetus parte aut circiter facilius per aquā transeant quam per aerem, non tamen ideo pila mulctari debet ab eadem aqua tertiâ parte suae velocitatis, nullaq. ē inter ista duo connexio. Deinde quia lumen quidem debile, nō ad alios angulos quam forte ab eadem aqua refringitur, sed planè aliud ē de pilâ, quae magnâ vi in aquam impulsa non tantâ parte suae velocitatis ab ea potest mulctari quā si lentius procedat. Ideoq. nō mirū ē. quod expertus sit globū plumbeū, maximâ vi sclopeto emissū aquam ingredi in eleuatione 5 graduū quia tunc forte non millesimâ suae velocitatis parte mulctabitur.
+\note{« mā » = materia. Dans la marge de gauche, deux traits verticaux d'encre pâle (« 1 »).}
+
+Affingit mihi postea quod supposuerim oēm iacturā velocitatis computandā esse in motu deorsū, dixi enim constantissimè computandā esse in toto motu simpliciter sumpto. Modus vero quo ipse vtitur ad refractionis causam explicandā vel \uncertain{ex eo} apparet nō esse nō esse accuratus quod apertè pugnet cū eo quod ante admisit vt ab amico suo demonstratū nempe esse in refractione, vt sinus anguli inclinationis vnius ad sinū anguli inclinationis alterius, ita sinū anguli refracti in vna inclinatione ad sinū anguli refracti in altera, exurgit enim ex eius parallelogrammo planè alia, \& quidem maximè irrationalis inter istos sinus proportio. reliquā epistolae nondū vidi, nec ideo possū \uncertain{respondere}. sum.
+\note{« nō esse nō esse » : les deux mots sont écrits deux fois, abrégés (« nō ēe nō ēe ») ; transcrit tel quel. « respondere » est abrégé.}
+
+V.\textsuperscript{ae} R.\textsuperscript{ae} addictissimus famulus Descartes.
+\note{Un trait horizontal suit, sur toute la largeur.}
+
+\section*{de M\textsuperscript{r} descartes au p. Mersenne}
+\marginal{2\textsuperscript{e} Lettre.}
+\note{Dans la marge de gauche, sous « 2\textsuperscript{e} Lettre », au crayon gris, d'une main moderne, « Cousin VIII, 914 » (chiffres lus avec doute).}
+
+La raison qui m'a fait iuger que quelques vnes des plus penetrantes parties du sang sont portees dans l'estomach \& les intestins par les arteres p\textsuperscript{r} ayder à la dissolution des viandes, ē que j'ay remarqué que la saliue qui vient en grand\textsuperscript{e} abondance dans la bouche quand on mange, ou seulem\textsuperscript{t}. quand on en a le desir \& l'imaginaon fort presente, n'y vient pas seulem\textsuperscript{t}. des amandes qui sont à l'entree de la gorge (d'où peut estre elle ne va que vers le gosier, sy ce n'est qu'on l'attire dans la bouche auec les muscles de la langue) mais des arteres qui descendent aux gencives, car j'en ay fait l'experience tres claire: \& je n'ay peu doubter que \uncertain{ce} ne fut le mesme des arteres qui se rendent aux intestins \& au ventricule, \uncertain{veu} qu'on voit que les purgatifs font descendre quantité d'humeurs de
+\note{« ce », « veu » : premiers mots de ligne, entamés par la déchirure du coin.}
+
+\page{77}\folio{35r}
+\note{En haut à droite, « 35 » à l'encre, en partie rogné, et « 35 » au crayon. Dans la marge de droite, des traits d'encre au bout des lignes 1 à 4.}
+
+tout le corps par les intestins, \& qu'il n'y a point d'autres voyes que je sache p\textsuperscript{r} ces humeurs que les arteres. car p\textsuperscript{r} les veynes elles ont mille valuules qui en empeschent, co\textsuperscript{e} on peut esprouuer, en liant les vnes \& les aut\textsuperscript{res} dans le mesentaire d'vn chien viuant, car on verra que les arteres se desenfleront entre les intestins \& le lien, \& non au dela \& que les veynes, lactees \& aut\textsuperscript{res}, feront le contraire. Or ces partyes du sang qui entrent ainsy dans l'estomach n'en doiuent point retenir la couleur rouge, non plus que la saliue (qui ayde aussy dans la bouche à la dissolution des viandes qu'on masche) ny les larmes ny la sueur \& cat. qui se separent du sang en mesme facon en passant par les extremitez des arteres, à cause que ceste rougeur depend des plus gluantes de ses partyes lesquelles je croy auoir des figures fort irregulieres \& estre co\textsuperscript{e} des branches qui s'entrelaçans les vnes dans les aut\textsuperscript{res} ne peuuent \struck{pas} passer par des trous sy estroits, mais bien les plus penetrantes que je concoy co\textsuperscript{e} des petites anguilles, qui se glissent par les plus petits trous. \& l'experience monstre assez la facilité de leur separaon dans le sang tiré des veynes, car on void que la serosité s'en separe d'elle mesme \& demeure toute claire pendant que le reste, qui est rouge ou noir, se congele.
+
+p\textsuperscript{r} la cause qui fait entrer le chyle dans les veynes je ne croy point qu'elle soit autre que la mesme qui fait sortir les boyaux du ventre quand il est percé d'vn coup d'espee, c'est à dire que la pression des peaux ou aut\textsuperscript{res} p\textsuperscript{ties} qui les contiennent, outre que les plus coulantes p\textsuperscript{tyes} de ce chyle y peuuent passer sans ceste pression par leur seule pesanteur, ainsy que l'eau sort du laict caillé par les trous d'vne faisselle, \& aussy par leur agitaon naturelle, car je concoy que chasque petite p\textsuperscript{tie} des liqueurs est en continuel mouuem\textsuperscript{t}.; \& en fin l'action des muscles y ayde beaucoup, en ce qu'elle fait que les p\textsuperscript{ties} du chyle viennent vis à vis des trous par où elles peuuent entrer dans les veynes, tant les lactees que les aut\textsuperscript{res}, car je ne metz point de difference entre elles, sinon que le suc ē blanc dans les lactees à cause qu'elles n'ont point d'arteres qui les accompagne, \& rouge dans les aut\textsuperscript{res} à cause qu'il s'y mesle auec le sang qui vient des arteres. Or je conte icy entre les muscles non seulem\textsuperscript{t}. tous ceux du ventre \& de la poictrine \& le diaphragme, mais aussy presque tout le cors des intestins \& du ventricule, \& j'ay remarqué dans les chiens ouuerts tous vifs que leurs boyaux ont vn mouuem\textsuperscript{t}. reglé quasy co\textsuperscript{e} celuy de la respiraon. au reste ce mouuem\textsuperscript{t}. des muscles, n'est point icy entierem\textsuperscript{t}. \uncertain{nec\textsuperscript{re}}, co\textsuperscript{e} il est \uncertain{nec\textsuperscript{re}} de mouuoir vn crible p\textsuperscript{r} en fa\textsuperscript{re} sortir la poudre à cause que les p\textsuperscript{ties} du chyle se meuuent desia d'elles mesmes ce que \struck{\ill{}} ne font pas les p\textsuperscript{ties} de la poudre. mais la comparaison de ce crible me semble fort propre p\textsuperscript{r} fa\textsuperscript{re} entendre les diuerses separaons du sang qui se font dans le reseruoir de la bile, dans les reins \& aut\textsuperscript{res} endroits (d'où j'excepte la rate à cause que je ne croy pas que l'humeur melancholique y vienne par separaon mais plustost que le sang y prend ceste qualité) car on fait des cribles par où il ne passe que la poussiere \& les grains rons, d'autres par où l'aueine peut passer \& non le seigle, d'autres au contraire par où le seigle passe \& non l'aueine \& cat. selon la grandeur ou figure de leurs trous à l'exemple
+\note{« nec\textsuperscript{re} » (necessaire) : deux abréviations lues avec doute à cette résolution. Le mot barré avant « ne font » est court et illisible sous la rature.}
+
+\page{78}
+\note{Verso, sans numéro. Des croix au crayon bleu dans la marge de gauche ; « fermat » souligné au crayon bleu à chaque occurrence.}
+
+dequoy je m'imagine que les petits passages par où la bile entre en son reseruoir sont faits d'autre figure que ceux par où passe la serosité dans les reins \& cat. \& p\textsuperscript{r} le pus quand il s'en remarque dans l'vrine, il ne vient ordinairem\textsuperscript{t}. que des reins ou de plus bas, \& s'il vient iamais de plus haut on peut connoistre de cela mesme qu'il est composé de p\textsuperscript{ties} plus penetrantes que celles qui rendent le sang rouge, veu qu'elles passent par vn lieu par où celles cy ne peuuent passer. car quelle faculté scauroit on imaginer qui eust la force d'empescher \struck{que} le sang de couler par des ouuertures qui seroient assez grandes p\textsuperscript{r} le receuoir.
+\note{Pas de signature. Un trait horizontal suit, sur toute la largeur.}
+
+\section*{de M\textsuperscript{r}. descartes. au pere Mersenne}
+\marginal{3\textsuperscript{e}}
+\note{Dans la marge de gauche, « 3\textsuperscript{e} » à l'encre, et au crayon gris, d'une main moderne, « Cousin VII, 35 » (chiffres lus avec doute).}
+
+Mon Reuerend pere
+
+J'ay receu l'escrit de M\textsuperscript{r}. de Roberual auec vos dernieres, \& je n'y fais point de response à cause que je voy qu'il se pique, mais lorsq. sa cholere sera passée vous pourrez s'il vous plaist luy fa\textsuperscript{re} cognoistre le peu de raison qu'il a eu de s'eschauffer à vouloir prouuer que sa ligne eb n'est pas absolument parlant la plus grande, au lieu que ne pouuant nier qu'elle ne fust au moins la plus grande sous certaines conditions il eust deu monstrer comment on la peut trouuer par la regle de M\textsuperscript{r}. fermat, veu qu'il auoit asseuré que ceste regle enseigne à trouuer les plus grandes sous toute sorte de conditions, \& que la question estoit de scauoir sy elle estoit bonne, dequoy il n'a donné aucune aut\textsuperscript{re} preuue en ces deux escrits sinon qu'il dit que c'est vn tesmoignage de sa bonté qu'elle ne reussit pas en cet exemple. S'il croit que cela soit bien raisonné je serois marry qu'il ne dit pas que je raisonne tres mal. mais je voy bien que c'est la passion qui l'a transporté \& qui luy a fait nommer toutes choses par d'autres noms qu'il ne debuoit. ainsy à cause que p\textsuperscript{r} esclaircir \& confirmer ce que j'auois mis dans mo\textsuperscript{n} 1\textsuperscript{er} escrit, j'ay adiousté dans le second qu'encore que ce ne fust pas le point b. qui fust donné, mais le point e, la regle de M\textsuperscript{r}. fermat ne reussiroit pas mieux p\textsuperscript{r} cela en cet exemple, il dit que je me suis corrigé \& que j'ay reconnu la faute que j'auois faite. Ainsy il m'accuse d'auoir tres mal raisonné en l'exemple de l'ellypse \& de l'hyperbole que je n'ay proposé que co\textsuperscript{e} tres mauuais p\textsuperscript{r} le mettre en parallele de celuy de M\textsuperscript{r}. fermat touchant la parabole, \& monstrer qu'il n'y raisonne pas bien: En quoy il fait tout de mesme que s'il accusoit vn predicateur d'auoir iuré, à cause que p\textsuperscript{r} monstrer l'enormité du peché des blasphemateurs il auroit dit en chaire qu'ilz ne iurent pas seulem\textsuperscript{t}. le nom de dieu, mais aussy par la mort par la chair par la teste \& cat. Ainsy en fin ayant changé de discours p\textsuperscript{r} censurer les essais que j'ay fait imprimer il ne s'apercoit pas qu'en pensant les mespriser il donne plus de suiet d'en auoir bonne opinion que ne font les louanges de ceux qui les approuuent, car on peut penser que les choses qui plaisent à ceux cy les empeschent de voir ou bien leur font dissimuler les defauts qu'ilz pourroient sans cela y remarquer. au lieu que luy qu'on voit assez à son stile n'auoir pas eu dessein de m'espargner y reprend seulem\textsuperscript{t}. deux choses qui n'estant point du tout suiettes à reprehension, font iuger qu'il n'y a reconnu aucune faute, bienq. je ne veuille pas dire p\textsuperscript{r} cela qu'il n'y en ayt point, \& de plus que ce que j'ay escrit en geometrie est vn peu au dela de sa connoissance. car p\textsuperscript{r} ce qu'il nomme vne faute en la page 347. c'est vne verité tres certaine \& dont il ne pourra ignorer la dēstraon lors qu'il aura assez estudié ce que j'ay escrit au 3\textsuperscript{me} liure touchant la nature des equations. \& pour ce qu'il dit que j'ay obmis en la page 404 à scauoir la compagne de la ligne courbe que j'y descris, j'aurois commis vne grande faute sy j'auois manqué de l'y obmettre, car il est tres certain que ceste compagne n'a point de lieu en la regle que j'ay donnee, ny ne peut iamais estre coupee par le cercle en la facon que je la descris, \& en supposant co\textsuperscript{e} j'ay fait que toutes les racines de l'equation soyent vrayes \& que la quantité connüe du 3\textsuperscript{me} terme soit plus grande que le quarré de la
+\note{Dans la marge de gauche, plus bas, « n\textsuperscript{a}. » à l'encre, à la hauteur de « ligne eb ». « bienq. » : l'abréviation se lit « bien » suivi d'un signe ; « veuille » est lu sur une forme proche de « veulle ».}
+
+\page{79}\folio{36r}
+\note{En haut à droite, « 36 » à l'encre et « 36 » au crayon.}
+
+moitye de celle du second. (voyez page 403) \& on ne peut dire que je n'aye pas connu ceste ligne, car je l'ay mise tres expressem\textsuperscript{t}. en la figure de la page 338 où elle \uncertain{a l'endroit où} je la nomme la contreposee de l'autre, à cause qu'elle en est separee par vne asymptote à la facon des hyperboles opposees. mais ce qui l'a fait se mesconter en cecy c'est qu'il n'a peu s'imaginer que ceste ligne peut estre coupee en six endroits par le cercle ce qui est neantmoins tres vray, \& il arriue infailliblement toutes fois \& quantes que les six vrayes racines de l'equation sont reelles sans qu'il y en ayt aucune de celles que je nomme imaginaires, co\textsuperscript{e} il pourra voir en examinant la demonstraon qui commence en la page 408. mais la figure de la page 404 a aydé aussy à le tromper, à cause que la courbe n'y est coupée par le cercle qu'en 4 endroits ce qui vient de ce que supposant les quantitez donnees suyuant les mesures de ceste figure il y a deux racines en ceste equation qui ne sont qu'imaginaires, \& je l'ay ainsy fait \uncertain{p\textsuperscript{r} tout} à dessein à cause qu'aux exemples où les six vrayes racines sont reelles, le cercle coupe si obliquem\textsuperscript{t}. la ligne courbe qu'on ne peut bien distinguer les points de l'intersection, co\textsuperscript{e} j'ay j'ay aduerty en la page 412 l. 15. mais il faut qu'il ayt fort mauuaise opinion de moy \& fort bonne de soymesme, de se fier assez sur ses \ill{} imaginations \& sans dēstraon p\textsuperscript{r} reprendre des choses que j'ay escrites en geometrie. Vous ne lairrez pas de l'asseurer s'il vous plaist que je suis son treshumble seruiteur, \& que je ne m'offense non plus de tout ce qui ē en son papier qu'on fait ordinairem\textsuperscript{t}. dans le jeu de la cholere de ceux qui perdent. mais co\textsuperscript{e} il n'y a pas de plaisir à iouer contre ceux qui se faschent ainsy je ne respondray iamais à aucun escrit où je remarqueray plus de passion que d'enuye de cognoistre la verité, \& je ne prendray pas mesme la peyne de les lire lors que je scauray qu'ilz seront tels.
+\note{« a l'endroit où » : quatre ou cinq lettres serrées en fin de ligne (« a lendrou » ?), lecture douteuse à cette résolution. « p\textsuperscript{r} tout » : lecture douteuse. « j'ay j'ay » : « j'ay » finit une ligne et commence la suivante. Le mot avant « imaginations » ne se lit pas à cette résolution. Pas de signature.}
+
+\section*{Responce aux questions numeriques proposees par Mons\textsuperscript{r}. de S\textsuperscript{te} Croix.}
+\marginal{4\textsuperscript{e} Lettre.}
+\note{Dans la marge de gauche, « 4\textsuperscript{e} Lettre. » à l'encre, à la hauteur du troisième alinéa, et au crayon gris, d'une main moderne, « Cousin VII, 40 » (chiffres lus avec doute). « Responce » : le mot est écrit « Response » ou « Responce », la dernière lettre est ambiguë.}
+
+la p\textsuperscript{re}. question est telle.
+
+\marginal{1\textsuperscript{re}.}
+Trouuer vn trigone qui plus vn trigone tetragone face vn tetragone: \& derechef, \struck{\ill{}} \& que de la som\textsuperscript{e} des costez des tetragones resulte le p\textsuperscript{er} des trigones, \& de la multiplicaon d'icelle par son milieu, le second. J'ay donné 15 \& 120. J'attens que quelqu'vn y satisfface par d'autres nombres, ou qu'il monstre que la chose ē impossible.
+\note{« et que » est écrit au-dessus du mot barré.}
+
+Je remarque icy premierem\textsuperscript{t}. que de la multiplicaon du p\textsuperscript{er} trigone par son milieu il doibt resulter vn second trigone, ce qui seroit manifestem\textsuperscript{t}. impossible, sy on n'entendoit parler que de la iuste moitye, \& qu'on n'imaginast ces trigones qu'en nombres entiers, mais ceste dificulté m'est ostee par l'exemple donné de 15 \& 120, à cause que 8 par lequel on multiplie 15 p\textsuperscript{r} produire 120 n'est pas la iuste moitye de 15. \& ainsy je voy que p\textsuperscript{r} satisfaire au sens de la question il faut que le premier trigone soit nombre impair, \& qu'on le multiplie ou par sa plus grande, ou par sa plus petite moitye, co\textsuperscript{e} 15 par 8 ou par 7, 21 par 11 ou par 10 \& ainsy des autres, car par ce moyen il produit tousiours vn trigone. Il est vray que sy on veut imaginer aussy ces trigones en nombres rompus à scauoir en les composant de la moitye d'vn quarré, \& de la moitye de sa racine on peut fa\textsuperscript{re} qu'vn trigone estant multiplié par sa iuste moitye, produise vn aut\textsuperscript{re} trigone. ainsy $\frac{3}{8}$ est vn trigone, dont la racine ē $\frac{1}{2}$, car la moitye de $\frac{1}{4}$ qui ē son quarré plus la moitye de $\frac{1}{2}$ fait $\frac{3}{8}$, \& multipliant ce trigone par sa iuste moitye, à scauoir par $\frac{3}{16}$, il produit $\frac{9}{128}$ qui ē aussy vn trigone dont la racine est $\frac{1}{8}$, car la moitye de $\frac{1}{64}$ qui ē son quarré plus la moitye de $\frac{1}{8}$ fait $\frac{9}{128}$, mais on n'imagine ordinairement ces trigones qu'en nombres entiers, \& l'exemple de 15 \& 120 qui seroit faulse en cas qu'on considerast les fractions m'oblige à ne les point icy considerer. Outre cela je remarque de l'ambiguité au mot, \& derechef. car on peut entendre par ce mot
+
+\page{80}
+\note{Verso, sans numéro. Calculs dans la marge de gauche, de la main du texte (voir plus bas).}
+
+qu'il faut trouuer vn autre trigone qui plus le mesme trigone tetragone qui a esté ioint au trigone precedent face vn tetragone, ou bien vn trigone qui plus \struck{vn autre trigone} vn autre trigone tetragone face vn tetragone, ou en fin vn trigone qui plus le mesme trigone tetragone \& derechef vn aut\textsuperscript{re} trigone tetragone face vn tetragone. Et bienq. l'exemple de 15 \& 120 ne s'accorde qu'auec le 1\textsuperscript{er} sens, elle n'exclud point toutesfois le second \& le mot, \& derechef, semble fauoriser le troisiesme.
+\[ \begin{array}{rr} 15: & 120 \\ 1 & 1 \\ \hline 16 & 121 \\ 4 & r\ 11 \\ & r\ 4 \\ \hline & 15 \end{array} \qquad \begin{array}{r} 15 \\ 8 \\ \hline 120 \end{array} \]
+\note{Calculs dans la marge de gauche, en face de ce paragraphe et du suivant, transcrits tels qu'ils sont disposés ; « r » marque une racine. Dans « 15 / 8 », le 5 est récrit.}
+
+Or p\textsuperscript{r} le p\textsuperscript{er} sens il ē facile à demonstrer qu'il est impossible d'en donner aucun autre exemple en nombres entiers que celuy de 15 \& 120. car on trouue par le calcul que cherchant generalem\textsuperscript{t}. vn nombre qui estant adiousté à vn trigone tetragone face \marginal{vn tetragone \& que ce nombre multiplié par sa moitié, \& adiousté au mesme trigone tetragone face} \& derechef vn tetragone duquel la racine adioustee à la racine de l'autre tetragone soit egale au 1\textsuperscript{er} nombre. Il faut que la racine quarree du trigone tetragone soit composee de $\frac{3 - 1q}{2n}$. c'est à dire de 3 moins vn nombre quarré diuisé par le double de la racine de ce mesme quarré, au moins si on suppose que ce p\textsuperscript{er} nombre doibue estre multiplié par sa plus grande moitie, c'est à dire par sa iuste moitie plus vn demy, \& si on suppose qu'il doibue estre multiplié par sa iuste moytie la racine quarree du trigone tetragone sera $\frac{2 - 1q}{2n}$. \& en fin s'il doibt estre multiplié par sa iuste moitie moins vn demy elle sera $\frac{1 - 1q}{2n}$ ce qui ne peut produire aucun nombre entier que lors qu'on suppose la plus grande moitye \& qu'on fait n. egal à l'vnité. \& lors le p\textsuperscript{er} nombre doibt estre composé de $7 + 2n + \frac{6}{1n}$ qui est 15
+\note{L'insertion « vn tetragone … face » est écrite dans la marge de gauche, appelée par un signe dans le texte après « face » ; elle est placée ici à l'endroit du signe. « 1q » et « n » : un quarré et sa racine, tels qu'ils sont écrits ; le « q » se lit aussi comme un 9.}
+
+mais sy le sens de la question ē qu'on puisse adiouster au second trigone vn aut\textsuperscript{re} trigone tetragone que celuy qu'on aura adiousté au premier elle n'est nullem\textsuperscript{t}. impossible, \& selon la derniere interpretation à scauoir qu'on adiouste au second trigone, le trigone tetragone qu'on aura adiousté au premier \& derechef vn aut\textsuperscript{re} trigone tetragone, on peut donner des nombres fort courts p\textsuperscript{r} la resoudre à scauoir 45 \& 1035 p\textsuperscript{r} les deux trigones demandés, car adioustant à 45 le trigone tetragone 36 il vient 81 qui ē quarré, puis adioustant à 1035 le mesme 36 \& derechef vn aut\textsuperscript{re} trigone tetragone à scauoir 225 il vient 1296 qui ē quarré \& dont la racine à scauoir 36 adioustee à 9. qui ē la racine de 81 fait 45 \& multipliant 45 par 23 qui est sa plus grande moitie il vient 1035.
+\[ \begin{array}{rr} 45\cdot & 1035 \\ 36 & 36 \\ \hline 81 & 1071 \\ & 225 \\ \hline & 1296 \\ r: & 36 \\ r: & 9 \\ \hline & 45 \end{array} \qquad \begin{array}{r} 45 \\ 23 \\ \hline 135 \\ 90 \\ \hline 1035 \end{array} \]
+\note{Calculs de la marge de gauche, en face de ce paragraphe. Dans « 23 », le premier chiffre est récrit.}
+
+On peut aussy trouuer des nombres fort courts p\textsuperscript{r} resoudre ceste question selon l'autre interpretation, à scauoir qu'il faille adiouster vn trigone tetragone à vn trigone p\textsuperscript{r} fa\textsuperscript{re} vn quarré, \& derechef vn autre trigone tetragone à vn aut\textsuperscript{re} trigone p\textsuperscript{r} fa\textsuperscript{re} aussy vn quarré, pourueu qu'on veuille receuoir des nombres rompus p\textsuperscript{r} trigones tetragones nō point en tant que trigones mais en tant que tetragones, de sorte que par exemple $\frac{9}{100}$ soit pris p\textsuperscript{r} vn trigone tetragone à cause que sa racine tetragonale est $\frac{3}{10}$ \& que les nombres 3 \& 10 sont des trigones, \& ainsy des autres. \& il n'est pas moins inusité de refuser des nombres rompus p\textsuperscript{r} des tetragones qu'il est d'en receuoir p\textsuperscript{r} des trigones, c'est pourquoy il me semble que les deux trigones 21 \& 231 satisfont entierem\textsuperscript{t}. à la question proposee. car si à 21 j'adiouste 4 que je nomme $\frac{36}{9}$ \& ainsy j'en fais vn trigone tetragone en fractions il vient 25 qui ē quarré \& si à 231 j'adiouste 25 que je nomme \uncertain{$\frac{225}{9}$} p\textsuperscript{r} en fa\textsuperscript{re} aussy vn trigone tetragone en fractions il vient 256 qui est quarré \& sa racine qui est 16 iointe à la racine de 25 fait 21 \& multipliant 21 par sa plus grande moitie qui est 11 il vient 231. Mais sy on ne veut point \struck{\ill{}} receuoir icy des fractions on ne peut trouuer de nombres si courts p\textsuperscript{r} resoudre ceste question, \& pource que je ne scay pas combien longs
+\note{« 225 » est souligné d'un trait de fraction ; le dénominateur, s'il est écrit, ne se voit pas à cette résolution. La phrase continue à la vue 81, hors de ce lot.}
+
+\end{document}

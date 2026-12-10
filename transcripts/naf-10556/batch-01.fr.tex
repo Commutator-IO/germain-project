@@ -1,0 +1,658 @@
+% NAF 10556, batch 1 — Gallica views 1–20.
+% Pass: Opus 5.5 (claude-opus-5-5), 2026-12-09 — first pass, unchecked against the views by a human.
+%
+% Source of the images. NOT the IIIF canvases. The views were extracted
+% (pdfimages -j) from Gallica's PDF of the whole document, about 1024 × 1420
+% px a view (the fold-out of v. 9 in landscape); archives/naf-10556/fNNNN.jpg
+% = view NNNN. Crops were cut from those files and enlarged; nothing was
+% fetched. At this size the x-height of the hand is about 8–10 px. Where a
+% reading fails or is doubtful and the cause is the size of the image, the
+% note says « résolution »; where the cause is the leaf (stains, show-through
+% of the other side, ink corrosion), the note says so. This is a test batch,
+% to judge whether this resolution is enough.
+%
+% Dating. The catalogue's date field is empty; \dating{} is left empty. The
+% headings of the copies carry dates (1636, 1639?, 1640, 1648?): they are
+% transcribed where they stand and nothing is inferred from them.
+%
+% The views.
+%   v. 1–2    Binding and flyleaf (label « FR NOUV ACQ 10556 »). Skipped.
+%   v. 3      f. 1r: blank but for the shelfmark note « Nouv. acq. franc.
+%             10556 », the foliation « 1 » and a few pen marks; the faint text
+%             on it is the next page seen through. Skipped.
+%   v. 4      Blank verso (show-through, mirrored). Skipped.
+%   v. 5–8    Copies of extracts of letters, one hand, one after another:
+%             « Extraict d'vne lettre du iiij? no.bre 1636 A Mr Roberual pour
+%             la quadrature de la parabole » (v. 5: sums of powers, a Latin
+%             rule for the sum of fourth powers, « Vltimum latus… »);
+%             « Extraict d'autre lettre du mesme s.r? du ? Juin 16[48?]. Au
+%             R. P. M. » (v. 6: three right triangles from R, T, S, in Latin);
+%             « Extraict d'autre lettre du xx febvrier 16[39?] au R. P. M. »
+%             (v. 6–7: 360 and 2016, the « deffy » of 1C − 6N = 40, 1C + 4N =
+%             80, 1C − 8Q + 19N = 14, Viète, « 4 solutions », the last
+%             question with √285 − 15); « Extraict d'autre lettre du 1.er
+%             Auril? 16[40?] au R. P. M. » (v. 7–8: BDA − BA² − A³ ∝ Z sol.,
+%             lowering the degree by putting N + e for a, division by e;
+%             then magic squares of 14 and the « enceintes », cubes).
+%   v. 9      f. « 3 bis »: an inserted fold-out sheet: « Quarré de 196 », a
+%             14 × 14 magic square (rows 1379), and « Cube de 64 », four
+%             layers of 4 × 4 (rows 130).
+%   v. 10     Verso of the fold-out: offsets only. Skipped.
+%   v. 11–13  The same letter goes on: the cube of 64, Bachet's book printed
+%             at Lyon in 1624, Cardan; Bachet's 5 × 5 and 6 × 6 squares and the
+%             writer's own; an 8 × 8 square. Then « Autre lettre. Au R. P. M. »
+%             (v. 13): « Asseurez Mr F. … », a square of 12.
+%   v. 14     Blank verso of f. 5 (offsets). Skipped.
+%   v. 15–17  A 12 × 12 square (rows 2910); enceintes, perfect numbers, the
+%             table of powers of 2 less one, the « radicaux des nombres
+%             parfaits », three propositions (v. 16); « Autre lettre. Au
+%             mesme. » (v. 16–17): no perfect numbers of 20 or 21 digits, the
+%             square of eight arranged in 1004144995344 ways, four questions
+%             to put to « Mr F. » to see whether he works by tables.
+%   v. 17–20  « Extraict d'autre lettre du 18 octobre 1640. A Mr F. »:
+%             powers −1 and +1 in geometric progressions measured by primes
+%             (13, 23, 223, 47…), a proposition on squares less 2, 3, 4…,
+%             a rule on divisors (121 by 11 and 7, 117 by 3 and 4). Then
+%             « Extraict d'autre lettre » (v. 20, no addressee in the
+%             heading): proposition 12 of Diophantus's book 5, Bachet,
+%             numbers one less than a multiple of four. It runs on to v. 21.
+%
+% Attribution. The headings name the addressees only: « Mr Roberual »,
+% « R. P. M. » (not expanded here), « Mr F. ». The writer of the letters is
+% not named on these leaves; the catalogue's title names Fermat, Descartes,
+% Galileo, but no piece of this batch is attributed to anyone in this file.
+% Names in the text: Roberual, Viete, Bachet, Cardan, Diophante, « Mr F. »
+% (v. 8, v. 13, v. 17). The leaves are copies, in one regular cursive hand
+% throughout v. 5–20, brown ink; the corrections (struck words, words
+% rewritten in the margin) are the copyist's.
+%
+% Numbers on the leaves.
+%   – Ink, small, top right of the rectos, a fine hand in the same ink as the
+%     shelfmark note of v. 3: 1 (v. 3), 2 (v. 5), 3 (v. 7), « 3 bis » (v. 9),
+%     4 (v. 11), 5 (v. 13), 6 (v. 15), 7 (v. 17), 8 (v. 19). One number per
+%     leaf, blank leaf and inserted sheet included, and a « bis » for the
+%     insertion: a library foliation, not a copyist's pagination. \folio{}
+%     is written from it on the rectos v. 5–19 (2r, 3r, 3bis, 4r, 5r, 6r, 7r,
+%     8r). f. 1r (v. 3) is not transcribed.
+%   – Blue pencil, beside the ink figure from f. 3 on: the same numbers;
+%     blue crosses on almost every page.
+%   – Modern pencil or ink references to the « Varia Opera »: « op. var.
+%     146 » (v. 5), « o. v. 173 » (v. 7), « Varia Opera p. 173 » (v. 8),
+%     « V. O. 174 » (v. 11), « voyez op. var. p. 176 » with « imprimé »
+%     (v. 13), « voyez op. va. p. 162 » (v. 17), « Varia Op. p. 163 »
+%     (v. 18), « 171 » (v. 19), « op. vr p. 161 » (v. 20). Also « 437 »
+%     (v. 5), « feuille inédite » in blue pencil (v. 9), « [Mai ? 1640] »
+%     (v. 16) and « à Roberval [Avril 1640] » (v. 20) in pencil. These are
+%     later readers' notes, recorded in \note{} and not followed.
+%
+% Notation (kept). The sign of equality is a sort of recumbent x; it is set
+% $\propto$. Cossic N, Q, C (number, square, cube) kept, as in « 1 C − 6 N ».
+% A bar over a letter (ā, ē) is set \bar{}. Exponents as written (A³, e²).
+% Magic squares and the table of powers are set as arrays; their row sums
+% were checked and used only to confirm a doubtful digit, never to change
+% one: where the leaf disagrees with the sum (v. 15: 161, 109, 1423) the leaf
+% is kept and noted.
+%
+% Spelling. The copy's spelling, u/v, i/j and accents are kept: « vne »,
+% « auoir », « scauoir », « quarré », « esgal ». Long s set s. Abbreviations
+% kept: « Mr », « p.er » (premier), « p.re », « lad. », « dud. », « &c »,
+% « c.ae », « som.e » (given « somme »), « co » at a line end (comme).
+%
+% Resolution. On the clean pages (v. 9, 11–13, 15–20) the hand reads almost
+% entirely at 1024 px. The illegible words cluster on v. 5–6, where the
+% writing of the other side shows through and brown stains cover the lines;
+% there the ink is present but merges with the show-through, and a sharper
+% image might separate the two inks without removing the stains. The doubts
+% due to the image size alone are small things: a Roman numeral (iiij), the
+% last digits of years, an initial (F. or S.), small exponents, single
+% digits in tables (30, 1423).
+
+\documentclass[11pt,a4paper]{article}
+\input{../preamble/germain}
+
+\folder{naf-10556}
+\shelfmark{NAF 10556}
+\batch{1}
+\pages{1}{20}
+\dating{}
+\watermark{Lecture automatique\\non vérifiée}
+\foldertitle{Copies de lettres et opuscules de Fermat, Descartes, Galilée, etc. (Manuscrit Vicq d'Azyr.)XVIIe siècle.}
+
+\begin{document}
+
+\page{5}\folio{2r}
+\note{En haut à droite, « 2 » à l'encre, d'une main fine (voir l'en-tête sur la numérotation des feuillets). Au-dessus de « lettre », d'une autre encre, plus noire et plus petite, « 437 ». À droite du titre, d'une autre main encore, « op. \uncertain{var.} 146 », et une croix à l'encre bleue. Sous le titre, la cote de la bibliothèque « Nouv. acq. franc. 10556 », soulignée. Au pied, à gauche, un petit « 2 ». Cachets « BIBLIOTHEQUE NATIONALE R.F. MSS » dans les deux marges. L'encre de la vue 6 transparaît partout et brouille les lignes ; de grandes taches brunes couvrent le titre et le début des lignes 2 à 8.}
+
+\section*{Extraict d'vne lettre du \uncertain{iiij} no\textsuperscript{bre} 1636 A M\textsuperscript{r} Roberual pour la quadrature de la parabole}
+\note{« iiij » : le chiffre romain est sous une tache ; les jambages se comptent mal à cette résolution.}
+
+Vous supposez vne chose de laquelle vous n'auez pas \ill{} la demonstration \ill{}, qui est que la somme des quarrez est plus grande que le tiers du cube qui a pour costé le costé du plus grand quarré, la somme des cubes plus que le quart du quarré quarré, la somme des quarrez quarrez plus que la cinquiesme du quarré cube \&c. Or pour demonstrer cela plus generalement, il faut estant donné vn nombre \uncertain{in progressione nat.}, trouuer la somme non seulement de tous les quarrez \& cubes, ce que les autheurs qui ont escrit ont desia faict, mais encor la somme des quarrez quarrez, quarrez cubes \&c. ce que personne que ie sache n'a encore trouué, \& pourtant ceste cognoissance est belle \& de grand vsage, \& n'est pas des plus aysees. \uncertain{Je} suis venu a bout auec beaucoup de peyne.
+\note{Le mot après « n'auez pas » (« vostre » ? « veu » ?) et le mot après « demonstration » sont sous une tache et la transparence ; les lettres se devinent, la résolution ne les sépare pas. « in progressione nat. » : lecture douteuse, fin de ligne et début de la suivante tachés.}
+
+En voicy \ill{}.
+
+\uncertain{Si} quadruplo maximi numeri binario aucto ducas in quadratum trianguli numerorum, \& a producto demas summam quadratorum a singulis, fiet summa quadratoquadratorum \uncertain{quintupla}.
+\note{« quintupla » : fin de mot écrasée contre une tache ; la lecture « quintuplex » est aussi possible.}
+
+Je seray bien ayse que vous \ill{} vous exerciez pour trouuer la methode, car ie vous offre ce que i'y ay fait qui est tout generale \ill{} pour auoir \ill{} \uncertain{de limitations}, desquelles ie \ill{} \ill{} pour dire sur ceste matiere. \ill{} cependant \ill{} belle proposition qui \ill{} \ill{} \ill{} estre par son moyen que i'en fait \ill{} \ill{}, c'est vne regle que i'ay trouué de donner la somme non seulement des triangles (ce qui a esté faict par \uncertain{Bachet} \& les autres) mais encor des pyramides, triangulotriangulorum \&c. a l'infiny.
+\note{Entre les lignes « pour dire sur ceste matiere » et la suivante, d'une encre plus pâle, une ligne interlinéaire : « vne qui soit donnee il faut trouuer \ill{} » ; sa place dans la phrase n'est pas marquée. Les lignes de ce paragraphe sont doublées par la transparence de la vue 6 et couvertes de taches : la plupart des \texttt{ill} sont des mots dont l'encre est là mais se confond avec celle du verso ; une meilleure image distinguerait peut-être les deux encres, elle n'enlèverait pas les taches. « Bachet » : mot taché, lecture douteuse.}
+
+Vltimum latus in latus proximè maius facit duplum trianguli.
+
+Vltimum latus in triangulum proximè maius facit triplum pyramidis.
+
+Vltimum latus in pyramidem proximè maiorem facit quadruplum triangulotrianguli.
+
+Et sic in infinitum progressu \ill{} \ill{} de vn \ill{}.
+
+\ill{} ces propositions \ill{} \ill{}, mais \uncertain{seruy} pour trouuer la quadrature.
+\note{Les deux dernières lignes sont barrées, ou effacées, par une bande d'encre et de taches ; on ne voit pas si c'est une rature du copiste ou une tache. « la quadrature. » est net et clôt l'extrait ; le reste de la page est blanc.}
+
+\page{6}
+\note{Dans la marge de gauche, à deux hauteurs (en face de chacun des deux extraits), une croix à l'encre bleue et, au crayon, un mot pâle qui paraît être « impr. » ou « Imed » : marque d'une main moderne, non déchiffrée à cette résolution. Pas de numéro de feuillet sur ce verso. Le jour du premier titre tombe sur une restauration du papier.}
+
+\section*{Extraict d'autre lettre du \uncertain{mesme s\textsuperscript{r}} du \ill{} Juin 16\uncertain{48}. Au R. P. M.}
+\note{« 16\uncertain{48} » : le troisième chiffre est pris dans une tache ; « 4 » est la lecture la plus probable, « 3 » n'est pas exclu. « Au R. P. M. » est transcrit tel qu'écrit, sans développement.}
+
+Voicy la construction de la question des trois triangles quorum areæ constituunt tria latera trianguli rectanguli numero.
+
+Trouuons vn triangle en telle sorte que la somme de l'hypothenuse \& de l'vn des costez soit quadruple de l'autre costé ce qui est fait ainsy par led. \uncertain{\struck{triangle}}
+
+\[ R \quad T \quad S \]
+\[ 17 : 15 : 8 \]
+\note{Le mot « triangle », en début de ligne devant « R. T. S », semble barré d'un trait ; ce peut être aussi la transparence d'une ligne du recto.}
+
+\marginal{\uncertain{n\textsuperscript{a}}}
+
+Formabimus tria triangula primum abs $R + S$, \& $2R - 4S$
+
+secundum abs $6S$, \& $R - 2S$
+
+tertium abs $4S + T$ \& $4S - 2T$
+\note{Une accolade, dans la marge de gauche, réunit ces trois lignes ; en face de la première et de la dernière, un sigle « n\textsuperscript{a} » suivi d'un tiret. Entre le « + » et le « S » de la première ligne, une tache. Le signe entre $R$ et $2S$, à la deuxième ligne, est court et mal formé : « − » est probable, sans certitude.}
+
+\marginal{\uncertain{n\textsuperscript{a}}}
+
+hoc est in hoc exemplo in specie formabis primum abs 49, \& 2
+
+secundum abs 48 \& 1, tertium abs 47 \& 2
+\note{Avant le « 2 » de la première ligne, un signe barré ou taché. Avec $R = 17$, $S = 8$, $T = 15$, la seconde et la troisième paires valent bien $48, 1$ et $47, 2$ ; la première, $R + S$, ferait 25 et non 49 (49 serait $R + 4S$). La tache entre « + » et « S » cache peut-être un « 4 » ; rien n'est corrigé ici.}
+
+\section*{Extraict d'autre lettre du xx febvrier 16\uncertain{39} au R. P. M.}
+\note{Le titre est séparé de ce qui précède par un trait horizontal sur toute la largeur. Les deux derniers chiffres de l'année sont mal formés : « 39 » est la lecture probable.}
+
+Vous m'auez enuoyé 360 duquel les parties sont au mesme nombre comme \uncertain{9} a 4, \& moy ie vous enuoye 2016 qui a la mesme proprieté.
+\note{« co » en fin de ligne, la fin du mot étant contre la marge : lu « comme ». Le premier chiffre de « 9 a 4 » ressemble à un « q ».}
+
+Je viens maintenant au deffy des plus grands geometres du monde.
+
+Leur premiere question proposee 1 C $-$ 6 N esgal a 40 \& la valeur d'vne N 4
+
+Et encor 1 C $+$ 4 N esgal a 80, ou 1 N est encore 4.
+
+Ilz demandent la methode pour trouuer la racine de pareilles questions sans aller a tastons. Je leur respons auec \uncertain{Viete} que ceux qui feront ceste recherche sans employer les artifices desia cognus, \uncertain{dissimulabunt} se \ill{}, \& bonas horas mathematicis quas colunt dispendio perdent.
+\note{Fin de ligne serrée contre le bord : « dissimulabunt » et le mot suivant (« ipsos » ?) se lisent mal ; la transparence de la vue 5 double les lettres.}
+
+Ilz proposent ensuitte 1 C $-$ 8 Q $+$ 19 N, egal a 14.
+\note{« 8 » : le chiffre est rond et fermé, lu 8 plutôt que 0.}
+
+Et apres auoir determiné que le probleme \ill{} \uncertain{assez}, \& donne trois valeurs de la racine, scauoir 2, $3 - \sqrt{2}$, $3 + \sqrt{2}$, ilz adioustent \ill{} \uncertain{deberi} 4\textsuperscript{am} solutionem \uncertain{portendere} \ill{} simile.
+\note{Le début de cette phrase et sa fin latine sont écrits plus vite et doublés par la transparence ; la racine est notée par un signe « √ » réduit à un crochet.}
+
+En quoy, sans preiudice de la grammaire, ilz pechent autant contre les mathematiques qui nous enseignent qu'il est impossible qu'en ce cas \& autres pareilz il y ayt 4 solutions, car il est tres certain qu'vn probleme ne peut receuoir pour le plus qu'autant de solutions que son plus grand terme a de degrez, \& ainsy ilz ont fait eux mesmes \ill{} d'auoir proposé vne question impossible.
+
+Mais la 3\textsuperscript{me} proposition contient sans doubte la plus forte attaque
+\note{La phrase continue à la vue 7 ; le bas de la page est blanc.}
+
+\page{7}\folio{3r}
+\note{En haut à droite, « 3 » à l'encre, de la même main fine qu'aux vues 3 et 5, puis une croix et un « 3 » à l'encre bleue. Le bord gauche porte des fins de lignes d'un autre feuillet, collé ou replié à la reliure, qui dépassent dans la marge (« n », « o' », « e », « vy », « et »…) : non transcrites.}
+
+qui semble d'autant plus considerable que le moyen dont Viete s'est seruy pour soudre pareilles questions, lequel il apelle Syncrisis en son traicté de recognitione æquationum est defectueux \& ne dit pas tout.
+
+Voicy la derniere question $1\,C - 9\,Q + 13\,N \propto \sqrt{285} - 15$ quæritur $1\,N$.
+\note{Le signe d'égalité est une sorte de « x » couché, que l'on retrouve plus bas dans « BDA − BA² − A³ ∝ Z sol. » ; il est rendu ici par $\propto$ (voir l'en-tête). Les lettres C, Q, N sont le cube, le carré et le nombre (l'inconnue), comme à la vue 6.}
+
+Hoc problema recipit tres solutiones quarum exhibemus primam scilicet $3 - \sqrt{2}$, quæ satisfacit quæstioni ; si reliquas duas dederint ero illis magnus Apollo. Hæ sunt :
+
+1\textsuperscript{a} $3 + \sqrt{18}$ \quad 2\textsuperscript{a} $3 - \sqrt{18}$
+\note{Le trait de la racine se prolonge, dans les deux cas, au-delà de « 18 », au-dessus d'un espace où l'on ne voit que la transparence du verso ; si quelque chose était écrit sous le trait, cette image ne le montre pas. À gauche de « 1\textsuperscript{a} », sous une tache, un « 2 » ou « 3 » isolé. La seconde racine porte peut-être « ± » plutôt que « − » : le signe est épais. Rien n'est vérifié contre l'équation.}
+
+Si cela ne suffit, ie donneray vne methode generale pour toutes solutions pareilles, laquelle reussit sans nulle peyne, \& n'a pas les defauts de celle de Viete qui est tres facheuse a cause des diuisions, particulierement aux exemples vn peu malaisez, comme celuy dont est question, que les analystes communs ne scauroient soudre par la syncrise.
+\note{Un trait sépare cet extrait du suivant. Dans la marge de droite, une croix à l'encre bleue et le même mot pâle au crayon qu'à la vue 6.}
+
+\section*{Extraict d'autre lettre du 1\textsuperscript{er} \uncertain{Auril} 16\uncertain{40} au R. P. M.}
+\note{Le mois s'écrit en cinq ou six lettres dont la deuxième descend sous la ligne (« Apuril » ?) ; l'année est tassée et tachée. Dans la marge de droite, d'une main moderne, « voyez » et « o. v. 173 » (ou « op. v. 173 ») au crayon.}
+
+Pour la methode que i'oppose a la syncrise, ce n'est seulement que pour euiter les diuisions, qui sont souuent tres facheuses en ceste sorte de questions.
+
+Soit par exemple $BDA - BA^2 - A^3 \propto Z\,\text{sol.}$
+\note{Un trait épais, rature ou tache, couvre « A — BA ».}
+
+Ceste equation peut auoir trois solutions, desquelles soit par exemple N l'vne qui soit donnee, il faut trouuer les autres deux ; pour y paruenir il est necessaire de baisser ceste equation d'vn degré ce qui se fait par diuision \& M\textsuperscript{r} Descartes aussy.
+
+Voicy comme ie procede : N est esgal a $\bar{a}$, \& il y a deux autres lignes egales a $\bar{a}$, inegales a N ; posons que l'vne de ces deux lignes soit $N + e$, \& faisons maintenant l'equation comme sy $N + e$ estoit $\bar{a}$, nous aurons
+\note{Le copiste surligne la lettre « a » quand elle désigne l'inconnue de l'équation (« ā ») ; le trait est rendu par une barre.}
+
+\[ bdn + bde - be^2 - e^3 - bn^2 - bne - 3ne^2 - n^3 - 3n^2e \]
+\note{Lu tel qu'écrit, sans vérification ; le terme « bne » n'a pas de coefficient visible.}
+
+Or puisque $\bar{a}$ est esgal a N, donc $bda - ba^2 - a^3$ sera esgal a $bdn - bn^2 - n^3$. Mais $bda - ba^2 - a^3$ est $\propto Z\,\text{sol.}$ par la premiere equation donc $bdn - bn^2 - n^3$ est $\propto Z\,\text{sol.}$ estant donc d'vn costé de la seconde equation $bdn - bn^2 - n^3$ \& de l'autre costé $Z\,\text{sol.}$ il restera
+\note{La phrase continue à la vue 8. Les quatre dernières lignes sont noyées dans la transparence ; les lettres des formules restent lisibles, plusieurs exposants (« ² », « ³ ») ont deux ou trois pixels de haut et sont lus avec doute : une image à pleine résolution les confirmerait.}
+
+\page{8}
+\note{Verso, sans numéro. Croix à l'encre bleue en haut à gauche. Dans la marge de gauche, au crayon, d'une main moderne : « Varia Opera » et, plus bas, « p. 173 ». Le long du bord droit, une colonne de petits chiffres (« 7 », « 8 », « 12 », « 13 », « 14 »…) qui ne sont pas de cette page : c'est la transparence ou le décalque du tableau des vues 9–10. Dans la marge de gauche, des parenthèses et des traits verticaux du copiste marquent les alinéas « Mais a n'oster… », « Mais ce que… », « Je passe plus outre… ».}
+
+\[ bde - be^2 - e^3 - 2bne - 3ne^2 - 3n^2e \propto 0 \]
+
+Et le tout diuisé par $\bar{e}$, qui est vne diuision \uncertain{simple} \& non composée comme celle de Viete \& des autres restera
+\note{« simple \& » est couvert d'un trait épais, rature ou tache ; le sens appelle le mot.}
+
+\[ bd - be - e^2 - 2bn - 3ne - 3n^2 \propto 0 \]
+
+Et ainsy l'equation ne sera que quarree, \& lors que $\bar{e}$ sera cognue, en y adioustant N, vous aurez la ligne cherchee ; ce n'est pas que i'estime beaucoup cecy, ny que i'aye tout dit en vous donnant ce seul exemple, mais c'est seulement pour la facilité de l'operation.
+
+Je viens aux propositions des quarrez \& vous enuoye le quarré de 14, aux conditions requises, duquel si vous ostez deux enceintes le restant sera aussy quarré aux conditions requises, \& si vous ostez encor deux enceintes de ce restant, ce qui restera sera encor quarré aux mesmes conditions.
+
+Le 1\textsuperscript{er} quarré fait en ses lignes 1379.
+
+Le 2\textsuperscript{me} fait 985.
+
+Le 3\textsuperscript{me} fait 591.
+
+Or ne doubtez point que ie ne possede la methode generale pour faire toute sorte de quarrez en ceste sorte \& aux conditions qu'ostant le nombre d'enceintes \struck{enceintes} qu'on voudra, le reste soit quarré.
+\note{Le second « enceintes » est barré d'un trait.}
+
+Mais a n'oster qu'vne seule enceinte, ie croy la question impossible, dequoy la raison depend de ma regle que ie n'ay trouuee que lors que i'ay receu la lettre de M\textsuperscript{r} \uncertain{F.} \& c'est pour cela que ie ne determine pas absolument l'impossibilité.
+\note{L'initiale après « M\textsuperscript{r} » est une seule lettre à longue hampe suivie d'un point ; « F. » est probable, la lettre est trop petite à cette résolution pour exclure « S. ».}
+
+Mais ce que ie trouue de plus beau en ma regle, c'est que ie puis determiner en combien de façons \& non plus chasque quarré peut estre disposé aux conditions requises.
+
+Je passe plus outre, \& passant aux solides qui le sont effectiuement, J'ay trouué vne regle generale pour ranger tous les cubes a l'infiny en telle façon que toutes les lignes de leurs quarrez tant diagonales, de largeur, de longueur, que de hauteur fassent vn mesme nombre, \& determiner outre cela en
+\note{La phrase continue à la vue 11 : les vues 9 et 10 sont un tableau sur une feuille dépliée, insérée entre les deux pages.}
+
+\page{9}\folio{3bis}
+\note{Feuille insérée, plus large que haute, photographiée dépliée (vue en paysage). En haut à droite, « 3 \textsuperscript{bis} » à l'encre, de la même main fine que les « 1 », « 2 », « 3 » des vues 3, 5 et 7. À gauche, sous le carré, « 1379 » d'une autre encre, plus pâle. Au crayon bleu, d'une main moderne, sous le carré : « feuille inédite ». Cachet « BIBLIOTHEQUE NATIONALE R.F. MSS ». Les chiffres sont gros et se lisent tous à cette résolution, sauf trois ou quatre pris dans des taches (« 156 », « 153 », « 67 », « 123 ») : chaque ligne du carré a été additionnée et fait 1379, ce qui confirme ces lectures sans rien corriger.}
+
+Quarré de 196.
+
+\[
+\begin{array}{cccccccccccccc}
+1 & 2 & 185 & 186 & 5 & 6 & 7 & 190 & 191 & 192 & 11 & 194 & 195 & 14 \\
+15 & 16 & 26 & 25 & 24 & 177 & 176 & 175 & 174 & 173 & 172 & 171 & 27 & 28 \\
+42 & 156 & 31 & 165 & 159 & 34 & 35 & 162 & 37 & 164 & 158 & 40 & 167 & 29 \\
+56 & 142 & 152 & 46 & 52 & 149 & 148 & 147 & 146 & 47 & 53 & 45 & 153 & 43 \\
+57 & 128 & 59 & 130 & 61 & 135 & 134 & 63 & 132 & 66 & 137 & 68 & 139 & 70 \\
+71 & 125 & 73 & 123 & 122 & 76 & 120 & 119 & 79 & 75 & 116 & 82 & 114 & 84 \\
+85 & 111 & 96 & 109 & 108 & 107 & 91 & 92 & 90 & 103 & 102 & 87 & 100 & 98 \\
+112 & 97 & 110 & 95 & 89 & 93 & 105 & 106 & 104 & 94 & 88 & 101 & 86 & 99 \\
+126 & 83 & 115 & 81 & 80 & 118 & 77 & 78 & 121 & 117 & 74 & 124 & 72 & 113 \\
+140 & 69 & 138 & 60 & 131 & 62 & 64 & 133 & 65 & 136 & 67 & 129 & 58 & 127 \\
+141 & 55 & 54 & 144 & 150 & 51 & 50 & 49 & 48 & 145 & 151 & 143 & 44 & 154 \\
+168 & 41 & 157 & 32 & 33 & 160 & 161 & 36 & 163 & 38 & 39 & 166 & 30 & 155 \\
+182 & 170 & 180 & 179 & 178 & 23 & 22 & 21 & 20 & 19 & 18 & 17 & 181 & 169 \\
+183 & 184 & 3 & 4 & 187 & 188 & 189 & 8 & 9 & 10 & 193 & 12 & 13 & 196
+\end{array}
+\]
+\note{Sur la feuille, les nombres sont suivis d'un point ou de deux points ; les points sont omis ici. Trois cadres tracés à la plume emboîtent le carré : le grand cadre (14 sur 14), un second qui enferme les lignes 3 à 12 et les colonnes 3 à 12 (10 sur 10), un troisième qui enferme les lignes 5 à 10 et les colonnes 5 à 10 (6 sur 6) — les « enceintes » de la vue 8. Les cadres ne sont pas reproduits.}
+
+Cube de 64.
+
+\[
+\begin{array}{cccc}
+4 & 62 & 63 & 1 \\
+41 & 23 & 22 & 44 \\
+21 & 43 & 42 & 24 \\
+64 & 2 & 3 & 61
+\end{array}
+\quad
+\begin{array}{cccc}
+53 & 11 & 10 & 56 \\
+32 & 34 & 35 & 29 \\
+36 & 30 & 31 & 33 \\
+9 & 55 & 54 & 12
+\end{array}
+\quad
+\begin{array}{cccc}
+60 & 6 & 7 & 57 \\
+17 & 47 & 46 & 20 \\
+45 & 19 & 18 & 48 \\
+8 & 58 & 59 & 5
+\end{array}
+\quad
+\begin{array}{cccc}
+13 & 51 & 50 & 16 \\
+40 & 26 & 27 & 37 \\
+28 & 38 & 39 & 25 \\
+49 & 15 & 14 & 52
+\end{array}
+\]
+\note{Sur la feuille, les quatre carrés de 4 sur 4 sont écrits l'un sous l'autre, séparés par des traits, chacun réuni par une accolade à un numéro dans la marge de droite : « I », « 2 », « 3 », « 4 ». Ils sont mis ici côte à côte, dans l'ordre 1 à 4. Dans le deuxième carré, un petit « 12 » est écrit au-dessus du « 12 » de la dernière ligne, et un signe ou une tache (« o2 » ?) suit le « 55 ». Chaque ligne des quatre carrés fait 130.}
+
+\page{11}\folio{4r}
+\note{En haut à droite, « 4 » à l'encre, de la main fine de la série ; à côté, « 4 » au crayon bleu et une croix bleue. Dans la marge de droite, au crayon, d'une main moderne, « V. O. 174 ». Le côté gauche de la page est taché sur toute la hauteur. Des parenthèses et un trait vertical du copiste dans la marge de gauche.}
+
+combien de façons differentes chasque cube doibt estre rangé ce qui me semble est vne des plus belles choses de l'arithmetique, vous en trouuerez vn exemple sur le cube de soyxante quatre.
+
+Il faut ranger les quatre quarrez qui font la solidité du cube en telle façon que le premier soit dessous, le second soit mis sur le 1\textsuperscript{er} en telle façon que 53 soit sur 4, \& 56 sur 1. Il faut ensuite mettre le 3\textsuperscript{me} sur le 2\textsuperscript{me} en telle façon que 60 soit sur 53, \& 57 sur 56, \& enfin il faut mettre le 4\textsuperscript{e} sur le 3\textsuperscript{me} en sorte que 13 soit sur 60 \& 16 sur 57. Cela estant fait vous aurez vn cube qui sera diuisé en douze quarrez lesquelz se trouueront tous disposez aux conditions requises. Il y aura en tout 72 lignes differentes chascune fera vne mesme somme scauoir 130.
+
+Depuis ma lettre escrite vn de mes vieux papiers m'est tombé en main, lequel contient vne obseruation sur le probleme xx\textsuperscript{me} du liure de Bachet imprimé a Lyon en 1624 \& qui porte pour tiltre problemes plaisans \& c\textsuperscript{ae} qui se font par nombres.
+\note{« xx\textsuperscript{me} » : le nombre est en fin de ligne, petit, sous un « me » en exposant ; lecture probable. « c\textsuperscript{ae} » : abréviation de « delectables » ou d'un mot voisin, non développée.}
+
+Voicy l'endroit il propose de ranger en quarré les nombres consecutifs en progression arithmetique, en sorte que tous les rangs tant de haut, de bas, que des costez, \& par le diametre facent vne mesme som\textsuperscript{e}, dequoy il baille vne regle generale pour les quarrez impairs, \& aduoüe n'en auoir peu trouuer aucune pour les pairs, mais auoir fait seulement plus\textsuperscript{rs} obseruations particulieres par le moyen desquelles il a rangé les pairs iusques a 144.
+\note{« Voicy l'endroit » : sans « où », tel qu'écrit. « peu » : le mot est barré ou taché d'un trait, « auoir peu trouuer » se lit dessous.}
+
+Or pour la regle des quarrez impairs, premierement elle n'est pas de son inuention, car elle est dans l'arithmetique de Cardan \& d'ailleurs elle ne resout la question que d'vne seule façon, \uncertain{qui se peut} estre en plusieurs.
+\note{« qui se peut » : trois mots serrés en fin de ligne ; on lit « quile » puis « peut » au début de la ligne suivante.}
+
+Je dis donc que ma methode range les quarrez pairs \& impairs a l'infini.
+
+2\textsuperscript{o} qu'elle les range en toutes les façons possibles, lesquelles augmentent comme les combinaisons a mesure que les quarrez sont plus grands.
+\note{Le bas de la page est blanc.}
+
+\page{12}
+\note{Verso, sans numéro ; une croix bleue dans la marge de gauche. Les nombres des carrés se lisent tous ; chaque ligne des carrés de 5 fait 65, chaque ligne des carrés de 6 fait 111, ce qui confirme les quelques chiffres tachés sans rien corriger.}
+
+3\textsuperscript{o} que la regle des pairement \struck{pairs} impairs n'est pas differente de celle des pairement pairs, mais bien la mesme, quoy que Bachet aye creu qu'elles deuoient estre differentes.
+
+Voicy vn exemple de ma methode.
+
+Il range le quarré de 5 \uncertain{\struck{d'vne}} seule façon, ne sachant autre chose \& voicy comme il le range.
+\note{« d'vne » est couvert d'un trait d'encre : rature ou tache.}
+
+\[
+\begin{array}{ccccc}
+11 & 24 & 7 & 20 & 3 \\
+4 & 12 & 25 & 8 & 16 \\
+17 & 5 & 13 & 21 & 9 \\
+10 & 18 & 1 & 14 & 22 \\
+23 & 6 & 19 & 2 & 15
+\end{array}
+\]
+
+En voicy trois autres que i'ay choisy parmy plusieurs que ma methode enseigne.
+\note{« En », « trois » et le début de « methode » sont repassés d'une encre plus noire ou tachés.}
+
+\[
+\begin{array}{ccccc}
+11 & 22 & 9 & 20 & 3 \\
+2 & 14 & 25 & 8 & 16 \\
+19 & 5 & 13 & 21 & 7 \\
+10 & 18 & 1 & 12 & 24 \\
+23 & 6 & 17 & 4 & 15
+\end{array}
+\qquad
+\begin{array}{ccccc}
+11 & 24 & 17 & 10 & 3 \\
+4 & 12 & 25 & 18 & 6 \\
+7 & 5 & 13 & 21 & 19 \\
+20 & 8 & 1 & 14 & 22 \\
+23 & 16 & 9 & 2 & 15
+\end{array}
+\qquad
+\begin{array}{ccccc}
+12 & 25 & 6 & 19 & 3 \\
+5 & 11 & 24 & 8 & 17 \\
+16 & 4 & 13 & 22 & 10 \\
+9 & 18 & 2 & 15 & 21 \\
+23 & 7 & 20 & 1 & 14
+\end{array}
+\]
+\note{Les trois carrés sont côte à côte, séparés par des traits verticaux.}
+
+Il range le 36, a tastons, d'vne seule façon, comme s'ensuit
+
+\[
+\begin{array}{cccccc}
+6 & 32 & 3 & 34 & 35 & 1 \\
+7 & 11 & 27 & 28 & 8 & 30 \\
+19 & 14 & 16 & 15 & 23 & 24 \\
+18 & 20 & 22 & 21 & 17 & 13 \\
+25 & 29 & 10 & 9 & 26 & 12 \\
+36 & 5 & 33 & 4 & 2 & 31
+\end{array}
+\]
+\note{Le carré est fermé à droite et en bas par un trait ; dans le cadre ainsi formé, à droite du carré, la phrase qui suit.}
+
+En voicy vn autre parmy plusieurs que ma methode fournit
+\note{« fournit » est barré ou taché d'un trait.}
+
+\[
+\begin{array}{cccccc}
+5 & 31 & 4 & 33 & 36 & 2 \\
+14 & 18 & 22 & 21 & 13 & 23 \\
+26 & 7 & 9 & 10 & 30 & 29 \\
+11 & 25 & 27 & 28 & 12 & 8 \\
+20 & 24 & 15 & 16 & 19 & 17 \\
+35 & 6 & 34 & 3 & 1 & 32
+\end{array}
+\]
+\note{Le bas de la page ne porte que la transparence du recto.}
+
+\page{13}\folio{5r}
+\note{En haut à droite, « 5 » à l'encre, de la main fine de la série ; à côté, « 5 » au crayon bleu et une croix bleue.}
+
+Mais parce qu'on pourroit croire que la regle n'a qu'vn seul exemple, lors que les diametraux demeurent, voicy qui fait voir le contraire, c'est vn exemple de ma methode du 64 different de celuy de Bachet, \& qui garde neantmoings les diametraux
+
+\[
+\begin{array}{cccccccc}
+1 & 7 & 6 & 60 & 61 & 59 & 58 & 8 \\
+16 & 10 & 51 & 52 & 53 & 54 & 15 & 9 \\
+17 & 47 & 19 & 45 & 44 & 22 & 18 & 48 \\
+40 & 34 & 38 & 28 & 29 & 27 & 31 & 33 \\
+32 & 26 & 30 & 36 & 37 & 35 & 39 & 25 \\
+41 & 23 & 43 & 21 & 20 & 46 & 42 & 24 \\
+56 & 50 & 11 & 13 & 12 & 14 & 55 & 49 \\
+57 & 63 & 62 & 5 & 4 & 3 & 2 & 64
+\end{array}
+\]
+\note{À gauche du carré, une colonne de chiffres pâles et brouillés (« …8 », « …6 », « …4 »…) et, à droite, des chiffres isolés : c'est la transparence ou le décalque d'un autre carré, non de celui-ci. La première colonne du carré est elle-même tachée (« 1 », « 16 », « 17 », « 40 », « 32 », « 41 », « 56 », « 57 » se lisent sous les taches) ; chaque ligne fait 260, ce qui confirme les lectures. Le « 19 » de la troisième ligne a une boucle qui le fait ressembler à « 49 » ; la somme exige 19.}
+
+\section*{Autre lettre. Au R. P. M.}
+\note{Un trait horizontal sépare ce titre de ce qui précède. À droite, au crayon bleu, « imprimé », puis à l'encre noire « voyez op. var. p. 176 », souligné au crayon bleu : notes d'une main moderne.}
+
+Asseurez M\textsuperscript{r} F. qu'il y a plus de dix ans que i'ay vne methode generale pour ranger tous les quarrez pairs a l'infiny mais ie n'auois pas songé a determiner exactement en combien de façons ces quarrez pouuoient estre ordonnez, \& i'aduoüe que ie n'auois pas veu toutes les manieres qui y conduisent, puisque ie doubtois mesmes que le quarré peust demeurer magique en leuant vne seule enceinte, mais ayant trouué vne regle pour les ordonner en plus\textsuperscript{rs} façons, ie creus qu'elle les contenoit toutes, ce qui me semble excusable, puisque ie vous enuoyay ma lettre aussytost apres ma 1\textsuperscript{re} meditation sur ce subiect. Depuis que i'ay receu la derniere de M\textsuperscript{r} F. i'ay aussytost descouuert que la question du quarré 12 estoit de ma \uncertain{sorte}, \& parce que l'operation seroit trop longue qui consiste a ranger le quarré de 12 en telle sorte qu'en leuant trois enceintes il reste magique, \& du restant encores deux, \& qu'il demeure magique, \& puis vne seule du reste a la mesme condition, ie me contenteray pour ce coup de vous enuoyer le quarré qui reste apres les trois premieres \& les trois secondes enceintes ostees.
+\note{« F. » : ici la lettre est nette, deux fois. « dix » : lu sans hésitation. « sorte » : le mot est clair dans son dessin, le sens attendrait plutôt « portée » ; lecture laissée avec doute. Le compte des enceintes (« les trois premieres \& les trois secondes ») est transcrit tel qu'écrit. Le bas de la page ne porte que la transparence du verso.}
+
+\page{15}\folio{6r}
+\note{En haut à droite, « 6 » à l'encre, de la main fine de la série ; à côté, « 6 » au crayon bleu et une croix bleue. La lettre de la vue 13 continue ici : le carré de 12 sur 12 est celui que la vue 13 annonce (« le quarré qui reste apres les trois premieres \& les trois secondes enceintes ostees »). La vue 14, entre les deux, est le verso blanc du feuillet 5.}
+
+\[
+\begin{array}{cccccccccccc}
+127 & 126 & 125 & 161 & 362 & 363 & 364 & 365 & 366 & 118 & 117 & 116 \\
+347 & 148 & 338 & 339 & 145 & 143 & 342 & 142 & 344 & 345 & 139 & 138 \\
+325 & 161 & 169 & 168 & 318 & 319 & 320 & 321 & 163 & 162 & 324 & 160 \\
+292 & 293 & 191 & 190 & 299 & 298 & 297 & 186 & 185 & 184 & 302 & 193 \\
+270 & 280 & 272 & 273 & 211 & 210 & 209 & 208 & 278 & 279 & 205 & 215 \\
+248 & 227 & 250 & 251 & 230 & 232 & 231 & 233 & 256 & 257 & 258 & 237 \\
+226 & 249 & 228 & 229 & 252 & 254 & 253 & 255 & 234 & 235 & 236 & 259 \\
+204 & 214 & 206 & 207 & 277 & 276 & 275 & 274 & 212 & 213 & 271 & 281 \\
+182 & 192 & 301 & 300 & 189 & 188 & 187 & 296 & 295 & 294 & 183 & 303 \\
+171 & 315 & 323 & 322 & 164 & 165 & 166 & 167 & 317 & 316 & 170 & 314 \\
+149 & 346 & 147 & 146 & 340 & 341 & 144 & 343 & 141 & 140 & 337 & 336 \\
+369 & 359 & 360 & 124 & 123 & 122 & 121 & 120 & 109 & 367 & 368 & 358
+\end{array}
+\]
+\note{Les lignes du carré montent légèrement vers la droite et des taches couvrent le milieu ; l'appariement des nombres en lignes a été contrôlé par les sommes. Onze lignes font 2910 ; trois chiffres tachés ont été lus avec l'aide de ce contrôle : « 211 » (ligne 5, le chiffre du milieu sous une tache), « 251 » (ligne 6), et « 323 » (ligne 10), dont la case porte un nombre surchargé et souligné, et que le copiste a récrit « 323 » dans la marge de gauche. Deux lectures restent en écart avec le contrôle, et sont laissées telles que la page les donne : à la ligne 1, le quatrième nombre est « 161 » (la ligne fait alors 2710 ; 361 ferait 2910, et 161 figure déjà à la ligne 3) ; à la ligne 12, le neuvième se lit « 109 » (119 ferait 2910 ; le second chiffre, un 0 ou un 1 bouclé, a trois pixels de large à cette résolution).}
+
+duquel si vous leuez vne seule enceinte le reste demeure magique. Pource que le temps me manque ie ne vous puis enuoyer les 5 enceintes qui manquent pour parfaire le quarré de 22.
+\note{Un trait horizontal sépare le carré du texte.}
+
+Pour ce qui est des cubes ie n'en scay pas plus que M\textsuperscript{r} F. mais pourtant ie puis les ranger tous a la charge que les diagonales seules des quarrez que nous pouuons supposer paralleles a l'horison seront esgales aux costez des quarrez, ce qui n'est pas peu en attendant plus de meditation.
+
+Pour les quarrez qui ont des cellules vuides i'y trauailleray au plustost.
+
+Ce que i'estime le plus c'est l'abregé pour l'inuention des nombres parfaits, a quoy ie suis resolu de m'attacher si M\textsuperscript{r} F. ne me fait part de sa methode.
+
+Voicy 3 propositions que i'ay trouuees sur lesquelles i'espere \uncertain{fonder} vn grand bastiment.
+\note{« fonder » : en fin de ligne on ne voit que « fo » suivi d'un trait ; le mot n'est pas achevé sur la page.}
+
+Les nombres moindres de l'vnité que ceux qui procedent de la progression double comme
+
+\[
+\begin{array}{ccccccccccccc}
+1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 \\
+1 & 3 & 7 & 15 & 31 & 63 & 127 & 255 & 511 & 1423 & 2047 & 4095 & 8191
+\end{array}
+\]
+\note{La seconde ligne finit par « \&c ». Sous « 6 », le copiste a écrit « 64 », l'a barré et a mis « 63 » au-dessous. Le « 255 » porte un 5 final repassé sur un autre chiffre (un 6 ?). Le dixième nombre est transcrit « 1423 » parce que le deuxième chiffre est fermé comme un 4, le « 23 » qui suit étant plus petit et remonté ; la suite attend 1023, et un 0 mal fermé ne s'exclut pas à cette résolution (le chiffre fait quatre pixels de haut). Lecture douteuse, non corrigée.}
+
+soyent appellez les radicaux des nombres parfaits, pource que toutes les fois qu'ilz sont premiers, ilz les produisent. Mettez au dessus de ces nombres autant en progression naturelle 1. 2. 3. 4. 5. \&c. qui soyent apellez leurs exposants.
+\note{« premiers » : écrit « p\textsuperscript{rs} ». Le bas de la page est blanc.}
+
+\page{16}
+\note{Verso, sans numéro ; une croix bleue en haut à gauche et une autre en face du second titre.}
+
+Cela supposé ie dis
+
+1\textsuperscript{o} que lors que l'exposant d'vn nombre radical est composé son radical est aussy composé, comme parce que 6, exposant de 63, est composé, ie dis que 63, est aussy composé.
+
+2\textsuperscript{o} lors que l'exposant est nombre p\textsuperscript{er}, ie dis que son radical moins l'vnité est mesuré par le double de l'exposant, comme parce que 7, exposant de 127 est nombre p\textsuperscript{er}, ie dis que 126 est multiple de 14.
+\note{« p\textsuperscript{er} » : abréviation de « premier », non développée.}
+
+3\textsuperscript{o} lors que l'exposant est nombre p\textsuperscript{er}, ie dis que son radical ne peut estre mesuré par aucun nombre p\textsuperscript{er} que par ceux qui sont plus grands de l'vnité qu'vn multiple du double de l'exposant, comme parce que 11, exposant de 2047, est nombre p\textsuperscript{er}, ie dis qu'il ne peut estre mesuré que par vn nombre plus grand de l'vnité que 22, comme 23, ou bien par vn nombre plus grand de l'vnité qu'vn multiple de 22, en effect \struck{2} 2047, n'est mesuré que par 23, ou par 89 duquel si vous ostez l'vnité reste 88, multiple de 22.
+\note{Dans la marge de droite, en face de « 3\textsuperscript{o} », un petit « 23 » ou « 25 » d'une autre encre. En fin de ligne, avant « 2047 », un chiffre barré ou taché.}
+
+Je puis appeller ces 3 propositions que i'ay demonstrees le fondement des nombres parfaits.
+
+\section*{Autre lettre. Au mesme.}
+\note{Un trait horizontal sépare ce titre de ce qui précède. Dans la marge de gauche, au crayon gris, d'une main moderne et entre crochets : « [Mai ? 1640] ». Dans la marge de droite, au crayon bleu, le même mot pâle qu'aux vues 6 et 7 (« Imed » ?).}
+
+Je trouue plus\textsuperscript{rs} abregez pour trouuer les nombres parfaits \& ie dis par auance qu'il n'y en a aucun de 20, ny de 21 caracteres, ce qui destruit l'opinion de ceux qui auoient creu qu'il y en auoit vn dans l'enceinte de chasque dizaine, comme 1 depuis vn iusques a dix, vn autre depuis 10 iusques a 100, vn autre depuis 100 iusques a 1000 \& c\textsuperscript{ae}. \struck{Car il n'est} ce qui n'est pas vray, car il paroist par cest exemple Car \struck{depuis} depuis 10,000,000,000,000,000,000, iusques a la dizaine suyuante il n'y en a pas vn, ny depuis la suyuante a la prochaine non plus.
+\note{« Car il n'est » est barré d'un trait ; après le second « Car », « depuis » est barré et récrit. Le nombre est écrit « 10,000,000,000,000,000,000, » avec ses virgules.}
+
+Je passe a ma proposition de ranger les quarrez. Vous pouuez vous asseurer que i'en possede absolument la methode, aussy bien que celle des cubes, \& pour vous monstrer iusques ou va la cognoissance que i'en ay, le quarré de huit qui
+\note{La phrase continue à la vue 17. « iusques ou va » est sous une tache. Une longue parenthèse du copiste dans la marge de gauche.}
+
+\page{17}\folio{7r}
+\note{En haut à droite, « 7 » à l'encre, de la main fine de la série ; à côté, « 7 » au crayon bleu et une croix bleue. Un trait vertical du copiste dans la marge de gauche, le long du premier alinéa. Le bord gauche est taché sur toute la hauteur ; les premières lettres de plusieurs lignes se lisent sous les taches.}
+
+est 64, se peut disposer en autant de façons differentes \& non plus qu'il y a d'vnitez en ce nombre
+
+1004,144,995,344.
+
+ce qui sans doubte vous effrayera puisque Bachet \& les autres que i'ay veus n'en donnent qu'vne seule. Je rangeray de mesme tous les quarrez \& cubes a l'infiny, \& determineray en combien de façons \& non plus, auec la demonstration.
+\note{« Bachet » : le B est repassé à l'encre noire. Le nombre est écrit avec ses virgules ; le premier groupe, « 1004 », a quatre chiffres.}
+
+Pour scauoir si M\textsuperscript{r} F. ne procede point par tables proposez luy
+
+De trouuer vn triangle rectangle duquel l'aire soit vn nombre quarré
+
+Trouuer deux quarrez desquelz la somme soit quarré de quarré
+
+Trouuer 4 quarrez en proportion arithmetique continue
+
+Trouuer deux cubes desquelz la somme soit cube
+
+S'il vous respond que iusques a vn certain nombre de chiffres il a esprouué que ces questions \struck{se tro} ne trouuent point de solution, asseurez vous qu'il procede par tables.
+
+\section*{Extraict d'autre lettre du 18 octobre 1640. A M\textsuperscript{r} F.}
+\note{Un trait horizontal sépare ce titre de ce qui précède. À droite, une croix bleue, un trait d'encre, et d'une main moderne « voyez op. va. p. 162 ».}
+
+Je vous auois enuoyé par auance pour le subiect des progressions les propositions qui seruent a determiner les \uncertain{parties} des puissances $-1$, \& par ma seconde lettre ie vous auois fait comprendre que i'auois consideré toutes les propositions qui seruent aux puissances $+1$, m'estant contenté de vous en donner des exemples dont l'vn estoit demonstré, n'ayant encor la demonstration de l'autre duquel neantmoins ie suis asseuré.
+\note{« parties » : le mot est abrégé (« p » suivi de lettres serrées et d'un exposant) ; lecture probable. Les « −1 » et « +1 » commencent la ligne suivante, contre la marge tachée.}
+
+Apres cela ie vous diray le fondement sur lequel i'appuye les progressions geometriques, qui est tel.
+
+Tout nombre p\textsuperscript{er} mesure infailliblement vne des puissances $-1$, de quelque progression que ce soit \& l'exposant de lad. puissance est soubsmultiple du nombre p\textsuperscript{er} donné $-1$, \& apres qu'on a trouué la p\textsuperscript{re} puissance qui satisfait a la question, toutes celles dont les exposants sont multiples de l'exposant de la p\textsuperscript{re}, satisfont tout de mesme a la question.
+
+Exemple soit la progression donnee
+
+\[
+\begin{array}{cccccc}
+1 & 2 & 3 & 4 & 5 & 6 \\
+3 & 9 & 27 & 81 & 243 & 729
+\end{array}
+\]
+\note{La seconde ligne finit par « \&c ».}
+
+Auec leurs exposants au dessus.
+\note{La lettre continue à la vue 18. Le bas de la page est blanc.}
+
+\page{18}
+\note{Verso, sans numéro ; une croix bleue en haut à gauche. Dans la marge de gauche, au crayon, d'une main moderne : « Varia Op. » et « p. 163 ». Dans la marge de droite, plus bas, un petit « 17 » pâle. Une parenthèse du copiste dans la marge de gauche.}
+
+\[
+\begin{array}{cccccc}
+1 & 2 & 3 & 4 & 5 & 6 \\
+3 & 9 & 27 & 81 & 243 & 729
+\end{array}
+\]
+\note{La seconde ligne finit par « \&c ». La table répète, en tête de page, celle du bas de la vue 17.}
+
+Prenez par exemple le nombre premier 13. il mesure la 3\textsuperscript{me} puissance $-1$, de laquelle 3, exposant est soubsmultiple de 12, qui est moindre de l'vnité que le nombre 13. \& parce que l'exposant de 729 qui est 6. est multiple du p\textsuperscript{er} exposant qui est 3. il s'ensuit que 13, mesure aussy lad. puissance $729 - 1$.
+
+Et ceste proposition est generalement vraye en toutes progressions \& en tous nombres premiers, dequoy ie vous enuoyerois la demonstration si ie n'apprehendois d'estre long.
+
+Mais il n'est pas vray que tout nombre p\textsuperscript{er} mesure vne puissance $+1$, en toute sorte de progressions, car si la p\textsuperscript{re} puissance $-1$ qui est mesurée par led. nombre p\textsuperscript{er} a pour exposant vn nombre impair, en ce cas il n'y a aucune puissance $+1$, dans toute la progression qui soit mesurée par led. nombre p\textsuperscript{er}.
+
+Exemple parce qu'en la progression double 23, mesure la puissance \struck{qui a pour} $-1$, qui a pour exposant 11 ; led. nombre 23, ne mesurera aucune puissance $+1$, de lad. progression a l'infiny.
+
+Que si la p\textsuperscript{re} puissance $-1$, qui est mesurée par le nombre p\textsuperscript{er} donné a pour exposant vn nombre pair en ce cas la puissance \struck{qui} $+1$, qui a pour exposant la moitié dud. p\textsuperscript{er} exposant sera mesurée par le nombre p\textsuperscript{er} donné.
+
+Toute la difficulté consiste a trouuer les nombres p\textsuperscript{rs} qui ne mesurent aucune puissance $+1$, en vne progression donnée, car cela sert par exemple a trouuer quels des nombres p\textsuperscript{rs} mesurent les radicaux des nombres parfaits, \& a mille autres choses, comme par exemple d'ou vient que la 37\textsuperscript{e} puissance $-1$, en la progression double est mesurée par 223. En vn mot il faut determiner quels nombres p\textsuperscript{rs} sont ceux qui mesurent leur p\textsuperscript{re} puissance $-1$, en telle sorte que l'exposant de lad. puissance soit vn nombre impair. ce que i'estime fort mal aisé, en attendant vn plus grand esclaircissem\textsuperscript{t} de vostre part.
+\note{« 223 » : le premier chiffre ressemble à un « v » ; lu 2. Le bord droit est taché sur la moitié inférieure de la page ; les fins de ligne se lisent sous la tache.}
+
+Et qu'il vous plaise d'estendre cest endroit de vostre lettre, ou vous dites qu'auez trouué que le diuiseur doibt estre multiple $-1$ de l'exposant, il y a aussy des regles pour trouuer la quantité desd. multiples $+1$, de l'exposant doibt estre le diuiseur
+\note{La phrase est transcrite telle qu'écrite, sans ponctuation finale ; elle reprend peut-être à la vue 19.}
+
+\page{19}\folio{8r}
+\note{En haut à droite, une croix bleue, « 8 » à l'encre, de la main fine de la série, et « 8 » au crayon bleu. Dans la marge de gauche, plus bas, « 171 » au crayon, d'une main moderne. Le bord gauche est taché sur toute la hauteur ; les premières lettres des lignes se lisent sous les taches, sauf mention.}
+
+Voicy vne menue proposition que i'estime beaucoup, bien qu'elle ne descouure pas tout ce que ie cherche.
+
+En la progression double si d'vn nombre quarré generalement parlant, vous ostez 2, ou 8, ou 32 \&c. les nombres premiers moindres de l'vnité qu'vn multiple du quaternaire qui mesureront le reste feront l'effect requis.
+
+Comme de 25 qui est vn quarré, ostez 2, le reste 23 mesurera la 11\textsuperscript{me} puissance $-1$
+
+ostez 2, de 49, le reste 47, mesurera la \uncertain{30}\textsuperscript{e} puissance $-1$
+
+ostez 2 de 225, le reste 223. mesurera la 37\textsuperscript{e} puissance $-1$ \&c.
+\note{« 30 » : les deux chiffres se lisent « 3o », serrés, avec un « e » en exposant ; l'énoncé de la vue 18 (l'exposant de la première puissance divise le nombre premier moins un) ferait attendre 23 ; rien n'est corrigé, et le premier chiffre, de trois ou quatre pixels, peut être un 2 mal formé. « 225 » est sous une tache.}
+
+En la progression triple si d'vn nombre quarré (comme dessus) vous ostez, 3, ou 27, ou 243 \&c. les nombres p\textsuperscript{rs} moindres de l'vnité qu'vn multiple du quaternaire qui mesureront le reste feront l'effect requis.
+\note{Après « p\textsuperscript{rs} », un « moindres » barré ou repassé ; le mot est récrit au début de la ligne suivante.}
+
+Comme ostez 3 de 25 le reste 22, est mesuré par 11, qui est p\textsuperscript{er} \& moindre de l'vnité qu'vn multiple du quaternaire, aussy 11, mesurera la 5\textsuperscript{me} puissance $-1$.
+
+Ostez 3 de 121, le reste 118. mesuré par 59 moindre de l'vnité qu'vn multiple du quaternaire. aussy 59 mesure la 29\textsuperscript{me} puissance $-1$.
+
+En la progression quadruple il faut oster 4 ou 64 ou 1024 \& c\textsuperscript{ae} a l'infiny, en toutes progressions en procedant de la mesme façon.
+
+J'adiousteray encores ceste petite proposition
+
+Si d'vn quarré vous ostez 2, le reste ne peut estre diuisé par vn nombre p\textsuperscript{er} qui surpasse vn quarré de 2.
+
+Comme prenez pour quarré 100000, duquel ostez 2, reste 99998. Je dis que le reste ne peut estre diuisé ny par 11, ny par 83, ny par 127 \& c\textsuperscript{ae}. vous pouuez trouuer la mesme regle aux quarrez impairs, \& si ie voulois ie vous la rendrois belle \& generale, mais ie me contente de vous l'auoir indiquee.
+\note{« 100000 » est écrit avec cinq zéros ; « 127 » est souligné. Le bas de la page ne porte que la transparence du verso.}
+
+\page{20}
+\note{Verso, sans numéro ; une croix bleue en haut à gauche. Le bord droit est taché sur la moitié supérieure ; les fins de ligne se lisent sous la tache.}
+
+Auant que finir voicy vne autre proposition
+
+Si vn nombre est mesuré par vn autre, \& que le nombre diuisé soit encor mesuré par vn autre nombre moindre que le p\textsuperscript{er} diuiseur, en ce cas, si vous ostez du quotient de la 2\textsuperscript{me} diuision multiplié par la difference des deux diuiseurs le reste de la 2\textsuperscript{e} diuision ce qui restera sera diuisé par le p\textsuperscript{er} diuiseur.
+\marginal{diuisé}
+\note{« mesuré » est souligné, non barré ; « diuisé » est écrit en marge, de la main du copiste, en face de la ligne, comme correction du mot souligné.}
+
+Exemple, 121, est mesuré par 11
+
+diuisez encores 121, par 7, le quotient sera 17, \& le reste de lad. diuision 2.
+
+multipliez le quotient 17 par 4, difference du p\textsuperscript{er} \& second diuiseur \& du produit 68, ostez en 2, reste 66. qui sera aussy mesuré par \struck{11} premier diuiseur
+\marginal{par 11}
+\note{Dans le texte, « 11 » est barré après « par » ; « par 11 » est récrit en marge.}
+
+Que si le second diuiseur est plus grand que le p\textsuperscript{er} en ce cas si vous adioustez au quotient de la 2\textsuperscript{e} diuision multiplié par la difference des deux diuiseurs le reste de la seconde diuision ce qui restera sera mesuré par le p\textsuperscript{er} diuiseur
+
+Exemple 117, est mesuré par 3.
+
+diuisez encores 117, par 4 le quotient sera 29, le reste de lad. diuision 1, adioustez au quotient 29 multiplié par la difference des diuiseurs, qui ne change icy rien, parce que c'est l'vnité, le reste de lad. diuision qui est 1, la somme 30, sera aussy mesuré par 3, premier diuiseur
+\note{Un trait horizontal suit, sur toute la largeur.}
+
+\section*{Extraict d'autre lettre}
+\note{Dans la marge de gauche, au crayon gris, d'une main moderne : « à Roberval [Avril 1640] ». À droite, un mot au crayon bleu barré d'un trait d'encre, et « op. v\textsuperscript{r} p. 161 » d'une main moderne. Le titre lui-même ne nomme pas de destinataire.}
+
+Voicy ce que i'ay descouuert sur le subiect de la proposition 12 du 5\textsuperscript{e} liure de Diophante, en quoy i'ay supplée ce que Bachet aduoüe n'auoir pas sceu, \& restably en mesme temps la corruption du texte de Diophante, ce qui seroit trop long a vous deduire, il suffit que ie vous donne ma proposition \& que ie vous face plustost souuenir que i'ay autrefois demonstré qu'vn nombre moindre de l'vnité qu'vn multiple du quaternaire n'est ny quarré, ny composé de deux quarrez ny en entiers ny en fractions, i'en demeuray pour lors la. bien qu'il y aye des nombres plus grands de l'vnité qu'vn multiple du quaternaire, qui pourtant ne sont quarrez, ny composez de deux quarrez, comme 21, 33, 77 \& c\textsuperscript{ae} ce qui a
+\note{« Diophante » est écrit avec une minuscule (« diophante »). La phrase continue à la vue 21, hors de ce lot.}
+
+\end{document}
