@@ -2,7 +2,7 @@
 % BnF Français 24256 et Français 12358.
 % Compile avec pdfLaTeX ou avec tectonic (sans fontspec : sous XeTeX, le
 % noyau LaTeX charge par défaut l'encodage TU et Latin Modern).
-% Brouillon du 13 décembre 2026 : la proposition II reste à collationner.
+% Brouillon du 13 décembre 2026 : collation faite ; ff. 1r-3v lus d'ensemble.
 \documentclass[11pt,a4paper]{article}
 \usepackage{iftex}
 \ifPDFTeX
@@ -26,7 +26,7 @@
 \theoremstyle{remark}
 \newtheorem*{remarque}{Remarque}
 
-\newcommand{\averif}{\textbf{[référence à vérifier]}}
+\newcommand{\averif}{\textbf{[à vérifier]}}
 \newcommand{\encours}[1]{\par\medskip\noindent\fbox{\parbox{0.95\textwidth}{\textbf{[collation en cours : #1]}}}\par\medskip}
 
 \title{Les 40\,320 chants de l'octave :\\
@@ -54,13 +54,14 @@ aujourd'hui le code de Lehmer, son inverse, qui revient à écrire un nombre
 dans le système factoriel, le dénombrement des chants où deux notes données
 sont voisines, et le passage d'une permutation à la suivante. Il présente
 ensuite la collation de Fr 24256 avec les vues 81 à 96 de Fr 12358, faite
-le 13~décembre 2026 pour les propositions~I et~III à~VIII : le texte est le
-même phrase à phrase, et quatre fautes de calcul communes (le quotient de
-$64!$ par $40\,320^8$, 1207481 pour 1203481, «~la quinte 30240~», 70160 pour
+le 13~décembre 2026 (propositions~I et~II lues d'ensemble) : le texte est le
+même phrase à phrase, et cinq fautes de calcul communes (le quotient de
+$64!$ par $40\,320^8$, 1660 pour 1680, 1207481 pour 1203481, «~la quinte 30240~», 70160 pour
 83160) rattachent la copie à Fr 24256, directement ou par un modèle commun
 fautif. Dans cinq ratures sur six, la copie suit le texte corrigé de
-Fr 24256 ; elle intègre aussi un ajout interlinéaire. La proposition~II
-reste à collationner.
+Fr 24256 ; elle intègre aussi un ajout interlinéaire. Aux deux endroits où
+Fr 24256 donne une table (les 40\,320 chants, les combinaisons jusqu'à~64),
+la copie met à la place une note de renvoi.
 \end{abstract}
 
 \section{Introduction}\label{sec:intro}
@@ -70,7 +71,7 @@ de ses \emph{Harmonicorum libri} (1636) au dénombrement des chants : combien
 de mélodies distinctes peut-on former avec un nombre donné de notes, et
 comment trouver la place d'une mélodie donnée dans la liste de toutes les
 autres \cite{harmonie,harmonicorum}. Les tables qui accompagnent ces livres
-donnent les factorielles jusqu'à $64!$ et les arrangements de 22 notes ; La
+donnent les factorielles jusqu'à $64!$ et les arrangements de 22 notes ; la
 \emph{Vérité des sciences} (1625) contenait déjà une table de combinaisons
 \cite{verite}. Dans les \emph{Harmonicorum libri}, au livre~VII,
 proposition~6, p.~123, Mersenne écrit qu'il a rassemblé les permutations des
@@ -78,27 +79,27 @@ huit notes de l'octave en 168 feuilles de papier
 («~quam 168 papyri foliis complexus sum~») \cite{harmonicorum}.
 
 Ce recueil existe. Coumet, dans l'appendice «~Le manuscrit des chants de
-8~notes~» de son article de 1972 \cite[p.~32--35]{coumet1972}, identifie le
+8~notes~» de son article de 1972 \cite[p.~32--37]{coumet1972}, identifie le
 «~livre des varietez de l'Octave~» annoncé dans l'\emph{Harmonie universelle}
 avec le manuscrit Français 24256 de la Bibliothèque nationale, provenant des
-Minimes (ancien Minimes~19). Il donne les titres de ses huit propositions et,
-d'après le relevé utilisé ici, les feuillets suivants : la table des chants occupe les ff.~3v--339v ; la
-proposition~3 les ff.~340r--341r, la proposition~4 les ff.~341v--343r, la
-proposition~5 le f.~344, la proposition~6 les ff.~345r--346v, la
-proposition~7 les ff.~347v--348v, et la table des combinaisons jusqu'à~64 les
-ff.~348r--349r (ces deux derniers intervalles se chevauchent tels qu'ils sont
-relevés ici ; \averif). Coumet imprime des extraits des
+Minimes (ancien Minimes~19). Il donne les titres de ses huit propositions et leurs feuillets
+\cite[p.~33]{coumet1972} : proposition~1, ff.~1r--2v ; proposition~2,
+avec les 40\,320 chants, ff.~3v--339v ; proposition~3, ff.~340r--341r ;
+proposition~4, ff.~341v--343r ; proposition~5, ff.~344r--344v ;
+proposition~6, ff.~345r--346v ; proposition~7, ff.~347v--348v ;
+proposition~8, la table des combinaisons jusqu'à~64, ff.~348r--349r (les
+deux derniers intervalles se chevauchent chez Coumet). Coumet imprime des extraits des
 propositions~3, 4, 6 et~7 et analyse l'exemple du chant qui est
-«~le 13706~» des 40\,320 (§~E). Il date le manuscrit d'avant les livres de
-1636, parce que la proposition~8 ne renvoie qu'au troisième livre de la
-\emph{Vérité des sciences}. De Waard, au tome~V de la \emph{Correspondance},
+«~le 13706~» des 40\,320 (§~E). Il estime que Mersenne l'a composé avant les textes sur les combinaisons
+de l'\emph{Harmonie universelle} et des \emph{Harmonicorum libri}, parce
+qu'à la fin, avec la table des factorielles jusqu'à $64!$, il ne cite que
+la \emph{Vérité des sciences} \cite[p.~32]{coumet1972}. De Waard, au tome~V de la \emph{Correspondance},
 identifie de son côté le «~gros volume manuscrit~» dont parle Mersenne avec
 Fr 24256, «~manuscrit de 353 pages, provenant des Minimes~»
 \cite[p.~138--139]{dewaard}. La notice de la BnF compte 353 feuillets, avec
 des chansons ajoutées aux ff.~351--353 \cite{notice24256}.
-La collation faite pour cet article place les propositions~I et~II au
-début du volume (f.~1r) et la proposition~7 au f.~347r
-(section~\ref{sec:temoins}).
+Sur la numérisation, la proposition~2 commence au f.~3r et la
+proposition~7 au f.~347r (section~\ref{sec:temoins}).
 
 Le volume Français 12358, intitulé «~Propositions extraites du livre des
 chants du Père Mersenne~», est un recueil de copies d'extraits de Mersenne,
@@ -110,11 +111,11 @@ recherches en texte intégral faites pour cet article n'ont trouvé aucune
 mention de la cote, ni de l'ancienne cote «~Supplément français 3819~»,
 dans les sources consultées (section~\ref{sec:reste}).
 
-Cet article a trois objets : décrire les deux témoins (section~\ref{sec:temoins}),
-résumer les huit propositions en notation moderne (section~\ref{sec:props}),
-et présenter la collation des deux textes, presque achevée, avec ce qu'elle
-permet de dire de leur filiation (sections~\ref{sec:collation}
-et~\ref{sec:filiation}).
+On décrit ci-dessous les deux témoins (section~\ref{sec:temoins}) et
+l'on résume les propositions en notation moderne (section~\ref{sec:props})
+avant d'en venir à ce qui motive l'article : la collation, faite le
+13~décembre 2026, et ce qu'elle apprend de la filiation des deux textes
+(sections~\ref{sec:collation} et~\ref{sec:filiation}).
 
 \section{Les deux témoins}\label{sec:temoins}
 
@@ -134,14 +135,12 @@ avant la table, qui occupe selon Coumet les ff.~3v--339v. Les
 propositions~3 à~8 suivent la table : la troisième commence au f.~340r, la
 cinquième au f.~344r, la septième au f.~347r et la huitième au f.~348v,
 où elle est suivie de la table des combinaisons de 1 à 64. Ces emplacements
-s'accordent avec les feuillets relevés dans l'appendice de Coumet pour les
-propositions~3 à~6 (section~\ref{sec:intro}), mais non pour la
-proposition~7 (f.~347v chez Coumet, f.~347r sur la numérisation) ni pour
-la table des combinaisons (ff.~348r--349r chez Coumet, après la
-proposition~8 du f.~348v sur la numérisation). Le relevé utilisé ici ne
-donne pas de feuillets pour les propositions~1 et~2. Ces différences sont
-notées comme des corrections de localisation, à confronter avec le texte
-même de Coumet \averif. Les ff.~351--352 portent des airs
+s'accordent avec ceux de Coumet pour les propositions~1 et~3 à~6
+(section~\ref{sec:intro}). Ils en diffèrent pour la proposition~2, dont le
+titre et l'énoncé sont au f.~3r (Coumet : ff.~3v--339v, qui sont la table),
+pour la proposition~7 (f.~347r, Coumet : f.~347v) et pour la
+proposition~8 (titre au f.~348v, suivi de la table ; Coumet :
+ff.~348r--349r). Les ff.~351--352 portent des airs
 notés avec paroles, sans rapport avec les propositions.
 
 Le texte est écrit, aux feuillets vus, d'une écriture cursive avec des
@@ -381,14 +380,17 @@ Fr 24256, ni d'après les extraits imprimés par Coumet : les divergences sont
 données comme des variantes, et un mot lisible dans Fr 24256 mais douteux
 dans Fr 12358 reste douteux dans la transcription de Fr 12358.
 
-Ont été collationnés : le f.~1r (proposition~I, lecture d'ensemble), les
+Ont été collationnés : les ff.~1r à~3v (propositions~I et~II, lecture
+d'ensemble sur la vue entière ou agrandie ; le f.~2v est blanc), les
 ff.~340r à~348v (propositions~III à~VIII), et les ff.~351--352 pour s'assurer
-que les propositions~I et~II n'y sont pas. Le texte de la proposition~II
-(ff.~1v--3r) n'a pas encore été lu.
+que les propositions n'y sont pas. Le f.~3r porte la «~Seconde
+proposition~», avec le même énoncé et les deux portées à douze cases de
+clefs de Fr 12358 (vue~83) ; le f.~3v la suite du texte, puis le titre
+«~Chants de huit Notes~» qui ouvre la table.
 
 \subsection{Résultats}
 
-Le texte est le même, phrase à phrase. Les différences ordinaires sont de
+Aux ff.~340r--348v, lus en détail, le texte est le même, phrase à phrase ; aux ff.~1r--3v, lus d'ensemble, rien ne s'en écarte. Les différences ordinaires sont de
 graphie (Troizieme / Troisiesme, Quatrieme / Quatriesme, Septieme /
 Septiesme, Proposition huictiesme / Proposition huitiesme, sçauoir /
 scauoir) et d'écriture des nombres : Fr 24256 écrit le plus souvent les
@@ -406,7 +408,7 @@ Fr 24256. Le tableau~\ref{tab:variantes} relève les autres lieux.
 
 {\small
 \begin{longtable}{@{}p{0.31\textwidth}p{0.31\textwidth}p{0.31\textwidth}@{}}
-\caption{Variantes et leçons communes, Fr 24256 ff.~1r et~340r--348v et
+\caption{Variantes et leçons communes, Fr 24256 ff.~1r--3v et~340r--348v et
 Fr 12358 vues~81--96. Les crochets dans la colonne Fr 24256 notent les mots
 barrés. Un astérisque signale une lecture de Fr 24256 faite par le modèle
 de langue sur vue agrandie, à confirmer.}\label{tab:variantes}\\
@@ -424,6 +426,20 @@ Fr 24256 (f., vue) & Fr 12358 (vue) & Nature \\
 81 même nombre &
 faute commune (le quotient de $64!$ par $40\,320^8$ commence par 18165) ;
 lecture d'ensemble de chiffres serrés \\
+1v (12) table «~Chants de 8 notes differentes, ou semblables~» :
+«~1660~» pour 4 semblables* &
+81 même table, «~1660~» &
+faute commune (doit valoir $8!/4! = 1680$) ; le reste de la table
+concorde \\
+2r (13) «~Table generale de 22 choses~» (?)* ; puissances de 8, dont
+«~327?8~»* &
+82 «~table generale de vingt deux notes~» ; puissances exactes &
+variante probable choses / notes ; chiffre douteux au f.~2r, rien n'en est
+conclu \\
+3v (16) fin de la proposition~2, puis le titre «~Chants de huit Notes~» et
+la table &
+84 «~Icy se [debuoient ?] escrire […]~» et la phrase sur les 168 feuilles &
+la copie remplace la table par une note \\
 340r (689) «~cet exemple tres long de 8 Notes~» &
 84 «~cest exemple [tres ?] long de huit notes~» &
 «~tres~» lisible dans 24256 ; la lecture de 12358 reste incertaine \\
@@ -487,11 +503,11 @@ table &
 page~», numéro en blanc & 12358 renvoie à la table sans la copier \\
 \end{longtable}}
 
-\encours{proposition~II, ff.~1v--3r de Fr 24256, non encore lus. En
-particulier : la phrase «~Icy se debuoient escrire […]~» et la phrase sur
-les 168 feuilles figurent-elles avant la table ? Combien de chants tiennent
-dans une page de la table ? Le «~1660~» de la proposition~I est-il dans
-Fr 24256 (le f.~1r n'a été lu que d'ensemble) ?}
+\encours{lecture de détail des ff.~1r--3v (propositions~I et~II, lues
+seulement d'ensemble) : le quatrième chiffre de 32768 au f.~2r, qui
+ressemble à un 0 au zoom d'écran (rien n'en est conclu) ; la portée à sept
+clefs de Fr 12358 (vue~84), qui n'a pas été vue au f.~3v sur la vue
+entière ; le nombre de chants par page de la table.}
 
 \encours{les ratures des ff.~341r, 341v, 347r et~347v, à relire en pleine
 résolution.}
@@ -500,21 +516,24 @@ résolution.}
 
 \subsection{Les fautes communes}
 
-Quatre fautes de calcul sont communes aux deux témoins : le quotient faux de
+Cinq fautes de calcul sont communes aux deux témoins : le quotient faux de
 $64!$ par $40\,320^8$ dans la proposition~I (f.~1r ; vue~81), lu d'ensemble
-dans Fr 24256 ; «~1207481~» pour 1203481 (f.~343r ; vue~89) ; «~la quinte
+dans Fr 24256 ; «~1660~» pour $8!/4! = 1680$ chants à quatre notes
+semblables, dans la première table de la même proposition (f.~1v ;
+vue~81) ; «~1207481~» pour 1203481 (f.~343r ; vue~89) ; «~la quinte
 30240~» pour 40\,320 (f.~344v ; vue~91) ; «~70160~» pour 83\,160 mains de
 papier (f.~345v ; vue~93). Il s'y ajoute le «~5040~» pour le second mi de la
 proposition~III (f.~340r ; vue~85), qui est une faute de rédaction plutôt
 que de calcul, et le «~63 fois~» des tierces, dont la valeur n'est pas
-expliquée par le texte. Aucune de ces fautes n'est de celles que deux
-copistes font indépendamment : un nombre de 53 chiffres faux, un chiffre
+expliquée par le texte. Le «~1660~», un chiffre pour un autre, pourrait à
+lui seul être une rencontre ; les quatre autres ne sont pas de celles que
+deux copistes font indépendamment : un nombre de 53 chiffres faux, un chiffre
 changé au milieu d'un nombre de sept chiffres, un total emprunté à la ligne
 voisine d'une table, un nombre de mains faux de 13\,000. Elles montrent que
 Fr 12358 descend de Fr 24256, soit directement, soit par un modèle commun
 qui les portait déjà. La faute du f.~345v est accompagnée dans les deux
-témoins de la même correction marginale, 83160 : la copie a été faite sur
-un état déjà annoté.
+témoins de la même correction marginale, 83160 : la copie semble avoir été
+faite sur un état déjà annoté.
 
 \subsection{Les ratures et l'ajout interlinéaire}
 
@@ -534,13 +553,21 @@ s'expliquer par un trait de rature peu visible que le copiste n'a pas vu,
 par une rature postérieure à la copie, ou par un modèle intermédiaire ; ce
 qui a été collationné ne permet pas de choisir.
 
-\subsection{La table et la marge}
+\subsection{Les tables et la marge}
 
-Au f.~348v, Fr 24256 donne après la proposition~8 la table des combinaisons
-de 1 à 64 choses ; Fr 12358 s'arrête sur «~Lad\textsuperscript{e}. table se
-trouuera a la page~», le numéro laissé en blanc. La copie renvoie donc à une
-table qu'elle ne reproduit pas, comme elle signale à la vue~84 la place des
-40\,320 chants qu'elle ne reproduit pas non plus.
+La copie ne reproduit aucune des deux grandes tables de Fr 24256 et les
+remplace par une note. Au f.~3v, Fr 24256 termine la proposition~2 et ouvre
+la table sous le titre «~Chants de huit Notes~» ; au même endroit, Fr 12358
+(vue~84) écrit «~Icy se [debuoient ?] escrire en nottes de musique les 40320
+chants de l'octaue~», puis la phrase à la troisième personne sur les chants
+que «~le R. pere mersenne a fait escrire~» en 168 feuilles. Le compte de
+cette phrase, $168 \times 240 = 40\,320$, décrit les feuilles de la table de
+Fr 24256 elle-même. Au f.~348v, Fr 24256 donne après la proposition~8 la
+table des combinaisons de 1 à 64 choses ; Fr 12358 s'arrête sur
+«~Lad\textsuperscript{e}. table se trouuera a la page~», le numéro laissé en
+blanc. Dans les deux cas, la copie renvoie à une table qu'elle ne copie pas,
+ce qui s'accorde avec un copiste travaillant sur Fr 24256 ou sur un
+exemplaire qui en reproduisait la disposition.
 
 Au f.~345v, Fr 24256 ne porte en marge que 83160, la valeur juste pour
 12~notes. Fr 12358 donne en plus 1081080, 15135120 et 227026800 pour 13, 14
@@ -551,26 +578,25 @@ copie ne les distingue pas du reste de la marge.
 
 \subsection{Conclusion provisoire}
 
-Les fautes communes rattachent Fr 12358 à Fr 24256. Les ratures et l'ajout
-interlinéaire indiquent une copie prise sur un état corrigé de Fr 24256 ou
-sur un exemplaire qui en dérive ; le «~suiuent~» du f.~341r est le seul
-indice contraire, et il est fragile. Il reste à lire la proposition~II dans
-Fr 24256 : si la phrase de Fr 12358 sur les 40\,320 chants «~qui se
-debuoient escrire~» à cet endroit ne s'y trouve pas, elle est du copiste, ce
-qui s'accorderait avec le renvoi laissé en blanc de la proposition~VIII.
+Si cette filiation se confirme, Fr 12358 n'a pas d'autorité propre là où
+Fr 24256 est lisible : ses leçons isolées sont des fautes ou des
+initiatives de copiste. Son intérêt est ailleurs, dans ce qu'il montre de la
+circulation du texte, et il reste à savoir qui l'a copié, quand, et pour
+qui ; rien de ce qui a été lu ici ne permet de le dire. La phrase sur les 40\,320 chants «~qui
+se debuoient escrire~» n'a pas été vue dans Fr 24256 (f.~3v, lu d'ensemble),
+qui donne la table à cet endroit : elle est vraisemblablement du copiste, comme le renvoi laissé en blanc de la
+proposition~VIII.
 
 \section{Ce qui reste à vérifier}\label{sec:reste}
 
 \begin{itemize}
-\item La lecture de la proposition~II dans Fr 24256 (ff.~1v--3r), et une
-lecture détaillée du f.~1r (le quotient de la proposition~I n'a été lu que
-d'ensemble, sur un écran agrandi).
+\item Une lecture détaillée des ff.~1r--3v (propositions~I et~II, lues
+seulement d'ensemble), dont le quotient de $64!$ par $40\,320^8$, la table
+du f.~1v, le chiffre douteux de 32768 au f.~2r et la portée à sept clefs.
 \item Les lectures de Fr 24256 faites sur vue agrandie par le modèle de
 langue (astérisques du tableau~\ref{tab:variantes}), à confirmer par
 l'auteur ; les
 ratures des ff.~341r, 341v, 347r et~347v, à relire en pleine résolution.
-\item Les emplacements des propositions dans Fr 24256, à confronter au
-texte même de l'appendice de Coumet \averif.
 \item Le nombre de chants par page dans la table de Fr 24256 \averif.
 \item La foliotation à l'encre de Fr 12358, qui fonderait des renvois par
 feuillet \averif.
@@ -591,13 +617,15 @@ Gallica, avec un apparat critique, et tous les nombres recalculés. La
 transcription, la recherche bibliographique, la collation et la rédaction
 ont été faites avec l'aide d'un modèle de langue (Claude, d'Anthropic), sous
 la direction de l'auteur. La collation de Fr 24256 a été faite en direct sur
-Gallica le 13~décembre 2026 ; la proposition~II reste à lire.
+Gallica le 13~décembre 2026 ; les propositions~I et~II n'y ont été lues
+que d'ensemble.
 
 {\small\begin{thebibliography}{99}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}
 
 \bibitem{beaulieu1982}
 A.~Beaulieu, «~Découverte d'un livre de Mersenne~», \emph{Revue d'histoire
-des sciences}, 1982. Non consulté. \averif
+des sciences} 35, n\textsuperscript{o}~1 (1982), p.~55--56,
+doi:10.3406/rhs.1982.1791. Non consulté.
 
 \bibitem{coumet1972}
 E.~Coumet, «~Mersenne : dénombrements, répertoires, numérotations de
@@ -606,17 +634,19 @@ p.~5--37. Numdam, MSH\_1972\_\_38\_\_5\_0,
 \url{http://www.numdam.org/item/MSH_1972__38__5_0/}.
 
 \bibitem{coumet2016}
-E.~Coumet, réédition de l'article de 1972, Presses universitaires de
-Franche-Comté, 2016, OpenEdition Books, books.pufc.13808. Non consulté.
-\averif
+E.~Coumet, «~Mersenne : dénombrements, répertoires, numérotations de
+permutations~», dans \emph{Œuvres d'Ernest Coumet}, t.~1, éd. C.~Goldstein,
+Besançon, Presses universitaires de Franche-Comté, 2016, p.~231--276,
+doi:10.4000/books.pufc.13808. Non consulté.
 
 \bibitem{coumetthese}
-E.~Coumet, thèse de 1968, publiée dans les \emph{Œuvres d'Ernest Coumet}
-(Presses universitaires de Franche-Comté) ; notice HAL hal-02331178.
-Non consulté. \averif
+\emph{Œuvres d'Ernest Coumet}, t.~2, éd. C.~Goldstein, Besançon, Presses
+universitaires de Franche-Comté, 2019 (publie la thèse de 1968, restée
+inédite) ; HAL hal-02331178. Non consulté.
 
 \bibitem{dewaard}
-\emph{Correspondance du P. Marin Mersenne}, t.~V, éd. de Waard, 1959.
+\emph{Correspondance du P. Marin Mersenne}, t.~V, éd. P.~Tannery et
+C.~de Waard, Paris, Éditions du CNRS, 1959 (notes à la lettre~422).
 Internet Archive, \url{https://archive.org/details/correspondancedu0005paul}.
 
 \bibitem{fr12358}
@@ -631,21 +661,23 @@ Bibliothèque nationale de France, Français 24256,
 \url{https://gallica.bnf.fr/ark:/12148/btv1b52511806q/f689.item}.
 
 \bibitem{harmonicorum}
-M.~Mersenne, \emph{Harmonicorum libri}, Paris, 1636, livre~VII,
+M.~Mersenne, \emph{Harmonicorum libri}, Paris, P.~Ballard pour G.~Baudry, 1636, livre~VII,
 proposition~6, p.~123. Internet Archive,
 \url{https://archive.org/details/fmarinimersennio00mers}.
 
 \bibitem{harmonie}
-M.~Mersenne, \emph{Harmonie universelle}, t.~I, Paris, 1636. Gallica,
+M.~Mersenne, \emph{Harmonie universelle}, t.~I, Paris, S.~Cramoisy, 1636. Gallica,
 \url{https://gallica.bnf.fr/ark:/12148/bpt6k5471093v}.
 
 \bibitem{knobloch1974}
 E.~Knobloch, «~Marin Mersennes Beiträge zur Kombinatorik~»,
-\emph{Sudhoffs Archiv} 58 (1974). Non consulté. \averif
+\emph{Sudhoffs Archiv} 58 (1974), p.~356--379. Non consulté.
 
 \bibitem{knobloch2002}
-E.~Knobloch, «~The Sounding Algebra~», dans \emph{Mathematics and Music},
-Springer, 2002. Non consulté. \averif
+E.~Knobloch, «~The Sounding Algebra: Relations Between Combinatorics and
+Music from Mersenne to Euler~», dans G.~Assayag, H.~G.~Feichtinger,
+J.~F.~Rodrigues (éd.), \emph{Mathematics and Music}, Berlin, Springer,
+2002, p.~27--48, doi:10.1007/978-3-662-04927-3\_2. Non consulté.
 
 \bibitem{notice12358}
 Bibliothèque nationale de France, Archives et manuscrits, notice de
@@ -656,7 +688,7 @@ Bibliothèque nationale de France, Archives et manuscrits, notice de
 Français~24256, \url{https://archivesetmanuscrits.bnf.fr/ark:/12148/cc531046}.
 
 \bibitem{verite}
-M.~Mersenne, \emph{La vérité des sciences}, Paris, 1625. Gallica,
+M.~Mersenne, \emph{La vérité des sciences}, Paris, T.~du Bray, 1625. Gallica,
 \url{https://gallica.bnf.fr/ark:/12148/bpt6k8704603v}.
 
 \end{thebibliography}}
