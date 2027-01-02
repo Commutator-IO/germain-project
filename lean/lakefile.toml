@@ -9,7 +9,7 @@ warningAsError = true
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
-rev = "6c9a0a07bbbce9b0205b16c83a17b8458f4bcdf9"
+rev = "v4.37.0"
 
 [[lean_lib]]
 name = "Germain"
