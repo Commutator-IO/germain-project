@@ -6,6 +6,14 @@ defaultTargets = ["Germain"]
 [leanOptions]
 warningAsError = true
 
+# lean-pool, where these proofs are also proposed; it brings TauCeti, on the same
+# Mathlib. Same pin as GermainArchivesProofs.
+[[require]]
+name = "lean-pool"
+git = "https://github.com/LeanPool/lean-pool"
+rev = "8f925f38deb5529bf4ac339c4dc4272341f85cf3"
+
+# Kept last so that its transitive pins take precedence, as in lean-pool.
 [[require]]
 name = "mathlib"
 scope = "leanprover-community"
